@@ -77,6 +77,16 @@ TINY_OVERRIDES = {
     "gurvits": {
         "gurvits": {"m": 6, "sizes": [2, 3], "samples": [10, 100], "repeats": 2},
     },
+    "svm_theory": {
+        "instances": {"grid": [[4, 2, 1]], "seeds": [0], "family": "full_prefix"},
+        "svm_theory": {
+            "tolerance": 1e-10,
+            "points": 3,
+            "outcomes_per_device": 2,
+            "shots": 100,
+            "detected": 1,
+        },
+    },
     "merlin_crosscheck": {
         "instances": {
             "grid": [[4, 2, 1], [5, 2, 2]],
@@ -111,6 +121,7 @@ def test_every_experiment_runs_on_a_tiny_config(experiment, tmp_path):
         "adaptive_outcomes",
         "algorithm1_shots",
         "gurvits",
+        "svm_theory",
     ],
 )
 def test_named_configs_name_their_experiment(config_name):

@@ -66,6 +66,7 @@ PRIMARY_METRICS = {
     "algorithm1_shots": "mean abs error of the Algorithm 1 estimate vs exact targets",
     "gurvits": "mean abs error of the Gurvits estimate vs exact Ryser permanent",
     "merlin_crosscheck": "max abs difference of MerLin FeedForwardBlock vs oracle and closed forms (pass if <= tolerance)",
+    "svm_theory": "consistency gaps of Algorithms 2-5 (Eq. 24 vs post-selected label probability; kernel symmetry, diagonal, spectrum; train/predict kernel mismatch)",
 }
 
 

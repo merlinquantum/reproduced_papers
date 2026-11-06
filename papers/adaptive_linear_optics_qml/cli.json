@@ -5,7 +5,7 @@
       "flags": [
         "--experiment"
       ],
-      "help": "Experiment: identities (E1-E3), scaling_probability (E4a), scaling_overlap (E4b), adaptive_outcomes (E5), algorithm1_shots (E6), gurvits (E7), or merlin_crosscheck (Phase 04 MerLin adaptation)",
+      "help": "Experiment: identities (E1-E3), scaling_probability (E4a), scaling_overlap (E4b), adaptive_outcomes (E5), algorithm1_shots (E6), gurvits (E7), merlin_crosscheck (Phase 04 MerLin adaptation), or svm_theory (post-handoff Algorithms 2-5 checks)",
       "type": "str",
       "choices": [
         "identities",
@@ -14,7 +14,8 @@
         "adaptive_outcomes",
         "algorithm1_shots",
         "gurvits",
-        "merlin_crosscheck"
+        "merlin_crosscheck",
+        "svm_theory"
       ],
       "default": null,
       "apply": {

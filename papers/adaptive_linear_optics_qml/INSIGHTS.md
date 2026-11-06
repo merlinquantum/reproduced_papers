@@ -113,3 +113,24 @@ Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
 - **Repository template.** `reproduction_template/lib/__init__.py` used
   `parents[2]` (should be `parents[3]`). Tests also need a `conftest.py` so
   ruff's import sorting does not break path setup.
+
+## I-08: The SVM prescriptions inherit the missing normalisation (Algorithms 2-5)
+
+- Structural checks that need no feature map can still falsify a pipeline's
+  prescriptions. On 15 random adaptive devices:
+  - Eq. 24, the label probability of the explicit classifier, differs from
+    what Algorithms 2-3 estimate by post-selection (Eq. 25) by a median of
+    0.14. The estimated quantity is `<psi_p|B^dagger Pi_y B|psi_p> / Pr[p]`.
+  - The kernel that Algorithm 4 actually builds is `K = O·diag(Pr[p])`:
+    asymmetric, with diagonal != 1, so it is not a kernel in the sense of
+    Def. 2.
+  - Algorithm 5 evaluates `K^T`, so training and prediction disagree.
+- The normalised overlap O (Eq. 39) is a valid kernel. Normalising every
+  estimate by the empirical adaptive-outcome probability fixes all four
+  issues at once.
+- Lesson: for any post-selected (adaptive or heralded) QML subroutine, check
+  that the conditioning on the heralding outcome and its normalisation appear
+  in *every* formula, not just in the simulation.
+- Evidence: `configs/svm_theory.json`, run
+  `outdir/extension/svm_theory/run_20261106-100129`; LOG.md "Post-handoff
+  extension E8-theory".

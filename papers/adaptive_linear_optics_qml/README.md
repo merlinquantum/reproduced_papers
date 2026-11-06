@@ -71,6 +71,7 @@ is compared against an independent brute-force simulator.
 | E6 | Eq. 17, Algorithm 1: quantum overlap estimation | Shot-based simulation vs exact targets | DONE |
 | E7 | Lemma 2 (App. B): Gurvits permanent estimator | Error vs number of samples | PARTIAL (Lemma 3 not implemented) |
 | E8 | Algorithms 2-5: SVM with an adaptive feature map | Not run | BLOCKED (paper gives no feature map, data or settings) |
+| E8-theory | Eq. 24, Algorithms 2-5, Def. 2: structural consistency | Checks T1-T4 on random adaptive devices (no training, no feature map) | DONE (post-handoff extension) |
 
 Updates and deviations:
 
@@ -108,9 +109,10 @@ papers/adaptive_linear_optics_qml/
 |   |-- data.py              seeded Haar instance pairs (build_dataloader)
 |   |-- experiments.py       E1-E7 and the MerLin cross-check
 |   |-- adaptive_merlin.py   MerLin FeedForwardBlock adaptation (Phase 04)
+|   |-- svm_checks.py        Algorithms 2-5 consistency checks (post-handoff extension)
 |   |-- runner.py            train_and_evaluate + logging contract
 |   `-- experiment_logging.py
-|-- tests/                   51 tests (formulas, estimators, MerLin, CLI, runtime)
+|-- tests/                   59 tests (formulas, estimators, MerLin, Algorithms 2-5 checks, CLI, runtime)
 |-- utils/                   summaries, plots, cost comparison (read run artifacts)
 |-- results/                 curated tables and figures (README figures)
 |-- outdir/                  raw runs (gitignored)
@@ -151,6 +153,7 @@ python implementation.py --paper adaptive_linear_optics_qml --config configs/ada
 python implementation.py --paper adaptive_linear_optics_qml --config configs/algorithm1_shots.json    # E6, 1 s
 python implementation.py --paper adaptive_linear_optics_qml --config configs/gurvits.json             # E7, 3 s
 python implementation.py --paper adaptive_linear_optics_qml --config configs/merlin_crosscheck_merlin.json  # MerLin, 18 min
+python implementation.py --paper adaptive_linear_optics_qml --config configs/svm_theory.json           # Algorithms 2-5 checks, 1 min
 ```
 
 Each run writes `outdir/run_YYYYMMDD-HHMMSS/` with `run.log`,
@@ -170,7 +173,7 @@ exact arguments):
 
 `cli.json` is the authoritative paper-specific CLI schema:
 
-- `--experiment {identities, scaling_probability, scaling_overlap, adaptive_outcomes, algorithm1_shots, gurvits, merlin_crosscheck}`.
+- `--experiment {identities, scaling_probability, scaling_overlap, adaptive_outcomes, algorithm1_shots, gurvits, merlin_crosscheck, svm_theory}`.
 - `--instance-seeds 0,1,2` overrides `instances.seeds`. The global `--seed`
   does not change the Haar instances.
 
@@ -220,7 +223,7 @@ synthetic seeded Haar instances (validity level V4). Full-precision tables:
 | Eq. 16 | C(n+k, n) adaptive outcomes | C(n+k, n) | equal for every instance (m 6, 8; n 1-4; k 1-4) | 0 | Yes | Yes | Supported | 5 | Mean r/n rises with k (0.15 to 0.50 at m = 8, n = 4) |
 | Eq. 17, Algorithm 1 | Shot-based estimate of the normalised overlap (kernel) | normalised overlap O (Eq. 39) | converges at T^-0.48 to Pr_V[q]·O (two-device) and 2 Pr_p Pr_q O / (Pr_p + Pr_q) (single-device); ratio to O 0.38 +- 0.15 and 0.15 +- 0.02 | error vs O plateaus at 0.04-0.05 | No | Convergence rate yes | Partially supported | 5 | See "Main finding" below |
 | Lemma 2, App. B | Gurvits estimator: additive error ~ \\|\\|A\\|\\|^n / sqrt(N) | error ~ N^-1/2 | slopes -0.48 to -0.51; sqrt(N)·err / \\|\\|A\\|\\|^n <= 0.14 | N/A | Yes (within bound) | Yes | Supported | 3 | Lemma 3 untested (E7 PARTIAL) |
-| Algorithms 2-5 | SVM with an adaptive feature map | no values | not run | N/A | N/A | N/A | Not tested | N/A | BLOCKED: unspecified in the paper |
+| Algorithms 2-5 | SVM with an adaptive feature map | no values | not run | N/A | N/A | N/A | Not tested | N/A | BLOCKED: unspecified in the paper. Structural checks in "Consistency checks of Algorithms 2-5" |
 
 ![Cost of the classical algorithms](results/classical_cost.png)
 
@@ -249,6 +252,29 @@ Dividing by an estimate of `Pr_adap[q]` restores the kernel. This costs about
 `T / (Pr[p] Pr[q]^2)` runs and leaves the complexity conclusions intact. Used
 as printed, the kernel algorithms (Algorithms 4-5) would build a
 non-symmetric Gram matrix.
+
+### Consistency checks of Algorithms 2-5 (post-handoff extension)
+
+The SVM pipeline cannot be *run* faithfully, because the paper specifies no
+feature map, data or settings. But Algorithms 2-5 rely on properties that
+must hold for **any** feature map, and random adaptive devices can falsify
+those properties. This extension is labelled as such: it trains nothing and
+makes no accuracy claim. 15 instances: (m, n, k) in {(5,3,1), (6,3,2),
+(6,4,2)}, 5 seeds each. Run
+`outdir/extension/svm_theory/run_20261106-100129`; code `lib/svm_checks.py`.
+
+| Check | Question | Result | Verdict |
+|---|---|---|---|
+| T1 | Does Eq. 24 (label probability) equal what Algorithms 2-3 estimate by post-selection (Eq. 25)? | No, in all 15 instances. Gap median 0.14, max 0.47. Simulated sampling matches the corrected `<psi_p\|B^dagger Pi_y B\|psi_p> / Pr[p]` to within 0.003 | Eq. 24 omits the conditioning and normalisation on the adaptive outcome |
+| T2 | Is the normalised overlap (Eq. 39) a valid kernel (Def. 2)? | Yes, 15/15: symmetric, diagonal 1, min eigenvalue 0.30 | Valid |
+| T3 | Is the Gram matrix Algorithm 4 actually estimates a valid kernel? | No, 0/15: it equals Pr[p_l']·O, asymmetric by up to 0.14, diagonal 0.10-0.58 | Not a kernel as printed |
+| T4 | Does prediction (Algorithm 5) use the training kernel? | No: it uses exactly the transpose. Mismatch up to 0.14 | Train/predict mismatch as printed |
+
+All four failures share one cause: the paper's formulas leave out the
+normalisation by the adaptive-outcome probability (see the Algorithm 1
+finding above). Dividing each estimate by the empirical outcome probability
+restores a valid, consistent kernel O. Reading assumption for T1:
+BS(theta) acts on the unmeasured modes and N bins the final outcome.
 
 ## Fair Baselines
 
@@ -375,8 +401,9 @@ python implementation.py --paper adaptive_linear_optics_qml --config configs/mer
 - Instances are Haar-random. These spread photons over many adaptive
   outcomes. The CC2 advantage window needs interferometers that concentrate
   photons on the adaptive modes, which we did not construct.
-- Lemma 3 (the Aaronson-Hance estimator) and the SVM pipeline (Algorithms
-  2-5) are not tested.
+- Lemma 3 (the Aaronson-Hance estimator) is not tested. The SVM pipeline
+  (Algorithms 2-5) is not run as a classifier; only its structural
+  consistency is checked (T1-T4).
 - The corrected Algorithm 1 estimator (dividing by the empirical
   `Pr_adap[q]`) is costed analytically, not run.
 - The MerLin adaptation covers only interferometers that depend on the
@@ -387,7 +414,7 @@ python implementation.py --paper adaptive_linear_optics_qml --config configs/mer
 
 ```bash
 cd papers/adaptive_linear_optics_qml
-pytest -q    # 51 tests
+pytest -q    # 59 tests
 ```
 
 The tests cover:
@@ -400,6 +427,8 @@ The tests cover:
 - the MerLin adaptation (exact probabilities, branch states and Lemma 1
   inner products; FOCK and PNR actually used; unsupported devices rejected;
   both MerLin bugs pinned);
+- the Algorithms 2-5 consistency checks (probabilities, the appended-stage
+  equivalence, the kernel relations K = Pr·O and F = K^T);
 - a tiny end-to-end run of every experiment through `train_and_evaluate`.
 
 ## Citation and License

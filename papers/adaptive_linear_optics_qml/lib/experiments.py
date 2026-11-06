@@ -16,8 +16,13 @@ from statistics import median
 
 import numpy as np
 
-from . import adaptive_merlin
-from .adaptive import AdaptiveInterferometer, adaptive_outcome_count, simulate_branches
+from . import adaptive_merlin, svm_checks
+from .adaptive import (
+    AdaptiveInterferometer,
+    adaptive_outcome_count,
+    make_device,
+    simulate_branches,
+)
 from .data import build_dataloader
 from .estimators import (
     algorithm1_expectation,
@@ -700,6 +705,154 @@ def run_merlin_crosscheck(cfg: dict, progress: Progress) -> dict:
     return {"records": records, "summary": summary}
 
 
+# --------------------------------------------------------------------------- E8-theory
+def run_svm_theory(cfg: dict, progress: Progress) -> dict:
+    """Post-handoff extension: consistency checks T1-T4 of Algorithms 2-5 (see lib/svm_checks.py).
+
+    For each (m, n, k) in ``instances.grid`` and each repetition seed in
+    ``instances.seeds``:
+
+    - T1: for the ``outcomes_per_device`` most probable adaptive outcomes of a
+      Haar device (seed = repetition seed), with a Haar B and a random binning
+      g, compare Eq. 24 read literally with the conditional label probability
+      that Algorithms 2-3 estimate, and simulate Algorithm 2-3 sampling with
+      ``shots`` post-selected runs.
+    - T2-T4: for ``points`` data points (seeds 100 * rep + l, outcome with
+      r = ``detected``), build O (Eq. 39), Algorithm 4's Gram matrix K and
+      Algorithm 5's F, and run the kernel diagnostics.
+    """
+    settings = cfg["svm_theory"]
+    tolerance = float(settings["tolerance"])
+    num_points = int(settings["points"])
+    outcomes_per_device = int(settings["outcomes_per_device"])
+    shots = int(settings["shots"])
+    detected = int(settings["detected"])
+    if cfg["instances"]["family"] != "full_prefix":
+        raise ValueError("svm_theory uses the general (full_prefix) model")
+    grid = [tuple(int(v) for v in entry) for entry in cfg["instances"]["grid"]]
+    seeds = [int(seed) for seed in cfg["instances"]["seeds"]]
+    total = len(grid) * len(seeds)
+    records: list[dict] = []
+    done = 0
+    for (m, n, k), seed in product(grid, seeds):
+        device = make_device(m, n, k, seed, "full_prefix")
+        trainable = svm_checks.haar_trainable(m - k, seed)
+        binning = svm_checks.random_binning(m - k, n, seed)
+        branches = simulate_branches(device)
+        outcomes = sorted(branches, key=lambda p: -squared_norm(branches[p]))[
+            :outcomes_per_device
+        ]
+        rng = np.random.default_rng([seed, m, n, k, 23])
+        t1 = []
+        for outcome in outcomes:
+            conditional = svm_checks.conditional_label_probability(
+                device, trainable, binning, outcome
+            )
+            literal = svm_checks.eq24_literal_label_probability(
+                device, trainable, binning, outcome
+            )
+            sampled = svm_checks.simulate_algorithm23(
+                device, trainable, binning, outcome, shots, rng
+            )
+            t1.append(
+                {
+                    "outcome": list(outcome),
+                    "conditional": conditional,
+                    "eq24_literal": literal,
+                    "algorithm23_sampled": sampled,
+                    "literal_minus_conditional": literal - conditional,
+                    "sampled_minus_conditional": sampled - conditional,
+                }
+            )
+        points = svm_checks.kernel_points(
+            m, n, k, [100 * seed + index for index in range(num_points)], detected
+        )
+        matrices = svm_checks.kernel_matrices(points)
+        overlap, training, prediction = (
+            matrices["overlap"],
+            matrices["training"],
+            matrices["prediction"],
+        )
+        record = {
+            "m": m,
+            "n": n,
+            "k": k,
+            "seed": seed,
+            "t1": t1,
+            "t1_max_abs_literal_gap": max(
+                abs(row["literal_minus_conditional"]) for row in t1
+            ),
+            "t1_max_abs_sampled_gap": max(
+                abs(row["sampled_minus_conditional"]) for row in t1
+            ),
+            "t2_overlap": svm_checks.kernel_diagnostics(overlap),
+            "t3_training": svm_checks.kernel_diagnostics(training),
+            "t3_training_vs_prob_times_overlap": float(
+                np.max(np.abs(training - overlap * matrices["probabilities"][None, :]))
+            ),
+            "t4_prediction_vs_training": float(np.max(np.abs(prediction - training))),
+            "t4_prediction_vs_training_transpose": float(
+                np.max(np.abs(prediction - training.T))
+            ),
+            "outcome_probabilities": matrices["probabilities"].tolist(),
+        }
+        record["t2_valid_kernel"] = (
+            record["t2_overlap"]["max_asymmetry"] <= 1e-12
+            and abs(record["t2_overlap"]["diagonal_min"] - 1) <= 1e-12
+            and abs(record["t2_overlap"]["diagonal_max"] - 1) <= 1e-12
+            and record["t2_overlap"]["min_eigenvalue_symmetric_part"] >= -1e-12
+        )
+        record["t3_valid_kernel"] = (
+            record["t3_training"]["max_asymmetry"] <= 1e-12
+            and record["t3_training"]["min_eigenvalue_symmetric_part"] >= -1e-12
+        )
+        record["t1_eq24_consistent"] = record["t1_max_abs_literal_gap"] <= tolerance
+        record["t4_consistent"] = record["t4_prediction_vs_training"] <= tolerance
+        records.append(record)
+        done += 1
+        progress(done, total, record)
+
+    summary = {
+        "instances": len(records),
+        "t1_eq24_consistent_count": sum(r["t1_eq24_consistent"] for r in records),
+        "t1_max_abs_literal_gap": max(r["t1_max_abs_literal_gap"] for r in records),
+        "t1_median_abs_literal_gap": float(
+            np.median(
+                [
+                    abs(row["literal_minus_conditional"])
+                    for r in records
+                    for row in r["t1"]
+                ]
+            )
+        ),
+        "t1_max_abs_sampled_gap": max(r["t1_max_abs_sampled_gap"] for r in records),
+        "t2_valid_kernel_count": sum(r["t2_valid_kernel"] for r in records),
+        "t2_min_eigenvalue": min(
+            r["t2_overlap"]["min_eigenvalue_symmetric_part"] for r in records
+        ),
+        "t3_valid_kernel_count": sum(r["t3_valid_kernel"] for r in records),
+        "t3_max_asymmetry": max(r["t3_training"]["max_asymmetry"] for r in records),
+        "t3_diagonal_range": [
+            min(r["t3_training"]["diagonal_min"] for r in records),
+            max(r["t3_training"]["diagonal_max"] for r in records),
+        ],
+        "t3_min_eigenvalue_symmetric_part": min(
+            r["t3_training"]["min_eigenvalue_symmetric_part"] for r in records
+        ),
+        "t3_max_training_vs_prob_times_overlap": max(
+            r["t3_training_vs_prob_times_overlap"] for r in records
+        ),
+        "t4_consistent_count": sum(r["t4_consistent"] for r in records),
+        "t4_max_prediction_vs_training": max(
+            r["t4_prediction_vs_training"] for r in records
+        ),
+        "t4_max_prediction_vs_training_transpose": max(
+            r["t4_prediction_vs_training_transpose"] for r in records
+        ),
+    }
+    return {"records": records, "summary": summary}
+
+
 EXPERIMENTS: dict[str, Callable[[dict, Progress], dict]] = {
     "identities": run_identities,
     "scaling_probability": run_scaling_probability,
@@ -708,6 +861,7 @@ EXPERIMENTS: dict[str, Callable[[dict, Progress], dict]] = {
     "algorithm1_shots": run_algorithm1_shots,
     "gurvits": run_gurvits,
     "merlin_crosscheck": run_merlin_crosscheck,
+    "svm_theory": run_svm_theory,
 }
 
 __all__ = ["EXPERIMENTS"]
