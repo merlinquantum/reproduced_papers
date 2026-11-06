@@ -1,0 +1,21 @@
+# Core numerics: brute-force Fock-space oracle and Haar-random interferometers.
+numpy
+scipy
+# Exact (Ryser) permanents for Eqs. 26-28, 31, 34, 35.
+thewalrus
+# Photonic cross-check (SLOS indexing check, MerLin FeedForwardBlock in Phase 04).
+# merlinquantum also provides torch, which the shared runtime imports.
+merlinquantum==0.4.2
+perceval-quandela==1.3.1
+torch
+# Optional E8 kernel-SVM extension.
+scikit-learn
+# Plotting for README figures.
+matplotlib
+# Tests and style.
+pytest
+ruff
+# Notebook execution (Phase 07).
+nbformat
+nbclient
+ipykernel

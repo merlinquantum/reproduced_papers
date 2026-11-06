@@ -1,0 +1,38 @@
+{
+  "description": "Quantum machine learning with adaptive linear optics (Chabaud, Markham, Sohbi, 2021) reproduction runner",
+  "arguments": [
+    {
+      "flags": [
+        "--experiment"
+      ],
+      "help": "Experiment: identities (E1-E3), scaling_probability (E4a), scaling_overlap (E4b), adaptive_outcomes (E5), algorithm1_shots (E6), gurvits (E7), or merlin_crosscheck (Phase 04 MerLin adaptation)",
+      "type": "str",
+      "choices": [
+        "identities",
+        "scaling_probability",
+        "scaling_overlap",
+        "adaptive_outcomes",
+        "algorithm1_shots",
+        "gurvits",
+        "merlin_crosscheck"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "experiment"
+      }
+    },
+    {
+      "flags": [
+        "--instance-seeds"
+      ],
+      "help": "Comma-separated Haar instance seeds (overrides instances.seeds; the global --seed does not change the instances)",
+      "type": "csv_int_list",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "instances.seeds"
+      }
+    }
+  ]
+}
