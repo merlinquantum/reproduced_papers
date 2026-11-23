@@ -1,0 +1,12 @@
+{
+  "description": "Paper setting for Sec. 5.4 rule (a), label 1 when abs(r_z) >= 0.5 (Fig. 9a, 10a/b): L = 2 reaches 0.99 in the paper, L = 1 stays near chance. 1000 train / 500 test, 1000 epochs.",
+  "dataset": {
+    "task": "bloch_abs_z"
+  },
+  "model": {
+    "layers": 2
+  },
+  "training": {
+    "epochs": 1000
+  }
+}

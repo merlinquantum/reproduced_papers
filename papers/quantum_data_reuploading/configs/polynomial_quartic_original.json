@@ -1,0 +1,15 @@
+{
+  "description": "Paper setting for Sec. 5.1 polynomial fitting (Fig. 5a), target 3 (lambda + 0.8) lambda (lambda - 0.5)^2 + 0.3 with the restricted Fig. 3 circuit at L = 4: 201-point grid, 10000 epochs, Adam lr 1e-2.",
+  "dataset": {
+    "task": "polynomial",
+    "target": "quartic",
+    "grid_points": 201
+  },
+  "model": {
+    "name": "restricted_su2_cnot",
+    "layers": 4
+  },
+  "training": {
+    "epochs": 10000
+  }
+}

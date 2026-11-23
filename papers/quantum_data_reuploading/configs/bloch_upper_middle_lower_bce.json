@@ -1,0 +1,16 @@
+{
+  "description": "Loss diagnostic for the rule (b) gap: the paper-setting rule (b) run with L = 3 but a binary cross-entropy loss on the raw output as a logit (decision threshold 0) instead of MSE against 0/1 labels. Only the loss and its natural threshold change.",
+  "dataset": {
+    "task": "bloch_upper_middle_lower"
+  },
+  "model": {
+    "layers": 3
+  },
+  "training": {
+    "epochs": 1000,
+    "loss": "bce_logits"
+  },
+  "evaluation": {
+    "output_threshold": 0.0
+  }
+}

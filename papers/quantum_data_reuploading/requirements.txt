@@ -1,0 +1,12 @@
+# merlinquantum provides merlin and perceval, which the shared runtime
+# (runtime_lib/runtime.py) imports at start-up. The reproduction itself only
+# needs torch and numpy.
+merlinquantum>=0.4.1
+torch>=2.3
+numpy>=1.26
+matplotlib>=3.8
+pytest>=8
+# Notebook execution (notebook.ipynb)
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29

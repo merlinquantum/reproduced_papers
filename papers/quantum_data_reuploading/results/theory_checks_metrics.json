@@ -1,0 +1,186 @@
+{
+  "eq26": {
+    "qubits_1": {
+      "bound_holds": true,
+      "curve": [
+        {
+          "bound": 20.009999999999998,
+          "max_trace_norm_error": 1.2036375426615546,
+          "multiplier": 1,
+          "ratio": 0.060151801232461506,
+          "total_uploads": 5
+        },
+        {
+          "bound": 10.004999999999999,
+          "max_trace_norm_error": 0.9803857870176902,
+          "multiplier": 2,
+          "ratio": 0.09798958390981412,
+          "total_uploads": 10
+        },
+        {
+          "bound": 5.0024999999999995,
+          "max_trace_norm_error": 0.8138654056166154,
+          "multiplier": 4,
+          "ratio": 0.16269173525569525,
+          "total_uploads": 20
+        },
+        {
+          "bound": 2.5012499999999998,
+          "max_trace_norm_error": 0.5581881689368549,
+          "multiplier": 8,
+          "ratio": 0.22316368573187603,
+          "total_uploads": 40
+        },
+        {
+          "bound": 1.2506249999999999,
+          "max_trace_norm_error": 0.3334897939575672,
+          "multiplier": 16,
+          "ratio": 0.26665850591309725,
+          "total_uploads": 80
+        },
+        {
+          "bound": 0.6253124999999999,
+          "max_trace_norm_error": 0.18332670038160306,
+          "multiplier": 32,
+          "ratio": 0.2931761325442928,
+          "total_uploads": 160
+        },
+        {
+          "bound": 0.31265624999999997,
+          "max_trace_norm_error": 0.09626289683361239,
+          "multiplier": 64,
+          "ratio": 0.30788732620445747,
+          "total_uploads": 320
+        },
+        {
+          "bound": 0.15632812499999998,
+          "max_trace_norm_error": 0.04934425055481485,
+          "multiplier": 128,
+          "ratio": 0.3156453808603849,
+          "total_uploads": 640
+        },
+        {
+          "bound": 0.07816406249999999,
+          "max_trace_norm_error": 0.02498361537924561,
+          "multiplier": 256,
+          "ratio": 0.3196304616235321,
+          "total_uploads": 1280
+        }
+      ]
+    },
+    "qubits_2": {
+      "bound_holds": true,
+      "curve": [
+        {
+          "bound": 20.009999999999998,
+          "max_trace_norm_error": 1.176773734695987,
+          "multiplier": 1,
+          "ratio": 0.05880928209375248,
+          "total_uploads": 5
+        },
+        {
+          "bound": 10.004999999999999,
+          "max_trace_norm_error": 0.9784461211241122,
+          "multiplier": 2,
+          "ratio": 0.09779571425528359,
+          "total_uploads": 10
+        },
+        {
+          "bound": 5.0024999999999995,
+          "max_trace_norm_error": 0.8129247404831661,
+          "multiplier": 4,
+          "ratio": 0.162503696248509,
+          "total_uploads": 20
+        },
+        {
+          "bound": 2.5012499999999998,
+          "max_trace_norm_error": 0.5592395539503039,
+          "multiplier": 8,
+          "ratio": 0.2235840295653389,
+          "total_uploads": 40
+        },
+        {
+          "bound": 1.2506249999999999,
+          "max_trace_norm_error": 0.334748918812096,
+          "multiplier": 16,
+          "ratio": 0.2676653023984776,
+          "total_uploads": 80
+        },
+        {
+          "bound": 0.6253124999999999,
+          "max_trace_norm_error": 0.1842036720362485,
+          "multiplier": 32,
+          "ratio": 0.2945785859650151,
+          "total_uploads": 160
+        },
+        {
+          "bound": 0.31265624999999997,
+          "max_trace_norm_error": 0.0967728849417681,
+          "multiplier": 64,
+          "ratio": 0.30951847257736925,
+          "total_uploads": 320
+        },
+        {
+          "bound": 0.15632812499999998,
+          "max_trace_norm_error": 0.049618444347181226,
+          "multiplier": 128,
+          "ratio": 0.3173993441498849,
+          "total_uploads": 640
+        },
+        {
+          "bound": 0.07816406249999999,
+          "max_trace_norm_error": 0.025125685619549323,
+          "multiplier": 256,
+          "ratio": 0.3214480519042792,
+          "total_uploads": 1280
+        }
+      ]
+    }
+  },
+  "eq27": {
+    "lambda": {
+      "deltas": [
+        1.0,
+        0.5,
+        0.3333333333333333,
+        0.25,
+        0.1,
+        0.01
+      ],
+      "error_decreases_with_delta": true,
+      "max_abs_error": [
+        0.1585290151921036,
+        0.04114892279159421,
+        0.01841590961154349,
+        0.010384162981908474,
+        0.0016658335317187856,
+        1.6666583333768692e-05
+      ]
+    },
+    "quartic": {
+      "deltas": [
+        0.3333333333333333,
+        0.2,
+        0.1,
+        0.01
+      ],
+      "error_decreases_with_delta": true,
+      "max_abs_error": [
+        0.3329650113327511,
+        0.13386849502371667,
+        0.03506117046248969,
+        0.00035603275201245843
+      ]
+    }
+  },
+  "run_id": "run_20261106-141700",
+  "schema_version": 1,
+  "seed": 0,
+  "swap_test": {
+    "copies": 2,
+    "max_abs_error": 5.960464477539062e-07,
+    "qubits": 3,
+    "states": 1000,
+    "unexplained_variance_fraction": 5.294463218535883e-12
+  }
+}

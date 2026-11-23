@@ -1,0 +1,13 @@
+{
+  "description": "MerLin dual-rail ADAPTATION (not the original method) of the Sec. 5.4 rule (a) experiment: L = 2 layers = 3 photons in 6 modes, FOCK-space simulation with dual-rail outcomes read without renormalization. Same data, loss, optimizer, epochs and threshold as bloch_abs_z_original.json; pure single-qubit inputs only.",
+  "dataset": {
+    "task": "bloch_abs_z"
+  },
+  "model": {
+    "name": "merlin_dual_rail",
+    "layers": 2
+  },
+  "training": {
+    "epochs": 1000
+  }
+}

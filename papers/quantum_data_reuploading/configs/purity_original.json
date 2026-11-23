@@ -1,0 +1,12 @@
+{
+  "description": "Paper setting for Sec. 5.2 purity classification (Figs. 6a, 7): 1000 train / 500 test, 1000 epochs, Adam lr 1e-2. L = 4 is the deepest paper depth; sweep L = 1..4 with --layers. A 500-state validation split is added for epoch selection.",
+  "dataset": {
+    "task": "purity"
+  },
+  "model": {
+    "layers": 4
+  },
+  "training": {
+    "epochs": 1000
+  }
+}
