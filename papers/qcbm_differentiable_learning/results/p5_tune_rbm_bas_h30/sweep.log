@@ -1,0 +1,75 @@
+2026-11-23T14:15:14Z [INFO] SWEEP_STARTED | sweep_id=p5_tune_rbm_bas_h30 | expected_runs=18 | workers=4 | commit=5e087d37b1 | dirty=True
+2026-11-23T14:15:14Z [INFO] SWEEP_PROGRESS | 0/18 runs completed · 0% done · time left unknown
+2026-11-23T14:15:14Z [INFO] CANDIDATE_STARTED | run_id=lr0.001_b0.0_s5 | seed=5
+2026-11-23T14:15:14Z [INFO] CANDIDATE_STARTED | run_id=lr0.001_b0.0_s6 | seed=6
+2026-11-23T14:15:14Z [INFO] CANDIDATE_STARTED | run_id=lr0.001_b0.0_s7 | seed=7
+2026-11-23T14:15:14Z [INFO] CANDIDATE_STARTED | run_id=lr0.001_b0.9_s5 | seed=5
+2026-11-23T14:15:14Z [INFO] SWEEP_PROGRESS | 0/18 runs completed · 0% done · time left unknown
+2026-11-23T14:15:14Z [INFO] SWEEP_PROGRESS | 0/18 runs completed · 0% done · time left unknown
+2026-11-23T14:15:14Z [INFO] SWEEP_PROGRESS | 0/18 runs completed · 0% done · time left unknown
+2026-11-23T14:15:14Z [INFO] SWEEP_PROGRESS | 0/18 runs completed · 0% done · time left unknown
+2026-11-23T14:15:22Z [INFO] SWEEP_PROGRESS | 1/18 runs completed · 6% done · about 3m left
+2026-11-23T14:15:22Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.001_b0.0_s6 | metrics=runs/lr0.001_b0.0_s6_a1/run_20261123-151518/metrics.json
+2026-11-23T14:15:22Z [INFO] CANDIDATE_STARTED | run_id=lr0.001_b0.9_s6 | seed=6
+2026-11-23T14:15:22Z [INFO] SWEEP_PROGRESS | 2/18 runs completed · 11% done · about 2m left
+2026-11-23T14:15:22Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.001_b0.0_s5 | metrics=runs/lr0.001_b0.0_s5_a1/run_20261123-151518/metrics.json
+2026-11-23T14:15:22Z [INFO] CANDIDATE_STARTED | run_id=lr0.001_b0.9_s7 | seed=7
+2026-11-23T14:15:22Z [INFO] SWEEP_PROGRESS | 2/18 runs completed · 11% done · about 2m left
+2026-11-23T14:15:22Z [INFO] SWEEP_PROGRESS | 2/18 runs completed · 11% done · about 2m left
+2026-11-23T14:15:22Z [INFO] SWEEP_PROGRESS | 3/18 runs completed · 17% done · about <1m left
+2026-11-23T14:15:22Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.001_b0.9_s5 | metrics=runs/lr0.001_b0.9_s5_a1/run_20261123-151518/metrics.json
+2026-11-23T14:15:22Z [INFO] CANDIDATE_STARTED | run_id=lr0.01_b0.0_s5 | seed=5
+2026-11-23T14:15:22Z [INFO] SWEEP_PROGRESS | 4/18 runs completed · 22% done · about <1m left
+2026-11-23T14:15:22Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.001_b0.0_s7 | metrics=runs/lr0.001_b0.0_s7_a1/run_20261123-151518/metrics.json
+2026-11-23T14:15:22Z [INFO] CANDIDATE_STARTED | run_id=lr0.01_b0.0_s6 | seed=6
+2026-11-23T14:15:22Z [INFO] SWEEP_PROGRESS | 4/18 runs completed · 22% done · about <1m left
+2026-11-23T14:15:22Z [INFO] SWEEP_PROGRESS | 4/18 runs completed · 22% done · about <1m left
+2026-11-23T14:15:29Z [INFO] SWEEP_PROGRESS | 5/18 runs completed · 28% done · about <1m left
+2026-11-23T14:15:29Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.001_b0.9_s6 | metrics=runs/lr0.001_b0.9_s6_a1/run_20261123-151525/metrics.json
+2026-11-23T14:15:29Z [INFO] CANDIDATE_STARTED | run_id=lr0.01_b0.0_s7 | seed=7
+2026-11-23T14:15:29Z [INFO] SWEEP_PROGRESS | 5/18 runs completed · 28% done · about <1m left
+2026-11-23T14:15:29Z [INFO] SWEEP_PROGRESS | 6/18 runs completed · 33% done · about <1m left
+2026-11-23T14:15:29Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.001_b0.9_s7 | metrics=runs/lr0.001_b0.9_s7_a1/run_20261123-151525/metrics.json
+2026-11-23T14:15:29Z [INFO] CANDIDATE_STARTED | run_id=lr0.01_b0.9_s5 | seed=5
+2026-11-23T14:15:29Z [INFO] SWEEP_PROGRESS | 7/18 runs completed · 39% done · about <1m left
+2026-11-23T14:15:29Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.01_b0.0_s6 | metrics=runs/lr0.01_b0.0_s6_a1/run_20261123-151525/metrics.json
+2026-11-23T14:15:29Z [INFO] CANDIDATE_STARTED | run_id=lr0.01_b0.9_s6 | seed=6
+2026-11-23T14:15:29Z [INFO] SWEEP_PROGRESS | 7/18 runs completed · 39% done · about <1m left
+2026-11-23T14:15:29Z [INFO] SWEEP_PROGRESS | 7/18 runs completed · 39% done · about <1m left
+2026-11-23T14:15:29Z [INFO] SWEEP_PROGRESS | 8/18 runs completed · 44% done · about <1m left
+2026-11-23T14:15:29Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.01_b0.0_s5 | metrics=runs/lr0.01_b0.0_s5_a1/run_20261123-151525/metrics.json
+2026-11-23T14:15:29Z [INFO] CANDIDATE_STARTED | run_id=lr0.01_b0.9_s7 | seed=7
+2026-11-23T14:15:29Z [INFO] SWEEP_PROGRESS | 8/18 runs completed · 44% done · about <1m left
+2026-11-23T14:15:36Z [INFO] SWEEP_PROGRESS | 9/18 runs completed · 50% done · about <1m left
+2026-11-23T14:15:36Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.01_b0.9_s5 | metrics=runs/lr0.01_b0.9_s5_a1/run_20261123-151532/metrics.json
+2026-11-23T14:15:36Z [INFO] CANDIDATE_STARTED | run_id=lr0.1_b0.0_s5 | seed=5
+2026-11-23T14:15:36Z [INFO] SWEEP_PROGRESS | 9/18 runs completed · 50% done · about <1m left
+2026-11-23T14:15:36Z [INFO] SWEEP_PROGRESS | 10/18 runs completed · 56% done · about <1m left
+2026-11-23T14:15:36Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.01_b0.9_s6 | metrics=runs/lr0.01_b0.9_s6_a1/run_20261123-151532/metrics.json
+2026-11-23T14:15:36Z [INFO] CANDIDATE_STARTED | run_id=lr0.1_b0.0_s6 | seed=6
+2026-11-23T14:15:36Z [INFO] SWEEP_PROGRESS | 10/18 runs completed · 56% done · about <1m left
+2026-11-23T14:15:36Z [INFO] SWEEP_PROGRESS | 11/18 runs completed · 61% done · about <1m left
+2026-11-23T14:15:36Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.01_b0.0_s7 | metrics=runs/lr0.01_b0.0_s7_a1/run_20261123-151532/metrics.json
+2026-11-23T14:15:36Z [INFO] CANDIDATE_STARTED | run_id=lr0.1_b0.0_s7 | seed=7
+2026-11-23T14:15:36Z [INFO] SWEEP_PROGRESS | 11/18 runs completed · 61% done · about <1m left
+2026-11-23T14:15:42Z [INFO] SWEEP_PROGRESS | 12/18 runs completed · 67% done · about <1m left
+2026-11-23T14:15:42Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.01_b0.9_s7 | metrics=runs/lr0.01_b0.9_s7_a1/run_20261123-151538/metrics.json
+2026-11-23T14:15:42Z [INFO] CANDIDATE_STARTED | run_id=lr0.1_b0.9_s5 | seed=5
+2026-11-23T14:15:42Z [INFO] SWEEP_PROGRESS | 12/18 runs completed · 67% done · about <1m left
+2026-11-23T14:15:44Z [INFO] SWEEP_PROGRESS | 13/18 runs completed · 72% done · about <1m left
+2026-11-23T14:15:44Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.1_b0.0_s5 | metrics=runs/lr0.1_b0.0_s5_a1/run_20261123-151540/metrics.json
+2026-11-23T14:15:44Z [INFO] CANDIDATE_STARTED | run_id=lr0.1_b0.9_s6 | seed=6
+2026-11-23T14:15:44Z [INFO] SWEEP_PROGRESS | 14/18 runs completed · 78% done · about <1m left
+2026-11-23T14:15:44Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.1_b0.0_s6 | metrics=runs/lr0.1_b0.0_s6_a1/run_20261123-151540/metrics.json
+2026-11-23T14:15:44Z [INFO] CANDIDATE_STARTED | run_id=lr0.1_b0.9_s7 | seed=7
+2026-11-23T14:15:44Z [INFO] SWEEP_PROGRESS | 14/18 runs completed · 78% done · about <1m left
+2026-11-23T14:15:44Z [INFO] SWEEP_PROGRESS | 14/18 runs completed · 78% done · about <1m left
+2026-11-23T14:15:44Z [INFO] SWEEP_PROGRESS | 15/18 runs completed · 83% done · about <1m left
+2026-11-23T14:15:44Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.1_b0.0_s7 | metrics=runs/lr0.1_b0.0_s7_a1/run_20261123-151540/metrics.json
+2026-11-23T14:15:51Z [INFO] SWEEP_PROGRESS | 16/18 runs completed · 89% done · about <1m left
+2026-11-23T14:15:51Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.1_b0.9_s6 | metrics=runs/lr0.1_b0.9_s6_a1/run_20261123-151548/metrics.json
+2026-11-23T14:15:51Z [INFO] SWEEP_PROGRESS | 17/18 runs completed · 94% done · about <1m left
+2026-11-23T14:15:51Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.1_b0.9_s7 | metrics=runs/lr0.1_b0.9_s7_a1/run_20261123-151548/metrics.json
+2026-11-23T14:15:51Z [INFO] SWEEP_PROGRESS | 18/18 runs completed · 100% done · about <1m left
+2026-11-23T14:15:51Z [INFO] CANDIDATE_COMPLETED | run_id=lr0.1_b0.9_s5 | metrics=runs/lr0.1_b0.9_s5_a1/run_20261123-151548/metrics.json
+2026-11-23T14:15:51Z [INFO] SWEEP_COMPLETED | summary=summary.json | selected=['lr0.01_b0.9']

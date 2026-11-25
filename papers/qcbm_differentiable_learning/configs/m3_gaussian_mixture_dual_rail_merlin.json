@@ -1,0 +1,33 @@
+{
+  "description": "MerLin ADAPTATION: dual-rail photonic Born machine (10 pairs = 20 modes, 10 photons, DUAL_RAIL space, one interferometer, 380 parameters) on the E5 Gaussian mixture. Adam lr 0.01 is the rate selected on validation MMD in Phase 3 sweep S4 for the qubit circuit; it is reused, not re-tuned. Kernel and data as E5.",
+  "experiment": {
+    "type": "train_qcbm",
+    "label": "m3_gaussian_mixture_dual_rail_merlin",
+    "claims": [
+      "C7"
+    ]
+  },
+  "dataset": {
+    "name": "gaussian_mixture",
+    "num_qubits": 10,
+    "batch_size": 1024
+  },
+  "kernel": {
+    "bandwidths": [
+      0.25,
+      10.0,
+      1000.0
+    ],
+    "normalization": "sum"
+  },
+  "model": {
+    "name": "dual_rail_photonic",
+    "depth": 1
+  },
+  "training": {
+    "optimizer": "adam",
+    "max_steps": 2000,
+    "learning_rate": 0.01,
+    "measurement_batch_size": 20000
+  }
+}

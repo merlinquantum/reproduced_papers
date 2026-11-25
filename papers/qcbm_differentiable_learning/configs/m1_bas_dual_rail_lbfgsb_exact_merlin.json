@@ -1,0 +1,29 @@
+{
+  "description": "MerLin ADAPTATION (not the paper's circuit): dual-rail photonic Born machine on 3x3 Bars-and-Stripes (9 pairs = 18 modes, 9 photons, UNBUNCHED outcomes post-selected to DUAL_RAIL), one trainable interferometer (306 parameters), same MMD kernel (sum), data and metrics as the E2 configs.",
+  "experiment": {
+    "type": "train_qcbm",
+    "label": "m1_bas_dual_rail_lbfgsb_exact_merlin",
+    "claims": [
+      "C2",
+      "C3"
+    ]
+  },
+  "kernel": {
+    "bandwidths": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "normalization": "sum"
+  },
+  "model": {
+    "name": "dual_rail_photonic",
+    "depth": 1
+  },
+  "training": {
+    "optimizer": "lbfgsb",
+    "max_steps": 1000,
+    "measurement_batch_size": 0
+  }
+}

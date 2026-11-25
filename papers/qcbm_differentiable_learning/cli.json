@@ -1,0 +1,231 @@
+{
+  "description": "Differentiable learning of a quantum circuit Born machine (Liu and Wang, arXiv:1804.04168)",
+  "arguments": [
+    {
+      "flags": [
+        "--experiment-type"
+      ],
+      "help": "What to run: train_qcbm, train_baseline, gradient_check or gradient_stats",
+      "type": "str",
+      "choices": [
+        "train_qcbm",
+        "train_baseline",
+        "gradient_check",
+        "gradient_stats"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "experiment.type"
+      }
+    },
+    {
+      "flags": [
+        "--dataset"
+      ],
+      "help": "Target distribution: bars_and_stripes or gaussian_mixture",
+      "type": "str",
+      "choices": [
+        "bars_and_stripes",
+        "gaussian_mixture"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "dataset.name"
+      }
+    },
+    {
+      "flags": [
+        "--depth"
+      ],
+      "help": "QCBM circuit depth d (number of CNOT layers)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.depth"
+      }
+    },
+    {
+      "flags": [
+        "--entangler"
+      ],
+      "help": "CNOT layout: chow_liu, random_tree or nearest_neighbor",
+      "type": "str",
+      "choices": [
+        "chow_liu",
+        "random_tree",
+        "nearest_neighbor"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.entangler"
+      }
+    },
+    {
+      "flags": [
+        "--optimizer"
+      ],
+      "help": "Optimizer: adam, lbfgsb, cmaes or spsa",
+      "type": "str",
+      "choices": [
+        "adam",
+        "lbfgsb",
+        "cmaes",
+        "spsa"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.optimizer"
+      }
+    },
+    {
+      "flags": [
+        "--max-steps"
+      ],
+      "help": "Optimizer iterations (Adam steps, L-BFGS-B iterations, CMA-ES generations, SPSA steps)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.max_steps"
+      }
+    },
+    {
+      "flags": [
+        "--lr"
+      ],
+      "help": "Learning rate (Adam) or gain a (SPSA)",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.learning_rate"
+      }
+    },
+    {
+      "flags": [
+        "--measurement-batch-size"
+      ],
+      "help": "Number of measurements N per estimated output distribution; 0 means exact probabilities (N = infinity)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.measurement_batch_size"
+      }
+    },
+    {
+      "flags": [
+        "--baseline"
+      ],
+      "help": "Classical baseline for train_baseline: rbm, independent_marginal or uniform",
+      "type": "str",
+      "choices": [
+        "rbm",
+        "independent_marginal",
+        "uniform"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "baseline.type"
+      }
+    },
+    {
+      "flags": [
+        "--sweep-context"
+      ],
+      "help": "JSON identity passed by utils/launch_sweep.py (sweep_id, run_id, candidate, repetition); leave unset for standalone runs",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "sweep"
+      }
+    },
+    {
+      "flags": [
+        "--kernel-normalization"
+      ],
+      "help": "Kernel normalization: 'sum' (plain sum of Gaussians, the paper-scale default) or 'mean' (literal 1/c of Eq. 1)",
+      "type": "str",
+      "choices": [
+        "mean",
+        "sum"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "kernel.normalization"
+      }
+    },
+    {
+      "flags": [
+        "--model-name"
+      ],
+      "help": "Model family: qcbm (paper, gate-based) or dual_rail_photonic (MerLin adaptation, Phase 4)",
+      "type": "str",
+      "choices": [
+        "qcbm",
+        "dual_rail_photonic"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.name"
+      }
+    },
+    {
+      "flags": [
+        "--hidden-units"
+      ],
+      "help": "RBM baseline hidden units",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "baseline.hidden_units"
+      }
+    },
+    {
+      "flags": [
+        "--rbm-lr"
+      ],
+      "help": "RBM baseline Adam learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "baseline.learning_rate"
+      }
+    },
+    {
+      "flags": [
+        "--rbm-beta1"
+      ],
+      "help": "RBM baseline Adam beta1 (the 'momentum' of the Phase 1 plan)",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "baseline.beta1"
+      }
+    },
+    {
+      "flags": [
+        "--cmaes-sigma"
+      ],
+      "help": "CMA-ES initial step size sigma0",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.cmaes.initial_sigma"
+      }
+    }
+  ]
+}

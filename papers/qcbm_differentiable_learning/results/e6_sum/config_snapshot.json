@@ -1,0 +1,100 @@
+{
+  "seed": 0,
+  "dtype": "float64",
+  "device": "cpu",
+  "logging": {
+    "level": "info"
+  },
+  "data_root": "<repo>/papers/qcbm_differentiable_learning/data",
+  "description": "Paper-setting overlay on defaults.json. E6 (claim C8): layerwise gradient statistics at random parameters, depth 100, 9 qubits, and gradient variance vs measurement count N from 100 copies (Appendix B, Fig. 7).",
+  "outdir": "outdir/originals/e6_sum",
+  "experiment": {
+    "type": "gradient_stats",
+    "label": "e6_gradient_stats",
+    "claims": [
+      "C8"
+    ]
+  },
+  "dataset": {
+    "name": "bars_and_stripes",
+    "rows": 3,
+    "cols": 3,
+    "num_qubits": 10,
+    "data_seed": 0,
+    "num_train_samples": 100000,
+    "num_validation_samples": 10000,
+    "num_test_samples": 10000,
+    "batch_size": 14,
+    "split": "train"
+  },
+  "kernel": {
+    "bandwidths": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "normalization": "sum"
+  },
+  "model": {
+    "name": "qcbm",
+    "depth": 100,
+    "entangler": "chow_liu",
+    "initialization": "uniform_0_2pi"
+  },
+  "training": {
+    "optimizer": "adam",
+    "max_steps": 30,
+    "learning_rate": 0.1,
+    "measurement_batch_size": 2000,
+    "adam": {
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "epsilon": 1e-08
+    },
+    "lbfgsb": {
+      "gtol": 1e-12,
+      "ftol": 0.0
+    },
+    "cmaes": {
+      "population_size": 50,
+      "initial_sigma": 0.3
+    },
+    "spsa": {
+      "perturbation": 0.1,
+      "stability_fraction": 0.1,
+      "alpha": 0.602,
+      "gamma": 0.101
+    }
+  },
+  "baseline": {
+    "type": "rbm",
+    "hidden_units": 27,
+    "learning_rate": 0.01,
+    "steps": 200,
+    "init_std": 0.01
+  },
+  "gradient_check": {
+    "num_parameter_draws": 3,
+    "num_probe_parameters": 6,
+    "finite_difference_delta": 1e-05,
+    "measurement_batch_sizes": [
+      100,
+      1000,
+      10000
+    ],
+    "num_copies": 20
+  },
+  "gradient_stats": {
+    "num_parameter_draws": 10,
+    "num_layer_groups": 10,
+    "measurement_batch_sizes": [
+      100,
+      1000,
+      10000,
+      100000
+    ],
+    "num_copies": 100,
+    "num_probe_parameters": 50
+  }
+}

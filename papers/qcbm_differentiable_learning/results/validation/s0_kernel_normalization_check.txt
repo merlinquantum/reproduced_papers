@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each run dir of s0_kernel_normalization_check> --sweep-dir outdir/sweeps/s0_kernel_normalization_check/ --require-evaluation --require-training
+Logging validation passed: 6 run(s), 1 sweep(s).

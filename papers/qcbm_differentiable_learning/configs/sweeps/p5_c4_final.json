@@ -1,0 +1,65 @@
+{
+  "sweep_id": "p5_c4_final",
+  "purpose": "C4 matched-budget comparison with tuned Adam and CMA-ES at N = 2000 and 20000 (budgets 559000 N and 500000 N measurements).",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "adam_n2000",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": [
+        "--lr",
+        "0.1",
+        "--measurement-batch-size",
+        "2000"
+      ]
+    },
+    {
+      "name": "cmaes_n2000",
+      "config": "configs/e3_bas_cmaes_n2000_original.json",
+      "flags": [
+        "--cmaes-sigma",
+        "1.0",
+        "--measurement-batch-size",
+        "2000"
+      ]
+    },
+    {
+      "name": "adam_n20000",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": [
+        "--lr",
+        "0.1",
+        "--measurement-batch-size",
+        "20000"
+      ]
+    },
+    {
+      "name": "cmaes_n20000",
+      "config": "configs/e3_bas_cmaes_n2000_original.json",
+      "flags": [
+        "--cmaes-sigma",
+        "1.0",
+        "--measurement-batch-size",
+        "20000"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": false
+  }
+}

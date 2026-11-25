@@ -1,0 +1,25 @@
+{
+  "description": "Paper-setting overlay on defaults.json. E1 (claim C1): Eq. 2 parameter-shift gradient vs exact autograd and finite differences, and shot-noise scaling; 9 qubits, depth 10.",
+  "experiment": {
+    "type": "gradient_check",
+    "label": "e1_gradient_check",
+    "claims": [
+      "C1"
+    ]
+  },
+  "model": {
+    "depth": 10
+  },
+  "gradient_check": {
+    "num_parameter_draws": 5,
+    "num_probe_parameters": 10,
+    "finite_difference_delta": 1e-05,
+    "measurement_batch_sizes": [
+      100,
+      1000,
+      10000,
+      100000
+    ],
+    "num_copies": 200
+  }
+}

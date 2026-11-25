@@ -1,0 +1,897 @@
+{
+  "tables": {
+    "bas": [
+      {
+        "system": "QCBM d=10, L-BFGS-B exact (S1)",
+        "role": "paper method (reproduction)",
+        "scope": "paper-accurate, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.009248443396594969,
+          "std": 0.00847680414304975,
+          "median": 0.005344424599595098
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.7483913869450918,
+          "std": 0.16179427700824403,
+          "median": 0.7835617817250523
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.3111240412063869,
+          "std": 0.2195078738031089,
+          "median": 0.24499493557128899
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.25160861305490834,
+          "std": 0.1617942770082445,
+          "median": 0.2164382182749478
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 13.6,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "QCBM d=10, Adam exact, adam_exact_lr0.03 (S1c, lowest mean MMD of 3 rates)",
+        "role": "paper method (reproduction)",
+        "scope": "paper-accurate, 10 seeds",
+        "runs": 10,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 10,
+          "mean": 0.007078349596889103,
+          "std": 0.00827025456698713,
+          "median": 0.0038516860394798534
+        },
+        "valid_rate": {
+          "n": 10,
+          "mean": 0.8074204215912468,
+          "std": 0.17657907679161444,
+          "median": 0.8371379553244422
+        },
+        "kl_target_to_model": {
+          "n": 10,
+          "mean": 0.2388951458788871,
+          "std": 0.23248952597869108,
+          "median": 0.1830356802279967
+        },
+        "total_variation": {
+          "n": 10,
+          "mean": 0.1930572529309177,
+          "std": 0.17607130337944,
+          "median": 0.1628620446755573
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 9.1,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "MerLin dual-rail, L-BFGS-B exact (m1)",
+        "role": "adaptation",
+        "scope": "reduced-scope, simulator, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.005492118692993478,
+          "std": 0.0030226629678117727,
+          "median": 0.005061879200130032
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.7798557566100318,
+          "std": 0.06112422314318454,
+          "median": 0.7714729519548236
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.2747367054720784,
+          "std": 0.10451261591456709,
+          "median": 0.26425777034982556
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.22014424338996816,
+          "std": 0.06112422314318459,
+          "median": 0.2285270480451764
+        },
+        "parameters": 306,
+        "elapsed_seconds_mean": 70.2,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "RBM 27 hidden, tuned",
+        "role": "fair classical baseline (qubit match)",
+        "scope": "additional baseline, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 1.912441888013505e-05,
+          "std": 3.17488771553691e-05,
+          "median": 2.680457776277948e-06
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.9986115687407547,
+          "std": 6.6546878013637e-05,
+          "median": 0.9986201548805939
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.0014203747502678772,
+          "std": 7.220321973186763e-05,
+          "median": 0.0014192924879597414
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.0031371539017266575,
+          "std": 0.002396994071878624,
+          "median": 0.0019472755652064587
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 2.2,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "RBM 30 hidden, tuned",
+        "role": "fair classical baseline (MerLin match)",
+        "scope": "additional baseline, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 8.018202409018862e-05,
+          "std": 8.624093346655656e-05,
+          "median": 5.958406083307983e-05
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.9987241181504917,
+          "std": 6.47910416252115e-05,
+          "median": 0.9987169001011136
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.0014073704927135013,
+          "std": 8.522869304806099e-05,
+          "median": 0.0013807020817378213
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.006084643092392285,
+          "std": 0.0035595918890864568,
+          "median": 0.0064616638871545845
+        },
+        "parameters": 309,
+        "elapsed_seconds_mean": 3.4,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "independent marginals",
+        "role": "classical floor",
+        "scope": "additional baseline, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.12554641971874964,
+          "std": 0.0,
+          "median": 0.12554641971874964
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.02734374999999999,
+          "std": 0.0,
+          "median": 0.02734374999999999
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 3.5992672954242493,
+          "std": 4.965068306494546e-16,
+          "median": 3.5992672954242497
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.9726562499999998,
+          "std": 1.2412670766236366e-16,
+          "median": 0.9726562499999999
+        },
+        "parameters": 9,
+        "elapsed_seconds_mean": 0.8,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "uniform sampler",
+        "role": "classical floor",
+        "scope": "additional baseline, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.12554641971874958,
+          "std": 0.0,
+          "median": 0.12554641971874958
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.02734375,
+          "std": 0.0,
+          "median": 0.02734375
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 3.59926729542425,
+          "std": 0.0,
+          "median": 3.59926729542425
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.97265625,
+          "std": 0.0,
+          "median": 0.97265625
+        },
+        "parameters": 0,
+        "elapsed_seconds_mean": 0.0,
+        "attempts": [
+          "1"
+        ]
+      }
+    ],
+    "mixture": [
+      {
+        "system": "QCBM d=10, Adam lr 0.01, N=20000 (S4)",
+        "role": "paper method (reproduction)",
+        "scope": "paper-accurate, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_test",
+        "primary": {
+          "n": 5,
+          "mean": 0.0006908284619784451,
+          "std": 4.3665959412583954e-05,
+          "median": 0.0007043600376334216
+        },
+        "valid_rate": null,
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.20415680158374658,
+          "std": 0.04971753449661655,
+          "median": 0.21184215040705281
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.2025944414455317,
+          "std": 0.02827729350205968,
+          "median": 0.21372981794516296
+        },
+        "parameters": 310,
+        "elapsed_seconds_mean": 1322.4,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "MerLin dual-rail, Adam lr 0.01, N=20000 (m3)",
+        "role": "adaptation",
+        "scope": "reduced-scope, simulator, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_test",
+        "primary": {
+          "n": 5,
+          "mean": 0.0005939685812686026,
+          "std": 0.00013267814682402227,
+          "median": 0.0006316904451790246
+        },
+        "valid_rate": null,
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.08416661892997003,
+          "std": 0.06653836937320846,
+          "median": 0.09059882971898087
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.12837501885620267,
+          "std": 0.05177273830466597,
+          "median": 0.1351542330669272
+        },
+        "parameters": 380,
+        "elapsed_seconds_mean": 105.6,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "RBM 27 hidden, tuned",
+        "role": "fair classical baseline (qubit match, 307 vs 310)",
+        "scope": "additional baseline, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_test",
+        "primary": {
+          "n": 5,
+          "mean": 0.00035393348572206214,
+          "std": 1.167167387848257e-06,
+          "median": 0.0003543003949875099
+        },
+        "valid_rate": null,
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.0006732748626327558,
+          "std": 5.200947752285217e-05,
+          "median": 0.0006511192725537847
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.014649374932674505,
+          "std": 0.0005748173126535374,
+          "median": 0.014425150753632477
+        },
+        "parameters": 307,
+        "elapsed_seconds_mean": 3.8,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "RBM 34 hidden, tuned",
+        "role": "fair classical baseline (MerLin match, 384 vs 380)",
+        "scope": "additional baseline, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_test",
+        "primary": {
+          "n": 5,
+          "mean": 0.0003745085008497979,
+          "std": 3.763368735593654e-05,
+          "median": 0.0003578560469102985
+        },
+        "valid_rate": null,
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.0007727288221326403,
+          "std": 0.00011883183204355103,
+          "median": 0.000746542995548039
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.015650223252677828,
+          "std": 0.0012054806201082543,
+          "median": 0.015498125527427166
+        },
+        "parameters": 384,
+        "elapsed_seconds_mean": 6.0,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "independent marginals",
+        "role": "classical floor",
+        "scope": "additional baseline, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_test",
+        "primary": {
+          "n": 5,
+          "mean": 0.01702711480225659,
+          "std": 0.0,
+          "median": 0.01702711480225659
+        },
+        "valid_rate": null,
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.12482947369900046,
+          "std": 1.5515838457795457e-17,
+          "median": 0.12482947369900045
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.19890756097954826,
+          "std": 0.0,
+          "median": 0.19890756097954826
+        },
+        "parameters": 10,
+        "elapsed_seconds_mean": 0.2,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "uniform sampler",
+        "role": "classical floor",
+        "scope": "additional baseline, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_test",
+        "primary": {
+          "n": 5,
+          "mean": 0.017028742063415654,
+          "std": 0.0,
+          "median": 0.017028742063415654
+        },
+        "valid_rate": null,
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.12471881061232595,
+          "std": 0.0,
+          "median": 0.12471881061232595
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.19875422913393426,
+          "std": 0.0,
+          "median": 0.19875422913393426
+        },
+        "parameters": 0,
+        "elapsed_seconds_mean": 0.6,
+        "attempts": [
+          "1"
+        ]
+      }
+    ],
+    "c4": [
+      {
+        "system": "adam_n2000",
+        "role": "matched-budget tuned optimizer",
+        "scope": "paper-accurate settings, tuned, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.014450649309767982,
+          "std": 0.0075090478970068235,
+          "median": 0.012078396584206008
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.678452062244307,
+          "std": 0.12344086496187326,
+          "median": 0.6823557792573122
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.4128656580217475,
+          "std": 0.18416260977801371,
+          "median": 0.38784701036197244
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.3216510844329808,
+          "std": 0.12326246462596863,
+          "median": 0.3176442207426875
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 547.4,
+        "attempts": [
+          "1"
+        ],
+        "total_measurements_mean": 1118000000.0
+      },
+      {
+        "system": "adam_n20000",
+        "role": "matched-budget tuned optimizer",
+        "scope": "paper-accurate settings, tuned, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.01150842990485832,
+          "std": 0.009623499962886497,
+          "median": 0.017665903904761075
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.7241184638926311,
+          "std": 0.19272558416746208,
+          "median": 0.6032004917473985
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.35737272043909224,
+          "std": 0.2645291336949408,
+          "median": 0.5144358963234503
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.2761983416818875,
+          "std": 0.19230005791856156,
+          "median": 0.39679950825260113
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 571.2,
+        "attempts": [
+          "1"
+        ],
+        "total_measurements_mean": 11180000000.0
+      },
+      {
+        "system": "cmaes_n2000",
+        "role": "matched-budget tuned optimizer",
+        "scope": "paper-accurate settings, tuned, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.017380866167381975,
+          "std": 0.016246879726216922,
+          "median": 0.015493244777065856
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.6821964814811265,
+          "std": 0.205030170937659,
+          "median": 0.633355010280306
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 0.532780889481772,
+          "std": 0.44377035235240175,
+          "median": 0.4852433382084433
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.3178035185188734,
+          "std": 0.20503017093765893,
+          "median": 0.36664498971969384
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 496.8,
+        "attempts": [
+          "1"
+        ],
+        "total_measurements_mean": 1000000000.0
+      },
+      {
+        "system": "cmaes_n20000",
+        "role": "matched-budget tuned optimizer",
+        "scope": "paper-accurate settings, tuned, 5 seeds",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.04321829549754905,
+          "std": 0.04947191458020611,
+          "median": 0.029622342906231433
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.4919043642492961,
+          "std": 0.32004563785697,
+          "median": 0.4811363365768145
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 1.3972297104416145,
+          "std": 1.6432011271829219,
+          "median": 0.8804196546438563
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.5080956357507036,
+          "std": 0.3200456378569702,
+          "median": 0.5188636634231851
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 609.2,
+        "attempts": [
+          "1"
+        ],
+        "total_measurements_mean": 10000000000.0
+      },
+      {
+        "system": "spsa_n2000",
+        "role": "partial arm (10% budget), characterization",
+        "scope": "partial",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.09573014146132208,
+          "std": 0.00509083243856482,
+          "median": 0.09679196086022931
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.07391380427336319,
+          "std": 0.017601832837597482,
+          "median": 0.07705681260387585
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 3.0498121940810257,
+          "std": 0.2381445978625841,
+          "median": 3.119397193570643
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.9260861957266368,
+          "std": 0.017601832837597885,
+          "median": 0.9229431873961246
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 287.4,
+        "attempts": [
+          "1"
+        ],
+        "total_measurements_mean": 111800000.0
+      },
+      {
+        "system": "spsa_n20000",
+        "role": "partial arm (10% budget), characterization",
+        "scope": "partial",
+        "runs": 5,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 5,
+          "mean": 0.09584722396953207,
+          "std": 0.005038409226535151,
+          "median": 0.09691983285536268
+        },
+        "valid_rate": {
+          "n": 5,
+          "mean": 0.07421188245478279,
+          "std": 0.018120444011902,
+          "median": 0.07666559639798308
+        },
+        "kl_target_to_model": {
+          "n": 5,
+          "mean": 3.0663499215992345,
+          "std": 0.24659914874807115,
+          "median": 3.1314964255606945
+        },
+        "total_variation": {
+          "n": 5,
+          "mean": 0.925788117545217,
+          "std": 0.018120444011902114,
+          "median": 0.9233344036020169
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 238.2,
+        "attempts": [
+          "1"
+        ],
+        "total_measurements_mean": 1118000000.0
+      }
+    ],
+    "c9": [
+      {
+        "system": "chow_liu",
+        "role": "entangler layout",
+        "scope": "paper-accurate settings, 10 seeds",
+        "runs": 10,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 10,
+          "mean": 0.006547652127853698,
+          "std": 0.008418352601166352,
+          "median": 0.002327613786195743
+        },
+        "valid_rate": {
+          "n": 10,
+          "mean": 0.823994341303286,
+          "std": 0.17890789516828196,
+          "median": 0.8784096820653515
+        },
+        "kl_target_to_model": {
+          "n": 10,
+          "mean": 0.21895198761389678,
+          "std": 0.2354673350086434,
+          "median": 0.13334948104621575
+        },
+        "total_variation": {
+          "n": 10,
+          "mean": 0.17600565869671403,
+          "std": 0.1789078951682824,
+          "median": 0.12159031793464813
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 20.7,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "random_tree",
+        "role": "entangler layout",
+        "scope": "paper-accurate settings, 10 seeds",
+        "runs": 10,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 10,
+          "mean": 0.009877269631270356,
+          "std": 0.009668376180064194,
+          "median": 0.009025119080132734
+        },
+        "valid_rate": {
+          "n": 10,
+          "mean": 0.758589417157595,
+          "std": 0.1991021543276442,
+          "median": 0.714041837584816
+        },
+        "kl_target_to_model": {
+          "n": 10,
+          "mean": 0.3111650563075829,
+          "std": 0.2681737928085311,
+          "median": 0.3461917434819482
+        },
+        "total_variation": {
+          "n": 10,
+          "mean": 0.24141058284240505,
+          "std": 0.19910215432764436,
+          "median": 0.2859581624151844
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 21.1,
+        "attempts": [
+          "1"
+        ]
+      },
+      {
+        "system": "nearest_neighbor",
+        "role": "entangler layout",
+        "scope": "paper-accurate settings, 10 seeds",
+        "runs": 10,
+        "metric": "mmd_to_target",
+        "primary": {
+          "n": 10,
+          "mean": 0.014221962727603708,
+          "std": 0.0008969837944555481,
+          "median": 0.01422934392820654
+        },
+        "valid_rate": {
+          "n": 10,
+          "mean": 0.6332093553825674,
+          "std": 0.012315581724187282,
+          "median": 0.6363214411543976
+        },
+        "kl_target_to_model": {
+          "n": 10,
+          "mean": 0.45937040304763865,
+          "std": 0.019701735472207514,
+          "median": 0.4537989202977484
+        },
+        "total_variation": {
+          "n": 10,
+          "mean": 0.36679064461743305,
+          "std": 0.012315581724187263,
+          "median": 0.3636785588456029
+        },
+        "parameters": 279,
+        "elapsed_seconds_mean": 13.5,
+        "attempts": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "pairwise": {
+    "bas_mmd:qcbm_lbfgsb_vs_rbm_h27": {
+      "difference_of_means": 0.009229318977714835,
+      "tolerance_max_std": 0.00847680414304975,
+      "mann_whitney_p": 0.007936507936507936,
+      "verdict": "second better (meaningful)"
+    },
+    "bas_valid_rate:qcbm_lbfgsb_vs_rbm_h27": {
+      "difference_of_means": -0.25022018179566297,
+      "tolerance_max_std": 0.16179427700824403,
+      "mann_whitney_p": 0.007936507936507936,
+      "verdict": "second better (meaningful)"
+    },
+    "bas_mmd:qcbm_adam_tuned_vs_rbm_h27": {
+      "difference_of_means": 0.0070592251780089675,
+      "tolerance_max_std": 0.00827025456698713,
+      "mann_whitney_p": 0.004662004662004662,
+      "verdict": "not separated"
+    },
+    "bas_valid_rate:qcbm_adam_tuned_vs_rbm_h27": {
+      "difference_of_means": -0.1911911471495079,
+      "tolerance_max_std": 0.17657907679161444,
+      "mann_whitney_p": 0.000666000666000666,
+      "verdict": "second better (meaningful)"
+    },
+    "bas_mmd:merlin_lbfgsb_vs_rbm_h30": {
+      "difference_of_means": 0.0054119366689032895,
+      "tolerance_max_std": 0.0030226629678117727,
+      "mann_whitney_p": 0.007936507936507936,
+      "verdict": "second better (meaningful)"
+    },
+    "bas_valid_rate:merlin_lbfgsb_vs_rbm_h30": {
+      "difference_of_means": -0.21886836154045985,
+      "tolerance_max_std": 0.06112422314318454,
+      "mann_whitney_p": 0.007936507936507936,
+      "verdict": "second better (meaningful)"
+    },
+    "bas_mmd:merlin_lbfgsb_vs_qcbm_lbfgsb": {
+      "difference_of_means": -0.0037563247036014906,
+      "tolerance_max_std": 0.00847680414304975,
+      "mann_whitney_p": 0.6904761904761905,
+      "verdict": "not separated"
+    },
+    "bas_valid_rate:merlin_lbfgsb_vs_qcbm_lbfgsb": {
+      "difference_of_means": 0.03146436966494004,
+      "tolerance_max_std": 0.16179427700824403,
+      "mann_whitney_p": 1.0,
+      "verdict": "not separated"
+    },
+    "mixture_test_mmd:qcbm_vs_rbm_h27": {
+      "difference_of_means": 0.00033689497625638293,
+      "tolerance_max_std": 4.3665959412583954e-05,
+      "mann_whitney_p": 0.007936507936507936,
+      "verdict": "second better (meaningful)"
+    },
+    "mixture_test_mmd:merlin_vs_rbm_h34": {
+      "difference_of_means": 0.00021946008041880474,
+      "tolerance_max_std": 0.00013267814682402227,
+      "mann_whitney_p": 0.015873015873015872,
+      "verdict": "second better (meaningful)"
+    },
+    "mixture_test_mmd:merlin_vs_qcbm": {
+      "difference_of_means": -9.685988070984243e-05,
+      "tolerance_max_std": 0.00013267814682402227,
+      "mann_whitney_p": 0.30952380952380953,
+      "verdict": "not separated"
+    },
+    "c4_mmd_N2000:adam_vs_cmaes": {
+      "difference_of_means": -0.002930216857613993,
+      "tolerance_max_std": 0.016246879726216922,
+      "mann_whitney_p": 1.0,
+      "verdict": "not separated"
+    },
+    "c4_valid_rate_N2000:adam_vs_cmaes": {
+      "difference_of_means": -0.003744419236819563,
+      "tolerance_max_std": 0.205030170937659,
+      "mann_whitney_p": 1.0,
+      "verdict": "not separated"
+    },
+    "c4_mmd_N20000:adam_vs_cmaes": {
+      "difference_of_means": -0.03170986559269073,
+      "tolerance_max_std": 0.04947191458020611,
+      "mann_whitney_p": 0.09523809523809523,
+      "verdict": "not separated"
+    },
+    "c4_valid_rate_N20000:adam_vs_cmaes": {
+      "difference_of_means": 0.232214099643335,
+      "tolerance_max_std": 0.32004563785697,
+      "mann_whitney_p": 0.09523809523809523,
+      "verdict": "not separated"
+    },
+    "c9_mmd:chow_liu_vs_random_tree": {
+      "difference_of_means": -0.003329617503416658,
+      "tolerance_max_std": 0.009668376180064194,
+      "mann_whitney_p": 0.3074894566186813,
+      "verdict": "not separated"
+    },
+    "c9_valid_rate:chow_liu_vs_random_tree": {
+      "difference_of_means": 0.06540492414569099,
+      "tolerance_max_std": 0.1991021543276442,
+      "mann_whitney_p": 0.3074894566186813,
+      "verdict": "not separated"
+    },
+    "c9_mmd:chow_liu_vs_nearest_neighbor": {
+      "difference_of_means": -0.007674310599750009,
+      "tolerance_max_std": 0.008418352601166352,
+      "mann_whitney_p": 0.14046504815835498,
+      "verdict": "not separated"
+    },
+    "c9_valid_rate:chow_liu_vs_nearest_neighbor": {
+      "difference_of_means": 0.19078498592071857,
+      "tolerance_max_std": 0.17890789516828196,
+      "mann_whitney_p": 0.14046504815835498,
+      "verdict": "not separated"
+    }
+  },
+  "tuned_adam_bas": "adam_exact_lr0.03"
+}

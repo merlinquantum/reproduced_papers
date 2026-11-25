@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each COMPLETED run dir of p5_spsa_partial> --sweep-dir outdir/sweeps/p5_spsa_partial --require-evaluation --require-training
+Logging validation passed: 10 run(s), 1 sweep(s).

@@ -1,0 +1,32 @@
+{
+  "description": "E9 (fair baseline, claims C2/C3/C7): classical uniform scored with the same kernel and metrics as the QCBM on gaussian_mixture. Kernel: plain sum of Gaussians (normalization 'sum'); chosen from paper-stated loss and gradient magnitudes, see LOG.md.",
+  "experiment": {
+    "type": "train_baseline",
+    "label": "e9_gaussian_mixture_uniform",
+    "claims": [
+      "C2",
+      "C3",
+      "C7"
+    ]
+  },
+  "dataset": {
+    "name": "gaussian_mixture",
+    "num_qubits": 10,
+    "batch_size": 1024
+  },
+  "kernel": {
+    "bandwidths": [
+      0.25,
+      10.0,
+      1000.0
+    ],
+    "normalization": "sum"
+  },
+  "baseline": {
+    "type": "uniform",
+    "hidden_units": 27,
+    "learning_rate": 0.01,
+    "steps": 2000,
+    "init_std": 0.01
+  }
+}

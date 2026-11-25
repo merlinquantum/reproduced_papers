@@ -1,0 +1,28 @@
+{
+  "description": "Paper-setting overlay on defaults.json. E2 reference (claims C2, C3): L-BFGS-B with the exact gradient (N=infinity), depth 10, 1000 iterations; paper reports final loss 2.4e-7 and valid rate 99.9%. Kernel: plain sum of Gaussians (normalization 'sum'); chosen from paper-stated loss and gradient magnitudes, see LOG.md.",
+  "experiment": {
+    "type": "train_qcbm",
+    "label": "e2_bas_lbfgsb_exact",
+    "claims": [
+      "C2",
+      "C3"
+    ]
+  },
+  "kernel": {
+    "bandwidths": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "normalization": "sum"
+  },
+  "model": {
+    "depth": 10
+  },
+  "training": {
+    "optimizer": "lbfgsb",
+    "max_steps": 1000,
+    "measurement_batch_size": 0
+  }
+}

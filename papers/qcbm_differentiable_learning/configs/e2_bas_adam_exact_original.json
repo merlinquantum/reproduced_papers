@@ -1,0 +1,29 @@
+{
+  "description": "Paper-setting overlay on defaults.json. E2 (claims C2, C3): 3x3 Bars-and-Stripes, 9 qubits, depth 10 (279 parameters), Adam lr 0.1, 1000 steps, N=infinity. Kernel: plain sum of Gaussians (normalization 'sum'); chosen from paper-stated loss and gradient magnitudes, see LOG.md.",
+  "experiment": {
+    "type": "train_qcbm",
+    "label": "e2_bas_adam_exact",
+    "claims": [
+      "C2",
+      "C3"
+    ]
+  },
+  "kernel": {
+    "bandwidths": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "normalization": "sum"
+  },
+  "model": {
+    "depth": 10
+  },
+  "training": {
+    "optimizer": "adam",
+    "max_steps": 1000,
+    "learning_rate": 0.1,
+    "measurement_batch_size": 0
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "sweep_id": "s2_e4_bas_depth",
+  "purpose": "E4 (claims C5, C6): depth sweep d=1..10 on 3x3 BAS, L-BFGS-B exact gradient, 500 iterations.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "depth_1",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "1"
+      ]
+    },
+    {
+      "name": "depth_2",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "2"
+      ]
+    },
+    {
+      "name": "depth_3",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "3"
+      ]
+    },
+    {
+      "name": "depth_4",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "4"
+      ]
+    },
+    {
+      "name": "depth_5",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "5"
+      ]
+    },
+    {
+      "name": "depth_6",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "6"
+      ]
+    },
+    {
+      "name": "depth_7",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "7"
+      ]
+    },
+    {
+      "name": "depth_8",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "8"
+      ]
+    },
+    {
+      "name": "depth_9",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "9"
+      ]
+    },
+    {
+      "name": "depth_10",
+      "config": "configs/e4_bas_lbfgsb_depth_original.json",
+      "flags": [
+        "--depth",
+        "10"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate"
+  ],
+  "selection": {
+    "select": false
+  }
+}

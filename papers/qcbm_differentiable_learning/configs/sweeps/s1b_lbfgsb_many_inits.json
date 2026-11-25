@@ -1,0 +1,54 @@
+{
+  "sweep_id": "s1b_lbfgsb_many_inits",
+  "purpose": "Added 2026-11-23 after the landscape diagnostic: L-BFGS-B exact on 3x3 BAS, depth 10, 30 random initializations, to estimate the fraction of starts that reach the paper's regime (loss below 1e-5, valid rate above 0.99).",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "candidates": [
+    {
+      "name": "lbfgsb_exact",
+      "config": "configs/e2_bas_lbfgsb_exact_original.json",
+      "flags": []
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate"
+  ],
+  "selection": {
+    "select": false
+  }
+}

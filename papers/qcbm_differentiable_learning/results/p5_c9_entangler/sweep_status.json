@@ -1,0 +1,1008 @@
+{
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "3e8edb40facc68c52d898baaa066b85c5d4278e3c9d7bc1c3e3370598b1cca0b"
+  },
+  "completed_at": "2026-11-23T14:37:50Z",
+  "error": null,
+  "expected_runs": 30,
+  "runs": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s0_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s0\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 0} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s0_a1/run_20261123-153433/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s0_a1/run_20261123-153433/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s0_a1/run_20261123-153433",
+      "run_id": "chow_liu_s0",
+      "run_log": "runs/chow_liu_s0_a1/run_20261123-153433/run.log",
+      "run_status": "runs/chow_liu_s0_a1/run_20261123-153433/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s1_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s1\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 1} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s1_a1/run_20261123-153433/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s1_a1/run_20261123-153433/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s1_a1/run_20261123-153433",
+      "run_id": "chow_liu_s1",
+      "run_log": "runs/chow_liu_s1_a1/run_20261123-153433/run.log",
+      "run_status": "runs/chow_liu_s1_a1/run_20261123-153433/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s2_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s2\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 2} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s2_a1/run_20261123-153433/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s2_a1/run_20261123-153433/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s2_a1/run_20261123-153433",
+      "run_id": "chow_liu_s2",
+      "run_log": "runs/chow_liu_s2_a1/run_20261123-153433/run.log",
+      "run_status": "runs/chow_liu_s2_a1/run_20261123-153433/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s3_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s3\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 3} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s3_a1/run_20261123-153433/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s3_a1/run_20261123-153433/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s3_a1/run_20261123-153433",
+      "run_id": "chow_liu_s3",
+      "run_log": "runs/chow_liu_s3_a1/run_20261123-153433/run.log",
+      "run_status": "runs/chow_liu_s3_a1/run_20261123-153433/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s4_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s4\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 4} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s4_a1/run_20261123-153458/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s4_a1/run_20261123-153458/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s4_a1/run_20261123-153458",
+      "run_id": "chow_liu_s4",
+      "run_log": "runs/chow_liu_s4_a1/run_20261123-153458/run.log",
+      "run_status": "runs/chow_liu_s4_a1/run_20261123-153458/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s5_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s5\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 5} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s5_a1/run_20261123-153501/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s5_a1/run_20261123-153501/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 5,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s5_a1/run_20261123-153501",
+      "run_id": "chow_liu_s5",
+      "run_log": "runs/chow_liu_s5_a1/run_20261123-153501/run.log",
+      "run_status": "runs/chow_liu_s5_a1/run_20261123-153501/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s6_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s6\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 6} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s6_a1/run_20261123-153502/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s6_a1/run_20261123-153502/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 6,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s6_a1/run_20261123-153502",
+      "run_id": "chow_liu_s6",
+      "run_log": "runs/chow_liu_s6_a1/run_20261123-153502/run.log",
+      "run_status": "runs/chow_liu_s6_a1/run_20261123-153502/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s7_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s7\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 7} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s7_a1/run_20261123-153502/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s7_a1/run_20261123-153502/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 7,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s7_a1/run_20261123-153502",
+      "run_id": "chow_liu_s7",
+      "run_log": "runs/chow_liu_s7_a1/run_20261123-153502/run.log",
+      "run_status": "runs/chow_liu_s7_a1/run_20261123-153502/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 8 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s8_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s8\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 8} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s8_a1/run_20261123-153529/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s8_a1/run_20261123-153529/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 8,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s8_a1/run_20261123-153529",
+      "run_id": "chow_liu_s8",
+      "run_log": "runs/chow_liu_s8_a1/run_20261123-153529/run.log",
+      "run_status": "runs/chow_liu_s8_a1/run_20261123-153529/run_status.json",
+      "seed": 8,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 9 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/chow_liu_s9_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"chow_liu_s9\", \"candidate\": {\"name\": \"chow_liu\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"chow_liu\"]}, \"repetition\": 9} --entangler chow_liu",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "chow_liu"
+        ],
+        "name": "chow_liu"
+      },
+      "config_path": "runs/chow_liu_s9_a1/run_20261123-153532/config_snapshot.json",
+      "metrics_path": "runs/chow_liu_s9_a1/run_20261123-153532/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 9,
+      "require_training": true,
+      "run_dir": "runs/chow_liu_s9_a1/run_20261123-153532",
+      "run_id": "chow_liu_s9",
+      "run_log": "runs/chow_liu_s9_a1/run_20261123-153532/run.log",
+      "run_status": "runs/chow_liu_s9_a1/run_20261123-153532/run_status.json",
+      "seed": 9,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s0_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s0\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 0} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s0_a1/run_20261123-153532/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s0_a1/run_20261123-153532/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s0_a1/run_20261123-153532",
+      "run_id": "random_tree_s0",
+      "run_log": "runs/random_tree_s0_a1/run_20261123-153532/run.log",
+      "run_status": "runs/random_tree_s0_a1/run_20261123-153532/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s1_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s1\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 1} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s1_a1/run_20261123-153534/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s1_a1/run_20261123-153534/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s1_a1/run_20261123-153534",
+      "run_id": "random_tree_s1",
+      "run_log": "runs/random_tree_s1_a1/run_20261123-153534/run.log",
+      "run_status": "runs/random_tree_s1_a1/run_20261123-153534/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s2_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s2\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 2} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s2_a1/run_20261123-153600/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s2_a1/run_20261123-153600/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s2_a1/run_20261123-153600",
+      "run_id": "random_tree_s2",
+      "run_log": "runs/random_tree_s2_a1/run_20261123-153600/run.log",
+      "run_status": "runs/random_tree_s2_a1/run_20261123-153600/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s3_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s3\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 3} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s3_a1/run_20261123-153601/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s3_a1/run_20261123-153601/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s3_a1/run_20261123-153601",
+      "run_id": "random_tree_s3",
+      "run_log": "runs/random_tree_s3_a1/run_20261123-153601/run.log",
+      "run_status": "runs/random_tree_s3_a1/run_20261123-153601/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s4_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s4\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 4} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s4_a1/run_20261123-153602/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s4_a1/run_20261123-153602/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s4_a1/run_20261123-153602",
+      "run_id": "random_tree_s4",
+      "run_log": "runs/random_tree_s4_a1/run_20261123-153602/run.log",
+      "run_status": "runs/random_tree_s4_a1/run_20261123-153602/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s5_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s5\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 5} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s5_a1/run_20261123-153602/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s5_a1/run_20261123-153602/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 5,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s5_a1/run_20261123-153602",
+      "run_id": "random_tree_s5",
+      "run_log": "runs/random_tree_s5_a1/run_20261123-153602/run.log",
+      "run_status": "runs/random_tree_s5_a1/run_20261123-153602/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s6_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s6\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 6} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s6_a1/run_20261123-153630/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s6_a1/run_20261123-153630/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 6,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s6_a1/run_20261123-153630",
+      "run_id": "random_tree_s6",
+      "run_log": "runs/random_tree_s6_a1/run_20261123-153630/run.log",
+      "run_status": "runs/random_tree_s6_a1/run_20261123-153630/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s7_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s7\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 7} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s7_a1/run_20261123-153630/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s7_a1/run_20261123-153630/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 7,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s7_a1/run_20261123-153630",
+      "run_id": "random_tree_s7",
+      "run_log": "runs/random_tree_s7_a1/run_20261123-153630/run.log",
+      "run_status": "runs/random_tree_s7_a1/run_20261123-153630/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 8 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s8_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s8\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 8} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s8_a1/run_20261123-153633/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s8_a1/run_20261123-153633/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 8,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s8_a1/run_20261123-153633",
+      "run_id": "random_tree_s8",
+      "run_log": "runs/random_tree_s8_a1/run_20261123-153633/run.log",
+      "run_status": "runs/random_tree_s8_a1/run_20261123-153633/run_status.json",
+      "seed": 8,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 9 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/random_tree_s9_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"random_tree_s9\", \"candidate\": {\"name\": \"random_tree\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"random_tree\"]}, \"repetition\": 9} --entangler random_tree",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "random_tree"
+        ],
+        "name": "random_tree"
+      },
+      "config_path": "runs/random_tree_s9_a1/run_20261123-153635/config_snapshot.json",
+      "metrics_path": "runs/random_tree_s9_a1/run_20261123-153635/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 9,
+      "require_training": true,
+      "run_dir": "runs/random_tree_s9_a1/run_20261123-153635",
+      "run_id": "random_tree_s9",
+      "run_log": "runs/random_tree_s9_a1/run_20261123-153635/run.log",
+      "run_status": "runs/random_tree_s9_a1/run_20261123-153635/run_status.json",
+      "seed": 9,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s0_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s0\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 0} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s0_a1/run_20261123-153657/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s0_a1/run_20261123-153657/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s0_a1/run_20261123-153657",
+      "run_id": "nearest_neighbor_s0",
+      "run_log": "runs/nearest_neighbor_s0_a1/run_20261123-153657/run.log",
+      "run_status": "runs/nearest_neighbor_s0_a1/run_20261123-153657/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s1_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s1\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 1} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s1_a1/run_20261123-153702/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s1_a1/run_20261123-153702/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s1_a1/run_20261123-153702",
+      "run_id": "nearest_neighbor_s1",
+      "run_log": "runs/nearest_neighbor_s1_a1/run_20261123-153702/run.log",
+      "run_status": "runs/nearest_neighbor_s1_a1/run_20261123-153702/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s2_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s2\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 2} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s2_a1/run_20261123-153704/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s2_a1/run_20261123-153704/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s2_a1/run_20261123-153704",
+      "run_id": "nearest_neighbor_s2",
+      "run_log": "runs/nearest_neighbor_s2_a1/run_20261123-153704/run.log",
+      "run_status": "runs/nearest_neighbor_s2_a1/run_20261123-153704/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s3_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s3\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 3} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s3_a1/run_20261123-153707/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s3_a1/run_20261123-153707/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s3_a1/run_20261123-153707",
+      "run_id": "nearest_neighbor_s3",
+      "run_log": "runs/nearest_neighbor_s3_a1/run_20261123-153707/run.log",
+      "run_status": "runs/nearest_neighbor_s3_a1/run_20261123-153707/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s4_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s4\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 4} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s4_a1/run_20261123-153718/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s4_a1/run_20261123-153718/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s4_a1/run_20261123-153718",
+      "run_id": "nearest_neighbor_s4",
+      "run_log": "runs/nearest_neighbor_s4_a1/run_20261123-153718/run.log",
+      "run_status": "runs/nearest_neighbor_s4_a1/run_20261123-153718/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s5_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s5\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 5} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s5_a1/run_20261123-153719/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s5_a1/run_20261123-153719/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 5,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s5_a1/run_20261123-153719",
+      "run_id": "nearest_neighbor_s5",
+      "run_log": "runs/nearest_neighbor_s5_a1/run_20261123-153719/run.log",
+      "run_status": "runs/nearest_neighbor_s5_a1/run_20261123-153719/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s6_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s6\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 6} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s6_a1/run_20261123-153719/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s6_a1/run_20261123-153719/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 6,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s6_a1/run_20261123-153719",
+      "run_id": "nearest_neighbor_s6",
+      "run_log": "runs/nearest_neighbor_s6_a1/run_20261123-153719/run.log",
+      "run_status": "runs/nearest_neighbor_s6_a1/run_20261123-153719/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s7_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s7\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 7} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s7_a1/run_20261123-153726/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s7_a1/run_20261123-153726/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 7,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s7_a1/run_20261123-153726",
+      "run_id": "nearest_neighbor_s7",
+      "run_log": "runs/nearest_neighbor_s7_a1/run_20261123-153726/run.log",
+      "run_status": "runs/nearest_neighbor_s7_a1/run_20261123-153726/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 8 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s8_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s8\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 8} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s8_a1/run_20261123-153736/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s8_a1/run_20261123-153736/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 8,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s8_a1/run_20261123-153736",
+      "run_id": "nearest_neighbor_s8",
+      "run_log": "runs/nearest_neighbor_s8_a1/run_20261123-153736/run.log",
+      "run_status": "runs/nearest_neighbor_s8_a1/run_20261123-153736/run_status.json",
+      "seed": 8,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_lbfgsb_exact_original.json --seed 9 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c9_entangler/runs/nearest_neighbor_s9_a1 --sweep-context {\"sweep_id\": \"p5_c9_entangler\", \"run_id\": \"nearest_neighbor_s9\", \"candidate\": {\"name\": \"nearest_neighbor\", \"config\": \"configs/e2_bas_lbfgsb_exact_original.json\", \"flags\": [\"--entangler\", \"nearest_neighbor\"]}, \"repetition\": 9} --entangler nearest_neighbor",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_lbfgsb_exact_original.json",
+        "flags": [
+          "--entangler",
+          "nearest_neighbor"
+        ],
+        "name": "nearest_neighbor"
+      },
+      "config_path": "runs/nearest_neighbor_s9_a1/run_20261123-153736/config_snapshot.json",
+      "metrics_path": "runs/nearest_neighbor_s9_a1/run_20261123-153736/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 9,
+      "require_training": true,
+      "run_dir": "runs/nearest_neighbor_s9_a1/run_20261123-153736",
+      "run_id": "nearest_neighbor_s9",
+      "run_log": "runs/nearest_neighbor_s9_a1/run_20261123-153736/run.log",
+      "run_status": "runs/nearest_neighbor_s9_a1/run_20261123-153736/run_status.json",
+      "seed": 9,
+      "status": "COMPLETED"
+    }
+  ],
+  "schema_version": 1,
+  "selected_candidates": [],
+  "started_at": "2026-11-23T14:34:27Z",
+  "status": "COMPLETED",
+  "summary_path": "summary.json",
+  "sweep_id": "p5_c9_entangler"
+}
