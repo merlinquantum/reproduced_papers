@@ -1,0 +1,39 @@
+{
+  "sweep_id": "e10_haar_init_n6",
+  "purpose": "Fig. 2d Haar-init reading (classifier starts as the Fig. 2c random Haar brickwork, then trained), n = 6, depths {2, 2n, 3n, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered in LOG.md.",
+  "workers": 1,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "n6",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "training": {
+          "init": "haar"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar"
+      }
+    }
+  ]
+}

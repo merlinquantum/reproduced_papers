@@ -1,0 +1,150 @@
+{
+  "sweep_id": "e10_feature_mapping_n6",
+  "purpose": "Fig. 2d gap diagnosis: vary only the PCA-to-qubit feature mapping (scaling or placement, one at a time) for the Haar-initialised classifier, n = 6, depths {2, 12, 18, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered in LOG.md.",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "reference",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "feature_scaling": "per_component_minmax",
+          "feature_placement": "pc1_on_measured"
+        },
+        "training": {
+          "init": "haar"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "feature_scaling": "per_component_minmax",
+        "feature_placement": "pc1_on_measured"
+      }
+    },
+    {
+      "label": "placement_reversed",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "feature_scaling": "per_component_minmax",
+          "feature_placement": "reversed"
+        },
+        "training": {
+          "init": "haar"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "feature_scaling": "per_component_minmax",
+        "feature_placement": "reversed"
+      }
+    },
+    {
+      "label": "scaling_standardise",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "feature_scaling": "standardise",
+          "feature_placement": "pc1_on_measured"
+        },
+        "training": {
+          "init": "haar"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "feature_scaling": "standardise",
+        "feature_placement": "pc1_on_measured"
+      }
+    },
+    {
+      "label": "scaling_global_minmax",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "feature_scaling": "global_minmax",
+          "feature_placement": "pc1_on_measured"
+        },
+        "training": {
+          "init": "haar"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "feature_scaling": "global_minmax",
+        "feature_placement": "pc1_on_measured"
+      }
+    }
+  ]
+}

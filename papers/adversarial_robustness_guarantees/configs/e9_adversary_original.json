@@ -1,0 +1,53 @@
+{
+  "description": "E9 / Fig. 2c: optimised product-U3 adversaries vs random Haar brickwork classifiers, depths 2-34, 20 circuits per depth, 32000 train / 10000 test random product states, Adam batch 32, one epoch (Methods). Run per n with --n-qubits.",
+  "n_qubits": 6,
+  "data": {
+    "kind": "haar_product",
+    "train_size": 32000,
+    "test_size": 10000,
+    "batch_size": 32
+  },
+  "experiment": {
+    "name": "E9_product_adversary_random_circuits",
+    "circuit_family": "haar_brickwork",
+    "depths": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34
+    ],
+    "n_circuits": 20
+  },
+  "adversary": {
+    "learning_rate": 0.05,
+    "_comment_learning_rate": "Not stated in the paper; 0.05 selected by the predeclared Phase 03 grid {1e-3, 1e-2, 5e-2} (sweep e9_lr_grid, n=8, LOG.md).",
+    "batch_size": 32,
+    "epochs": 1,
+    "init": "identity",
+    "log_every": 100,
+    "eval_chunk": 250,
+    "parametrisation": "u3",
+    "max_rotation": null,
+    "batch_order": "shared",
+    "_comment_budget": "parametrisation u3 (Eq. 106) | rotation_vector (exp(-i r.sigma/2), needed for max_rotation, a per-qubit Bloch-angle budget; null = unbounded). batch_order shared (one shuffle for all adversaries, used by every run before the Phase 03 budget test; makes identity-initialised adversaries identical) | per_adversary. See lib/adversary.py and LOG.md."
+  },
+  "selection": {
+    "name": "universal_attack_success_fraction",
+    "direction": "maximize",
+    "split": "test",
+    "checkpoint": "final adversary after the configured epochs (no selection)"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "description": "Lightweight default: a tiny E9 run (product adversaries vs random brickwork) that exercises data generation, adversary training and evaluation in seconds. Not a paper setting.",
+  "seed": 42,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "data_root": "../../data",
+  "_comment_data_root": "Resolved by runtime_lib against this paper folder, i.e. the repository-level data/ root (AGENTS.md). Override with --data-root or DATA_DIR.",
+  "n_qubits": 4,
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  },
+  "data": {
+    "kind": "haar_product",
+    "train_size": 256,
+    "test_size": 128,
+    "batch_size": 32
+  },
+  "experiment": {
+    "name": "E9_product_adversary_random_circuits",
+    "circuit_family": "haar_brickwork",
+    "depths": [
+      1,
+      2
+    ],
+    "n_circuits": 2
+  },
+  "adversary": {
+    "learning_rate": 0.01,
+    "_comment_learning_rate": "Not stated in the paper; Phase 03 runs the grid {1e-3, 1e-2, 5e-2} planned in LOG.md.",
+    "batch_size": 32,
+    "epochs": 1,
+    "init": "identity",
+    "log_every": 4,
+    "eval_chunk": 64,
+    "parametrisation": "u3",
+    "max_rotation": null,
+    "batch_order": "shared",
+    "_comment_budget": "parametrisation u3 (Eq. 106) | rotation_vector (exp(-i r.sigma/2), needed for max_rotation, a per-qubit Bloch-angle budget; null = unbounded). batch_order shared (one shuffle for all adversaries, used by every run before the Phase 03 budget test; makes identity-initialised adversaries identical) | per_adversary. See lib/adversary.py and LOG.md."
+  },
+  "selection": {
+    "name": "universal_attack_success_fraction",
+    "direction": "maximize",
+    "split": "test",
+    "checkpoint": "final adversary after the configured epochs (no selection)"
+  }
+}

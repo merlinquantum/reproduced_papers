@@ -1,0 +1,146 @@
+{
+  "sweep_id": "e10_mnist_gpu",
+  "purpose": "Fig. 2d on gpu-reproduced-papers-2: trained MNIST 0/1 brickwork classifiers (depths 1-50, 3 classifier seeds, 20 adversaries, lr 0.05) for n = 6, 8, 10, 12 on CUDA, plus the parameter-matched classical baseline (CPU of the same machine).",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "quantum_n12",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 12
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "quantum",
+        "n_qubits": 12
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "quantum_n10",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 10
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "quantum",
+        "n_qubits": 10
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "quantum_n8",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "quantum",
+        "n_qubits": 8
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "quantum_n6",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "quantum",
+        "n_qubits": 6
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "classical_n6",
+      "config": "configs/e10_mnist_classical.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "classical",
+        "n_qubits": 6
+      },
+      "cli": [
+        "--device",
+        "cpu"
+      ]
+    },
+    {
+      "label": "classical_n8",
+      "config": "configs/e10_mnist_classical.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "classical",
+        "n_qubits": 8
+      },
+      "cli": [
+        "--device",
+        "cpu"
+      ]
+    },
+    {
+      "label": "classical_n10",
+      "config": "configs/e10_mnist_classical.json",
+      "overrides": {
+        "n_qubits": 10
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "classical",
+        "n_qubits": 10
+      },
+      "cli": [
+        "--device",
+        "cpu"
+      ]
+    },
+    {
+      "label": "classical_n12",
+      "config": "configs/e10_mnist_classical.json",
+      "overrides": {
+        "n_qubits": 12
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "classical",
+        "n_qubits": 12
+      },
+      "cli": [
+        "--device",
+        "cpu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "sweep_id": "e7_loe_hea",
+  "purpose": "Fig. 2a: LOE of W_univ and Z_U vs HEA depth 0-16, 10 random circuits per n. n=12 uses complex64 (max deviation 3.1e-4 bits vs complex128 at n=10, LOG.md).",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "n6",
+      "config": "configs/e7_loe_original.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 42,
+      "candidate": {
+        "n_qubits": 6,
+        "complex_dtype": "complex128"
+      },
+      "cli": [
+        "--dtype",
+        "float64"
+      ]
+    },
+    {
+      "label": "n8",
+      "config": "configs/e7_loe_original.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 42,
+      "candidate": {
+        "n_qubits": 8,
+        "complex_dtype": "complex128"
+      },
+      "cli": [
+        "--dtype",
+        "float64"
+      ]
+    },
+    {
+      "label": "n10",
+      "config": "configs/e7_loe_original.json",
+      "overrides": {
+        "n_qubits": 10
+      },
+      "seed": 42,
+      "repetition": 42,
+      "candidate": {
+        "n_qubits": 10,
+        "complex_dtype": "complex128"
+      },
+      "cli": [
+        "--dtype",
+        "float64"
+      ]
+    },
+    {
+      "label": "n12",
+      "config": "configs/e7_loe_original.json",
+      "overrides": {
+        "n_qubits": 12,
+        "experiment": {
+          "circuit_chunk": 1
+        }
+      },
+      "seed": 42,
+      "repetition": 42,
+      "candidate": {
+        "n_qubits": 12,
+        "complex_dtype": "complex64"
+      },
+      "cli": [
+        "--dtype",
+        "float32"
+      ]
+    }
+  ]
+}

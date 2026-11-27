@@ -1,0 +1,40 @@
+{
+  "description": "Adversarial robustness guarantees for quantum classifiers (Dowling et al., npj Quantum Information 2026) reproduction runner",
+  "arguments": [
+    {
+      "flags": ["--n-qubits"],
+      "help": "Override n_qubits (qubits, and PCA features for MNIST)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "n_qubits"}
+    },
+    {
+      "flags": ["--depth"],
+      "help": "Override experiment.depth (E1, E6, E8)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "experiment.depth"}
+    },
+    {
+      "flags": ["--epochs"],
+      "help": "Override training.epochs (E10 classifier training)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.epochs"}
+    },
+    {
+      "flags": ["--lr"],
+      "help": "Override training.learning_rate (E10 classifier training)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.learning_rate"}
+    },
+    {
+      "flags": ["--adversary-lr"],
+      "help": "Override adversary.learning_rate (E9, E10)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adversary.learning_rate"}
+    }
+  ]
+}

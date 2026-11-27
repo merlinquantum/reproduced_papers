@@ -1,0 +1,214 @@
+{
+  "sweep_id": "e10_angle_range_diagnostic",
+  "purpose": "Gap diagnosis for Fig. 2d, step 3: vary only the PCA-to-angle range angle_max in {pi, pi/2, pi/4} (x init_scale 0.1 and 1.0), n = 6, depths {2, 6, 12, 24, 50}, classifier seed 0, 20 adversaries. Hypothesis: with [0, pi] the two digits are mapped onto each other by a pi/2 shift of PC1 (angle encoding is pi-periodic), giving a near-universal local attack at every depth.",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "amax_pi_init0.1",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "angle_max": 3.141592653589793
+        },
+        "training": {
+          "init_scale": 0.1
+        },
+        "experiment": {
+          "depths": [
+            2,
+            6,
+            12,
+            24,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "angle_max": "pi",
+        "init_scale": 0.1,
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "amax_pi_init1",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "angle_max": 3.141592653589793
+        },
+        "training": {
+          "init_scale": 1.0
+        },
+        "experiment": {
+          "depths": [
+            2,
+            6,
+            12,
+            24,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "angle_max": "pi",
+        "init_scale": 1.0,
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "amax_pi_over_2_init0.1",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "angle_max": 1.5707963267948966
+        },
+        "training": {
+          "init_scale": 0.1
+        },
+        "experiment": {
+          "depths": [
+            2,
+            6,
+            12,
+            24,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "angle_max": "pi_over_2",
+        "init_scale": 0.1,
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "amax_pi_over_2_init1",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "angle_max": 1.5707963267948966
+        },
+        "training": {
+          "init_scale": 1.0
+        },
+        "experiment": {
+          "depths": [
+            2,
+            6,
+            12,
+            24,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "angle_max": "pi_over_2",
+        "init_scale": 1.0,
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "amax_pi_over_4_init0.1",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "angle_max": 0.7853981633974483
+        },
+        "training": {
+          "init_scale": 0.1
+        },
+        "experiment": {
+          "depths": [
+            2,
+            6,
+            12,
+            24,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "angle_max": "pi_over_4",
+        "init_scale": 0.1,
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "amax_pi_over_4_init1",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "data": {
+          "angle_max": 0.7853981633974483
+        },
+        "training": {
+          "init_scale": 1.0
+        },
+        "experiment": {
+          "depths": [
+            2,
+            6,
+            12,
+            24,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "angle_max": "pi_over_4",
+        "init_scale": 1.0,
+        "n_qubits": 6
+      }
+    }
+  ]
+}
