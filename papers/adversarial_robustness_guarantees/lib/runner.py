@@ -1,6 +1,7 @@
 """Runtime entry point for the adversarial_robustness_guarantees reproduction.
 
-One run executes one experiment from :data:`lib.experiments.EXPERIMENTS`,
+One run executes one experiment from :data:`EXPERIMENTS` (E1-E10 in
+:mod:`lib.experiments`, E11-E13 MerLin adaptation in :mod:`lib.photonic_experiments`),
 selected by ``cfg["experiment"]["name"]``. Artifacts written to ``run_dir``
 (the reproduction's public contract):
 
@@ -33,11 +34,20 @@ from .experiment_logging import (
     write_json,
 )
 from .experiments import (
-    DEVICE_EXPERIMENTS,
-    EXPERIMENTS,
+    DEVICE_EXPERIMENTS as QUBIT_DEVICE_EXPERIMENTS,
+)
+from .experiments import (
+    EXPERIMENTS as QUBIT_EXPERIMENTS,
+)
+from .experiments import (
     REDUCED_PRECISION_EXPERIMENTS,
     _precision_label,
 )
+from .photonic_experiments import PHOTONIC_DEVICE_EXPERIMENTS, PHOTONIC_EXPERIMENTS
+
+# E1-E10 reproduce the paper; E11-E13 are the Phase 04 MerLin adaptation.
+EXPERIMENTS = {**QUBIT_EXPERIMENTS, **PHOTONIC_EXPERIMENTS}
+DEVICE_EXPERIMENTS = QUBIT_DEVICE_EXPERIMENTS | PHOTONIC_DEVICE_EXPERIMENTS
 
 logger = logging.getLogger(__name__)
 

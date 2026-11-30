@@ -1,10 +1,14 @@
 # Adversarial Robustness Guarantees for Quantum Classifiers - Reproduction
 
-Status: Phase 03 (experiments) complete pending audit. All experiments E1-E10
-ran at paper settings (E7-E10 on a remote NVIDIA L4). Fig. 2a-2c and the
-analytic claims are reproduced; Fig. 2d is reproduced only partially, under stated
-assumptions (Haar-random classifier start, success read as flip probability). Planning and
-progress are tracked in [`LOG.md`](LOG.md).
+Status: Phase 03 (experiments) audited; Phase 04 (MerLin photonic
+adaptation) complete pending audit. All experiments E1-E10 ran at paper
+settings (E7-E10 on a remote NVIDIA L4). Fig. 2a-2c and the analytic claims
+are reproduced; Fig. 2d is reproduced only partially, under stated
+assumptions (Haar-random classifier start, success read as flip
+probability). The MerLin adaptation (E11-E13, status
+PARTIAL_MERLIN_TRANSLATION) finds that the robustness mechanism does not
+carry over to passive linear optics. Planning and progress are tracked in
+[`LOG.md`](LOG.md).
 
 ## Reference and Attribution
 
@@ -64,6 +68,12 @@ Planned experiments (full inventory and claim mapping in `LOG.md`):
 | E8 | Fig. 2b approximate universal attack, Eq. 22 | `configs/e8_approx_attack_original.json` |
 | E9 | Fig. 2c product adversary vs random brickwork | `configs/e9_adversary_original.json` |
 | E10 | Fig. 2d MNIST 0/1 classifier attack and classical baseline | `configs/e10_mnist_original.json`, `configs/e10_mnist_classical.json` |
+| E11 | MerLin adaptation of Fig. 2c: product adversaries vs random passive meshes | `configs/e11_photonic_random_mesh_merlin.json` |
+| E12 | MerLin adaptation of Fig. 2d: trained passive-mesh MNIST 0/1 classifier | `configs/e12_photonic_mnist_merlin.json` |
+| E13 | Photonic analogue of Fig. 2a: LOE of the photonic universal attack | `configs/e13_photonic_loe_merlin.json` |
+
+E11-E13 are a photonic *adaptation* (Phase 04), not part of the
+reproduction; see "Photonic adaptation (MerLin)" under Results.
 
 Deviations and interpretation choices (details in `LOG.md`):
 
@@ -145,6 +155,16 @@ python utils/run_sweep.py configs/sweeps/e10_haar_init_n6.json        # Haar-ran
 python utils/run_sweep.py configs/sweeps/e10_haar_init_gpu.json       # Haar-random start, n = 8-12, 5 h on an L4
 python utils/run_sweep.py configs/sweeps/e10_feature_mapping_n6.json  # PCA scaling / qubit placement, n = 6, minutes on CPU
 python utils/run_sweep.py configs/sweeps/e10_adversary_budget_n6.json # adversary budget and success readings, n = 6, minutes on CPU
+# Phase 04 MerLin adaptation (E11-E13), 2.6 h on an L4
+python utils/run_sweep.py configs/sweeps/photonic_merlin_gpu.json
+```
+
+MerLin adaptation smoke runs (seconds each, from the repository root):
+
+```bash
+python implementation.py --paper adversarial_robustness_guarantees --config configs/e11_photonic_random_mesh_reduced_merlin.json
+python implementation.py --paper adversarial_robustness_guarantees --config configs/e12_photonic_mnist_reduced_merlin.json
+python implementation.py --paper adversarial_robustness_guarantees --config configs/e13_photonic_loe_reduced_merlin.json
 ```
 
 Sweeps write `outdir/sweeps/<sweep_id>_<stamp>/` with `sweep.log`,
@@ -152,8 +172,10 @@ Sweeps write `outdir/sweeps/<sweep_id>_<stamp>/` with `sweep.log`,
 Figures are regenerated from a sweep directory with `utils/plot_fig2a_loe.py`,
 `utils/plot_fig2b_approximate_attack.py`, `utils/plot_fig2c_product_adversary.py`,
 `utils/plot_fig2d_mnist.py` and `utils/plot_theorem_checks.py`
-(`--sweep-dir <dir> --scope <label>`); they write to the sweep folder and to
-`results/`.
+(`--sweep-dir <dir> --scope <label>`), and the MerLin figure with
+`utils/plot_photonic_merlin.py --sweep-dir <photonic sweep>
+--qubit-e9-sweep-dir <E9 sweep> --scope <label>`; they write to the sweep
+folder and to `results/`.
 
 Each run writes `outdir/run_YYYYMMDD-HHMMSS/` with `run.log`,
 `run_status.json`, `config_snapshot.json`, `metrics.json` and, for curve
@@ -169,8 +191,13 @@ experiments, a `.npz` of per-circuit arrays.
 - `cli.json` is the authoritative paper-specific CLI schema: `--n-qubits`,
   `--depth`, `--epochs`, `--lr`, `--adversary-lr`. Global flags (`--config`,
   `--outdir`, `--seed`, `--dtype`, `--device`, `--log-level`, `--data-root`)
-  are injected by the shared runtime. `--device cuda[:k]` is accepted by E7-E10
+  are injected by the shared runtime. `--device cuda[:k]` is accepted by E7-E12
 only; every other experiment, and `mps`, are rejected by the runner.
+- `configs/e1[1-3]_*_merlin.json`: the MerLin adaptation (E11-E13), with
+  `*_reduced_merlin.json` smoke versions. For these, `n_qubits` is the number
+  of photons (dual-rail logical qubits) and the circuit has `2 n_qubits`
+  modes; the adversary block supports `parametrisation u3`, `max_rotation
+  null` and `init identity` only.
 
 ## Data
 
@@ -317,6 +344,45 @@ adversary per classifier. The follow-ups use independent batch orders
 | Fig. 2c product adversaries vs random circuits | reproduced within plot-reading precision |
 | Fig. 2d trained classifier robustness with depth | partially reproduced under stated assumptions: large-depth decrease with n reproduced as flip probability (Haar start), magnitudes 0.1-0.2 low, 2n transition not clean; sign-flip success stays 0.87-1.00 (classifier and metric unstated) |
 
+### Photonic adaptation (MerLin, Phase 04)
+
+Status **PARTIAL_MERLIN_TRANSLATION**, reduced-scope validation, simulation
+only. Pre-registered plan, amendment and full tables are in `LOG.md`
+(Phase 4 Adaptation Plan and Phase 4 Results).
+
+Mapping: each logical qubit is one photon in a pair of modes (dual rail).
+The paper's inputs `cos x|0> + e^{i phi} sin x|1>` (the E9 Haar product
+states and the E10 MNIST angles) and its product adversary (one arbitrary
+U(2) per pair) are reproduced exactly. Only the classifier changes: a
+passive interferometer (brickwork of general two-mode blocks) replaces the
+qubit brickwork, and the label is `P(click on mode 0) - P(click on mode 1)`
+with threshold detectors.
+
+![Photonic adaptation](results/photonic_merlin_adaptation.png)
+
+| Experiment | Result | Pre-registered rule |
+|---|---|---|
+| E11, random meshes, 2-6 photons, depth 1-24 | sign-flip success 0.85-0.99 at every depth; depth 24: 0.941 / 0.909 / 0.913 / 0.908 / 0.928 for 2-6 photons (qubit Fig. 2c: about 0.5-0.56) | H_P2c not met |
+| E11 flip probability | 0.75 -> 0.55-0.60 with depth, as clean outputs concentrate (median \|y\| 0.50 -> 0.09-0.18) | descriptive |
+| E12, trained MNIST 0/1 classifiers, 2 / 4 / 6 photons | test accuracy 0.87-0.97; sign flip 0.958-0.999 at every depth; margins stay large (median \|y\| 0.90-0.95 except depth 2) | H_P2d not met |
+| E13, LOE of W_univ, 2-4 photons | saturates by 2n-4n layers at 1.5-1.9 bits above the local-operator baseline; the Haar-on-sector excess grows 2.0 -> 4.2 bits | descriptive |
+
+Hardware-aware fields: MerLin `ComputationSpace.FOCK` marginalised to
+threshold clicks; threshold detectors; 2-6 photons in 4-12 modes; input
+`|1,0,1,0,...>` then dual-rail preparation; no postselection; MerLin
+analytic simulator on an NVIDIA L4 (E13: exact permanents on CPU); no shots;
+indistinguishable, lossless photons; seeds 42 (E12 classifier seed 0);
+wall-clock 0.2-1.2 h per run (table in `LOG.md`).
+
+Conclusion: with the paper's inputs and adversaries unchanged, passive
+linear optics does not give the depth-driven robustness of Fig. 2c/2d. The
+photonic universal attack `U^dag SWAP_01 U` is itself a passive reflection
+whose operator entanglement stops growing at 1.5-1.9 bits above the local
+baseline, so product adversaries keep succeeding. Not tested: non-passive
+resources (measurement-induced nonlinearity, feed-forward, postselected
+entangling gates), labels from multi-photon coincidences, more than 6
+photons, hardware or noise.
+
 ## Limitations
 
 - Fig. 2 is reported as curves only, so the realistic target is trend
@@ -325,6 +391,10 @@ adversary per classifier. The follow-ups use independent batch orders
   not specified in the paper; our choices are documented assumptions.
 - At n <= 12 every model is classically simulable, so the paper's
   quantum-advantage framing is not testable here.
+- The MerLin adaptation (E11-E13) is simulation only, lossless, at 2-6
+  photons (2-4 for the LOE), with one E12 classifier seed; it is an
+  adaptation with a passive-optics classifier, not a test of the paper's
+  qubit model.
 - Single circuit-sampling seed (42) per sweep; the 10-20 random circuits per
   point are the repetitions. Seed variation of the curves themselves is not
   measured.

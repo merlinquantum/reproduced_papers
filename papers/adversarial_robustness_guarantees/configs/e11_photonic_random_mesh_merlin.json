@@ -1,0 +1,28 @@
+{
+  "description": "E11 (Phase 04 MerLin adaptation of E9 / Fig. 2c): product U(2)-per-pair adversaries vs random passive dual-rail meshes (Haar U(2) blocks), mesh depths 1-24, 20 meshes per depth, the E9 32000 / 10000 Haar product states in dual rail. n_qubits = photons; modes = 2 n_qubits. Run per n with --n-qubits.",
+  "n_qubits": 4,
+  "data": {
+    "kind": "haar_product",
+    "train_size": 32000,
+    "test_size": 10000,
+    "batch_size": 32
+  },
+  "experiment": {
+    "name": "E11_photonic_product_adversary_random_meshes",
+    "depths": [1, 2, 3, 4, 6, 8, 12, 16, 24],
+    "n_circuits": 20
+  },
+  "adversary": {
+    "learning_rate": 0.05,
+    "_comment_learning_rate": "Same as E9 (Phase 03 grid choice).",
+    "batch_size": 32,
+    "epochs": 1,
+    "init": "identity",
+    "log_every": 100,
+    "eval_chunk": 250,
+    "parametrisation": "u3",
+    "max_rotation": null,
+    "batch_order": "shared",
+    "_comment_budget": "Photonic adversary: PS-BS.Ry-PS on each mode pair, the U3 analogue; only u3 / no budget / identity start are supported (lib/photonic_merlin.py)."
+  }
+}

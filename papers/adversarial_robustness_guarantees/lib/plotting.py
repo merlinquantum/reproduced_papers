@@ -460,3 +460,112 @@ def plot_theorem_checks(
         [failure_rate_sweep_dir] if failure_rate_sweep_dir else []
     )
     return save_figure(figure, "theorem_checks", sweeps)
+
+
+def plot_photonic_merlin(
+    photonic_sweep_dir: Path, qubit_e9_sweep_dir: Path, scope: str
+) -> list[Path]:
+    """Phase 04 MerLin adaptation: E11 attack readings and E13 LOE vs mesh depth.
+
+    The qubit E9 curves (Fig. 2c reproduction) are drawn in grey for the same
+    numbers of qubits, so the photonic and qubit classifiers can be compared.
+    """
+    runs = completed_runs(photonic_sweep_dir)
+    e11 = sorted(
+        (r for r in runs if r["metrics"]["experiment"].startswith("E11")),
+        key=lambda r: r["metrics"]["n_qubits"],
+    )
+    e13 = sorted(
+        (r for r in runs if r["metrics"]["experiment"].startswith("E13")),
+        key=lambda r: r["metrics"]["n_qubits"],
+    )
+    qubit_runs = {
+        r["metrics"]["n_qubits"]: r["metrics"]
+        for r in completed_runs(qubit_e9_sweep_dir)
+    }
+    figure, axes = plt.subplots(1, 3, figsize=(15.0, 4.2))
+    colors = plt.get_cmap("viridis")
+    for index, run in enumerate(e11):
+        metrics = run["metrics"]
+        n = metrics["n_qubits"]
+        color = colors(index / max(1, len(e11) - 1))
+        axes[0].errorbar(
+            metrics["depths"],
+            metrics["success"]["mean"],
+            metrics["success"]["std"],
+            fmt="o-",
+            ms=3,
+            capsize=2,
+            color=color,
+            label=f"photonic, {n} photons",
+        )
+        axes[0].plot(
+            metrics["depths"],
+            metrics["random_perturbation_success"]["mean"],
+            ":",
+            color=color,
+            lw=0.8,
+        )
+        axes[1].plot(
+            metrics["depths"],
+            metrics["flip_probability"]["mean"],
+            "o-",
+            ms=3,
+            color=color,
+            label=f"{n} photons",
+        )
+    if 6 in qubit_runs:
+        qubit = qubit_runs[6]
+        axes[0].plot(
+            qubit["depths"],
+            qubit["success"]["mean"],
+            "s--",
+            ms=3,
+            color="0.5",
+            label="qubit brickwork, n = 6 (E9)",
+        )
+    axes[0].axhline(0.5, color="0.6", lw=0.8)
+    axes[0].set_xlabel("depth (mesh layers / brickwork layers)")
+    axes[0].set_ylabel("sign-flip success (test)")
+    axes[0].set_title("E11: product adversaries vs random meshes (Fig. 2c analogue)")
+    axes[0].legend(fontsize=7)
+    axes[1].axhline(0.5, color="0.6", lw=0.8)
+    axes[1].set_xlabel("mesh depth")
+    axes[1].set_ylabel("flip probability (test)")
+    axes[1].set_title("E11: probability of measuring the flipped label")
+    axes[1].legend(fontsize=7)
+    for index, run in enumerate(e13):
+        metrics = run["metrics"]
+        n = metrics["n_qubits"]
+        color = plt.get_cmap("plasma")(index / max(1, len(e13) - 1) * 0.8)
+        axes[2].errorbar(
+            metrics["depths"],
+            metrics["w_univ_s2_bits"]["mean"],
+            metrics["w_univ_s2_bits"]["std"],
+            fmt="o-",
+            ms=3,
+            capsize=2,
+            color=color,
+            label=f"W_univ, {n} photons",
+        )
+        axes[2].axhline(
+            metrics["local_operator_baseline_bits"]["S2"], color=color, ls=":", lw=0.8
+        )
+        axes[2].axhline(
+            metrics["haar_sector_reference_s2_bits"]["mean"],
+            color=color,
+            ls="--",
+            lw=0.8,
+        )
+    axes[2].set_xlabel("mesh depth")
+    axes[2].set_ylabel("half-cut S2 (bits)")
+    axes[2].set_title("E13: LOE of the photonic universal attack")
+    axes[2].legend(fontsize=7)
+    figure.tight_layout()
+    _scope_note(
+        axes[0],
+        f"{scope}; MerLin adaptation, not the paper's model. Error bars = std over "
+        "meshes; dotted (left) = Haar-random product perturbation; right: dotted = "
+        "local-operator baseline on the photon sector, dashed = Haar unitary on the sector.",
+    )
+    return save_figure(figure, "photonic_merlin_adaptation", [photonic_sweep_dir])

@@ -1,0 +1,38 @@
+{
+  "description": "E12 (Phase 04 MerLin adaptation of E10 / Fig. 2d): trainable passive dual-rail mesh classifier on MNIST 0 vs 1 (PCA to n, angle encoding cos x|0> + sin x|1> per photon), Haar-random block start, 20 product adversaries per classifier. Depths {1, 2, n, 2n, 4n} are set per n in the sweep. n_qubits = photons; modes = 2 n_qubits.",
+  "n_qubits": 4,
+  "data": {
+    "kind": "mnist_pca",
+    "digits": [0, 1],
+    "angle_max": 3.141592653589793,
+    "feature_scaling": "per_component_minmax",
+    "feature_placement": "pc1_on_measured",
+    "_comment_feature_mapping": "Same preprocessing as E10: PC1 on pair 0, the measured pair.",
+    "validation_fraction": 0.1,
+    "batch_size": 32
+  },
+  "training": {
+    "epochs": 5,
+    "learning_rate": 0.01,
+    "batch_size": 64,
+    "_comment": "Same optimiser settings as E10. Mesh start: Haar-random U(2) blocks (analogue of the Phase 03 Haar start)."
+  },
+  "experiment": {
+    "name": "E12_photonic_mnist_attack",
+    "depths": [1, 2, 4, 8, 16],
+    "classifier_seeds": [0],
+    "n_adversaries": 20
+  },
+  "adversary": {
+    "learning_rate": 0.05,
+    "batch_size": 32,
+    "epochs": 1,
+    "init": "identity",
+    "log_every": 100,
+    "eval_chunk": 250,
+    "parametrisation": "u3",
+    "max_rotation": null,
+    "batch_order": "per_adversary",
+    "_comment_budget": "per_adversary batch order: all 20 adversaries share one classifier, so shared batches would make them identical (Phase 03 defect fix)."
+  }
+}

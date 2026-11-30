@@ -1,0 +1,16 @@
+{
+  "description": "Reduced smoke version of E13: 2 photons, depths 1 and 4, 3 meshes. Not a paper setting.",
+  "n_qubits": 2,
+  "data": {
+    "kind": "generated",
+    "description": "Random passive dual-rail meshes (Haar U(2) blocks)"
+  },
+  "experiment": {
+    "name": "E13_photonic_loe",
+    "depths": [
+      1,
+      4
+    ],
+    "n_meshes": 3
+  }
+}
