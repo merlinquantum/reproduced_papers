@@ -1,0 +1,9 @@
+{
+  "sweep_id": "E6E7_unitary_adam",
+  "purpose": "Simulation-script protocol (unitary_learning/train_simulation.py): Hamming-weighted loss, Adam lr 0.1, plateau factor 0.5 patience 30, 1000 iterations, rolled Fock training states, plus the second round (permutation recovery and output phases with one single-photon state, Fig. S3 / E7). Same (n, L) grid, 20 targets x 5 initializations.",
+  "base_config": "configs/unitary_learning_adam_original.json",
+  "candidates": [{"task.n_photons": 1, "task.n_states": 2}, {"task.n_photons": 1, "task.n_states": 3}, {"task.n_photons": 1, "task.n_states": 4}, {"task.n_photons": 1, "task.n_states": 5}, {"task.n_photons": 2, "task.n_states": 1}, {"task.n_photons": 2, "task.n_states": 2}, {"task.n_photons": 2, "task.n_states": 3}, {"task.n_photons": 3, "task.n_states": 1}, {"task.n_photons": 3, "task.n_states": 2}],
+  "fixed_seed": 0,
+  "repetitions": {"task.target_seed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], "task.init_seed": [0, 1, 2, 3, 4]},
+  "selection": {"metric": "final Eq. 8 matrix closeness C_M (min over permutations and phases) of U(theta) V", "direction": "minimize", "split": "full unitary (no held-out data; C_M is the generalization measure)", "checkpoint": "final iterate (best-training-loss iterate reported as secondary)", "aggregation": "success rate C_M < 0.01 over 20 targets x 5 inits with Wilson 95% interval; median C_M", "tie_tolerance": "overlapping Wilson intervals are reported as not separated", "rule": "comparative sweep across (n, L); no candidate is selected"}
+}

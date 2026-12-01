@@ -1,0 +1,7 @@
+{
+  "description": "Control (C8): metric_learning_original with the circuit frozen at its random initialization; only the input affine map x * k + b (24 parameters) is trained.",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "quantum", "ansatz": "simulation", "n_photons": 2, "input_state": "leading_ones", "bunching": false, "freeze_circuit": true},
+  "training": {"optimizer": "adam", "epochs": 300, "threshold": 0.9, "lr": 0.1, "plateau_factor": 0.1, "plateau_patience": 20, "min_lr": 0.0005}
+}

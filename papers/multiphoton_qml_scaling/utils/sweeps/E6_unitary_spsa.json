@@ -1,0 +1,11 @@
+{
+  "sweep_id": "E6_unitary_spsa",
+  "purpose": "Fig. 3b protocol in simulation: learn Haar 5x5 targets with SPSA (a = 3, c = 0.4, 1500 iterations), infidelity loss, rolled Fock training states, for n = 1 (L = 2..5), n = 2 (L = 1..3), n = 3 (L = 1, 2); 20 targets x 5 initializations. The rolled states equal the hardware states for (n, L) = (1, 3), (1, 4), (2, 2).",
+  "base_config": "configs/unitary_learning_original.json",
+  "candidates": [{"task.n_photons": 1, "task.n_states": 2}, {"task.n_photons": 1, "task.n_states": 3}, {"task.n_photons": 1, "task.n_states": 4}, {"task.n_photons": 1, "task.n_states": 5}, {"task.n_photons": 2, "task.n_states": 1}, {"task.n_photons": 2, "task.n_states": 2}, {"task.n_photons": 2, "task.n_states": 3}, {"task.n_photons": 3, "task.n_states": 1}, {"task.n_photons": 3, "task.n_states": 2}],
+  "fixed_seed": 0,
+  "repetitions": {"task.target_seed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], "task.init_seed": [0, 1, 2, 3, 4]},
+  "overrides_note": "task.training_inputs is set to rolled for every run",
+  "constant": {"task.training_inputs": "rolled"},
+  "selection": {"metric": "final Eq. 8 matrix closeness C_M (min over permutations and phases) of U(theta) V", "direction": "minimize", "split": "full unitary (no held-out data; C_M is the generalization measure)", "checkpoint": "final iterate (best-training-loss iterate reported as secondary)", "aggregation": "success rate C_M < 0.01 over 20 targets x 5 inits with Wilson 95% interval; median C_M", "tie_tolerance": "overlapping Wilson intervals are reported as not separated", "rule": "comparative sweep across (n, L); no candidate is selected"}
+}

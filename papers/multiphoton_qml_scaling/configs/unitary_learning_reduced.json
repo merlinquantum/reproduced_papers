@@ -1,0 +1,7 @@
+{
+  "description": "Smoke: unitary learning n = 2, L = 2 with 30 SPSA iterations and the second round enabled.",
+  "experiment": "unitary_learning",
+  "dataset": {"name": "haar_unitary_task"},
+  "task": {"second_round": {"enabled": true, "iterations": 20}},
+  "training": {"optimizer": "spsa", "iterations": 30}
+}
