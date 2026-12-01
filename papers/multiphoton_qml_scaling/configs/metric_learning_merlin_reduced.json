@@ -1,0 +1,7 @@
+{
+  "description": "Smoke: metric_learning_merlin with n = 2, 5 epochs (UNBUNCHED).",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "merlin", "n_photons": 2, "input_state": "leading_ones", "indistinguishability": null},
+  "training": {"optimizer": "adam", "epochs": 5, "threshold": 0.9, "lr": 0.1}
+}

@@ -1,0 +1,51 @@
+{
+  "sweep_id": "P4_merlin_distinguishable_control",
+  "purpose": "Phase 04 amendment 2026-11-24T09:18Z: classical-limit control of the distinguishability study, indistinguishability 0.5 and 0.0, n = 1, 2, 3, seeds 0..19.",
+  "base_config": "configs/metric_learning_merlin_noise.json",
+  "candidates": {
+    "grid": {
+      "model.indistinguishability": [
+        0.5,
+        0.0
+      ],
+      "model.n_photons": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "repetitions": {
+    "seed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "selection": {
+    "metric": "test loss at the 300-epoch horizon (curves padded with their last value, authors tolerant_mean)",
+    "direction": "minimize",
+    "split": "test (authors split, 77 samples)",
+    "checkpoint": "final epoch (no early-stopping selection on test)",
+    "aggregation": "mean, std and 95% t-interval over seeds; median",
+    "tie_tolerance": "overlapping 95% CIs of the mean are reported as not separated",
+    "rule": "comparative sweep; no candidate is selected (Phase 4 plan, LOG.md 2026-11-24T09:05Z)"
+  }
+}

@@ -1,0 +1,58 @@
+{
+ "sweep_id": "P5_tune_frozen",
+ "purpose": "Phase 05 LR tuning, frozen-circuit control n = 1..5 (only the 24-parameter input map trained) on the authors_validation split.",
+ "base_config": "configs/metric_learning_frozen_circuit.json",
+ "candidates": {
+  "grid": {
+   "model.n_photons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "training.lr": [
+    0.3,
+    0.1,
+    0.03,
+    0.01
+   ]
+  }
+ },
+ "constant": {
+  "dataset.split": "authors_validation"
+ },
+ "repetitions": {
+  "seed": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119
+  ]
+ },
+ "selection": {
+  "metric": "final validation loss (authors_validation: last 5 of the 26 training samples per class)",
+  "direction": "minimize",
+  "split": "validation (35 samples; test set not evaluated)",
+  "checkpoint": "final epoch",
+  "aggregation": "mean over tuning seeds 100..119",
+  "tie_tolerance": "candidates within 5 % (relative) of the lowest mean are tied",
+  "rule": "per model, lowest mean; among tied, closest to lr 0.1 in log10 distance, then the larger lr (Phase 5 Comparison Plan, LOG.md 2026-11-24T15:30Z); applied by utils/select_learning_rates.py"
+ }
+}

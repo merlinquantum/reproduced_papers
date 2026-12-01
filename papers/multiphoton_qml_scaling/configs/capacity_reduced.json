@@ -1,0 +1,11 @@
+{
+  "description": "Smoke: m = 4 capacity check, n = 1, 2, L = 1 and 2, K up to 20, 1 circuit per point.",
+  "experiment": "capacity",
+  "capacity": {
+    "mode": "rank_vs_params",
+    "n_modes": 4,
+    "cases": [{"n_photons": 1, "n_data": 1}, {"n_photons": 2, "n_data": 1}, {"n_photons": 2, "n_data": 2}],
+    "mzi_counts": [2, 5, 10],
+    "circuits_per_point": 1
+  }
+}

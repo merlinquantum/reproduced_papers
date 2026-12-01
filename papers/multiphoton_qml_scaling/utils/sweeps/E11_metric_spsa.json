@@ -1,0 +1,13 @@
+{
+  "sweep_id": "E11_metric_spsa",
+  "purpose": "Fig. 4c protocol in simulation: BQNN_hardware ansatz trained with SPSA (a = 150, c = 0.4, 200 steps, threshold 0.9). Candidates: the hardware n = 2 input |1,0,0,0,0,1>, the hardware n = 1 input (superposition of modes 1 and 6), and an n = 1 Fock control |1,0,0,0,0,0>; 20 seeds, SPSA perturbation seed = run seed.",
+  "base_config": "configs/metric_learning_spsa_original.json",
+  "candidates": [
+    {"model.n_photons": 2, "model.input_state": "hardware_n2"},
+    {"model.n_photons": 1, "model.input_state": "hardware_n1"},
+    {"model.n_photons": 1, "model.input_state": "leading_ones"}
+  ],
+  "repetitions": {"seed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]},
+  "linked": {"training.spsa_seed": "seed"},
+  "selection": {"metric": "test loss at the 300-epoch horizon (curves padded with their last value, authors tolerant_mean)", "direction": "minimize", "split": "test (authors split, 77 samples)", "checkpoint": "final epoch (no early-stopping selection on test)", "aggregation": "mean, std and 95% t-interval over seeds; median", "tie_tolerance": "overlapping 95% CIs of the mean are reported as not separated", "rule": "comparative sweep across photon number n; no candidate is selected"}
+}

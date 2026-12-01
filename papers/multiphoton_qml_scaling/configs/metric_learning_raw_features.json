@@ -1,0 +1,7 @@
+{
+  "description": "Phase 05 floor (C5 controls): no training; the embedding is the L2-normalized min-max scaled formant vector (d = 12), evaluated with the same pairwise loss, threshold and splits as metric_learning_original.",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "raw_features"},
+  "training": {"optimizer": "adam", "epochs": 0, "threshold": 0.9, "lr": 0.1, "plateau_factor": 0.1, "plateau_patience": 20, "min_lr": 0.0005}
+}

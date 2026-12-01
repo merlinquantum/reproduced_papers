@@ -1,0 +1,7 @@
+{
+  "description": "Phase 04 distinguishability study (MerLin adaptation): metric_learning_merlin in the FOCK space with a perceval.NoiseModel(indistinguishability), post-selected on collision-free n-photon coincidences; trained and evaluated under the same noise. Default indistinguishability 0.9; the sweep varies it.",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "merlin", "n_photons": 2, "input_state": "leading_ones", "indistinguishability": 0.9},
+  "training": {"optimizer": "adam", "epochs": 500, "threshold": 0.9, "lr": 0.1, "plateau_factor": 0.1, "plateau_patience": 30, "min_lr": 0.0005}
+}

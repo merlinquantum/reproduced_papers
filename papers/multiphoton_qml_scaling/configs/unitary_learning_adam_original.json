@@ -1,0 +1,10 @@
+{
+  "description": "E6 simulation-script protocol (unitary_learning/train_simulation.py): Hamming-weighted loss, Adam lr 0.1, ReduceLROnPlateau factor 0.5 patience 30, 1000 iterations, rolled Fock training states, second round (permutation + phases with one single-photon state, E7).",
+  "experiment": "unitary_learning",
+  "dataset": {"name": "haar_unitary_task"},
+  "task": {
+    "n_modes": 5, "n_photons": 2, "n_states": 2, "training_inputs": "rolled", "loss": "hamming",
+    "second_round": {"enabled": true}
+  },
+  "training": {"optimizer": "adam", "iterations": 1000, "lr": 0.1, "plateau_factor": 0.5, "plateau_patience": 30}
+}

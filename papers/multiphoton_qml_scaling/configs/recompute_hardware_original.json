@@ -1,0 +1,5 @@
+{
+  "description": "E5 + E10: recompute Fig. 3b, S3, 4c, 4d, S5-S6 from the authors' raw hardware data and summarize the stored 100-seed simulation logs (Fig. 4b, S7).",
+  "experiment": "recompute_hardware",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"}
+}
