@@ -1,7 +1,8 @@
 """Runtime entry point for the adversarial_robustness_guarantees reproduction.
 
 One run executes one experiment from :data:`EXPERIMENTS` (E1-E10 in
-:mod:`lib.experiments`, E11-E13 MerLin adaptation in :mod:`lib.photonic_experiments`),
+:mod:`lib.experiments`, E11-E13 MerLin adaptation in :mod:`lib.photonic_experiments`,
+E14 Phase 05 fair comparison in :mod:`lib.fair_comparison`),
 selected by ``cfg["experiment"]["name"]``. Artifacts written to ``run_dir``
 (the reproduction's public contract):
 
@@ -43,11 +44,24 @@ from .experiments import (
     REDUCED_PRECISION_EXPERIMENTS,
     _precision_label,
 )
+from .fair_comparison import (
+    FAIR_COMPARISON_DEVICE_EXPERIMENTS,
+    FAIR_COMPARISON_EXPERIMENTS,
+)
 from .photonic_experiments import PHOTONIC_DEVICE_EXPERIMENTS, PHOTONIC_EXPERIMENTS
 
-# E1-E10 reproduce the paper; E11-E13 are the Phase 04 MerLin adaptation.
-EXPERIMENTS = {**QUBIT_EXPERIMENTS, **PHOTONIC_EXPERIMENTS}
-DEVICE_EXPERIMENTS = QUBIT_DEVICE_EXPERIMENTS | PHOTONIC_DEVICE_EXPERIMENTS
+# E1-E10 reproduce the paper; E11-E13 are the Phase 04 MerLin adaptation;
+# E14 is the Phase 05 fair comparison (matched input-space attacks).
+EXPERIMENTS = {
+    **QUBIT_EXPERIMENTS,
+    **PHOTONIC_EXPERIMENTS,
+    **FAIR_COMPARISON_EXPERIMENTS,
+}
+DEVICE_EXPERIMENTS = (
+    QUBIT_DEVICE_EXPERIMENTS
+    | PHOTONIC_DEVICE_EXPERIMENTS
+    | FAIR_COMPARISON_DEVICE_EXPERIMENTS
+)
 
 logger = logging.getLogger(__name__)
 

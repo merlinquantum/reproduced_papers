@@ -1,0 +1,64 @@
+{
+  "description": "E14 smoke settings (not evidence): n = 4, depths {1, 2}, one seed, one training epoch, tiny attack budget. Set experiment.model_family per run.",
+  "n_qubits": 4,
+  "data": {
+    "kind": "mnist_pca",
+    "digits": [
+      0,
+      1
+    ],
+    "angle_max": 3.141592653589793,
+    "feature_scaling": "per_component_minmax",
+    "feature_placement": "pc1_on_measured",
+    "_comment_feature_mapping": "Same preprocessing and splits as E10 (PC1 on the measured qubit / pair 0).",
+    "validation_fraction": 0.1,
+    "batch_size": 32
+  },
+  "training": {
+    "epochs": 1,
+    "learning_rate": 0.01,
+    "batch_size": 64,
+    "min_validation_accuracy": 0.9,
+    "max_attempts": 3,
+    "_comment": "Same Eq. 6 training for every family (LOG.md Phase 5 plan, A2 and A7): re-initialise when validation accuracy < 0.90, at most 3 attempts."
+  },
+  "experiment": {
+    "name": "E14_matched_input_attack",
+    "model_family": "quantum",
+    "depths": [
+      1,
+      2
+    ],
+    "classifier_seeds": [
+      0
+    ],
+    "match_to": "quantum"
+  },
+  "attack": {
+    "budget": 3.141592653589793,
+    "_comment_budget": "Universal shift w in [-pi, pi]^n applied to the features (x -> x + w): one period of the angle encoding, the classical counterpart planned in Phase 1.",
+    "n_adversaries_per_objective": 2,
+    "learning_rate": 0.05,
+    "batch_size": 512,
+    "epochs": 1,
+    "log_every": 5,
+    "grid_points": 9,
+    "grid_validation_inputs": 100,
+    "n_random_shifts": 4,
+    "targeted_inputs": 50,
+    "targeted_steps": 4,
+    "targeted_epsilons": [
+      0.1,
+      0.8
+    ],
+    "subset_seed": 1234,
+    "eval_rows": 4096
+  },
+  "selection": {
+    "name": "s_univ (test sign-flip success of the strongest matched universal attack)",
+    "direction": "minimize",
+    "split": "strongest attack chosen on validation, reported on test",
+    "checkpoint": "final classifier epoch; final adversary after one epoch",
+    "_comment_direction": "Lower s_univ means a more robust classifier."
+  }
+}

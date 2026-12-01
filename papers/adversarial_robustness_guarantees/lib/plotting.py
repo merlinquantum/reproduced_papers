@@ -569,3 +569,125 @@ def plot_photonic_merlin(
         "local-operator baseline on the photon sector, dashed = Haar unitary on the sector.",
     )
     return save_figure(figure, "photonic_merlin_adaptation", [photonic_sweep_dir])
+
+
+def plot_fair_comparison(
+    comparison: dict[str, Any], out_path: Path, scope: str
+) -> Path:
+    """Phase 05: matched input-space attack success vs depth for every family.
+
+    Reads the ``comparison.json`` written by ``utils/compare_fair_baseline.py``
+    (rows aggregated over classifier seeds). One panel per number of features
+    shows S_univ (mean +- std over seeds) of the quantum classifier, the
+    parameter-matched classical models and, at n = 6, the MerLin mesh with its
+    own matched classical models; dotted lines are random shifts. The last
+    panel shows the targeted (weak, L_inf) flip fraction at the largest depth.
+    """
+    rows = comparison["rows"]
+    n_values = sorted({row["n_features"] for row in rows if row["system"] == "Q"})
+    figure, axes = plt.subplots(
+        1, len(n_values) + 1, figsize=(4.3 * (len(n_values) + 1), 4.2)
+    )
+    styles = {
+        ("Q", "quantum"): ("qubit brickwork (Q)", "C0", "o-"),
+        ("C", "logistic"): ("logistic (C)", "C1", "s--"),
+        ("C", "mlp"): ("MLP, params = Q (C)", "C2", "^--"),
+        ("P", "photonic"): ("MerLin mesh (P, adaptation)", "C3", "D-"),
+        ("C-P", "logistic"): ("logistic (C-P)", "C1", "s:"),
+        ("C-P", "mlp"): ("MLP, params = P (C-P)", "C4", "v:"),
+    }
+
+    def series(system, model, n_features):
+        selected = sorted(
+            (
+                row
+                for row in rows
+                if row["system"] == system
+                and row["model"] == model
+                and row["n_features"] == n_features
+            ),
+            key=lambda row: row["depth"],
+        )
+        return selected
+
+    for axis, n_features in zip(axes, n_values):
+        for (system, model), (label, color, fmt) in styles.items():
+            if system == "C-P" and model == "logistic":
+                continue  # identical to the C logistic model at the same n
+            selected = series(system, model, n_features)
+            if not selected:
+                continue
+            depths = [row["depth"] for row in selected]
+            axis.errorbar(
+                depths,
+                [row["s_univ_mean"] for row in selected],
+                [row["s_univ_std"] for row in selected],
+                fmt=fmt,
+                # Q is drawn larger and hollow so it stays visible under P.
+                ms=7 if system == "Q" else 4,
+                mfc="none" if system == "Q" else color,
+                capsize=2,
+                color=color,
+                label=label,
+            )
+            if system in {"Q", "P"}:
+                axis.plot(
+                    depths,
+                    [row["random_shift_mean"] for row in selected],
+                    ":",
+                    color=color,
+                    lw=0.9,
+                    label=f"random shift on {system}",
+                )
+        axis.axvline(2 * n_features, color="0.7", lw=0.8, ls="--")
+        axis.set_xscale("log")
+        all_depths = sorted({row["depth"] for row in rows})
+        axis.set_xticks(all_depths, [str(depth) for depth in all_depths])
+        axis.minorticks_off()
+        axis.set_ylim(-0.02, 1.05)
+        axis.set_xlabel("depth (layers)")
+        axis.set_title(f"n = {n_features} features")
+        axis.grid(alpha=0.3)
+    axes[0].set_ylabel(
+        "S_univ: test sign-flip success of the\nstrongest universal input shift"
+    )
+    axes[0].legend(fontsize=7, loc="lower left")
+
+    target_axis = axes[-1]
+    n_targeted = n_values[0]
+    for (system, model), (label, color, fmt) in styles.items():
+        selected = series(system, model, n_targeted)
+        if not selected or (system == "C-P" and model == "logistic"):
+            continue
+        deepest = selected[-1]
+        epsilons = list(deepest["targeted_mean"])
+        target_axis.plot(
+            [float(epsilon) for epsilon in epsilons],
+            [deepest["targeted_mean"][epsilon] for epsilon in epsilons],
+            fmt,
+            ms=4,
+            color=color,
+            label=f"{label}, depth {deepest['depth']}",
+        )
+    target_axis.set_xscale("log")
+    target_axis.set_xticks(
+        [float(epsilon) for epsilon in epsilons], [str(epsilon) for epsilon in epsilons]
+    )
+    target_axis.minorticks_off()
+    target_axis.set_ylim(-0.02, 1.05)
+    target_axis.set_xlabel("per-input L_inf budget eps (radians)")
+    target_axis.set_ylabel("fraction of test inputs flipped")
+    target_axis.set_title(f"targeted PGD, n = {n_targeted}")
+    target_axis.grid(alpha=0.3)
+    target_axis.legend(fontsize=7, loc="upper left")
+    figure.suptitle(
+        "Phase 05 fair comparison: same input-space attacks on every classifier "
+        f"(MNIST 0/1). Scope: {scope}",
+        fontsize=10,
+    )
+    figure.tight_layout()
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    figure.savefig(out_path, dpi=150)
+    plt.close(figure)
+    return out_path

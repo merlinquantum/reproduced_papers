@@ -1,0 +1,144 @@
+{
+  "sweep_id": "e14_matched_attack_gpu",
+  "purpose": "Phase 05 fair comparison (LOG.md, Phase 5 Comparison Plan 2026-11-30T10:39:05Z): matched input-space attacks on quantum (n = 6, 8, 10), MerLin photonic (6 photons) and parameter-matched classical classifiers, MNIST 0/1, depths {1, 2, 4, 8, 15, 30, 50}, classifier seeds 0-2.",
+  "workers": 2,
+  "selection": {
+    "rule": "none",
+    "_comment": "No sweep selection; the comparison decision rule is in LOG.md and utils/compare_fair_baseline.py."
+  },
+  "runs": [
+    {
+      "label": "quantum_n10",
+      "config": "configs/e14_matched_attack_original.json",
+      "overrides": {
+        "n_qubits": 10
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "quantum",
+        "n": 10
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "quantum_n8",
+      "config": "configs/e14_matched_attack_original.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "quantum",
+        "n": 8
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "quantum_n6",
+      "config": "configs/e14_matched_attack_original.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "quantum",
+        "n": 6
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "photonic_n6",
+      "config": "configs/e14_matched_attack_merlin.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "photonic",
+        "n": 6,
+        "scope": "MerLin adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "classical_n6",
+      "config": "configs/e14_matched_attack_classical.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "classical",
+        "match_to": "quantum",
+        "n": 6
+      }
+    },
+    {
+      "label": "classical_n8",
+      "config": "configs/e14_matched_attack_classical.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "classical",
+        "match_to": "quantum",
+        "n": 8
+      }
+    },
+    {
+      "label": "classical_n10",
+      "config": "configs/e14_matched_attack_classical.json",
+      "overrides": {
+        "n_qubits": 10
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "classical",
+        "match_to": "quantum",
+        "n": 10
+      }
+    },
+    {
+      "label": "classical_photonic_match_n6",
+      "config": "configs/e14_matched_attack_classical_photonic_match.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "classical",
+        "match_to": "photonic",
+        "n": 6
+      }
+    }
+  ]
+}
