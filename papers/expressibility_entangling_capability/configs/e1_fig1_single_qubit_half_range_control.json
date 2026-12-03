@@ -1,0 +1,36 @@
+{
+  "description": "Control for the unstated parameter range: E1 with angles uniform on [0, pi) instead of [0, 2pi).",
+  "experiment_name": "e1_fig1_single_qubit_half_range_control",
+  "circuits": {
+    "ids": [
+      "a",
+      "b"
+    ],
+    "n_qubits": [
+      1
+    ],
+    "layers": [
+      1
+    ]
+  },
+  "descriptors": {
+    "n_sample_pairs": [
+      1000,
+      5000
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_bins": 75,
+    "haar_reference": "bin_integral",
+    "frame_potential_moments": 4,
+    "parameter_range": [
+      0.0,
+      3.141592653589793
+    ]
+  }
+}

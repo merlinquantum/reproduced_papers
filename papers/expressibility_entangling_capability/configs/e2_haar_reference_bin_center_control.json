@@ -1,0 +1,53 @@
+{
+  "description": "Control for the unstated Haar binning: E2 at L=1 with the bin-centre density reference instead of exact bin integrals.",
+  "experiment_name": "e2_haar_reference_bin_center_control",
+  "circuits": {
+    "ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "haar"
+    ],
+    "n_qubits": [
+      4
+    ],
+    "layers": [
+      1
+    ]
+  },
+  "descriptors": {
+    "n_sample_pairs": [
+      5000
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_bins": 75,
+    "haar_reference": "bin_center_density",
+    "frame_potential_moments": 4,
+    "parameter_range": [
+      0.0,
+      6.283185307179586
+    ]
+  }
+}
