@@ -1,0 +1,11 @@
+# Dependencies for the expressibility_entangling_capability reproduction.
+# Floors are the versions of the environment used for the reproduction (WSL
+# venv, Python 3.12.3). The shared runtime (runtime_lib) imports merlin at
+# start-up, so merlinquantum is required even before the photonic phase;
+# 0.4.2 is the latest PyPI release (the local venv has 0.5.0.dev0).
+numpy>=2.4
+scipy>=1.17
+torch>=2.10
+matplotlib>=3.10
+merlinquantum>=0.4.2
+pytest

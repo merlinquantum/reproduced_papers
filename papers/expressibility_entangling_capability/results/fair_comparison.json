@@ -1,0 +1,3022 @@
+{
+  "protocol": "LOG.md, Phase 5 Comparison Plan (frozen 2026-12-03T14:19:32+01:00)",
+  "code_commit": "f61fb9a3",
+  "working_tree": "dirty (paper folder uncommitted)",
+  "command": "python utils/fair_comparison.py --e2 outdir/run_20261203-121541 --e5 outdir/run_20261203-121336 --e8 outdir/run_20261203-111458 --e10 outdir/run_20261203-111808 --p1 outdir/run_20261203-130502",
+  "tie_rule": "|delta mean| <= 2 sqrt(std_a^2 + std_b^2)",
+  "systems": [
+    {
+      "system": "E2",
+      "role": "19 gate templates, n = 4, L = 1..5 (paper method + in-paper twins)",
+      "provenance": "locally executed (this reproduction)",
+      "scope": "paper-accurate",
+      "run": "run_20261203-121541",
+      "records_observed": 475,
+      "records_expected": 475,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hardware": "local CPU (WSL, Python 3.12.3)",
+      "wall_clock_seconds": 62.0,
+      "comparison_status": "COMMENSURABLE with paper controls (C2, C3, C4, C12)"
+    },
+    {
+      "system": "E5",
+      "role": "Fig. 5 topologies NN/CB/AA (paper method + in-paper NN control)",
+      "provenance": "locally executed (this reproduction)",
+      "scope": "paper-accurate",
+      "run": "run_20261203-121336",
+      "records_observed": 15,
+      "records_expected": 15,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hardware": "local CPU (WSL, Python 3.12.3)",
+      "wall_clock_seconds": 28.0,
+      "comparison_status": "COMMENSURABLE (C5)"
+    },
+    {
+      "system": "E8",
+      "role": "19 gate templates, n = 6, 8",
+      "provenance": "locally executed (this reproduction)",
+      "scope": "paper-accurate (5 seeds vs paper's 3)",
+      "run": "run_20261203-111458",
+      "records_observed": 380,
+      "records_expected": 380,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hardware": "reproduced-papers-2, NVIDIA L4",
+      "wall_clock_seconds": 131.0,
+      "comparison_status": "COMMENSURABLE (C8 orderings)"
+    },
+    {
+      "system": "E10",
+      "role": "19 gate templates, n = 4, L = 1..10 + Haar floor (cost-matched control)",
+      "provenance": "locally executed (this reproduction)",
+      "scope": "paper-accurate",
+      "run": "run_20261203-111808",
+      "records_observed": 955,
+      "records_expected": 955,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hardware": "reproduced-papers-2, NVIDIA L4",
+      "wall_clock_seconds": 58.0,
+      "comparison_status": "COMMENSURABLE (C2/C10 cost-matched)"
+    },
+    {
+      "system": "P1",
+      "role": "MerLin adaptation: interferometer templates (Fock states)",
+      "provenance": "locally executed (this reproduction)",
+      "scope": "adaptation, simulated (ideal photons)",
+      "run": "run_20261203-130502",
+      "records_observed": 540,
+      "records_expected": 540,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hardware": "reproduced-papers-2, NVIDIA L4",
+      "wall_clock_seconds": 41.0,
+      "comparison_status": "COMMENSURABLE within photonic (M1); PARTIALLY_COMMENSURABLE with gate results (trends only); absolute values INCOMPARABLE"
+    }
+  ],
+  "classical_ml_baseline": "N/A: no learning task; claims compare circuit templates against Haar references (Phase 1 plan)",
+  "c2_c10_cost_matched": {
+    "haar_floor": [
+      0.003263929522924311,
+      0.00047649593480243637
+    ],
+    "pareto_fronts": {
+      "n_two_qubit_gates": [
+        {
+          "circuit": "1",
+          "layers": 6,
+          "n_two_qubit_gates": 0,
+          "expr": 0.19291911555448774,
+          "std": 0.009640609190803794
+        },
+        {
+          "circuit": "1",
+          "layers": 7,
+          "n_two_qubit_gates": 0,
+          "expr": 0.19456188497937463,
+          "std": 0.012688591521578257
+        },
+        {
+          "circuit": "1",
+          "layers": 10,
+          "n_two_qubit_gates": 0,
+          "expr": 0.19737673097876246,
+          "std": 0.023436567921826523
+        },
+        {
+          "circuit": "1",
+          "layers": 9,
+          "n_two_qubit_gates": 0,
+          "expr": 0.20043591985493828,
+          "std": 0.011201315588804077
+        },
+        {
+          "circuit": "1",
+          "layers": 4,
+          "n_two_qubit_gates": 0,
+          "expr": 0.2006673272066331,
+          "std": 0.01573610376170526
+        },
+        {
+          "circuit": "1",
+          "layers": 5,
+          "n_two_qubit_gates": 0,
+          "expr": 0.2017820593105951,
+          "std": 0.011587205771343425
+        },
+        {
+          "circuit": "1",
+          "layers": 8,
+          "n_two_qubit_gates": 0,
+          "expr": 0.2051420061975488,
+          "std": 0.01742318973123063
+        },
+        {
+          "circuit": "1",
+          "layers": 2,
+          "n_two_qubit_gates": 0,
+          "expr": 0.21145068371260098,
+          "std": 0.012108411267615334
+        },
+        {
+          "circuit": "1",
+          "layers": 3,
+          "n_two_qubit_gates": 0,
+          "expr": 0.21180565829214873,
+          "std": 0.017607121245271716
+        },
+        {
+          "circuit": "8",
+          "layers": 1,
+          "n_two_qubit_gates": 3,
+          "expr": 0.07766928477275307,
+          "std": 0.011339251813144385
+        },
+        {
+          "circuit": "19",
+          "layers": 1,
+          "n_two_qubit_gates": 4,
+          "expr": 0.0757181311374556,
+          "std": 0.009793858154582606
+        },
+        {
+          "circuit": "11",
+          "layers": 2,
+          "n_two_qubit_gates": 6,
+          "expr": 0.012441573216461796,
+          "std": 0.0013161781159596014
+        },
+        {
+          "circuit": "19",
+          "layers": 2,
+          "n_two_qubit_gates": 8,
+          "expr": 0.007941576649464585,
+          "std": 0.0011209791412993362
+        },
+        {
+          "circuit": "2",
+          "layers": 3,
+          "n_two_qubit_gates": 9,
+          "expr": 0.004499470955209511,
+          "std": 0.0008637848068492308
+        },
+        {
+          "circuit": "11",
+          "layers": 3,
+          "n_two_qubit_gates": 9,
+          "expr": 0.004628281223724556,
+          "std": 0.001205831886799276
+        },
+        {
+          "circuit": "11",
+          "layers": 4,
+          "n_two_qubit_gates": 12,
+          "expr": 0.0029119238145785104,
+          "std": 0.00018684057259190563
+        },
+        {
+          "circuit": "2",
+          "layers": 4,
+          "n_two_qubit_gates": 12,
+          "expr": 0.0037767412301553975,
+          "std": 0.000578703061707572
+        },
+        {
+          "circuit": "6",
+          "layers": 1,
+          "n_two_qubit_gates": 12,
+          "expr": 0.00430293170114826,
+          "std": 0.0014252932615415165
+        },
+        {
+          "circuit": "12",
+          "layers": 4,
+          "n_two_qubit_gates": 12,
+          "expr": 0.005166500469952243,
+          "std": 0.0012564399794059854
+        },
+        {
+          "circuit": "8",
+          "layers": 4,
+          "n_two_qubit_gates": 12,
+          "expr": 0.006915168665175557,
+          "std": 0.002080010463008918
+        },
+        {
+          "circuit": "2",
+          "layers": 5,
+          "n_two_qubit_gates": 15,
+          "expr": 0.003337627846816786,
+          "std": 0.00032139528505515616
+        },
+        {
+          "circuit": "11",
+          "layers": 5,
+          "n_two_qubit_gates": 15,
+          "expr": 0.0038310875099371393,
+          "std": 0.0005866047938634153
+        },
+        {
+          "circuit": "9",
+          "layers": 5,
+          "n_two_qubit_gates": 15,
+          "expr": 0.003944278995209374,
+          "std": 0.0007544502113198316
+        },
+        {
+          "circuit": "12",
+          "layers": 5,
+          "n_two_qubit_gates": 15,
+          "expr": 0.004731127149236738,
+          "std": 0.0011078690850575288
+        },
+        {
+          "circuit": "4",
+          "layers": 5,
+          "n_two_qubit_gates": 15,
+          "expr": 0.005217745782458747,
+          "std": 0.0014959000067740562
+        },
+        {
+          "circuit": "19",
+          "layers": 4,
+          "n_two_qubit_gates": 16,
+          "expr": 0.003683111582288514,
+          "std": 0.00137496032889743
+        },
+        {
+          "circuit": "14",
+          "layers": 2,
+          "n_two_qubit_gates": 16,
+          "expr": 0.0038317940897460608,
+          "std": 0.000668928943395275
+        },
+        {
+          "circuit": "12",
+          "layers": 6,
+          "n_two_qubit_gates": 18,
+          "expr": 0.0035886160154819705,
+          "std": 0.001290774640590348
+        },
+        {
+          "circuit": "2",
+          "layers": 6,
+          "n_two_qubit_gates": 18,
+          "expr": 0.003690995327055554,
+          "std": 0.001079833199595114
+        },
+        {
+          "circuit": "11",
+          "layers": 6,
+          "n_two_qubit_gates": 18,
+          "expr": 0.00407298639310871,
+          "std": 0.0006631825732592286
+        },
+        {
+          "circuit": "9",
+          "layers": 6,
+          "n_two_qubit_gates": 18,
+          "expr": 0.0041075283208322644,
+          "std": 0.001001484915896796
+        },
+        {
+          "circuit": "8",
+          "layers": 6,
+          "n_two_qubit_gates": 18,
+          "expr": 0.004213997352914606,
+          "std": 0.000865025031750372
+        },
+        {
+          "circuit": "17",
+          "layers": 6,
+          "n_two_qubit_gates": 18,
+          "expr": 0.0042153831877470935,
+          "std": 0.0015070458939799279
+        },
+        {
+          "circuit": "4",
+          "layers": 6,
+          "n_two_qubit_gates": 18,
+          "expr": 0.004371508379035341,
+          "std": 0.0009078123320961221
+        },
+        {
+          "circuit": "19",
+          "layers": 5,
+          "n_two_qubit_gates": 20,
+          "expr": 0.003941235499399229,
+          "std": 0.0007036643969010749
+        },
+        {
+          "circuit": "18",
+          "layers": 5,
+          "n_two_qubit_gates": 20,
+          "expr": 0.0049392989022710955,
+          "std": 0.0015857705098203043
+        },
+        {
+          "circuit": "2",
+          "layers": 7,
+          "n_two_qubit_gates": 21,
+          "expr": 0.0034617646095293137,
+          "std": 0.0007166764992769431
+        },
+        {
+          "circuit": "11",
+          "layers": 7,
+          "n_two_qubit_gates": 21,
+          "expr": 0.0034658275849784913,
+          "std": 0.0003044632938278519
+        },
+        {
+          "circuit": "9",
+          "layers": 7,
+          "n_two_qubit_gates": 21,
+          "expr": 0.003489631834859419,
+          "std": 0.0003569544648297097
+        },
+        {
+          "circuit": "12",
+          "layers": 7,
+          "n_two_qubit_gates": 21,
+          "expr": 0.0035374821713089616,
+          "std": 0.0007103586691907888
+        },
+        {
+          "circuit": "7",
+          "layers": 7,
+          "n_two_qubit_gates": 21,
+          "expr": 0.004123534014226613,
+          "std": 0.000992526528542804
+        },
+        {
+          "circuit": "4",
+          "layers": 7,
+          "n_two_qubit_gates": 21,
+          "expr": 0.004229884972398297,
+          "std": 0.001306640454890278
+        },
+        {
+          "circuit": "17",
+          "layers": 7,
+          "n_two_qubit_gates": 21,
+          "expr": 0.004367753343609388,
+          "std": 0.0011620147091463138
+        },
+        {
+          "circuit": "8",
+          "layers": 7,
+          "n_two_qubit_gates": 21,
+          "expr": 0.0044150344576148895,
+          "std": 0.0017582370964404246
+        },
+        {
+          "circuit": "6",
+          "layers": 2,
+          "n_two_qubit_gates": 24,
+          "expr": 0.003170461740079091,
+          "std": 0.0007288812469449423
+        },
+        {
+          "circuit": "8",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.003441876224449689,
+          "std": 0.0008498992284112836
+        },
+        {
+          "circuit": "11",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.0034640332436283116,
+          "std": 0.0007373183325583876
+        },
+        {
+          "circuit": "12",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.003675611355767258,
+          "std": 0.0004749588081947182
+        },
+        {
+          "circuit": "4",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.0036825179658805988,
+          "std": 0.0007574943257477073
+        },
+        {
+          "circuit": "19",
+          "layers": 6,
+          "n_two_qubit_gates": 24,
+          "expr": 0.0037185026600757994,
+          "std": 0.0008455847025800737
+        },
+        {
+          "circuit": "18",
+          "layers": 6,
+          "n_two_qubit_gates": 24,
+          "expr": 0.0038081661278757577,
+          "std": 0.0006668295357521502
+        },
+        {
+          "circuit": "9",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.003903029012698302,
+          "std": 0.0016149557005755801
+        },
+        {
+          "circuit": "2",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.003917625483270972,
+          "std": 0.0007384744498938804
+        },
+        {
+          "circuit": "17",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.003940563447719682,
+          "std": 0.0008127822663896241
+        },
+        {
+          "circuit": "7",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.004033564071003829,
+          "std": 0.0011804898580362424
+        },
+        {
+          "circuit": "14",
+          "layers": 3,
+          "n_two_qubit_gates": 24,
+          "expr": 0.004050169282753422,
+          "std": 0.0011692905654762914
+        },
+        {
+          "circuit": "13",
+          "layers": 3,
+          "n_two_qubit_gates": 24,
+          "expr": 0.004514425033222631,
+          "std": 0.0011739924030795964
+        },
+        {
+          "circuit": "16",
+          "layers": 8,
+          "n_two_qubit_gates": 24,
+          "expr": 0.005530603391473408,
+          "std": 0.0013885236581801582
+        },
+        {
+          "circuit": "17",
+          "layers": 9,
+          "n_two_qubit_gates": 27,
+          "expr": 0.0030251820959181185,
+          "std": 0.0003665077262201519
+        },
+        {
+          "circuit": "7",
+          "layers": 9,
+          "n_two_qubit_gates": 27,
+          "expr": 0.003399349851461669,
+          "std": 0.0008134530758706121
+        },
+        {
+          "circuit": "8",
+          "layers": 9,
+          "n_two_qubit_gates": 27,
+          "expr": 0.003444550856797855,
+          "std": 0.0009864393133716056
+        },
+        {
+          "circuit": "12",
+          "layers": 9,
+          "n_two_qubit_gates": 27,
+          "expr": 0.0034950250758422736,
+          "std": 0.0008583922851346838
+        },
+        {
+          "circuit": "9",
+          "layers": 9,
+          "n_two_qubit_gates": 27,
+          "expr": 0.003898311724408855,
+          "std": 0.0005558973402209752
+        },
+        {
+          "circuit": "4",
+          "layers": 9,
+          "n_two_qubit_gates": 27,
+          "expr": 0.004112039724855818,
+          "std": 0.0014123440429973247
+        },
+        {
+          "circuit": "2",
+          "layers": 9,
+          "n_two_qubit_gates": 27,
+          "expr": 0.004125046620841788,
+          "std": 0.0013065614893272243
+        },
+        {
+          "circuit": "16",
+          "layers": 9,
+          "n_two_qubit_gates": 27,
+          "expr": 0.00480248555744138,
+          "std": 0.001151111764479533
+        },
+        {
+          "circuit": "18",
+          "layers": 7,
+          "n_two_qubit_gates": 28,
+          "expr": 0.0037530812071308443,
+          "std": 0.0011073682229232307
+        },
+        {
+          "circuit": "19",
+          "layers": 7,
+          "n_two_qubit_gates": 28,
+          "expr": 0.004041557231255984,
+          "std": 0.0009280957255261699
+        },
+        {
+          "circuit": "9",
+          "layers": 10,
+          "n_two_qubit_gates": 30,
+          "expr": 0.0034030182907194054,
+          "std": 0.0005423939309450802
+        },
+        {
+          "circuit": "7",
+          "layers": 10,
+          "n_two_qubit_gates": 30,
+          "expr": 0.003513746491470085,
+          "std": 0.0008796017318115246
+        },
+        {
+          "circuit": "11",
+          "layers": 10,
+          "n_two_qubit_gates": 30,
+          "expr": 0.003540834622664622,
+          "std": 0.0006053720019155754
+        },
+        {
+          "circuit": "4",
+          "layers": 10,
+          "n_two_qubit_gates": 30,
+          "expr": 0.00361963052002472,
+          "std": 0.0006729360633856842
+        },
+        {
+          "circuit": "2",
+          "layers": 10,
+          "n_two_qubit_gates": 30,
+          "expr": 0.003641769510632981,
+          "std": 0.0006808763616267557
+        },
+        {
+          "circuit": "17",
+          "layers": 10,
+          "n_two_qubit_gates": 30,
+          "expr": 0.003694883632285323,
+          "std": 0.0006453893204790934
+        },
+        {
+          "circuit": "12",
+          "layers": 10,
+          "n_two_qubit_gates": 30,
+          "expr": 0.003813119322970565,
+          "std": 0.000959235930074499
+        },
+        {
+          "circuit": "8",
+          "layers": 10,
+          "n_two_qubit_gates": 30,
+          "expr": 0.003967516395777315,
+          "std": 0.001047686195774387
+        },
+        {
+          "circuit": "14",
+          "layers": 4,
+          "n_two_qubit_gates": 32,
+          "expr": 0.003511313595994354,
+          "std": 0.0007609278499906669
+        },
+        {
+          "circuit": "13",
+          "layers": 4,
+          "n_two_qubit_gates": 32,
+          "expr": 0.003574694500705396,
+          "std": 0.0005817158458467985
+        },
+        {
+          "circuit": "19",
+          "layers": 8,
+          "n_two_qubit_gates": 32,
+          "expr": 0.0037419465729368615,
+          "std": 0.0006513892688442495
+        },
+        {
+          "circuit": "5",
+          "layers": 3,
+          "n_two_qubit_gates": 36,
+          "expr": 0.0034178251173530654,
+          "std": 0.00045915809937568876
+        },
+        {
+          "circuit": "18",
+          "layers": 9,
+          "n_two_qubit_gates": 36,
+          "expr": 0.004086650792533517,
+          "std": 0.0006351455585868246
+        },
+        {
+          "circuit": "6",
+          "layers": 3,
+          "n_two_qubit_gates": 36,
+          "expr": 0.004191626837568931,
+          "std": 0.001160958084472045
+        },
+        {
+          "circuit": "19",
+          "layers": 10,
+          "n_two_qubit_gates": 40,
+          "expr": 0.0034837885495427904,
+          "std": 0.0006994454113766487
+        },
+        {
+          "circuit": "18",
+          "layers": 10,
+          "n_two_qubit_gates": 40,
+          "expr": 0.00356558940610494,
+          "std": 0.0006804215274978104
+        },
+        {
+          "circuit": "13",
+          "layers": 5,
+          "n_two_qubit_gates": 40,
+          "expr": 0.0038062936470184376,
+          "std": 0.0007065647436715254
+        },
+        {
+          "circuit": "14",
+          "layers": 5,
+          "n_two_qubit_gates": 40,
+          "expr": 0.00427880852942912,
+          "std": 0.0014699811289901376
+        },
+        {
+          "circuit": "14",
+          "layers": 6,
+          "n_two_qubit_gates": 48,
+          "expr": 0.003168763993729866,
+          "std": 0.0006250126482853345
+        },
+        {
+          "circuit": "5",
+          "layers": 4,
+          "n_two_qubit_gates": 48,
+          "expr": 0.0035329970060121326,
+          "std": 0.000723707538672112
+        },
+        {
+          "circuit": "6",
+          "layers": 4,
+          "n_two_qubit_gates": 48,
+          "expr": 0.003561638481987821,
+          "std": 0.0006599417656279978
+        },
+        {
+          "circuit": "13",
+          "layers": 7,
+          "n_two_qubit_gates": 56,
+          "expr": 0.0033921853080157984,
+          "std": 0.0006740591826744674
+        },
+        {
+          "circuit": "6",
+          "layers": 5,
+          "n_two_qubit_gates": 60,
+          "expr": 0.002962509062591403,
+          "std": 0.0006064174655444857
+        },
+        {
+          "circuit": "5",
+          "layers": 5,
+          "n_two_qubit_gates": 60,
+          "expr": 0.003746215566285984,
+          "std": 0.0007482720307239185
+        },
+        {
+          "circuit": "14",
+          "layers": 8,
+          "n_two_qubit_gates": 64,
+          "expr": 0.003162454474805907,
+          "std": 0.0012363756521414563
+        },
+        {
+          "circuit": "13",
+          "layers": 8,
+          "n_two_qubit_gates": 64,
+          "expr": 0.003672322153219547,
+          "std": 0.0008577675113249466
+        },
+        {
+          "circuit": "14",
+          "layers": 9,
+          "n_two_qubit_gates": 72,
+          "expr": 0.003409273558921447,
+          "std": 0.0008548701316666573
+        },
+        {
+          "circuit": "13",
+          "layers": 9,
+          "n_two_qubit_gates": 72,
+          "expr": 0.0038530852622759284,
+          "std": 0.0007864017234052677
+        },
+        {
+          "circuit": "5",
+          "layers": 6,
+          "n_two_qubit_gates": 72,
+          "expr": 0.003878104091791701,
+          "std": 0.0007341742172099767
+        },
+        {
+          "circuit": "6",
+          "layers": 6,
+          "n_two_qubit_gates": 72,
+          "expr": 0.003938386492055522,
+          "std": 0.0008316534292200592
+        },
+        {
+          "circuit": "14",
+          "layers": 10,
+          "n_two_qubit_gates": 80,
+          "expr": 0.0033413379220009823,
+          "std": 0.0006734995773838944
+        },
+        {
+          "circuit": "13",
+          "layers": 10,
+          "n_two_qubit_gates": 80,
+          "expr": 0.004078867401727082,
+          "std": 0.000980868691160828
+        },
+        {
+          "circuit": "6",
+          "layers": 7,
+          "n_two_qubit_gates": 84,
+          "expr": 0.0037276497567499548,
+          "std": 0.0007066937796735717
+        },
+        {
+          "circuit": "5",
+          "layers": 7,
+          "n_two_qubit_gates": 84,
+          "expr": 0.004103525796297119,
+          "std": 0.0013808829800029717
+        },
+        {
+          "circuit": "5",
+          "layers": 8,
+          "n_two_qubit_gates": 96,
+          "expr": 0.003714812439695308,
+          "std": 0.0006830655008426243
+        },
+        {
+          "circuit": "6",
+          "layers": 8,
+          "n_two_qubit_gates": 96,
+          "expr": 0.0037819834619258995,
+          "std": 0.000965967617203874
+        },
+        {
+          "circuit": "6",
+          "layers": 9,
+          "n_two_qubit_gates": 108,
+          "expr": 0.002854066155675713,
+          "std": 0.0005404276165265075
+        },
+        {
+          "circuit": "5",
+          "layers": 9,
+          "n_two_qubit_gates": 108,
+          "expr": 0.003436057735824629,
+          "std": 0.0003751843101137732
+        },
+        {
+          "circuit": "6",
+          "layers": 10,
+          "n_two_qubit_gates": 120,
+          "expr": 0.003389158943540624,
+          "std": 0.0005612144618503903
+        },
+        {
+          "circuit": "5",
+          "layers": 10,
+          "n_two_qubit_gates": 120,
+          "expr": 0.0037025114252788515,
+          "std": 0.001463418567747097
+        }
+      ],
+      "n_parameters": [
+        {
+          "circuit": "9",
+          "layers": 1,
+          "n_parameters": 4,
+          "expr": 0.6982122024021854,
+          "std": 0.013761975460750898
+        },
+        {
+          "circuit": "15",
+          "layers": 1,
+          "n_parameters": 8,
+          "expr": 0.1812454677545567,
+          "std": 0.01121725313657035
+        },
+        {
+          "circuit": "17",
+          "layers": 1,
+          "n_parameters": 11,
+          "expr": 0.13055480724505508,
+          "std": 0.010292503438820343
+        },
+        {
+          "circuit": "4",
+          "layers": 1,
+          "n_parameters": 11,
+          "expr": 0.13898637945859965,
+          "std": 0.004425120573952191
+        },
+        {
+          "circuit": "9",
+          "layers": 3,
+          "n_parameters": 12,
+          "expr": 0.03031701224259231,
+          "std": 0.00386512971521963
+        },
+        {
+          "circuit": "9",
+          "layers": 4,
+          "n_parameters": 16,
+          "expr": 0.006727960635277969,
+          "std": 0.0010088008043443212
+        },
+        {
+          "circuit": "9",
+          "layers": 5,
+          "n_parameters": 20,
+          "expr": 0.003944278995209374,
+          "std": 0.0007544502113198316
+        },
+        {
+          "circuit": "9",
+          "layers": 6,
+          "n_parameters": 24,
+          "expr": 0.0041075283208322644,
+          "std": 0.001001484915896796
+        },
+        {
+          "circuit": "2",
+          "layers": 3,
+          "n_parameters": 24,
+          "expr": 0.004499470955209511,
+          "std": 0.0008637848068492308
+        },
+        {
+          "circuit": "9",
+          "layers": 7,
+          "n_parameters": 28,
+          "expr": 0.003489631834859419,
+          "std": 0.0003569544648297097
+        },
+        {
+          "circuit": "6",
+          "layers": 1,
+          "n_parameters": 28,
+          "expr": 0.00430293170114826,
+          "std": 0.0014252932615415165
+        },
+        {
+          "circuit": "2",
+          "layers": 4,
+          "n_parameters": 32,
+          "expr": 0.0037767412301553975,
+          "std": 0.000578703061707572
+        },
+        {
+          "circuit": "14",
+          "layers": 2,
+          "n_parameters": 32,
+          "expr": 0.0038317940897460608,
+          "std": 0.000668928943395275
+        },
+        {
+          "circuit": "9",
+          "layers": 8,
+          "n_parameters": 32,
+          "expr": 0.003903029012698302,
+          "std": 0.0016149557005755801
+        },
+        {
+          "circuit": "9",
+          "layers": 9,
+          "n_parameters": 36,
+          "expr": 0.003898311724408855,
+          "std": 0.0005558973402209752
+        },
+        {
+          "circuit": "19",
+          "layers": 3,
+          "n_parameters": 36,
+          "expr": 0.004227949621363579,
+          "std": 0.0004977946951668324
+        },
+        {
+          "circuit": "11",
+          "layers": 3,
+          "n_parameters": 36,
+          "expr": 0.004628281223724556,
+          "std": 0.001205831886799276
+        },
+        {
+          "circuit": "2",
+          "layers": 5,
+          "n_parameters": 40,
+          "expr": 0.003337627846816786,
+          "std": 0.00032139528505515616
+        },
+        {
+          "circuit": "9",
+          "layers": 10,
+          "n_parameters": 40,
+          "expr": 0.0034030182907194054,
+          "std": 0.0005423939309450802
+        },
+        {
+          "circuit": "17",
+          "layers": 4,
+          "n_parameters": 44,
+          "expr": 0.007775473778626865,
+          "std": 0.002307260309389765
+        },
+        {
+          "circuit": "11",
+          "layers": 4,
+          "n_parameters": 48,
+          "expr": 0.0029119238145785104,
+          "std": 0.00018684057259190563
+        },
+        {
+          "circuit": "19",
+          "layers": 4,
+          "n_parameters": 48,
+          "expr": 0.003683111582288514,
+          "std": 0.00137496032889743
+        },
+        {
+          "circuit": "2",
+          "layers": 6,
+          "n_parameters": 48,
+          "expr": 0.003690995327055554,
+          "std": 0.001079833199595114
+        },
+        {
+          "circuit": "14",
+          "layers": 3,
+          "n_parameters": 48,
+          "expr": 0.004050169282753422,
+          "std": 0.0011692905654762914
+        },
+        {
+          "circuit": "13",
+          "layers": 3,
+          "n_parameters": 48,
+          "expr": 0.004514425033222631,
+          "std": 0.0011739924030795964
+        },
+        {
+          "circuit": "12",
+          "layers": 4,
+          "n_parameters": 48,
+          "expr": 0.005166500469952243,
+          "std": 0.0012564399794059854
+        },
+        {
+          "circuit": "4",
+          "layers": 5,
+          "n_parameters": 55,
+          "expr": 0.005217745782458747,
+          "std": 0.0014959000067740562
+        },
+        {
+          "circuit": "6",
+          "layers": 2,
+          "n_parameters": 56,
+          "expr": 0.003170461740079091,
+          "std": 0.0007288812469449423
+        },
+        {
+          "circuit": "2",
+          "layers": 7,
+          "n_parameters": 56,
+          "expr": 0.0034617646095293137,
+          "std": 0.0007166764992769431
+        },
+        {
+          "circuit": "11",
+          "layers": 5,
+          "n_parameters": 60,
+          "expr": 0.0038310875099371393,
+          "std": 0.0005866047938634153
+        },
+        {
+          "circuit": "19",
+          "layers": 5,
+          "n_parameters": 60,
+          "expr": 0.003941235499399229,
+          "std": 0.0007036643969010749
+        },
+        {
+          "circuit": "12",
+          "layers": 5,
+          "n_parameters": 60,
+          "expr": 0.004731127149236738,
+          "std": 0.0011078690850575288
+        },
+        {
+          "circuit": "18",
+          "layers": 5,
+          "n_parameters": 60,
+          "expr": 0.0049392989022710955,
+          "std": 0.0015857705098203043
+        },
+        {
+          "circuit": "14",
+          "layers": 4,
+          "n_parameters": 64,
+          "expr": 0.003511313595994354,
+          "std": 0.0007609278499906669
+        },
+        {
+          "circuit": "13",
+          "layers": 4,
+          "n_parameters": 64,
+          "expr": 0.003574694500705396,
+          "std": 0.0005817158458467985
+        },
+        {
+          "circuit": "2",
+          "layers": 8,
+          "n_parameters": 64,
+          "expr": 0.003917625483270972,
+          "std": 0.0007384744498938804
+        },
+        {
+          "circuit": "17",
+          "layers": 6,
+          "n_parameters": 66,
+          "expr": 0.0042153831877470935,
+          "std": 0.0015070458939799279
+        },
+        {
+          "circuit": "4",
+          "layers": 6,
+          "n_parameters": 66,
+          "expr": 0.004371508379035341,
+          "std": 0.0009078123320961221
+        },
+        {
+          "circuit": "12",
+          "layers": 6,
+          "n_parameters": 72,
+          "expr": 0.0035886160154819705,
+          "std": 0.001290774640590348
+        },
+        {
+          "circuit": "19",
+          "layers": 6,
+          "n_parameters": 72,
+          "expr": 0.0037185026600757994,
+          "std": 0.0008455847025800737
+        },
+        {
+          "circuit": "18",
+          "layers": 6,
+          "n_parameters": 72,
+          "expr": 0.0038081661278757577,
+          "std": 0.0006668295357521502
+        },
+        {
+          "circuit": "11",
+          "layers": 6,
+          "n_parameters": 72,
+          "expr": 0.00407298639310871,
+          "std": 0.0006631825732592286
+        },
+        {
+          "circuit": "2",
+          "layers": 9,
+          "n_parameters": 72,
+          "expr": 0.004125046620841788,
+          "std": 0.0013065614893272243
+        },
+        {
+          "circuit": "8",
+          "layers": 4,
+          "n_parameters": 76,
+          "expr": 0.006915168665175557,
+          "std": 0.002080010463008918
+        },
+        {
+          "circuit": "4",
+          "layers": 7,
+          "n_parameters": 77,
+          "expr": 0.004229884972398297,
+          "std": 0.001306640454890278
+        },
+        {
+          "circuit": "17",
+          "layers": 7,
+          "n_parameters": 77,
+          "expr": 0.004367753343609388,
+          "std": 0.0011620147091463138
+        },
+        {
+          "circuit": "2",
+          "layers": 10,
+          "n_parameters": 80,
+          "expr": 0.003641769510632981,
+          "std": 0.0006808763616267557
+        },
+        {
+          "circuit": "13",
+          "layers": 5,
+          "n_parameters": 80,
+          "expr": 0.0038062936470184376,
+          "std": 0.0007065647436715254
+        },
+        {
+          "circuit": "14",
+          "layers": 5,
+          "n_parameters": 80,
+          "expr": 0.00427880852942912,
+          "std": 0.0014699811289901376
+        },
+        {
+          "circuit": "5",
+          "layers": 3,
+          "n_parameters": 84,
+          "expr": 0.0034178251173530654,
+          "std": 0.00045915809937568876
+        },
+        {
+          "circuit": "11",
+          "layers": 7,
+          "n_parameters": 84,
+          "expr": 0.0034658275849784913,
+          "std": 0.0003044632938278519
+        },
+        {
+          "circuit": "12",
+          "layers": 7,
+          "n_parameters": 84,
+          "expr": 0.0035374821713089616,
+          "std": 0.0007103586691907888
+        },
+        {
+          "circuit": "18",
+          "layers": 7,
+          "n_parameters": 84,
+          "expr": 0.0037530812071308443,
+          "std": 0.0011073682229232307
+        },
+        {
+          "circuit": "19",
+          "layers": 7,
+          "n_parameters": 84,
+          "expr": 0.004041557231255984,
+          "std": 0.0009280957255261699
+        },
+        {
+          "circuit": "6",
+          "layers": 3,
+          "n_parameters": 84,
+          "expr": 0.004191626837568931,
+          "std": 0.001160958084472045
+        },
+        {
+          "circuit": "4",
+          "layers": 8,
+          "n_parameters": 88,
+          "expr": 0.0036825179658805988,
+          "std": 0.0007574943257477073
+        },
+        {
+          "circuit": "17",
+          "layers": 8,
+          "n_parameters": 88,
+          "expr": 0.003940563447719682,
+          "std": 0.0008127822663896241
+        },
+        {
+          "circuit": "16",
+          "layers": 8,
+          "n_parameters": 88,
+          "expr": 0.005530603391473408,
+          "std": 0.0013885236581801582
+        },
+        {
+          "circuit": "14",
+          "layers": 6,
+          "n_parameters": 96,
+          "expr": 0.003168763993729866,
+          "std": 0.0006250126482853345
+        },
+        {
+          "circuit": "11",
+          "layers": 8,
+          "n_parameters": 96,
+          "expr": 0.0034640332436283116,
+          "std": 0.0007373183325583876
+        },
+        {
+          "circuit": "12",
+          "layers": 8,
+          "n_parameters": 96,
+          "expr": 0.003675611355767258,
+          "std": 0.0004749588081947182
+        },
+        {
+          "circuit": "19",
+          "layers": 8,
+          "n_parameters": 96,
+          "expr": 0.0037419465729368615,
+          "std": 0.0006513892688442495
+        },
+        {
+          "circuit": "17",
+          "layers": 9,
+          "n_parameters": 99,
+          "expr": 0.0030251820959181185,
+          "std": 0.0003665077262201519
+        },
+        {
+          "circuit": "4",
+          "layers": 9,
+          "n_parameters": 99,
+          "expr": 0.004112039724855818,
+          "std": 0.0014123440429973247
+        },
+        {
+          "circuit": "16",
+          "layers": 9,
+          "n_parameters": 99,
+          "expr": 0.00480248555744138,
+          "std": 0.001151111764479533
+        },
+        {
+          "circuit": "12",
+          "layers": 9,
+          "n_parameters": 108,
+          "expr": 0.0034950250758422736,
+          "std": 0.0008583922851346838
+        },
+        {
+          "circuit": "18",
+          "layers": 9,
+          "n_parameters": 108,
+          "expr": 0.004086650792533517,
+          "std": 0.0006351455585868246
+        },
+        {
+          "circuit": "4",
+          "layers": 10,
+          "n_parameters": 110,
+          "expr": 0.00361963052002472,
+          "std": 0.0006729360633856842
+        },
+        {
+          "circuit": "17",
+          "layers": 10,
+          "n_parameters": 110,
+          "expr": 0.003694883632285323,
+          "std": 0.0006453893204790934
+        },
+        {
+          "circuit": "13",
+          "layers": 7,
+          "n_parameters": 112,
+          "expr": 0.0033921853080157984,
+          "std": 0.0006740591826744674
+        },
+        {
+          "circuit": "5",
+          "layers": 4,
+          "n_parameters": 112,
+          "expr": 0.0035329970060121326,
+          "std": 0.000723707538672112
+        },
+        {
+          "circuit": "6",
+          "layers": 4,
+          "n_parameters": 112,
+          "expr": 0.003561638481987821,
+          "std": 0.0006599417656279978
+        },
+        {
+          "circuit": "8",
+          "layers": 6,
+          "n_parameters": 114,
+          "expr": 0.004213997352914606,
+          "std": 0.000865025031750372
+        },
+        {
+          "circuit": "19",
+          "layers": 10,
+          "n_parameters": 120,
+          "expr": 0.0034837885495427904,
+          "std": 0.0006994454113766487
+        },
+        {
+          "circuit": "11",
+          "layers": 10,
+          "n_parameters": 120,
+          "expr": 0.003540834622664622,
+          "std": 0.0006053720019155754
+        },
+        {
+          "circuit": "18",
+          "layers": 10,
+          "n_parameters": 120,
+          "expr": 0.00356558940610494,
+          "std": 0.0006804215274978104
+        },
+        {
+          "circuit": "12",
+          "layers": 10,
+          "n_parameters": 120,
+          "expr": 0.003813119322970565,
+          "std": 0.000959235930074499
+        },
+        {
+          "circuit": "14",
+          "layers": 8,
+          "n_parameters": 128,
+          "expr": 0.003162454474805907,
+          "std": 0.0012363756521414563
+        },
+        {
+          "circuit": "13",
+          "layers": 8,
+          "n_parameters": 128,
+          "expr": 0.003672322153219547,
+          "std": 0.0008577675113249466
+        },
+        {
+          "circuit": "7",
+          "layers": 7,
+          "n_parameters": 133,
+          "expr": 0.004123534014226613,
+          "std": 0.000992526528542804
+        },
+        {
+          "circuit": "8",
+          "layers": 7,
+          "n_parameters": 133,
+          "expr": 0.0044150344576148895,
+          "std": 0.0017582370964404246
+        },
+        {
+          "circuit": "6",
+          "layers": 5,
+          "n_parameters": 140,
+          "expr": 0.002962509062591403,
+          "std": 0.0006064174655444857
+        },
+        {
+          "circuit": "5",
+          "layers": 5,
+          "n_parameters": 140,
+          "expr": 0.003746215566285984,
+          "std": 0.0007482720307239185
+        },
+        {
+          "circuit": "14",
+          "layers": 9,
+          "n_parameters": 144,
+          "expr": 0.003409273558921447,
+          "std": 0.0008548701316666573
+        },
+        {
+          "circuit": "13",
+          "layers": 9,
+          "n_parameters": 144,
+          "expr": 0.0038530852622759284,
+          "std": 0.0007864017234052677
+        },
+        {
+          "circuit": "8",
+          "layers": 8,
+          "n_parameters": 152,
+          "expr": 0.003441876224449689,
+          "std": 0.0008498992284112836
+        },
+        {
+          "circuit": "7",
+          "layers": 8,
+          "n_parameters": 152,
+          "expr": 0.004033564071003829,
+          "std": 0.0011804898580362424
+        },
+        {
+          "circuit": "14",
+          "layers": 10,
+          "n_parameters": 160,
+          "expr": 0.0033413379220009823,
+          "std": 0.0006734995773838944
+        },
+        {
+          "circuit": "13",
+          "layers": 10,
+          "n_parameters": 160,
+          "expr": 0.004078867401727082,
+          "std": 0.000980868691160828
+        },
+        {
+          "circuit": "5",
+          "layers": 6,
+          "n_parameters": 168,
+          "expr": 0.003878104091791701,
+          "std": 0.0007341742172099767
+        },
+        {
+          "circuit": "6",
+          "layers": 6,
+          "n_parameters": 168,
+          "expr": 0.003938386492055522,
+          "std": 0.0008316534292200592
+        },
+        {
+          "circuit": "7",
+          "layers": 9,
+          "n_parameters": 171,
+          "expr": 0.003399349851461669,
+          "std": 0.0008134530758706121
+        },
+        {
+          "circuit": "8",
+          "layers": 9,
+          "n_parameters": 171,
+          "expr": 0.003444550856797855,
+          "std": 0.0009864393133716056
+        },
+        {
+          "circuit": "7",
+          "layers": 10,
+          "n_parameters": 190,
+          "expr": 0.003513746491470085,
+          "std": 0.0008796017318115246
+        },
+        {
+          "circuit": "8",
+          "layers": 10,
+          "n_parameters": 190,
+          "expr": 0.003967516395777315,
+          "std": 0.001047686195774387
+        },
+        {
+          "circuit": "6",
+          "layers": 7,
+          "n_parameters": 196,
+          "expr": 0.0037276497567499548,
+          "std": 0.0007066937796735717
+        },
+        {
+          "circuit": "5",
+          "layers": 7,
+          "n_parameters": 196,
+          "expr": 0.004103525796297119,
+          "std": 0.0013808829800029717
+        },
+        {
+          "circuit": "5",
+          "layers": 8,
+          "n_parameters": 224,
+          "expr": 0.003714812439695308,
+          "std": 0.0006830655008426243
+        },
+        {
+          "circuit": "6",
+          "layers": 8,
+          "n_parameters": 224,
+          "expr": 0.0037819834619258995,
+          "std": 0.000965967617203874
+        },
+        {
+          "circuit": "6",
+          "layers": 9,
+          "n_parameters": 252,
+          "expr": 0.002854066155675713,
+          "std": 0.0005404276165265075
+        },
+        {
+          "circuit": "5",
+          "layers": 9,
+          "n_parameters": 252,
+          "expr": 0.003436057735824629,
+          "std": 0.0003751843101137732
+        },
+        {
+          "circuit": "6",
+          "layers": 10,
+          "n_parameters": 280,
+          "expr": 0.003389158943540624,
+          "std": 0.0005612144618503903
+        },
+        {
+          "circuit": "5",
+          "layers": 10,
+          "n_parameters": 280,
+          "expr": 0.0037025114252788515,
+          "std": 0.001463418567747097
+        }
+      ]
+    },
+    "agreement_with_l1_ordering": {
+      "n_two_qubit_gates": {
+        "cost_key": "n_two_qubit_gates",
+        "agree": 220,
+        "disagree": 58,
+        "matched_ties": 416,
+        "l1_ties_excluded": 37,
+        "agreement_fraction": 0.7913669064748201,
+        "verdict": "partially survives cost matching",
+        "disagreement_examples": [
+          {
+            "a": "2 L=3",
+            "b": "4 L=3",
+            "n_two_qubit_gates": 9,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=4",
+            "b": "4 L=4",
+            "n_two_qubit_gates": 12,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=4",
+            "b": "5 L=1",
+            "n_two_qubit_gates": 12,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=2",
+            "b": "7 L=2",
+            "n_two_qubit_gates": 6,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=3",
+            "b": "7 L=3",
+            "n_two_qubit_gates": 9,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=4",
+            "b": "7 L=4",
+            "n_two_qubit_gates": 12,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=5",
+            "b": "7 L=5",
+            "n_two_qubit_gates": 15,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=3",
+            "b": "8 L=3",
+            "n_two_qubit_gates": 9,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=4",
+            "b": "10 L=3",
+            "n_two_qubit_gates": 12,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=8",
+            "b": "10 L=6",
+            "n_two_qubit_gates": 24,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=3",
+            "b": "12 L=3",
+            "n_two_qubit_gates": 9,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=8",
+            "b": "15 L=3",
+            "n_two_qubit_gates": 24,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=3",
+            "b": "17 L=3",
+            "n_two_qubit_gates": 9,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=5",
+            "b": "17 L=5",
+            "n_two_qubit_gates": 15,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=4",
+            "b": "18 L=3",
+            "n_two_qubit_gates": 12,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "3 L=4",
+            "b": "5 L=1",
+            "n_two_qubit_gates": 12,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "3 L=4",
+            "b": "9 L=4",
+            "n_two_qubit_gates": 12,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          },
+          {
+            "a": "3 L=5",
+            "b": "9 L=5",
+            "n_two_qubit_gates": 15,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          },
+          {
+            "a": "3 L=6",
+            "b": "9 L=6",
+            "n_two_qubit_gates": 18,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          },
+          {
+            "a": "3 L=7",
+            "b": "9 L=7",
+            "n_two_qubit_gates": 21,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          }
+        ]
+      },
+      "n_parameters": {
+        "cost_key": "n_parameters",
+        "agree": 131,
+        "disagree": 54,
+        "matched_ties": 157,
+        "l1_ties_excluded": 17,
+        "agreement_fraction": 0.7081081081081081,
+        "verdict": "partially survives cost matching",
+        "disagreement_examples": [
+          {
+            "a": "1 L=2",
+            "b": "9 L=4",
+            "n_parameters": 16,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          },
+          {
+            "a": "1 L=3",
+            "b": "9 L=6",
+            "n_parameters": 24,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          },
+          {
+            "a": "1 L=4",
+            "b": "9 L=8",
+            "n_parameters": 32,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          },
+          {
+            "a": "1 L=5",
+            "b": "9 L=10",
+            "n_parameters": 40,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          },
+          {
+            "a": "2 L=2",
+            "b": "9 L=4",
+            "n_parameters": 16,
+            "matched_winner": "b",
+            "l1_winner": "a"
+          },
+          {
+            "a": "2 L=2",
+            "b": "10 L=3",
+            "n_parameters": 16,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=3",
+            "b": "10 L=5",
+            "n_parameters": 24,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=4",
+            "b": "10 L=7",
+            "n_parameters": 32,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=5",
+            "b": "10 L=9",
+            "n_parameters": 40,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=3",
+            "b": "11 L=2",
+            "n_parameters": 24,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=3",
+            "b": "12 L=2",
+            "n_parameters": 24,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=2",
+            "b": "13 L=1",
+            "n_parameters": 16,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=4",
+            "b": "13 L=2",
+            "n_parameters": 32,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=2",
+            "b": "15 L=2",
+            "n_parameters": 16,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=3",
+            "b": "15 L=3",
+            "n_parameters": 24,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=4",
+            "b": "15 L=4",
+            "n_parameters": 32,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=5",
+            "b": "15 L=5",
+            "n_parameters": 40,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=6",
+            "b": "15 L=6",
+            "n_parameters": 48,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=7",
+            "b": "15 L=7",
+            "n_parameters": 56,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          },
+          {
+            "a": "2 L=8",
+            "b": "15 L=8",
+            "n_parameters": 64,
+            "matched_winner": "a",
+            "l1_winner": "b"
+          }
+        ]
+      }
+    }
+  },
+  "c4_twins": [
+    {
+      "crz": "3",
+      "crx": "4",
+      "layers": 1,
+      "expr_crz": 0.26046665618677184,
+      "expr_crx": 0.13898637945859965,
+      "expr_winner": "CRX",
+      "ent_crz": 0.1712635941642296,
+      "ent_crx": 0.31168741709630426,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "3",
+      "crx": "4",
+      "layers": 2,
+      "expr_crz": 0.07804042696351719,
+      "expr_crx": 0.03345865383862251,
+      "expr_winner": "CRX",
+      "ent_crz": 0.3333055838754523,
+      "ent_crx": 0.4673267632843916,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "3",
+      "crx": "4",
+      "layers": 3,
+      "expr_crz": 0.03929966354048551,
+      "expr_crx": 0.0137862864274547,
+      "expr_winner": "CRX",
+      "ent_crz": 0.4431423791406471,
+      "ent_crx": 0.5611303201793982,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "3",
+      "crx": "4",
+      "layers": 4,
+      "expr_crz": 0.019858587066684762,
+      "expr_crx": 0.00796871531833065,
+      "expr_winner": "CRX",
+      "ent_crz": 0.5157877854996186,
+      "ent_crx": 0.6227635157634246,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "3",
+      "crx": "4",
+      "layers": 5,
+      "expr_crz": 0.013802814345022282,
+      "expr_crx": 0.005217745782458747,
+      "expr_winner": "CRX",
+      "ent_crz": 0.5694228894037574,
+      "ent_crx": 0.6684569108875529,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "5",
+      "crx": "6",
+      "layers": 1,
+      "expr_crz": 0.05874320145262958,
+      "expr_crx": 0.00430293170114826,
+      "expr_winner": "CRX",
+      "ent_crz": 0.28949454276800785,
+      "ent_crx": 0.6846897375344014,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "5",
+      "crx": "6",
+      "layers": 2,
+      "expr_crz": 0.005998174976667765,
+      "expr_crx": 0.003170461740079091,
+      "expr_winner": "CRX",
+      "ent_crz": 0.5756527036551787,
+      "ent_crx": 0.8048203022749064,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "5",
+      "crx": "6",
+      "layers": 3,
+      "expr_crz": 0.0034178251173530654,
+      "expr_crx": 0.004191626837568931,
+      "expr_winner": "tie",
+      "ent_crz": 0.7096317299277508,
+      "ent_crx": 0.821176602035338,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "5",
+      "crx": "6",
+      "layers": 4,
+      "expr_crz": 0.0035329970060121326,
+      "expr_crx": 0.003561638481987821,
+      "expr_winner": "tie",
+      "ent_crz": 0.7713382433659911,
+      "ent_crx": 0.8231210216172938,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "5",
+      "crx": "6",
+      "layers": 5,
+      "expr_crz": 0.003746215566285984,
+      "expr_crx": 0.002962509062591403,
+      "expr_winner": "tie",
+      "ent_crz": 0.7999802836388198,
+      "ent_crx": 0.8241331921972582,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "7",
+      "crx": "8",
+      "layers": 1,
+      "expr_crz": 0.10964527158316768,
+      "expr_crx": 0.07766928477275307,
+      "expr_winner": "CRX",
+      "ent_crz": 0.21219775160661927,
+      "ent_crx": 0.287295126819326,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "7",
+      "crx": "8",
+      "layers": 2,
+      "expr_crz": 0.042080392428219746,
+      "expr_crx": 0.028459266792297593,
+      "expr_winner": "CRX",
+      "ent_crz": 0.4013047699139232,
+      "ent_crx": 0.46410031231493587,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "7",
+      "crx": "8",
+      "layers": 3,
+      "expr_crz": 0.022212655684854588,
+      "expr_crx": 0.011863422533481667,
+      "expr_winner": "CRX",
+      "ent_crz": 0.5096188721708153,
+      "ent_crx": 0.5634491297344031,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "7",
+      "crx": "8",
+      "layers": 4,
+      "expr_crz": 0.010792595302694672,
+      "expr_crx": 0.006915168665175557,
+      "expr_winner": "tie",
+      "ent_crz": 0.5796657224835728,
+      "ent_crx": 0.6291513957075894,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "7",
+      "crx": "8",
+      "layers": 5,
+      "expr_crz": 0.006924451330697126,
+      "expr_crx": 0.005343533355907358,
+      "expr_winner": "tie",
+      "ent_crz": 0.6291288962821702,
+      "ent_crx": 0.675542856765092,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "13",
+      "crx": "14",
+      "layers": 1,
+      "expr_crz": 0.06417381510228008,
+      "expr_crx": 0.015570535707748348,
+      "expr_winner": "CRX",
+      "ent_crz": 0.4071806424710453,
+      "ent_crx": 0.5437914938441837,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "13",
+      "crx": "14",
+      "layers": 2,
+      "expr_crz": 0.0081019631034053,
+      "expr_crx": 0.0038317940897460608,
+      "expr_winner": "CRX",
+      "ent_crz": 0.6252364525992335,
+      "ent_crx": 0.7340271326336758,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "13",
+      "crx": "14",
+      "layers": 3,
+      "expr_crz": 0.004514425033222631,
+      "expr_crx": 0.004050169282753422,
+      "expr_winner": "tie",
+      "ent_crz": 0.7265194506836649,
+      "ent_crx": 0.79440546112225,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "13",
+      "crx": "14",
+      "layers": 4,
+      "expr_crz": 0.003574694500705396,
+      "expr_crx": 0.003511313595994354,
+      "expr_winner": "tie",
+      "ent_crz": 0.7755400643652824,
+      "ent_crx": 0.8140510940609653,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "13",
+      "crx": "14",
+      "layers": 5,
+      "expr_crz": 0.0038062936470184376,
+      "expr_crx": 0.00427880852942912,
+      "expr_winner": "tie",
+      "ent_crz": 0.7995235269451246,
+      "ent_crx": 0.8198008021562944,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "16",
+      "crx": "17",
+      "layers": 1,
+      "expr_crz": 0.2584242036423828,
+      "expr_crx": 0.13055480724505508,
+      "expr_winner": "CRX",
+      "ent_crz": 0.17063511043743237,
+      "ent_crx": 0.29449228867336735,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "16",
+      "crx": "17",
+      "layers": 2,
+      "expr_crz": 0.0797208006976341,
+      "expr_crx": 0.03447538755355809,
+      "expr_winner": "CRX",
+      "ent_crz": 0.33207985319128414,
+      "ent_crx": 0.45354622076544066,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "16",
+      "crx": "17",
+      "layers": 3,
+      "expr_crz": 0.04009131065848901,
+      "expr_crx": 0.014474808065986314,
+      "expr_winner": "CRX",
+      "ent_crz": 0.44084870464361525,
+      "ent_crx": 0.5519046535799437,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "16",
+      "crx": "17",
+      "layers": 4,
+      "expr_crz": 0.022165684363455417,
+      "expr_crx": 0.007775473778626865,
+      "expr_winner": "CRX",
+      "ent_crz": 0.5169542312218763,
+      "ent_crx": 0.6180414532945117,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "16",
+      "crx": "17",
+      "layers": 5,
+      "expr_crz": 0.014291952490187401,
+      "expr_crx": 0.0061412230475775004,
+      "expr_winner": "CRX",
+      "ent_crz": 0.5699756402701739,
+      "ent_crx": 0.6660332270254201,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "18",
+      "crx": "19",
+      "layers": 1,
+      "expr_crz": 0.24213062859088144,
+      "expr_crx": 0.0757181311374556,
+      "expr_winner": "CRX",
+      "ent_crz": 0.21853988222174672,
+      "ent_crx": 0.38703243896875633,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "18",
+      "crx": "19",
+      "layers": 2,
+      "expr_crz": 0.05496251174322915,
+      "expr_crx": 0.007941576649464585,
+      "expr_winner": "CRX",
+      "ent_crz": 0.4193455229550526,
+      "ent_crx": 0.5978143533132804,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "18",
+      "crx": "19",
+      "layers": 3,
+      "expr_crz": 0.01495482157866095,
+      "expr_crx": 0.004227949621363579,
+      "expr_winner": "CRX",
+      "ent_crz": 0.5537167654296331,
+      "ent_crx": 0.7078002743735031,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "18",
+      "crx": "19",
+      "layers": 4,
+      "expr_crz": 0.007418196776822218,
+      "expr_crx": 0.003683111582288514,
+      "expr_winner": "CRX",
+      "ent_crz": 0.6387931322900531,
+      "ent_crx": 0.7631108050174612,
+      "ent_winner": "CRX"
+    },
+    {
+      "crz": "18",
+      "crx": "19",
+      "layers": 5,
+      "expr_crz": 0.0049392989022710955,
+      "expr_crx": 0.003941235499399229,
+      "expr_winner": "tie",
+      "ent_crz": 0.6990504525307827,
+      "ent_crx": 0.7920190282180548,
+      "ent_winner": "CRX"
+    }
+  ],
+  "c5_topologies": [
+    {
+      "a": "aa",
+      "b": "nn",
+      "expr_a": 0.011143121143146573,
+      "expr_b": 0.0837375476618208,
+      "more_expressible": "aa",
+      "ent_a": 0.6856437627224405,
+      "ent_b": 0.4735952884453519,
+      "more_entangling": "aa"
+    },
+    {
+      "a": "cb",
+      "b": "nn",
+      "expr_a": 0.010181576029524693,
+      "expr_b": 0.0837375476618208,
+      "more_expressible": "cb",
+      "ent_a": 0.6551759725323599,
+      "ent_b": 0.4735952884453519,
+      "more_entangling": "cb"
+    },
+    {
+      "a": "aa",
+      "b": "cb",
+      "expr_a": 0.011143121143146573,
+      "expr_b": 0.010181576029524693,
+      "more_expressible": "tie",
+      "ent_a": 0.6856437627224405,
+      "ent_b": 0.6551759725323599,
+      "more_entangling": "aa"
+    }
+  ],
+  "c5_paper_reported": {
+    "nn": {
+      "expr": 0.087,
+      "ent": 0.67
+    },
+    "cb": {
+      "expr": 0.015,
+      "ent": 0.8
+    },
+    "aa": {
+      "expr": 0.011,
+      "ent": 0.8
+    }
+  },
+  "c8_orderings": {
+    "n6_expressibility": {
+      "metric": "expressibility",
+      "n_qubits": 6,
+      "paper_order": [
+        "9",
+        "2",
+        "1",
+        "3",
+        "16",
+        "18",
+        "10",
+        "12",
+        "4",
+        "11",
+        "15",
+        "7",
+        "17",
+        "13",
+        "8",
+        "19",
+        "5",
+        "14",
+        "6"
+      ],
+      "our_order": [
+        "9",
+        "1",
+        "2",
+        "3",
+        "16",
+        "18",
+        "10",
+        "12",
+        "15",
+        "17",
+        "4",
+        "11",
+        "7",
+        "13",
+        "19",
+        "8",
+        "14",
+        "5",
+        "6"
+      ],
+      "spearman_rho": 0.975438596491228,
+      "spearman_p": 1.3190643557743208e-12
+    },
+    "n6_entangling_capability": {
+      "metric": "entangling_capability",
+      "n_qubits": 6,
+      "paper_order": [
+        "1",
+        "7",
+        "16",
+        "3",
+        "13",
+        "8",
+        "18",
+        "17",
+        "5",
+        "4",
+        "10",
+        "14",
+        "19",
+        "12",
+        "11",
+        "15",
+        "2",
+        "6",
+        "9"
+      ],
+      "our_order": [
+        "1",
+        "3",
+        "16",
+        "18",
+        "7",
+        "13",
+        "8",
+        "17",
+        "4",
+        "10",
+        "5",
+        "19",
+        "14",
+        "12",
+        "11",
+        "2",
+        "15",
+        "6",
+        "9"
+      ],
+      "spearman_rho": 0.9701754385964911,
+      "spearman_p": 6.748959468606607e-12
+    },
+    "n8_expressibility": {
+      "metric": "expressibility",
+      "n_qubits": 8,
+      "paper_order": [
+        "9",
+        "2",
+        "3",
+        "16",
+        "1",
+        "10",
+        "18",
+        "12",
+        "17",
+        "7",
+        "11",
+        "15",
+        "4",
+        "8",
+        "19",
+        "13",
+        "5",
+        "14",
+        "6"
+      ],
+      "our_order": [
+        "9",
+        "2",
+        "18",
+        "1",
+        "16",
+        "3",
+        "10",
+        "15",
+        "12",
+        "17",
+        "7",
+        "4",
+        "11",
+        "19",
+        "8",
+        "13",
+        "5",
+        "14",
+        "6"
+      ],
+      "spearman_rho": 0.9526315789473684,
+      "spearman_p": 3.2436456706519983e-10
+    },
+    "n8_entangling_capability": {
+      "metric": "entangling_capability",
+      "n_qubits": 8,
+      "paper_order": [
+        "1",
+        "3",
+        "16",
+        "7",
+        "18",
+        "8",
+        "17",
+        "10",
+        "4",
+        "5",
+        "19",
+        "13",
+        "12",
+        "14",
+        "11",
+        "2",
+        "15",
+        "6",
+        "9"
+      ],
+      "our_order": [
+        "1",
+        "16",
+        "3",
+        "18",
+        "7",
+        "8",
+        "17",
+        "10",
+        "4",
+        "19",
+        "5",
+        "13",
+        "12",
+        "11",
+        "14",
+        "2",
+        "6",
+        "15",
+        "9"
+      ],
+      "spearman_rho": 0.9912280701754386,
+      "spearman_p": 2.2008517831636355e-16
+    }
+  },
+  "c12_effective_dimension": {
+    "rows": [
+      {
+        "crz": "3",
+        "crx": "4",
+        "layers": 1,
+        "n_parameters": 11,
+        "dim_crz": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "dim_crx": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "expr_gap_crz_minus_crx": 0.12148027672817219
+      },
+      {
+        "crz": "3",
+        "crx": "4",
+        "layers": 2,
+        "n_parameters": 22,
+        "dim_crz": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "dim_crx": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "expr_gap_crz_minus_crx": 0.04458177312489468
+      },
+      {
+        "crz": "3",
+        "crx": "4",
+        "layers": 3,
+        "n_parameters": 33,
+        "dim_crz": [
+          27,
+          27,
+          27,
+          27,
+          24
+        ],
+        "dim_crx": [
+          29,
+          27,
+          29,
+          29,
+          29
+        ],
+        "expr_gap_crz_minus_crx": 0.02551337711303081
+      },
+      {
+        "crz": "5",
+        "crx": "6",
+        "layers": 1,
+        "n_parameters": 28,
+        "dim_crz": [
+          22,
+          22,
+          22,
+          22,
+          22
+        ],
+        "dim_crx": [
+          28,
+          28,
+          28,
+          28,
+          28
+        ],
+        "expr_gap_crz_minus_crx": 0.05444026975148132
+      },
+      {
+        "crz": "5",
+        "crx": "6",
+        "layers": 2,
+        "n_parameters": 56,
+        "dim_crz": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "dim_crx": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "expr_gap_crz_minus_crx": 0.002827713236588674
+      },
+      {
+        "crz": "5",
+        "crx": "6",
+        "layers": 3,
+        "n_parameters": 84,
+        "dim_crz": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "dim_crx": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "expr_gap_crz_minus_crx": -0.0007738017202158659
+      },
+      {
+        "crz": "7",
+        "crx": "8",
+        "layers": 1,
+        "n_parameters": 19,
+        "dim_crz": [
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        "dim_crx": [
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        "expr_gap_crz_minus_crx": 0.03197598681041461
+      },
+      {
+        "crz": "7",
+        "crx": "8",
+        "layers": 2,
+        "n_parameters": 38,
+        "dim_crz": [
+          23,
+          22,
+          23,
+          23,
+          23
+        ],
+        "dim_crx": [
+          23,
+          23,
+          23,
+          23,
+          23
+        ],
+        "expr_gap_crz_minus_crx": 0.013621125635922153
+      },
+      {
+        "crz": "7",
+        "crx": "8",
+        "layers": 3,
+        "n_parameters": 57,
+        "dim_crz": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "dim_crx": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "expr_gap_crz_minus_crx": 0.01034923315137292
+      },
+      {
+        "crz": "13",
+        "crx": "14",
+        "layers": 1,
+        "n_parameters": 16,
+        "dim_crz": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "dim_crx": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "expr_gap_crz_minus_crx": 0.04860327939453173
+      },
+      {
+        "crz": "13",
+        "crx": "14",
+        "layers": 2,
+        "n_parameters": 32,
+        "dim_crz": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "dim_crx": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "expr_gap_crz_minus_crx": 0.004270169013659239
+      },
+      {
+        "crz": "13",
+        "crx": "14",
+        "layers": 3,
+        "n_parameters": 48,
+        "dim_crz": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "dim_crx": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "expr_gap_crz_minus_crx": 0.0004642557504692087
+      },
+      {
+        "crz": "16",
+        "crx": "17",
+        "layers": 1,
+        "n_parameters": 11,
+        "dim_crz": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "dim_crx": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "expr_gap_crz_minus_crx": 0.1278693963973277
+      },
+      {
+        "crz": "16",
+        "crx": "17",
+        "layers": 2,
+        "n_parameters": 22,
+        "dim_crz": [
+          20,
+          20,
+          20,
+          20,
+          19
+        ],
+        "dim_crx": [
+          19,
+          19,
+          19,
+          19,
+          19
+        ],
+        "expr_gap_crz_minus_crx": 0.045245413144076006
+      },
+      {
+        "crz": "16",
+        "crx": "17",
+        "layers": 3,
+        "n_parameters": 33,
+        "dim_crz": [
+          27,
+          24,
+          27,
+          27,
+          24
+        ],
+        "dim_crx": [
+          28,
+          25,
+          28,
+          28,
+          28
+        ],
+        "expr_gap_crz_minus_crx": 0.0256165025925027
+      },
+      {
+        "crz": "18",
+        "crx": "19",
+        "layers": 1,
+        "n_parameters": 12,
+        "dim_crz": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "dim_crx": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "expr_gap_crz_minus_crx": 0.16641249745342584
+      },
+      {
+        "crz": "18",
+        "crx": "19",
+        "layers": 2,
+        "n_parameters": 24,
+        "dim_crz": [
+          24,
+          24,
+          24,
+          24,
+          23
+        ],
+        "dim_crx": [
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        "expr_gap_crz_minus_crx": 0.047020935093764565
+      },
+      {
+        "crz": "18",
+        "crx": "19",
+        "layers": 3,
+        "n_parameters": 36,
+        "dim_crz": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "dim_crx": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "expr_gap_crz_minus_crx": 0.010726871957297372
+      }
+    ],
+    "max_dimension": 30,
+    "crz_never_larger": false,
+    "crz_strictly_lower_somewhere": true,
+    "supported": false,
+    "deficit_vs_expr_gap_pearson": -0.00625947157799921,
+    "rank_tolerance": 1e-08,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "m1_photonic_connectivity": {
+    "rows": [
+      {
+        "n_modes": 8,
+        "n_photons": 2,
+        "layers": 2,
+        "mzi_count": 8,
+        "expr_butterfly": 0.7769914037435621,
+        "expr_brick": 1.8404480135467352,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 2,
+        "layers": 3,
+        "mzi_count": 12,
+        "expr_butterfly": 0.11063286567932988,
+        "expr_brick": 0.6200601145445701,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 2,
+        "layers": 4,
+        "mzi_count": 16,
+        "expr_butterfly": 0.03595484292622122,
+        "expr_brick": 0.3143831639484235,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 2,
+        "layers": 6,
+        "mzi_count": 24,
+        "expr_butterfly": 0.012304317247862039,
+        "expr_brick": 0.10578338996737342,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 2,
+        "layers": 8,
+        "mzi_count": 32,
+        "expr_butterfly": 0.009425467316558809,
+        "expr_brick": 0.04864392964697386,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 3,
+        "layers": 2,
+        "mzi_count": 8,
+        "expr_butterfly": 1.4783660327619408,
+        "expr_brick": 1.6665650031076127,
+        "winner": "tie",
+        "consistent_with_claim": false
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 3,
+        "layers": 3,
+        "mzi_count": 12,
+        "expr_butterfly": 0.07479377041376353,
+        "expr_brick": 0.5545968691623637,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 3,
+        "layers": 4,
+        "mzi_count": 16,
+        "expr_butterfly": 0.03056857960295294,
+        "expr_brick": 0.23368423817379708,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 3,
+        "layers": 6,
+        "mzi_count": 24,
+        "expr_butterfly": 0.007148443655729227,
+        "expr_brick": 0.07088243391164166,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 3,
+        "layers": 8,
+        "mzi_count": 32,
+        "expr_butterfly": 0.005274560592166569,
+        "expr_brick": 0.037416170810711344,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 4,
+        "layers": 2,
+        "mzi_count": 8,
+        "expr_butterfly": 1.7921089552743408,
+        "expr_brick": 1.9078000015960612,
+        "winner": "tie",
+        "consistent_with_claim": false
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 4,
+        "layers": 3,
+        "mzi_count": 12,
+        "expr_butterfly": 0.06994440857254972,
+        "expr_brick": 0.6645446311747616,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 4,
+        "layers": 4,
+        "mzi_count": 16,
+        "expr_butterfly": 0.01887889451669067,
+        "expr_brick": 0.25365057334579627,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 4,
+        "layers": 6,
+        "mzi_count": 24,
+        "expr_butterfly": 0.004146614506411813,
+        "expr_brick": 0.0752191281475223,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      },
+      {
+        "n_modes": 8,
+        "n_photons": 4,
+        "layers": 8,
+        "mzi_count": 32,
+        "expr_butterfly": 0.002177879333371965,
+        "expr_brick": 0.034099774308806785,
+        "winner": "butterfly",
+        "consistent_with_claim": true
+      }
+    ],
+    "supported": false
+  },
+  "photonic_vs_gate": "PARTIALLY_COMMENSURABLE: trend-level only (saturation, ranking transfer, connectivity); absolute Expr/Ent INCOMPARABLE (different state spaces and Haar references)",
+  "analysis_seconds": 15.844538104000094
+}
