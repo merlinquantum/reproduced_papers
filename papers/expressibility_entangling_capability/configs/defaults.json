@@ -1,0 +1,57 @@
+{
+  "description": "Lightweight default: all 19 Fig. 2 templates at n=4, L=1, one seed, 500 pairs (paper: 5000 pairs). Runs in seconds; not a paper-accurate result.",
+  "experiment_name": "defaults_smoke",
+  "seed": 42,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "backend": "statevector",
+  "circuits": {
+    "ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "n_qubits": [
+      4
+    ],
+    "layers": [
+      1
+    ]
+  },
+  "descriptors": {
+    "n_sample_pairs": [
+      500
+    ],
+    "seeds": [
+      0
+    ],
+    "n_bins": 75,
+    "haar_reference": "bin_integral",
+    "frame_potential_moments": 4,
+    "parameter_range": [
+      0.0,
+      6.283185307179586
+    ]
+  },
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  }
+}
