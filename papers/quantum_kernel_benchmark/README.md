@@ -109,7 +109,7 @@ papers/quantum_kernel_benchmark/
 |-- lib/       runner.py (train_and_evaluate), data.py, circuits.py,
 |              statevector.py, kernels.py, photonic_kernels.py (MerLin),
 |              estimators.py, hpo.py, work_sharing.py, experiment_logging.py
-|-- utils/     run_shards.py and Slurm wrappers, analysis and plotting scripts
+|-- utils/     run_shards.py (sweep coordinator), analysis and plotting scripts
 |-- tests/     pytest suite
 |-- results/   curated figures and tables, and one per-study table per sweep
 |-- assets/    photonic circuit drawings
@@ -159,7 +159,10 @@ python papers/quantum_kernel_benchmark/utils/run_shards.py \
 ```
 
 - `--device cuda:0` runs the gate-based simulation on a GPU.
-- `utils/slurm_run_shards.sbatch` wraps `run_shards.py` for Slurm.
+- On a cluster, start one `run_shards.py` per job with a shared `--claims-dir`.
+  Before a GPU job, `utils/check_device_equivalence.py` checks that the GPU
+  kernels match the CPU ones; after a job ends early,
+  `utils/release_claims.py` frees the studies it had claimed.
 - `utils/sweep_coverage.py` checks that a set of sweep directories holds
   every planned study exactly once.
 - The largest photonic studies (16 modes, 5 photons, 15,504 Fock states)

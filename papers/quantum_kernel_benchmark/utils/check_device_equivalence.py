@@ -11,8 +11,8 @@ downstream hyperparameter search can still diverge slightly, because an
 ill-conditioned kernel ridge solve amplifies such differences.
 
 Exit status 0 when every check passes, 1 otherwise (also when CUDA is not
-available). ``utils/slurm_run_shards.sbatch`` runs this before a GPU sweep and
-stops the job on failure, before any study is claimed.
+available). Run it before a GPU sweep and do not start the sweep when it
+fails.
 
 Example (inside a GPU job)::
 

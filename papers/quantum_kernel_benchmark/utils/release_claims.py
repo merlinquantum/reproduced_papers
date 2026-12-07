@@ -2,8 +2,8 @@
 
 A cancelled, failed or requeued job leaves ``<index>.claim`` files without a
 ``<index>.done`` marker. Deleting them lets the next worker that reaches those
-studies run them. ``utils/slurm_run_shards.sbatch`` calls this at every job
-start, with the ids of the jobs that are still queued or running.
+studies run them. Call it at every job start, with the ids of the jobs that
+are still queued or running.
 
 Example (inside a Slurm job)::
 
