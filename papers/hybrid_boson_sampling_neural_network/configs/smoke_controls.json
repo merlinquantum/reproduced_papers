@@ -1,0 +1,37 @@
+{
+  "description": "Smoke run of the kernel variants and imperfections (Ionosphere, 2 epochs): Gaussian, distinguishable, partial, shots, loss, phase noise.",
+  "experiment": {
+    "name": "smoke_controls",
+    "n_runs": 1
+  },
+  "model": {
+    "kernel": [
+      "gaussian_embedding",
+      "boson_distinguishable",
+      "boson_partial"
+    ],
+    "n_photons": 2
+  },
+  "imperfections": {
+    "shots": [
+      null,
+      100
+    ],
+    "tbu_loss": [
+      0.0,
+      0.01
+    ],
+    "phase_noise": [
+      0.0,
+      0.02
+    ],
+    "v_hom": 0.95
+  },
+  "training": {
+    "epochs": 2,
+    "block_size": 128
+  },
+  "evaluation": {
+    "block_size": 128
+  }
+}

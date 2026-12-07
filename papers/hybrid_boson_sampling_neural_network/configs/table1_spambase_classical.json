@@ -1,0 +1,30 @@
+{
+  "dataset": {
+    "name": "spambase",
+    "test_portion": 0.2,
+    "seed_base": 110,
+    "n_samples": null
+  },
+  "seed": 110,
+  "description": "Table I classical columns (spambase): paper linear/sigmoid SVM and paper NN, plus fair baselines B1 (tuned linear/RBF/sigmoid SVM) and B2 (properly trained NN); NN hidden width d=2 N_TBU(m=11, l=11).",
+  "experiment": {
+    "name": "table1_spambase_classical",
+    "kind": "classical_baselines",
+    "n_runs": 5
+  },
+  "model": {
+    "n_modes": 11,
+    "depth": "equal_modes"
+  },
+  "baselines": {
+    "include": [
+      "paper_linear",
+      "paper_sigmoid",
+      "paper_nn",
+      "tuned_linear",
+      "tuned_rbf",
+      "tuned_sigmoid",
+      "tuned_nn"
+    ]
+  }
+}

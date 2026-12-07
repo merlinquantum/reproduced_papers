@@ -1,0 +1,30 @@
+{
+  "dataset": {
+    "name": "fashion_mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Fair baseline B3 (fashion_mnist): same network (d=2 N_TBU(m=12)), loss, budget and SVM as the quantum model, Gaussian kernel on the embedding (gamma by median heuristic at init).",
+  "experiment": {
+    "name": "control_fashion_mnist_gaussian",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "model": {
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "kernel": "gaussian_embedding",
+    "n_photons": 1
+  },
+  "evaluation": {
+    "tune_c": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100
+    ]
+  }
+}

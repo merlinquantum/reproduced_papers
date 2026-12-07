@@ -1,0 +1,841 @@
+{
+  "table1": {
+    "ionosphere": {
+      "quantum": {
+        "mean": 93.52112676056338,
+        "std": 2.3567888071382415,
+        "paper": 93.24,
+        "delta": 0.2811267605633816,
+        "agreement": "agrees"
+      },
+      "linear": {
+        "mean": 86.19718309859155,
+        "std": 4.607162601069327,
+        "paper": 86.2,
+        "delta": -0.0028169014084511446,
+        "agreement": "agrees"
+      },
+      "sigmoid": {
+        "mean": 64.78873239436619,
+        "std": 7.18171762477857,
+        "paper": 64.79,
+        "delta": -0.0012676056338136732,
+        "agreement": "agrees"
+      },
+      "nn": {
+        "mean": 64.78873133659363,
+        "std": 7.181716468183375,
+        "paper": 64.79,
+        "delta": -0.001268663406378323,
+        "agreement": "agrees"
+      },
+      "by_photons": {
+        "1": {
+          "mean": 87.6056338028169,
+          "std": 3.507013971264432,
+          "paper": 87.5
+        },
+        "2": {
+          "mean": 88.73239436619718,
+          "std": 3.5908588123892833,
+          "paper": 88.7
+        },
+        "3": {
+          "mean": 91.83098591549296,
+          "std": 2.709209022770607,
+          "paper": 91.7
+        },
+        "4": {
+          "mean": 92.39436619718309,
+          "std": 2.558577764026046,
+          "paper": 92.2
+        },
+        "5": {
+          "mean": 93.52112676056338,
+          "std": 2.3567888071382415,
+          "paper": 93.2
+        }
+      },
+      "paired": {
+        "paper_linear": {
+          "n": 5,
+          "mean_diff": 7.32394366197183,
+          "se": 1.290866392945307,
+          "verdict": "photonic better"
+        },
+        "paper_nn": {
+          "n": 5,
+          "mean_diff": 28.732395423969752,
+          "se": 2.4231896471179186,
+          "verdict": "photonic better"
+        },
+        "paper_sigmoid": {
+          "n": 5,
+          "mean_diff": 28.732394366197184,
+          "se": 2.423190216068345,
+          "verdict": "photonic better"
+        },
+        "tuned_linear": {
+          "n": 5,
+          "mean_diff": 7.605633802816899,
+          "se": 1.1442307612163334,
+          "verdict": "photonic better"
+        },
+        "tuned_nn": {
+          "n": 5,
+          "mean_diff": 7.605633987507349,
+          "se": 0.9552578963488989,
+          "verdict": "photonic better"
+        },
+        "tuned_rbf": {
+          "n": 5,
+          "mean_diff": 0.0,
+          "se": 0.7714402218382621,
+          "verdict": "tie"
+        },
+        "tuned_sigmoid": {
+          "n": 5,
+          "mean_diff": 8.16901408450704,
+          "se": 0.8212608302599019,
+          "verdict": "photonic better"
+        }
+      }
+    },
+    "spambase": {
+      "quantum": {
+        "mean": 90.87947882736157,
+        "std": 0.9620002794065915,
+        "paper": 90.84,
+        "delta": 0.03947882736156316,
+        "agreement": "agrees"
+      },
+      "linear": {
+        "mean": 89.48968512486428,
+        "std": 0.6208894008901535,
+        "paper": 89.49,
+        "delta": -0.00031487513571448744,
+        "agreement": "agrees"
+      },
+      "sigmoid": {
+        "mean": 79.28338762214983,
+        "std": 1.0566115635789703,
+        "paper": 79.28,
+        "delta": 0.0033876221498303494,
+        "agreement": "agrees"
+      },
+      "nn": {
+        "mean": 60.49945950508118,
+        "std": 1.9383481653044121,
+        "paper": 60.5,
+        "delta": -0.0005404949188232422,
+        "agreement": "agrees"
+      },
+      "by_photons": {
+        "1": {
+          "mean": 87.33984799131379,
+          "std": 2.0921982977800253,
+          "paper": 87.4
+        },
+        "2": {
+          "mean": 88.79478827361564,
+          "std": 1.4875531985496753,
+          "paper": 88.1
+        },
+        "3": {
+          "mean": 89.75027144408253,
+          "std": 1.1273265887007504,
+          "paper": 89.7
+        },
+        "4": {
+          "mean": 90.4885993485342,
+          "std": 0.979006651800207,
+          "paper": 90.3
+        },
+        "5": {
+          "mean": 90.87947882736157,
+          "std": 0.9620002794065915,
+          "paper": 90.8
+        }
+      },
+      "paired": {
+        "paper_linear": {
+          "n": 5,
+          "mean_diff": 1.3897937024972862,
+          "se": 0.26684485835927524,
+          "verdict": "photonic better"
+        },
+        "paper_nn": {
+          "n": 5,
+          "mean_diff": 30.380019322280383,
+          "se": 0.8923214200858344,
+          "verdict": "photonic better"
+        },
+        "paper_sigmoid": {
+          "n": 5,
+          "mean_diff": 11.59609120521172,
+          "se": 0.7764629393607458,
+          "verdict": "photonic better"
+        },
+        "tuned_linear": {
+          "n": 5,
+          "mean_diff": -1.6720955483170485,
+          "se": 0.306335200427056,
+          "verdict": "baseline better"
+        },
+        "tuned_nn": {
+          "n": 5,
+          "mean_diff": -1.6938158122258415,
+          "se": 0.3754962177905187,
+          "verdict": "baseline better"
+        },
+        "tuned_rbf": {
+          "n": 5,
+          "mean_diff": -2.453854505971768,
+          "se": 0.414305842092052,
+          "verdict": "baseline better"
+        },
+        "tuned_sigmoid": {
+          "n": 5,
+          "mean_diff": -0.9771986970684055,
+          "se": 0.24034683627772735,
+          "verdict": "baseline better"
+        }
+      }
+    },
+    "mnist": {
+      "quantum": {
+        "mean": 92.85714285714286,
+        "std": 0.5858963771246999,
+        "paper": 92.94,
+        "delta": -0.08285714285713652,
+        "agreement": "agrees"
+      },
+      "linear": {
+        "mean": 91.82072829131653,
+        "std": 0.4708049387667133,
+        "paper": 91.82,
+        "delta": 0.0007282913165340688,
+        "agreement": "agrees"
+      },
+      "sigmoid": {
+        "mean": 83.16526610644257,
+        "std": 0.9363873753751714,
+        "paper": 83.17,
+        "delta": -0.004733893557428814,
+        "agreement": "agrees"
+      },
+      "nn": {
+        "mean": 80.30812621116638,
+        "std": 1.987118427443829,
+        "paper": 80.31,
+        "delta": -0.0018737888336204378,
+        "agreement": "agrees"
+      },
+      "by_photons": {
+        "1": {
+          "mean": 88.17927170868347,
+          "std": 1.8169536395327452,
+          "paper": 88.0
+        },
+        "2": {
+          "mean": 91.12044817927172,
+          "std": 1.194998823960867,
+          "paper": 91.1
+        },
+        "3": {
+          "mean": 92.6890756302521,
+          "std": 0.5460388988688538,
+          "paper": 92.8
+        },
+        "4": {
+          "mean": 92.80112044817926,
+          "std": 1.0965590549615354,
+          "paper": 92.8
+        },
+        "5": {
+          "mean": 92.85714285714286,
+          "std": 0.5858963771246999,
+          "paper": 92.9
+        }
+      },
+      "paired": {
+        "paper_linear": {
+          "n": 5,
+          "mean_diff": 1.036414565826331,
+          "se": 0.20101820860514455,
+          "verdict": "photonic better"
+        },
+        "paper_nn": {
+          "n": 5,
+          "mean_diff": 12.549016645976476,
+          "se": 0.8422014965494387,
+          "verdict": "photonic better"
+        },
+        "paper_sigmoid": {
+          "n": 5,
+          "mean_diff": 9.69187675070028,
+          "se": 0.24817990401497828,
+          "verdict": "photonic better"
+        },
+        "tuned_linear": {
+          "n": 5,
+          "mean_diff": 2.829131652661064,
+          "se": 0.48799023501917166,
+          "verdict": "photonic better"
+        },
+        "tuned_nn": {
+          "n": 5,
+          "mean_diff": -0.7843147005353643,
+          "se": 0.1804500588316843,
+          "verdict": "baseline better"
+        },
+        "tuned_rbf": {
+          "n": 5,
+          "mean_diff": -3.053221288515408,
+          "se": 0.25596172104337667,
+          "verdict": "baseline better"
+        },
+        "tuned_sigmoid": {
+          "n": 5,
+          "mean_diff": 2.9691876750700317,
+          "se": 0.46324468931488205,
+          "verdict": "photonic better"
+        }
+      }
+    },
+    "fashion_mnist": {
+      "quantum": {
+        "mean": 82.91316526610645,
+        "std": 1.0666348887764605,
+        "paper": 82.89,
+        "delta": 0.02316526610644587,
+        "agreement": "agrees"
+      },
+      "linear": {
+        "mean": 80.36414565826331,
+        "std": 0.8542269289622878,
+        "paper": 80.36,
+        "delta": 0.004145658263311702,
+        "agreement": "agrees"
+      },
+      "sigmoid": {
+        "mean": 35.7703081232493,
+        "std": 3.949728824891007,
+        "paper": 35.77,
+        "delta": 0.00030812324929740953,
+        "agreement": "agrees"
+      },
+      "nn": {
+        "mean": 60.7563042640686,
+        "std": 1.5795946693540683,
+        "paper": 60.76,
+        "delta": -0.003695735931394495,
+        "agreement": "agrees"
+      },
+      "by_photons": {
+        "1": {
+          "mean": 77.56302521008404,
+          "std": 0.6960657501282443,
+          "paper": 78.0
+        },
+        "2": {
+          "mean": 80.58823529411765,
+          "std": 0.9478388972374533,
+          "paper": 80.5
+        },
+        "3": {
+          "mean": 82.24089635854341,
+          "std": 1.1692790736550027,
+          "paper": 82.0
+        },
+        "4": {
+          "mean": 82.63305322128852,
+          "std": 1.2329703684635205,
+          "paper": 82.0
+        },
+        "5": {
+          "mean": 82.91316526610645,
+          "std": 1.0666348887764605,
+          "paper": 82.9
+        }
+      },
+      "paired": {
+        "paper_linear": {
+          "n": 5,
+          "mean_diff": 2.5490196078431353,
+          "se": 0.5538857124169517,
+          "verdict": "photonic better"
+        },
+        "paper_nn": {
+          "n": 5,
+          "mean_diff": 22.156861002037836,
+          "se": 0.9441067960403626,
+          "verdict": "photonic better"
+        },
+        "paper_sigmoid": {
+          "n": 5,
+          "mean_diff": 47.142857142857146,
+          "se": 1.9429965477143423,
+          "verdict": "photonic better"
+        },
+        "tuned_linear": {
+          "n": 5,
+          "mean_diff": 1.2044817927170897,
+          "se": 0.6257229104674713,
+          "verdict": "tie"
+        },
+        "tuned_nn": {
+          "n": 5,
+          "mean_diff": 0.16806500632555696,
+          "se": 0.5832124116623386,
+          "verdict": "tie"
+        },
+        "tuned_rbf": {
+          "n": 5,
+          "mean_diff": -1.4845938375350158,
+          "se": 0.6503185863441965,
+          "verdict": "baseline better"
+        },
+        "tuned_sigmoid": {
+          "n": 5,
+          "mean_diff": 3.137254901960779,
+          "se": 0.8674432810757436,
+          "verdict": "photonic better"
+        }
+      }
+    }
+  },
+  "table2_fig7": {
+    "table2": {
+      "spambase": {
+        "mi_mean_raw": {
+          "mean": 0.06315301361710915,
+          "std": 0.0009243650364768488,
+          "paper": 0.06,
+          "paper_std": 0.0008,
+          "agreement": "agrees (rounding)"
+        },
+        "mi_mean_embedded": {
+          "mean": 0.1484047555101778,
+          "std": 0.007906644127178031,
+          "paper": 0.15,
+          "paper_std": 0.007,
+          "agreement": "agrees"
+        },
+        "mse_reconstruction": {
+          "mean": 0.0011238463294011981,
+          "std": 8.854301903972723e-05,
+          "paper": 0.001,
+          "paper_std": 8e-05,
+          "agreement": "agrees (rounding)"
+        },
+        "linear_svm_raw": {
+          "mean": 0.8948968512486427,
+          "std": 0.006208894008901543,
+          "paper": 0.89,
+          "paper_std": 0.006,
+          "agreement": "agrees"
+        },
+        "linear_svm_embedded": {
+          "mean": 0.8618892508143323,
+          "std": 0.00499928965612219,
+          "paper": 0.86,
+          "paper_std": 0.005,
+          "agreement": "agrees"
+        }
+      },
+      "mnist": {
+        "mi_mean_raw": {
+          "mean": 0.0705424700723013,
+          "std": 0.0010734018103335553,
+          "paper": 0.07,
+          "paper_std": 0.0009,
+          "agreement": "agrees"
+        },
+        "mi_mean_embedded": {
+          "mean": 0.298544783238698,
+          "std": 0.0038489163255794414,
+          "paper": 0.3,
+          "paper_std": 0.004,
+          "agreement": "agrees"
+        },
+        "mse_reconstruction": {
+          "mean": 0.012693311833650685,
+          "std": 0.00018291145496748354,
+          "paper": 0.01,
+          "paper_std": 0.0002,
+          "agreement": "agrees (rounding)"
+        },
+        "linear_svm_raw": {
+          "mean": 0.9182072829131652,
+          "std": 0.0047080493876671455,
+          "paper": 0.92,
+          "paper_std": 0.004,
+          "agreement": "agrees"
+        },
+        "linear_svm_embedded": {
+          "mean": 0.9145658263305322,
+          "std": 0.010050910430257241,
+          "paper": 0.91,
+          "paper_std": 0.01,
+          "agreement": "agrees"
+        }
+      },
+      "fashion_mnist": {
+        "mi_mean_raw": {
+          "mean": 0.2581186811173337,
+          "std": 0.003705503245403249,
+          "paper": 0.26,
+          "paper_std": 0.004,
+          "agreement": "agrees"
+        },
+        "mi_mean_embedded": {
+          "mean": 0.43008815009917206,
+          "std": 0.013118566760373629,
+          "paper": 0.43,
+          "paper_std": 0.01,
+          "agreement": "agrees"
+        },
+        "mse_reconstruction": {
+          "mean": 0.013882513442142969,
+          "std": 0.0005619533433281458,
+          "paper": 0.01,
+          "paper_std": 0.0005,
+          "agreement": "agrees (rounding)"
+        },
+        "linear_svm_raw": {
+          "mean": 0.8036414565826331,
+          "std": 0.008542269289622912,
+          "paper": 0.8,
+          "paper_std": 0.008,
+          "agreement": "agrees"
+        },
+        "linear_svm_embedded": {
+          "mean": 0.8089635854341737,
+          "std": 0.009216069398522153,
+          "paper": 0.81,
+          "paper_std": 0.009,
+          "agreement": "agrees"
+        }
+      }
+    },
+    "fig7": {
+      "ionosphere": {
+        "jsd_train": [
+          0.2414114705365701,
+          0.034950923084281986
+        ],
+        "jsd_test": [
+          0.2023036779776446,
+          0.07923517607600788
+        ],
+        "n_readout_test": [
+          10.765811244386386,
+          6.026490106174443
+        ],
+        "paper": {
+          "jsd": 0.31,
+          "n_readout": 6
+        }
+      },
+      "spambase": {
+        "jsd_train": [
+          0.08283264722461575,
+          0.01690724727090834
+        ],
+        "jsd_test": [
+          0.07484228265886471,
+          0.018353049473857446
+        ],
+        "n_readout_test": [
+          30.38363932080062,
+          8.925718326337657
+        ],
+        "paper": {
+          "jsd": 0.06,
+          "n_readout": 34
+        }
+      },
+      "mnist": {
+        "jsd_train": [
+          0.5018860650384791,
+          0.017757504293515605
+        ],
+        "jsd_test": [
+          0.45277855063693134,
+          0.013287894249171985
+        ],
+        "n_readout_test": [
+          2.8977716432712697,
+          0.15251482438597236
+        ],
+        "paper": {
+          "jsd": 0.43,
+          "n_readout": 4
+        }
+      },
+      "fashion_mnist": {
+        "jsd_train": [
+          0.4521814734398776,
+          0.01217817943425332
+        ],
+        "jsd_test": [
+          0.3904367410157675,
+          0.0206392269527785
+        ],
+        "n_readout_test": [
+          3.849042942322639,
+          0.3312870534086124
+        ],
+        "paper": {
+          "jsd": 0.4,
+          "n_readout": 4
+        }
+      }
+    }
+  },
+  "fig8": {
+    "fig8a": {
+      "10": {
+        "mean": 89.07563025210085,
+        "std": 1.5437960563759527,
+        "paper": 89.9,
+        "agreement": "agrees"
+      },
+      "30": {
+        "mean": 90.58823529411765,
+        "std": 0.7823103665976971,
+        "paper": 90.7,
+        "agreement": "agrees"
+      },
+      "100": {
+        "mean": 91.79271708683473,
+        "std": 0.33729956803339645,
+        "paper": 91.6,
+        "agreement": "agrees"
+      },
+      "300": {
+        "mean": 92.15686274509804,
+        "std": 0.693241942339755,
+        "paper": 92.2,
+        "agreement": "agrees"
+      },
+      "1000": {
+        "mean": 92.46498599439775,
+        "std": 0.33437917048496957,
+        "paper": 92.2,
+        "agreement": "agrees"
+      },
+      "3000": {
+        "mean": 92.3249299719888,
+        "std": 0.5549471360268646,
+        "paper": 92.3,
+        "agreement": "agrees"
+      },
+      "10000": {
+        "mean": 92.52100840336134,
+        "std": 0.5296266218820489,
+        "paper": 92.4,
+        "agreement": "agrees"
+      }
+    },
+    "fig8b": {
+      "0.0": {
+        "mean": 92.68907563025209,
+        "std": 0.5460388988688525,
+        "paper": 92.8,
+        "agreement": "agrees"
+      },
+      "0.0025": {
+        "mean": 92.26890756302521,
+        "std": 0.6372164238698811,
+        "paper": 92.3,
+        "agreement": "agrees"
+      },
+      "0.005": {
+        "mean": 92.18487394957982,
+        "std": 0.8768894029410961,
+        "paper": 92.3,
+        "agreement": "agrees"
+      },
+      "0.0075": {
+        "mean": 91.9047619047619,
+        "std": 1.139543171249749,
+        "paper": 92.0,
+        "agreement": "agrees"
+      },
+      "0.01": {
+        "mean": 91.96078431372548,
+        "std": 1.022504887868012,
+        "paper": 92.0,
+        "agreement": "agrees"
+      }
+    },
+    "fig8c": {
+      "0.0": {
+        "mean": 92.68907563025209,
+        "std": 0.5460388988688525,
+        "paper": 92.7,
+        "agreement": "agrees"
+      },
+      "0.02": {
+        "mean": 91.98879551820728,
+        "std": 0.621634202273732,
+        "paper": 92.2,
+        "agreement": "agrees"
+      },
+      "0.04": {
+        "mean": 91.76470588235294,
+        "std": 0.621634202273731,
+        "paper": 91.8,
+        "agreement": "agrees"
+      },
+      "0.06": {
+        "mean": 91.09243697478992,
+        "std": 0.81425444558816,
+        "paper": 91.7,
+        "agreement": "agrees"
+      }
+    },
+    "fig8d": {
+      "0.93": {
+        "mean": 92.3249299719888,
+        "std": 0.597499411980438,
+        "paper": 92.4,
+        "agreement": "agrees"
+      },
+      "0.95": {
+        "mean": 92.46498599439775,
+        "std": 0.5723478078908306,
+        "paper": 92.5,
+        "agreement": "agrees"
+      },
+      "0.97": {
+        "mean": 92.6330532212885,
+        "std": 0.5908970058747643,
+        "paper": 92.7,
+        "agreement": "agrees"
+      },
+      "0.99": {
+        "mean": 92.60504201680672,
+        "std": 0.6599002234952264,
+        "paper": 92.8,
+        "agreement": "agrees"
+      },
+      "1.0": {
+        "mean": 92.68907563025209,
+        "std": 0.5460388988688525,
+        "paper": 92.8,
+        "agreement": "agrees"
+      }
+    }
+  },
+  "fig9": {
+    "0": {
+      "1": {
+        "mean": 88.17927170868347,
+        "std": 1.8169536395327452,
+        "paper": 88.0,
+        "agreement": "agrees"
+      },
+      "2": {
+        "mean": 91.12044817927172,
+        "std": 1.194998823960867,
+        "paper": 91.0,
+        "agreement": "agrees"
+      },
+      "3": {
+        "mean": 92.6890756302521,
+        "std": 0.5460388988688538,
+        "paper": 93.0,
+        "agreement": "agrees"
+      },
+      "4": {
+        "mean": 92.80112044817926,
+        "std": 1.0965590549615354,
+        "paper": 93.0,
+        "agreement": "agrees"
+      },
+      "5": {
+        "mean": 92.85714285714286,
+        "std": 0.5858963771246999,
+        "paper": 93.0,
+        "agreement": "agrees"
+      }
+    },
+    "1": {
+      "1": {
+        "mean": 86.35854341736696,
+        "std": 3.7392597413927704,
+        "paper": 86.0,
+        "agreement": "agrees"
+      },
+      "2": {
+        "mean": 89.04761904761905,
+        "std": 1.8982629283562886,
+        "paper": 89.0,
+        "agreement": "agrees"
+      },
+      "3": {
+        "mean": 91.82072829131653,
+        "std": 1.0647942749999002,
+        "paper": 92.0,
+        "agreement": "agrees"
+      },
+      "4": {
+        "mean": 92.07282913165265,
+        "std": 1.2153441540569556,
+        "paper": 92.0,
+        "agreement": "agrees"
+      },
+      "5": {
+        "mean": 92.49299719887955,
+        "std": 0.7450664469619276,
+        "paper": 92.0,
+        "agreement": "agrees"
+      }
+    },
+    "2": {
+      "1": {
+        "mean": 81.1484593837535,
+        "std": 3.563318082496694,
+        "paper": 81.0,
+        "agreement": "agrees"
+      },
+      "2": {
+        "mean": 86.33053221288517,
+        "std": 2.4631550368271795,
+        "paper": 87.0,
+        "agreement": "agrees"
+      },
+      "3": {
+        "mean": 88.515406162465,
+        "std": 1.188414758296718,
+        "paper": 89.0,
+        "agreement": "agrees"
+      },
+      "4": {
+        "mean": 90.812324929972,
+        "std": 1.3382497686936932,
+        "paper": 89.0,
+        "agreement": "agrees"
+      },
+      "5": {
+        "mean": 91.34453781512605,
+        "std": 1.4669155151569924,
+        "paper": 90.5,
+        "agreement": "agrees"
+      }
+    }
+  },
+  "precision": {
+    "3": {
+      "float32": 92.85714285714286,
+      "float64": 92.85714285714286
+    },
+    "5": {
+      "float32": 93.55742296918767,
+      "float64": 93.55742296918767
+    }
+  }
+}

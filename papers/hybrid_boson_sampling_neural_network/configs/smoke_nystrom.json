@@ -1,0 +1,17 @@
+{
+  "description": "Smoke run of the Nystrom path (Ionosphere, n=2, 2 epochs, 2 landmark counts).",
+  "experiment": {
+    "name": "smoke_nystrom",
+    "kind": "nystrom",
+    "n_runs": 1
+  },
+  "training": {
+    "epochs": 2
+  },
+  "nystrom": {
+    "landmarks": [
+      5,
+      20
+    ]
+  }
+}

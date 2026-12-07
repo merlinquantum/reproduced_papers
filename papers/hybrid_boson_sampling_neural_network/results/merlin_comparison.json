@@ -1,0 +1,415 @@
+{
+  "tolerance_pp": 1.0,
+  "comparisons": {
+    "merlin_ionosphere": {
+      "sweep": "C:\\Users\\BenjaminSTOTT\\PycharmProjects\\reproduced_papers\\papers\\hybrid_boson_sampling_neural_network\\outdir\\run_20261204-115207",
+      "reference_sweep": "C:\\Users\\BenjaminSTOTT\\PycharmProjects\\reproduced_papers\\papers\\hybrid_boson_sampling_neural_network\\outdir\\run_20261203-163355",
+      "scope": "paper-accurate",
+      "coverage": "COMPLETE SWEEP 20/20",
+      "rows": [
+        {
+          "n_photons": 2,
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "test_accuracy": {
+            "merlin_mean": 88.7323943661972,
+            "merlin_std": 3.5908588123892837,
+            "phase3_mean": 88.7323943661972,
+            "phase3_std": 3.5908588123892837,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 5,
+            "preserved": true
+          },
+          "tuned_c_test_accuracy": {
+            "merlin_mean": 90.14084507042254,
+            "merlin_std": 1.408450704225352,
+            "phase3_mean": 90.14084507042254,
+            "phase3_std": 1.408450704225352,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 5,
+            "preserved": true
+          },
+          "merlin_seconds_mean": 6.840281312726438,
+          "phase3_seconds_mean": 1.9371162306517362
+        },
+        {
+          "n_photons": 3,
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "test_accuracy": {
+            "merlin_mean": 91.83098591549296,
+            "merlin_std": 2.709209022770607,
+            "phase3_mean": 91.83098591549296,
+            "phase3_std": 2.709209022770607,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 5,
+            "preserved": true
+          },
+          "tuned_c_test_accuracy": {
+            "merlin_mean": 91.26760563380282,
+            "merlin_std": 3.0534483646026467,
+            "phase3_mean": 91.26760563380282,
+            "phase3_std": 3.0534483646026467,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 5,
+            "preserved": true
+          },
+          "merlin_seconds_mean": 7.592455440014601,
+          "phase3_seconds_mean": 2.1341770023107527
+        },
+        {
+          "n_photons": 4,
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "test_accuracy": {
+            "merlin_mean": 92.39436619718309,
+            "merlin_std": 2.558577764026046,
+            "phase3_mean": 92.39436619718309,
+            "phase3_std": 2.558577764026046,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 5,
+            "preserved": true
+          },
+          "tuned_c_test_accuracy": {
+            "merlin_mean": 92.95774647887323,
+            "merlin_std": 1.724992776607869,
+            "phase3_mean": 92.95774647887323,
+            "phase3_std": 1.724992776607869,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 5,
+            "preserved": true
+          },
+          "merlin_seconds_mean": 11.525074011832476,
+          "phase3_seconds_mean": 3.6944675242528318
+        },
+        {
+          "n_photons": 5,
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "test_accuracy": {
+            "merlin_mean": 93.52112676056336,
+            "merlin_std": 2.356788807138241,
+            "phase3_mean": 93.52112676056336,
+            "phase3_std": 2.356788807138241,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 5,
+            "preserved": true
+          },
+          "tuned_c_test_accuracy": {
+            "merlin_mean": 93.80281690140843,
+            "merlin_std": 2.136021251845509,
+            "phase3_mean": 93.80281690140843,
+            "phase3_std": 2.136021251845509,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 5,
+            "preserved": true
+          },
+          "merlin_seconds_mean": 18.672988593392073,
+          "phase3_seconds_mean": 6.599408401362598
+        }
+      ]
+    },
+    "merlin_mnist": {
+      "sweep": "C:\\Users\\BenjaminSTOTT\\PycharmProjects\\reproduced_papers\\papers\\hybrid_boson_sampling_neural_network\\outdir\\run_20261204-115624",
+      "reference_sweep": "C:\\Users\\BenjaminSTOTT\\PycharmProjects\\reproduced_papers\\papers\\hybrid_boson_sampling_neural_network\\outdir\\run_20261203-171025",
+      "scope": "paper-accurate",
+      "coverage": "COMPLETE SWEEP 3/3",
+      "rows": [
+        {
+          "n_photons": 3,
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "test_accuracy": {
+            "merlin_mean": 92.95051353874884,
+            "merlin_std": 0.1617227644788862,
+            "phase3_mean": 92.95051353874884,
+            "phase3_std": 0.1617227644788862,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 3,
+            "preserved": true
+          },
+          "tuned_c_test_accuracy": {
+            "merlin_mean": 92.99719887955182,
+            "merlin_std": 0.1400560224089631,
+            "phase3_mean": 92.99719887955182,
+            "phase3_std": 0.1400560224089631,
+            "delta_values": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean_delta": 0.0,
+            "se_delta": 0.0,
+            "max_abs_delta": 0.0,
+            "n_identical": 3,
+            "preserved": true
+          },
+          "merlin_seconds_mean": 10634.555009394264,
+          "phase3_seconds_mean": 81.6055599351724
+        }
+      ],
+      "noise": [
+        {
+          "setting": "ideal",
+          "noise": {},
+          "test_accuracy_mean": 92.95051353874884,
+          "test_accuracy_std": 0.1617227644788862,
+          "test_accuracy_values": [
+            92.85714285714286,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "diagonal_mean": 1.0,
+          "off_diagonal_mean": 0.10217039707829591,
+          "seconds_mean": 26.937954019134242
+        },
+        {
+          "setting": "indistinguishability_0p80",
+          "noise": {
+            "indistinguishability": 0.8
+          },
+          "test_accuracy_mean": 92.95051353874884,
+          "test_accuracy_std": 0.2139391080745047,
+          "test_accuracy_values": [
+            92.71708683473389,
+            92.99719887955182,
+            93.13725490196079
+          ],
+          "diagonal_mean": 1.0,
+          "off_diagonal_mean": 0.11147909463504524,
+          "seconds_mean": 44.45267363265157
+        },
+        {
+          "setting": "indistinguishability_0p90",
+          "noise": {
+            "indistinguishability": 0.9
+          },
+          "test_accuracy_mean": 93.04388422035481,
+          "test_accuracy_std": 0.1617227644788862,
+          "test_accuracy_values": [
+            92.85714285714286,
+            93.13725490196079,
+            93.13725490196079
+          ],
+          "diagonal_mean": 1.0,
+          "off_diagonal_mean": 0.10679429974443631,
+          "seconds_mean": 44.416592991910875
+        },
+        {
+          "setting": "indistinguishability_0p95",
+          "noise": {
+            "indistinguishability": 0.95
+          },
+          "test_accuracy_mean": 92.95051353874884,
+          "test_accuracy_std": 0.1617227644788862,
+          "test_accuracy_values": [
+            92.85714285714286,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "diagonal_mean": 1.0,
+          "off_diagonal_mean": 0.10447484675257245,
+          "seconds_mean": 44.30344648566097
+        },
+        {
+          "setting": "phase_error_0p02",
+          "noise": {
+            "phase_error": 0.02
+          },
+          "test_accuracy_mean": 92.76377217553689,
+          "test_accuracy_std": 0.21393910807449848,
+          "test_accuracy_values": [
+            92.71708683473389,
+            92.57703081232494,
+            92.99719887955182
+          ],
+          "diagonal_mean": 0.9965542902340504,
+          "off_diagonal_mean": 0.10193420504892244,
+          "seconds_mean": 27.85283852275461
+        },
+        {
+          "setting": "phase_error_0p04",
+          "noise": {
+            "phase_error": 0.04
+          },
+          "test_accuracy_mean": 92.48366013071897,
+          "test_accuracy_std": 0.5302435430252362,
+          "test_accuracy_values": [
+            92.71708683473389,
+            91.87675070028011,
+            92.85714285714286
+          ],
+          "diagonal_mean": 0.986316708211933,
+          "off_diagonal_mean": 0.10123034496042722,
+          "seconds_mean": 27.855916592292488
+        },
+        {
+          "setting": "phase_error_0p06",
+          "noise": {
+            "phase_error": 0.06
+          },
+          "test_accuracy_mean": 92.29691876750701,
+          "test_accuracy_std": 0.6418173242235078,
+          "test_accuracy_values": [
+            92.43697478991596,
+            91.59663865546219,
+            92.85714285714286
+          ],
+          "diagonal_mean": 0.969606522708867,
+          "off_diagonal_mean": 0.10004670874451149,
+          "seconds_mean": 27.78521949114899
+        },
+        {
+          "setting": "transmittance_0p50",
+          "noise": {
+            "transmittance": 0.5
+          },
+          "test_accuracy_mean": 89.68253968253968,
+          "test_accuracy_std": 0.9004342447239035,
+          "test_accuracy_values": [
+            90.05602240896359,
+            88.65546218487394,
+            90.33613445378151
+          ],
+          "diagonal_mean": 0.12500031021776958,
+          "off_diagonal_mean": 0.06869310530502963,
+          "seconds_mean": 27.849272235296667
+        },
+        {
+          "setting": "transmittance_0p70",
+          "noise": {
+            "transmittance": 0.7
+          },
+          "test_accuracy_mean": 91.78338001867412,
+          "test_accuracy_std": 0.7713684239896539,
+          "test_accuracy_values": [
+            92.15686274509804,
+            90.89635854341736,
+            92.29691876750701
+          ],
+          "diagonal_mean": 0.19511248231012948,
+          "off_diagonal_mean": 0.04942793954116273,
+          "seconds_mean": 27.769016824973125
+        },
+        {
+          "setting": "transmittance_0p90",
+          "noise": {
+            "transmittance": 0.9
+          },
+          "test_accuracy_mean": 92.39028944911298,
+          "test_accuracy_std": 0.1617227644788862,
+          "test_accuracy_values": [
+            92.57703081232494,
+            92.29691876750701,
+            92.29691876750701
+          ],
+          "diagonal_mean": 0.5513693294743576,
+          "off_diagonal_mean": 0.06841017718998921,
+          "seconds_mean": 27.640434227883816
+        }
+      ]
+    }
+  }
+}
