@@ -1,6 +1,6 @@
 # Distributed Quantum Learning with co-Management in a Multi-tenant Quantum System - Reproduction
 
-Status: experiments (phase 03), MerLin adaptation (phase 04, partial), fair comparison (phase 05) and documentation (phase 06) done; the notebook comes next.
+Status: experiments, MerLin adaptation (partial), fair comparison, documentation and notebook done; `notebook.ipynb` walks through the claims and their evidence in about a minute on a laptop CPU.
 
 ## Reference and Attribution
 
