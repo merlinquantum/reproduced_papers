@@ -129,16 +129,16 @@ Runs write `outdir/run_YYYYMMDD-HHMMSS/` and sweeps `outdir/sweep_<id>_<stamp>/`
 
 ## Data
 
-Datasets live under `data/distributed_secure_kernels/` (moved with `--data-root` or `DATA_DIR`), one folder per dataset with a `SHA256SUMS` file; they are not tracked in git.
+Wine and Digits are loaded with scikit-learn's `load_wine` and `load_digits`, which read the bundled files the authors' code uses. Parkinson's and Framingham are read from `data/distributed_secure_kernels/` (moved with `--data-root` or `DATA_DIR`); `data/distributed_secure_kernels/README.md` gives their provenance.
 
-| Dataset | Folder | Source | Licence |
+| Dataset | Location | Source | Licence |
 |---|---|---|---|
-| Wine (178 samples, 13 features, 3 classes) | `wine/` | scikit-learn 1.9.1 bundled file (`load_wine`) | UCI, shipped with scikit-learn |
-| Digits (1,797 samples, 64 pixels, 10 classes) | `digits/` | scikit-learn 1.9.1 bundled file (`load_digits`) | UCI, shipped with scikit-learn |
-| Parkinson's (195 recordings, 22 features) | `parkinsons/` | authors' repository, commit `aed2cf9`; UCI dataset 174 (Little 2007) | CC BY 4.0 |
-| Framingham (4,238 patients, 15 features; 14 used) | `framingham/` | authors' repository, commit `aed2cf9`; Kaggle dataset by A. Bhardwaj (2022) | "Unknown" on Kaggle |
+| Wine (178 samples, 13 features, 3 classes) | scikit-learn | `load_wine` | UCI, shipped with scikit-learn |
+| Digits (1,797 samples, 64 pixels, 10 classes) | scikit-learn | `load_digits` | UCI, shipped with scikit-learn |
+| Parkinson's (195 recordings, 22 features) | `parkinsons/`, tracked in git | authors' repository, commit `aed2cf9`; UCI dataset 174 (Little 2007) | CC BY 4.0 |
+| Framingham (4,238 patients, 15 features; 14 used) | `framingham/`, **not tracked** | authors' repository, commit `aed2cf9`; Kaggle dataset by A. Bhardwaj (2022) | "Unknown" on Kaggle |
 
-To recreate them, clone the authors' repository into `data/distributed_secure_kernels/sources/authors_repo` and copy its two data files and the two scikit-learn files (`wine_data.csv`, `digits.csv.gz` from `sklearn/datasets/data/` of the installed scikit-learn) into the folders above; check with `shasum -a 256 -c SHA256SUMS` in each folder.
+Framingham is not redistributed because its licence is unknown. To run the Framingham configs, download `Heart_Dataset_Experiments/framingham.csv` from the authors' repository at commit `aed2cf9` into `data/distributed_secure_kernels/framingham/framingham.csv`. Until then those configs stop with a `FileNotFoundError` and the two Framingham data tests are skipped. Check Parkinson's with `sha256sum -c SHA256SUMS` in its folder.
 
 Limitations:
 - Parkinson's is the UCI file the authors' code reads; the paper cites another Parkinson's dataset (Sakar et al. 2019).
@@ -195,7 +195,7 @@ This is an adaptation, not the paper's method (see "Photonic adaptation" above),
 
 ## Tests
 
-43 tests: data loading and oversampling, kernels and shot statistics, exact noisy probabilities and per-shot Aer agreement, protocol circuits, both evaluation protocols, CLI wiring and a smoke run through the shared runtime, the photonic swap test and the fair-baseline grids.
+43 tests (2 skipped until Framingham is placed, see Data): data loading and oversampling, kernels and shot statistics, exact noisy probabilities and per-shot Aer agreement, protocol circuits, both evaluation protocols, CLI wiring and a smoke run through the shared runtime, the photonic swap test and the fair-baseline grids.
 
 ```bash
 cd papers/distributed_secure_kernels

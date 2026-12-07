@@ -32,6 +32,12 @@ data/power_of_data_qml/sources/*
 data/power_of_data_qml/sources/natcommun_esm/*
 !data/power_of_data_qml/sources/natcommun_esm/source_data_csv/
 !data/power_of_data_qml/sources/natcommun_esm/source_data_csv/**
+# distributed_secure_kernels: Parkinson's only (CC BY 4.0); Framingham is not redistributed
+!data/distributed_secure_kernels/
+data/distributed_secure_kernels/*
+!data/distributed_secure_kernels/README.md
+!data/distributed_secure_kernels/parkinsons/
+!data/distributed_secure_kernels/parkinsons/**
 models/
 !models/.gitkeep
 !papers/**/models/

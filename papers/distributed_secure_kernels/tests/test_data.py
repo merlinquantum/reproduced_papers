@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import numpy as np
 import pytest
-from common import load_runtime_ready_config
+from common import load_runtime_ready_config, requires_framingham
 from distributed_secure_kernels.lib.data import (
     build_dataloader,
     build_dataset,
@@ -33,7 +33,7 @@ def _cfg(name, protocol="paper"):
     [
         ("wine", (142, 13)),
         ("parkinsons", (188, 22)),
-        ("framingham", (4066, 14)),
+        pytest.param("framingham", (4066, 14), marks=requires_framingham),
         ("digits", (100, 64)),
     ],
 )
@@ -44,6 +44,7 @@ def test_one_batch_matches_authors_subset_sizes(name, shape):
     assert labels.shape == (shape[0],)
 
 
+@requires_framingham
 def test_majority_rates_match_the_authors_collapsed_results():
     # Several logged quantum results equal these rates (0.6249 Framingham, 0.6276 Parkinson's).
     framingham = build_dataset(_cfg("framingham")).metadata["class_counts"]

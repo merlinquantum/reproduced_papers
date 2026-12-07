@@ -1,9 +1,10 @@
 """Datasets and preprocessing for the distributed secure kernel reproduction.
 
-The four real datasets are the files the authors' code reads (README, "Data"),
-copied under ``<data_root>/distributed_secure_kernels``: scikit-learn's bundled
-``wine_data.csv`` and ``digits.csv.gz`` (behind ``load_wine`` / ``load_digits``),
-and the authors' copies of ``parkinsons.data`` and ``framingham.csv``.
+The four real datasets are the files the authors' code reads (README, "Data").
+Wine and Digits come from scikit-learn's ``load_wine`` / ``load_digits``, which
+read the bundled ``wine_data.csv`` and ``digits.csv.gz`` the authors used. The
+authors' copies of ``parkinsons.data`` and ``framingham.csv`` are read from
+``<data_root>/distributed_secure_kernels``.
 
 Paper-faithful preprocessing (authors' ``*_Dataset_Experiments/*.py``):
 
@@ -25,6 +26,7 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
+from sklearn.datasets import load_digits, load_wine
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
@@ -80,7 +82,8 @@ def load_raw(name: str, root: Path) -> tuple[np.ndarray, np.ndarray]:
     name : str
         One of ``REAL_DATASETS``.
     root : pathlib.Path
-        The paper data directory, ``<data_root>/distributed_secure_kernels``.
+        The paper data directory, ``<data_root>/distributed_secure_kernels``
+        (read for Parkinson's and Framingham only).
 
     Returns
     -------
@@ -96,13 +99,11 @@ def load_raw(name: str, root: Path) -> tuple[np.ndarray, np.ndarray]:
     """
 
     if name == "wine":
-        # scikit-learn's wine_data.csv: header row "178,13,class_0,...", then
-        # 13 features and the class index per row.
-        table = np.loadtxt(root / "wine" / "wine_data.csv", delimiter=",", skiprows=1)
-        return table[:, :-1], table[:, -1].astype(int)
+        features, labels = load_wine(return_X_y=True)
+        return features.astype(float), labels.astype(int)
     if name == "digits":
-        table = np.loadtxt(root / "digits" / "digits.csv.gz", delimiter=",")
-        return table[:, :-1], table[:, -1].astype(int)
+        features, labels = load_digits(return_X_y=True)
+        return features.astype(float), labels.astype(int)
     if name == "parkinsons":
         frame = pd.read_csv(root / "parkinsons" / "parkinsons.data")
         frame = frame.drop(columns=["name"])
