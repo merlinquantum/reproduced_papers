@@ -231,7 +231,7 @@ The paper's accuracy claims are not reproduced:
 - the CU accuracy gain, the IPFD stability gain and the λ optimum are absent;
 - the power-allocation gain is not distinguishable from random allocations.
 
-**Implementation confidence: MEDIUM.** The encoder, ansatz arrangement, readout and channel constants are unspecified, and the fidelity–accuracy trade-off may depend on them. **Reproducibility confidence: MEDIUM–LOW.** The qualitative behaviour is reproduced; the quantitative claims are not.
+**Implementation confidence: MEDIUM.** The encoder, ansatz arrangement, readout and channel constants are unspecified, and the fidelity–accuracy trade-off may depend on them. **Reproducibility confidence: MEDIUM–LOW.** The qualitative behaviour is reproduced; the quantitative claims are not. **Highest validity level: V1** for the gate model (full data, 5 seeds, the paper's stated settings; unspecified items are documented assumptions; results labelled preliminary). The MerLin adaptation is a reduced-scope validation (tuning at α 10 only).
 
 ### Sweep inventory
 
