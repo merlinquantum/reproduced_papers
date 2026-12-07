@@ -1,0 +1,18 @@
+quantity,reproduction (photonic MerLin),paper (Iris / ZFM / RA)
+shots per evaluation,1000,1000
+"per-pair mutation score, new operators (analytic; the paper's Table I counting)",0.5488,0.7159
+"per-pair mutation score, prior operators (analytic; the paper's Table II counting)",0.4187,0.3592
+per-pair score separation (new - prior),0.1300,0.3567
+"mutants generated, new operators",213,132
+"mutants generated, prior operators",697,1204
+mutant reduction factor (prior / new),3.27,9.12
+"fraction of mutants killed (binary), new operators (analytic)",0.9124,not reported (the tables count pairs)
+"fraction of mutants killed (binary), prior operators (analytic)",0.9335,not reported (the tables count pairs)
+"fraction of mutants killed (binary), new operators (1000 shots)",0.9218,n/a (paper reports one shot-based number)
+"fraction of mutants killed (binary), prior operators (1000 shots)",0.9436,n/a
+false-kill rate of the null control (1000 shots),0.0556,not reported
+false-kill rate of the null control (analytic),0.0000,not reported
+test-suite size,16.67,12 (common factor of the Table I totals; 20 candidates)
+"generation time per mutant, new operators (s)",0.000174,0.000250
+"generation time per mutant, prior operators (s)",0.000378,0.000320
+"evaluation time per mutant, new operators (s)",0.120312,not directly comparable
