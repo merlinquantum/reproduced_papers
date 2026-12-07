@@ -1,6 +1,6 @@
 # Distributed Quantum Learning with co-Management in a Multi-tenant Quantum System - Reproduction
 
-Status: experiments (phase 03), MerLin adaptation (phase 04, partial) and fair comparison (phase 05) done: results and their comparison with the paper are below; documentation and notebook come next.
+Status: experiments (phase 03), MerLin adaptation (phase 04, partial), fair comparison (phase 05) and documentation (phase 06) done; the notebook comes next.
 
 ## Reference and Attribution
 
@@ -8,13 +8,23 @@ Status: experiments (phase 03), MerLin adaptation (phase 04, partial) and fair c
 - Authors: Anthony D'Onofrio Jr., Amir Hossain, Lesther Santana, Naseem Machlovi, Samuel Stein, Jinwei Liu, Ang Li, Ying Mao
 - arXiv: [2312.08158](https://arxiv.org/abs/2312.08158) (v1, 13 Dec 2023; cs.DC)
 - Original repository: none linked by the paper. The paper adopts its circuits from the open-source QuClassi code (Stein et al., "QuClassi: A hybrid deep neural network architecture based on quantum state fidelity", MLSys 2022) and gives no URL for it.
-- License and attribution notes: cite the paper above when reusing this reproduction.
 
-## Overview
+## Original Paper
 
 DQuLearn trains a hybrid quantum-classical classifier on several small quantum machines instead of one large one. Its workload is QuClassi, a classifier based on quantum-state fidelity; parameter-shift gradients turn each training epoch into a bank of independent circuits. A co-Manager sends each circuit to a registered worker that has more free qubits than the circuit needs and the lowest classical resource usage. The paper reports accuracy on four MNIST digit pairs, the runtime of one epoch with 1, 2 and 4 workers, and the gain from serving four clients at once (multi-tenancy), with simulators as workers.
 
-This reproduction runs the paper's QuClassi workload (ported from QuClassi's released code to Qiskit 2.x) through a local co-Manager (Algorithm 2) and worker processes reached over RPyC, plus fair execution baselines.
+## Reproduction Scope and Deviations
+
+This reproduction runs the paper's QuClassi workload (ported from QuClassi's released code to Qiskit 2.x) through a local co-Manager (Algorithm 2) and worker processes reached over RPyC, on one laptop CPU, in simulation.
+
+| Paper item | Reproduced | Deviation |
+|---|---|---|
+| Accuracy on four MNIST digit pairs (Sec. IV-B) | Yes, 3 seeds | QuClassi's released preprocessing (random 1,000-image subsample, 4 PCA features on 5 qubits), since the paper does not describe its classical front end; learning rate chosen on the validation split of seed 0 |
+| Epoch time with 1, 2 and 4 workers (Fig. 5) | Yes, 5 and 7 qubits, 3 repetitions | Worker processes on one laptop instead of Google Cloud VMs |
+| Multi-tenancy (Fig. 6) | Yes, 3 seeds | Same machine; the two ambiguous settings (circuits per worker at once, 7-qubit job sizes) run both ways |
+| IBM-Q runs (Figs. 3–4) | No | The IBM-Q cloud simulators were retired in May 2024 |
+
+Added, not in the paper: a logistic regression on the same features, a plain process pool, batched execution in one process, round-robin assignment, a gap diagnosis, and a partial MerLin adaptation (below).
 
 ## How to Run
 
@@ -83,6 +93,9 @@ python papers/DQuLearn/utils/build_photonic_results.py --sweeps papers/DQuLearn/
 
 # Fair comparison table
 python papers/DQuLearn/utils/build_comparison.py --sweeps papers/DQuLearn/outdir --results papers/DQuLearn/results
+
+# Full candidate table of every sweep in results/sweeps/
+for d in papers/DQuLearn/outdir/sweep_*; do cp "$d/sweep_summary.md" "papers/DQuLearn/results/sweeps/${d##*/sweep_}.md"; done
 ```
 
 Runtime sweeps measure wall-clock time: run them one at a time, on a machine that stays otherwise idle and awake (on a laptop, keep the lid open).
@@ -142,6 +155,8 @@ Scope labels:
 
 Paper values come from its text, or from bars measured on its rendered figures ("bars"). The full tables are in `results/`, built from the sweeps by the commands under "Reproduce the results".
 
+Every sweep's complete candidate table (all candidates, run counts, completeness label, selection rule) is in `results/sweeps/`. The learning-rate selection picked 0.01 for every training rule, qubit and photonic. `multi_tenant_variants` is a partial sweep, stopped by a system sleep and replaced by `multi_tenant_variants_rerun`; no result is drawn from it.
+
 ### Worker scaling (Sec. IV-C2, Fig. 5)
 
 ![Epoch time saved by 4 workers, and epoch time by execution path](results/worker_scaling.png)
@@ -189,7 +204,7 @@ Test accuracy (%), mean ± std over 3 seeds:
 | 1/5 | 93.7 ± 0.7 | 93.9 ± 0.5 | 95.0 ± 2.9 | 98.6 | 96.8 |
 
 - Parity is reproduced. Distributed training (DQuLearn's update, 2 workers) and non-distributed training (QuClassi's update, one process) differ by at most 0.54 points on every pair. With exact probabilities, local, 1-worker and 2-worker training give bit-identical parameters (pair 3/6, seed 0; a unit test checks the same on a small random problem). With 10,000 shots (3/6, one seed, preliminary), test accuracy moves by 0.2 points.
-- Accuracy is 2.3–4.9 points below the paper on three pairs, and 23.6 points below on 3/8. The 4 PCA features of QuClassi's code cap both classifiers tested, logistic regression and the quantum model, near 75% on 3/8. With more features both improve: logistic regression reaches 92–93% with 16–64 features, and the quantum model gains 5.2 points with 6 features (7 qubits). The paper's unspecified classical front end presumably gives it richer inputs (`results/accuracy_gap.md`).
+- Accuracy is 2.3–4.9 points below the paper on three pairs, and 23.6 points below on 3/8. The 4 PCA features of QuClassi's code cap both classifiers tested, logistic regression and the quantum model, near 75% on 3/8. With more features both improve: logistic regression reaches 92–93% with 16–64 features, and the quantum model gains 5.2 points with 6 features (7 qubits; pair 3/8, 3 seeds, learning rate not re-tuned). The paper's unspecified classical front end presumably gives it richer inputs (`results/accuracy_gap.md`).
 
 ## MerLin Adaptation
 
@@ -225,9 +240,13 @@ The paper's own references (non-distributed training, 1 worker, single-tenant mo
 
 No quantum or photonic advantage is claimed: the paper claims none over classical models, and none of these comparisons shows one.
 
-## Extensions and Next Steps
+## Limitations
 
-None planned yet.
+- Runtime claims were tested on one laptop, not the paper's cloud machines; their magnitudes depend on the execution environment.
+- Accuracy uses QuClassi's 4-feature preprocessing, which caps it below the paper's levels.
+- The learning rate was chosen on one seed's small validation split (34–42 images per pair).
+- The latency explanation of the multi-tenant gap is a hypothesis: its test, fixed before the run, was not met.
+- MerLin adaptation: simulation only, no loss or noise, runtime claims not translated; photonic training fails on some initializations, for a cause not identified.
 
 ## Reproducibility Notes
 
@@ -246,3 +265,20 @@ Notes:
 - Tests are scoped to this paper folder and expect the current working directory to be `DQuLearn/`.
 - The tests check the circuits against QuClassi's layout and an independent fidelity computation, the co-Manager rules of Algorithm 2, the training updates, the data loader, that training through two worker processes is identical to local training, and that a worker's emulated latency overlaps only when circuits share the worker. For the MerLin adaptation, they check MerLin's probability against an independent permanent computation, that the photonic data states have QuClassi's overlaps, that the exact shift rule gives the autograd gradient while the two-point rule does not, and that photonic training through two worker processes is identical to local training.
 - If `pytest` is not installed: `pip install pytest`.
+
+## Citation and License
+
+Cite the original paper when reusing this work:
+
+```bibtex
+@misc{donofrio2023dqulearn,
+  title = {Distributed Quantum Learning with co-Management in a Multi-tenant Quantum System},
+  author = {D'Onofrio Jr., Anthony and Hossain, Amir and Santana, Lesther and Machlovi, Naseem and Stein, Samuel and Liu, Jinwei and Li, Ang and Mao, Ying},
+  year = {2023},
+  eprint = {2312.08158},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.DC}
+}
+```
+
+The code is under the repository's MIT licence; MNIST is under CC BY-SA 3.0 (see Data).
