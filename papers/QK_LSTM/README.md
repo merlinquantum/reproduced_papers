@@ -11,14 +11,14 @@
 - Its metric values are **not reproduced**.
 - Its Table II parameter counts **are reproduced exactly**.
 
-**Start with `notebook.ipynb`**: a runnable scientific walkthrough (about 70 s on CPU) that recomputes every decisive number from the stored run artifacts. `LOG.md` is the full working record; `INSIGHTS.md` holds reusable lessons.
+**Start with `notebook.ipynb`**: a runnable scientific walkthrough (about 70 s on CPU) that recomputes every decisive number from the stored run artifacts. `INSIGHTS.md` holds reusable lessons.
 
 ## Reference and Attribution
 
 - Paper: *Quantum Kernel-Based Long Short-term Memory for Climate Time-Series Forecasting*, arXiv preprint, 2024.
 - Authors: Yu-Chao Hsu, Nan-Yow Chen, Tai-Yu Li, Po-Heng (Henry) Lee, Kuan-Cheng Chen.
 - arXiv: https://arxiv.org/abs/2412.08851 (parent QK-LSTM paper: https://arxiv.org/abs/2411.13225).
-- Original repository: none released. The authors' code was searched for on GitHub, Hugging Face, Semantic Scholar and author pages (LOG.md, Available Resources).
+- Original repository: none released. The authors' code was searched for on GitHub, Hugging Face, Semantic Scholar and author pages.
 - License: all code in this folder is an independent reimplementation under the repository's MIT license. Cite the arXiv preprint when using it.
 
 ## Original Paper
@@ -42,9 +42,9 @@ What was reproduced:
 - **5 seeds per model** (the paper reports single runs).
 - Local CPU, PyTorch 2.12.1, exact statevector simulation.
 
-Implemented (details and rationale in LOG.md, Reproducibility Assessment and Disagreement records D1–D3):
+Implemented (every point where the paper is ambiguous or contradicts itself is listed under *Deviations and assumptions* below):
 
-- **Two QK-LSTM variants**, because the paper's equations contradict its parameter count (LOG.md, disagreement D1):
+- **Two QK-LSTM variants**, because the paper's equations contradict its parameter count:
   - **Q-A (Eq. 6):** `Linear(27->4)` compression of `[h; x]`, then a quantum fidelity kernel against N fixed training-set references, with per-gate `alpha in R^{N x 16}` (449 parameters for N=4).
   - **Q-B (count-matched):** `Linear(27->4)`, then the kernel against 4 references, then one shared `Linear(4->16)` gate pre-activation. This has exactly 209 parameters, the only decomposition found that also reproduces the parent paper's 183.
 - **Paper baseline B1:** `torch.nn.LSTM(11,16)` + `Linear(16,1)`, exactly 1,873 parameters.
@@ -65,7 +65,15 @@ Implemented (details and rationale in LOG.md, Reproducibility Assessment and Dis
 - **Not reproduced:** no hardware runs or block-encoding / tensor-network scalability claims (Sec. V has no experiments).
 - **MerLin photonic adaptation (Phase 4; an adaptation, not part of the paper):** the qubit fidelity kernel is replaced by a 2-photon, 4-mode linear-optical fidelity kernel (`lib/qk_lstm_merlin.py`, MerLin `FidelityKernel`). Everything else stays the same: gate wiring, parameter counts (209 / 449; 0 trainable circuit parameters), data and protocol. It is computed in `FOCK` space because MerLin 0.4.1's `UNBUNCHED` fidelity kernel renormalises over collision-free outcomes, which makes it asymmetric and not a fidelity. For the collision-free input state |1,0,1,0⟩ the FOCK value equals what threshold detectors measure without postselection.
 
-Claim inventory (C1–C5) with evidence and status: `LOG.md`, Claim Inventory.
+Claim inventory (status from the sections below and `notebook.ipynb`):
+
+| ID | Claim | Paper evidence | Experiments here | Status |
+|---|---|---|---|---|
+| C1 | QK-LSTM beats a classical LSTM on RMSE, MAE, MAPE and R² | Table I (single run per model) | S1, S2, S4, S7, S8 | **unsupported**: better in no setting; significantly worse with the paper's preprocessing on seeds 0–4 |
+| C2 | ... with about 9× fewer trainable parameters | Table II | parameter counts; size-matched LSTM(3) | count **reproduced exactly**; compactness *advantage* **unsupported** (a 196-parameter LSTM is more accurate) |
+| C3 | QK-LSTM tracks the test period more faithfully | Fig. 3 (qualitative) | S1 prediction traces | **not reproduced**: QK-LSTM, not the LSTM, is biased in 2019-12..2020-02 |
+| C4 | The gain comes from the quantum feature space | argued (Sec. III-B, V), not tested | RBF-kernel control (B3), photonic kernel (S6), circuit layouts and angle maps (S3) | **unsupported**: kernel swaps change RMSE by ≤ 0.33, and the text circuit factorises |
+| C5 | Block-encoding and GPU tensor networks make the method scalable | argued (Sec. V), no experiment | none | **not tested**: the paper gives no experiment to reproduce |
 
 ## Project Layout
 
@@ -197,7 +205,7 @@ Metric agreement:
 - The LSTM's MAE and MAPE fall within one sample std of the paper; its RMSE is *better* than the paper's.
 - The paper's ranking is **reversed**.
 
-The paper's Table I cannot come from two single, pooled evaluations on the same test targets using the paper's own metric definitions (Eq. 20, 23), even allowing for rounding. On one test set var(y) = RMSE²/(1−R²) must agree across rows, but the QK-LSTM row implies a test std of 23.0 and the LSTM row 34.0; allowing ±0.005 rounding gives non-overlapping variance ranges (512–547 vs 1,129–1,183). The cause is unknown. One candidate is that the paper's "R²" was computed as a squared correlation, which ignores systematic bias. Our paper-style LSTM's squared correlation is 0.75 (standard R² 0.57), close to the paper's 0.78; see `results/r2_variant_check.md`. Rescaling the data cannot explain it: standard R² is unchanged by a common affine rescaling. Same-day (nowcasting) evaluation brings ridge (9.43) and the LSTM (10.34) close to the paper's QK-LSTM level, but not QK-LSTM (15.33). See `LOG.md`, Gap Diagnosis.
+The paper's Table I cannot come from two single, pooled evaluations on the same test targets using the paper's own metric definitions (Eq. 20, 23), even allowing for rounding. On one test set var(y) = RMSE²/(1−R²) must agree across rows, but the QK-LSTM row implies a test std of 23.0 and the LSTM row 34.0; allowing ±0.005 rounding gives non-overlapping variance ranges (512–547 vs 1,129–1,183). The cause is unknown. One candidate is that the paper's "R²" was computed as a squared correlation, which ignores systematic bias. Our paper-style LSTM's squared correlation is 0.75 (standard R² 0.57), close to the paper's 0.78; see `results/r2_variant_check.md`. Rescaling the data cannot explain it: standard R² is unchanged by a common affine rescaling. Same-day (nowcasting) evaluation brings ridge (9.43) and the LSTM (10.34) close to the paper's QK-LSTM level, but not QK-LSTM (15.33). See `results/s5_gap_diagnostics/report.md` and §9c of `notebook.ipynb`.
 
 ### Headline: equal-budget, validation-tuned comparison (`results/claims/table_b_tuned.md`)
 
@@ -239,7 +247,7 @@ Notes:
 - **S5:** 6 known-answer runs failed on attempt 1 because of a loader bug, which was fixed. They were rerun as attempt 2 in S5b, so S5 counts 12/18 and S5b 6/6.
 - **S3 selection:** for every kernel family the validation selection is the paper configuration (lr 1e-3, N=4); for the LSTMs it is lr 0.01; for ridge, α = 1.0 (α 0.001–1.0 tie within 1%).
 - **Partial sweep and exclusions:** S5 remains a **PARTIAL SWEEP** (12/18 completed). Its 6 known-answer runs failed on attempt 1 (loader bug) and were superseded by attempt 2 in S5b (6/6) and by the clean known-answer check S5c (6/6). S5 is diagnostic only and enters no claim comparison. Every sweep used in a claim comparison (S1, S2, S3, S4, S6, S7, S8) is a COMPLETE SWEEP, and no run was excluded from them. The coordinator self-test `s0` is infrastructure only.
-- **S7 and S8** were added after handoff, in response to an independent review. Their decision rules were written in `LOG.md` before launch.
+- **S7 and S8** were added after handoff, in response to an independent review. Their decision rules were fixed before launch: a comparison is "worse" when the paired 95% CI of ΔRMSE lies entirely above 0, and "not separated" when it includes 0.
 
 ### Robustness checks after handoff (S7 fresh seeds, S8 causal preprocessing)
 
