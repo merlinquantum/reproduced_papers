@@ -1,0 +1,159 @@
+{
+  "description": "MerLin adaptation, full grid (photonic counterpart of performance_grid_original.json): all 64 datasets; photonic FQK and PQK (Gaussian outer kernel; threshold clicks C1, C12 and photon-number moments N1, N12) with KRR / SVR / SVC; architectures PhotonicMesh and PhotonicBeamSplitter, 2 to 5 photons, 1 to 8 re-uploading layers, n_modes = n_features + 1, 100 Optuna trials, seeds as performance_grid_original.json. Photon numbers above the mode count are not enumerated (QFMNIST d=2, 3). 28,320 studies. The RBF baseline is not rerun: performance_grid_original.json has it with the same splits and seeds.",
+  "experiment": {
+    "name": "photonic_grid_original_merlin",
+    "sweep_id": "photonic_grid_original_merlin",
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "PhotonicMesh",
+    "PhotonicBeamSplitter"
+  ],
+  "num_photons": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "num_layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "kernels": [
+    {
+      "family": "FQK"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N12"
+    }
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": [
+      "gaussian"
+    ]
+  },
+  "hpo": {
+    "n_trials": 100
+  }
+}

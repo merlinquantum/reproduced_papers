@@ -1,0 +1,143 @@
+{
+  "description": "Quantum Kernel Methods under Scrutiny (arXiv:2409.04406) reproduction runner",
+  "arguments": [
+    {
+      "flags": [
+        "--n-trials"
+      ],
+      "help": "Optuna trials per hyperparameter study (paper setting: 100)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "hpo.n_trials"
+      }
+    },
+    {
+      "flags": [
+        "--shard-index"
+      ],
+      "help": "Index of this shard, 0-based; study i runs in shard i mod shard-count",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "shard.index"
+      }
+    },
+    {
+      "flags": [
+        "--shard-count"
+      ],
+      "help": "Number of shards the study list is split into (for Slurm job arrays)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "shard.count"
+      }
+    },
+    {
+      "flags": [
+        "--seed-offset"
+      ],
+      "help": "Offset added to the split, CV, sampler, circuit-parameter and SVC seeds (0 = paper setting)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "seeds.offset"
+      }
+    },
+    {
+      "flags": [
+        "--min-features"
+      ],
+      "help": "Only run studies whose dataset has at least this many features (= qubits in E1/E2)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "work_sharing.min_features"
+      }
+    },
+    {
+      "flags": [
+        "--max-features"
+      ],
+      "help": "Only run studies whose dataset has at most this many features (= qubits in E1/E2)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "work_sharing.max_features"
+      }
+    },
+    {
+      "flags": [
+        "--study-order"
+      ],
+      "help": "Order in which a run works through its studies",
+      "type": "str",
+      "choices": [
+        "index",
+        "cost_ascending",
+        "cost_descending"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "work_sharing.order"
+      }
+    },
+    {
+      "flags": [
+        "--claims-dir"
+      ],
+      "help": "Shared directory of per-study claim files, so concurrent jobs never run the same study",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "work_sharing.claims_dir"
+      }
+    },
+    {
+      "flags": [
+        "--skip-studies-in"
+      ],
+      "help": "Sweep directories whose finished studies (results.jsonl) are skipped",
+      "type": "str",
+      "nargs": "+",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "work_sharing.skip_studies_in"
+      }
+    },
+    {
+      "flags": [
+        "--svr-max-iter"
+      ],
+      "help": "Iteration cap of libsvm for SVR (-1 disables the cap; default 10^6)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "hpo.svr_max_iter"
+      }
+    },
+    {
+      "flags": [
+        "--svc-max-iter"
+      ],
+      "help": "Iteration cap of libsvm for SVC (-1 disables the cap; default 10^6)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "hpo.svc_max_iter"
+      }
+    }
+  ]
+}

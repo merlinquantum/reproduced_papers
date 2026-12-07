@@ -1,0 +1,98 @@
+{
+  "description": "Seed repeats of the MerLin adaptation for the fair comparison: the full photonic grid setting (2 architectures x 2-5 photons x n_layers 1..8 x FQK / PQK C1, C12, N1, N12, 100 trials) on the five datasets of fair_seeds_e1min.json. Run with --seed-offset 1 and 2. 2,560 studies per offset. The classical kernels run in fair_seeds_e1min.json.",
+  "experiment": {
+    "name": "fair_seeds_e1min_merlin",
+    "sweep_id": "fair_seeds_e1min_merlin",
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "PhotonicMesh",
+    "PhotonicBeamSplitter"
+  ],
+  "num_photons": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "num_layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "kernels": [
+    {
+      "family": "FQK"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N12"
+    }
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": []
+  },
+  "hpo": {
+    "n_trials": 100
+  }
+}

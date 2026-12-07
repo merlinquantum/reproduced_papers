@@ -1,0 +1,37 @@
+{
+  "description": "SMOKE of fair_baseline_classical.json (not a paper setting): Friedman d=5 and two curves diff D=2, the three classical kernels, 3 trials. 9 studies.",
+  "experiment": {
+    "name": "fair_baseline_smoke_classical",
+    "sweep_id": null,
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        2
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [],
+  "kernels": [],
+  "classical_baseline": {
+    "enabled": true,
+    "outer_kernels": [
+      "gaussian",
+      "matern",
+      "rationalquadratic"
+    ]
+  },
+  "hpo": {
+    "n_trials": 3
+  }
+}

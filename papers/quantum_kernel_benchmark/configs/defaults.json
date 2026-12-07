@@ -1,0 +1,118 @@
+{
+  "description": "Lightweight smoke run of the quantum kernel benchmark (Schnabel & Roth, arXiv:2409.04406): Friedman d=5, one circuit, one layer, FQK and PQK with KRR and SVR plus the RBF baseline, 5 Optuna trials. Not a paper setting.",
+  "_comment_seed": "The top-level seed only seeds the global RNGs through the shared runtime. The experiment's seeds are the 'seeds' block.",
+  "seed": 0,
+  "dtype": "float64",
+  "device": "cpu",
+  "outdir": "outdir",
+  "_comment_data_root": "Relative to this paper folder, i.e. the repository data/ directory. Needed because the shared runtime otherwise resolves the default to papers/quantum_kernel_benchmark/data (this folder contains an implementation.py wrapper, which it takes for the repository root).",
+  "data_root": "../../data",
+  "experiment": {
+    "name": "smoke",
+    "sweep_id": null,
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "YZ_CX"
+  ],
+  "num_layers": [
+    1
+  ],
+  "kernels": [
+    {
+      "family": "FQK"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "XYZ1"
+    }
+  ],
+  "methods": [
+    "KRR",
+    "SVR",
+    "SVC"
+  ],
+  "classical_baseline": {
+    "enabled": true,
+    "outer_kernels": [
+      "gaussian"
+    ]
+  },
+  "hpo": {
+    "_comment": "Ranges, cv_folds and the paper n_trials (100) are those of the authors' QKMTuner (GitHub snapshot 18f134a); the paper itself does not list them. svr_max_iter and svc_max_iter cap libsvm at 10^6 iterations. The paper has no cap, but without one single studies ran for up to 18 hours; the cap was chosen from a study-level comparison on the reduced grid (results/iteration_cap_study_comparison_reduced.csv).",
+    "n_trials": 5,
+    "cv_folds": 5,
+    "svr_max_iter": 1000000,
+    "svc_max_iter": 1000000,
+    "ranges": {
+      "feature_range": 1.570796326794897,
+      "feature_range_arccos": 1.0,
+      "alpha": [
+        1e-10,
+        100.0
+      ],
+      "C": [
+        0.01,
+        10000000.0
+      ],
+      "epsilon": [
+        1e-09,
+        1.0
+      ],
+      "outer_gamma": [
+        0.001,
+        1000.0
+      ],
+      "outer_length_scale": [
+        1e-05,
+        100000.0
+      ],
+      "outer_alpha": [
+        1e-05,
+        100000.0
+      ]
+    },
+    "architecture": {
+      "max_qubits": 15,
+      "max_layers": 8
+    }
+  },
+  "seeds": {
+    "_comment": "Base seeds of the authors' QKMTuner demo (split 42, others 0). 'offset' is added to all of them; 0 is the paper setting.",
+    "split": 42,
+    "cv": 0,
+    "sampler": 0,
+    "parameter": 0,
+    "svc": 0,
+    "offset": 0
+  },
+  "shard": {
+    "index": 0,
+    "count": 1
+  },
+  "work_sharing": {
+    "_comment": "Lets a CPU job and a GPU job share one study list (lib/work_sharing.py). min_features / max_features: only studies whose dataset width (= n_qubits in E1/E2) lies in this inclusive window; null = open. order: index | cost_ascending | cost_descending (cost = n_features, then n_layers). skip_studies_in: sweep directories (relative to this paper folder or absolute) whose finished studies are skipped. claims_dir: shared directory of per-study claim files; null disables claims. The defaults change nothing.",
+    "min_features": null,
+    "max_features": null,
+    "order": "index",
+    "skip_studies_in": [],
+    "claims_dir": null
+  },
+  "artifacts": {
+    "save_gram_matrices": false,
+    "save_trials": false
+  },
+  "logging": {
+    "level": "info"
+  }
+}
