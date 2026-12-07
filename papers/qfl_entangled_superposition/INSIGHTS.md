@@ -7,7 +7,7 @@ Durable lessons from reproducing a slimmable, entanglement-controlled QFL scheme
 - **Fidelity versus accuracy is a trade-off, not a free regulariser.**
   - High fidelity between sub-depth and full-depth states (≥ 0.9) only appears when the trainable layers stay near the identity.
   - Layers that stay near the identity add little to the classifier, so accuracy stays near the encoder-only level (≈ 0.40 on 4×4 MNIST, 4 classes).
-  - Across 42 settings (init, lr, λ, teacher gradient, encoder, readout, observable scale), L1 fidelity and L3 accuracy have Spearman −0.87.
+  - L1 fidelity and L3 accuracy have Spearman −0.87 across the 24 encoder × readout × scale × lr settings of sweep E, and −0.74 across all 42 settings of F1 and E (init, lr, λ, teacher gradient, encoder, readout, observable scale).
   - A paper that reports both high fidelity and high accuracy should be checked for whether the two numbers come from the same runs.
 - **Channel robustness came from the communication scheme.** Superposition coding plus depth-wise aggregation gave the same SNR slope to a 36-parameter classical model (+0.120) as to the quantum eSQFL (+0.121). Test communication-layer claims with a non-quantum model run through the same pipeline.
 - **The multi-depth loss helps shallow depths, not the full model.**
@@ -53,5 +53,5 @@ Durable lessons from reproducing a slimmable, entanglement-controlled QFL scheme
 
 - **CU arrangement within a layer.** This is the remaining unspecified item that was never varied. It could change the fidelity–accuracy frontier.
 - **Learning-rate grid.** The lr optimum sat at the grid edge (0.2) for all models; extend the grid.
-- **Power allocation.** The C5 effect (+0.10, p 0.14) needs more seeds to resolve (rough estimate 15–20, from the observed seed spread; not computed by a formal power analysis).
+- **Power allocation.** The C5 effect (+0.10, p 0.14) needs more seeds to resolve: about a dozen for 80 % power (normal approximation from the observed paired spread, notebook §10.3).
 - **Reuse beyond QML.** Superposition coding with depth-slimmable models is model-agnostic. It is a candidate for any early-exit network over unreliable links, quantum or not.

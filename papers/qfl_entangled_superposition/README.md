@@ -1,6 +1,6 @@
 # Quantum Federated Learning with Entanglement Controlled Circuits and Superposition Coding — Reproduction
 
-**Status:** preliminary multi-seed reproduction (5 seeds, simulation only). Phases 1–5 have passed their audits. Each paper claim is partially supported, unsupported or unresolved; none is fully reproduced (see [Results](#results-obtained-and-comparison-with-the-paper)). A MerLin photonic adaptation and a classical control were also run.
+**Status:** preliminary multi-seed reproduction (5 seeds, simulation only). Phases 1–7 have passed their audits. Each paper claim is partially supported, unsupported or unresolved; none is fully reproduced (see [Results](#results-obtained-and-comparison-with-the-paper)). A MerLin photonic adaptation and a classical control were also run. **Start with [`notebook.ipynb`](notebook.ipynb)**: a claim-by-claim walkthrough that re-runs key experiments live (~3 min on a laptop CPU) and loads the rest from `results/`.
 
 ## Reference and Attribution
 
@@ -89,7 +89,7 @@ papers/qfl_entangled_superposition/
 │   ├── channel.py         # Rayleigh fading, SC power allocation, SD decoding
 │   ├── federated.py       # local SGD, depth-wise aggregation, training loop
 │   └── experiment_logging.py
-├── utils/                 # sweep plans/coordinator/aggregation, comparisons, plots
+├── utils/                 # sweep plans/coordinator/aggregation, comparisons, plots, per-seed export
 ├── tests/                 # 70 tests
 ├── results/               # curated figures, sweep summaries, comparison tables
 ├── models/                # empty (no trained models kept)
@@ -327,7 +327,7 @@ Paired by seed against the classical control (rule frozen in the plan: supported
 | C4/C6 IPFD and lambda | Unsupported | IPFD, IPKD and lambda 0 tie. |
 | C5 optimal power allocation | Unresolved | +0.10 at L3, p = 0.14. |
 
-**No quantum advantage is claimed.** At 36 parameters and equal lr tuning the tested QNNs reach higher full-depth accuracy than the tested classical control in 6 of 9 model x alpha pairs, with no clear separation in the other 3. The control is one hand-designed architecture tuned only in lr (optimum at the grid edge), parameter count is not a capacity measure across model families, the 4-qubit model is itself a small classical simulation, and 5-seed paired tests are underpowered. No extensions were run.
+**No quantum advantage is claimed.** At 36 parameters and equal lr tuning the tested QNNs reach higher full-depth accuracy than the tested classical control in 6 of 9 model x alpha pairs, with no clear separation in the other 3. The control is one hand-designed architecture tuned only in lr (optimum at the grid edge), parameter count is not a capacity measure across model families, the 4-qubit model is itself a small classical simulation, and 5-seed paired tests are underpowered. No extensions were run. For calibration only, the notebook (§8.4) also fits a centralised logistic regression (0.88–0.90) and a small MLP (0.91–0.93) on the raw pixels of the same device data. That reference is not matched (centralised, more parameters, no channel) and shows that the task is far from saturated by any 36-parameter federated model.
 
 ## Photonic Assessment and MerLin Extension
 
@@ -406,7 +406,7 @@ Scaling: the Fock space has C(m+n−1, n) states (56 here), and one MerLin layer
 - **MerLin adaptation scope.** Reduced: α 10 only for tuning; no λ, IPKD, power-allocation or u' sweeps. Simulation only, with ideal components.
 - **Classical control.** One hand-designed architecture, tuned only in lr. Parameter count is not a capacity measure across model families. No quantum advantage is claimed.
 - **Run times.** Wall-clock times come from a laptop CPU with 5 concurrent workers and reflect implementation overhead.
-- **Notebook.** `notebook.ipynb` is still the template notebook (Phase 7).
+- **Notebook.** `notebook.ipynb` re-runs four gate/classical runs and one MerLin run live and checks them against the stored results. Every other result comes from `results/per_seed_final_metrics.csv` and `results/per_round_test_accuracy_s2b.csv`, exported from the git-ignored run directories by `python utils/export_per_seed.py` (needs `outdir/`).
 
 ## Tests
 
