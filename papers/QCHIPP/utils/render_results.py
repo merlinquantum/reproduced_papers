@@ -23,7 +23,7 @@ import json
 import logging
 import re
 import sys
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 import matplotlib
 
@@ -90,7 +90,9 @@ def resolve_run_dir(sweep_dir: Path, recorded: str) -> Path:
     last two components have the same layout, so they resolve the same way.
     """
     recorded_path = Path(recorded)
-    if not recorded_path.is_absolute():
+    # Container paths are POSIX ("/reproduced_papers/..."), which Windows
+    # does not treat as absolute, so check both conventions.
+    if not (recorded_path.is_absolute() or PurePosixPath(recorded).is_absolute()):
         return sweep_dir / recorded_path
     return sweep_dir.joinpath(*recorded_path.parts[-2:])
 

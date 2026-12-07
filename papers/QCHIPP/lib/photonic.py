@@ -40,19 +40,28 @@ def residue_angles(bits: torch.Tensor) -> torch.Tensor:
     return math.pi / 4 + math.pi / 2 * (b1 - b0) + math.pi * b1 * b0
 
 
+# Supported input states, mapped to their unencoded phase-reference mode.
+# The seven-mode state leaves mode 6 unencoded so the six input phases are
+# measured against a physical reference (see ReferencePhotonicQCNN).
+PHASE_REFERENCE_MODES = {(1, 0, 0, 1, 0, 0): None, (1, 0, 0, 1, 0, 0, 0): 6}
+
+
 def _validate_optical_state(n_photons, input_state):
     if not is_strict_int(n_photons) or n_photons != 2:
         raise ValueError(
             "n_photons must be integer 2; one-photon ablation is unsupported"
         )
-    if not isinstance(input_state, (list, tuple)) or len(input_state) != 6:
-        raise ValueError("input_state must contain exactly six integer occupations")
+    if not isinstance(input_state, (list, tuple)) or len(input_state) not in (6, 7):
+        raise ValueError("input_state must contain six or seven integer occupations")
     if any(not is_strict_int(value) or value < 0 for value in input_state):
         raise ValueError("input_state occupations must be nonnegative integers")
     if sum(input_state) != n_photons:
         raise ValueError("input_state photon count must match n_photons")
-    if tuple(input_state) != (1, 0, 0, 1, 0, 0):
-        raise ValueError("input_state must be [1, 0, 0, 1, 0, 0] for this adaptation")
+    if tuple(input_state) not in PHASE_REFERENCE_MODES:
+        raise ValueError(
+            "input_state must be [1, 0, 0, 1, 0, 0] or [1, 0, 0, 1, 0, 0, 0] "
+            "for this adaptation"
+        )
 
 
 def _validate_shots(module, shots):
@@ -65,20 +74,21 @@ def _validate_shots(module, shots):
 
 
 class PhotonicCell(nn.Module):
-    """Six-mode mesh/angle/mesh filter with classical measured pooling.
+    """Mesh/angle/mesh filter on six encoded modes, with measured pooling.
 
     Parameters
     ----------
     n_photons : int
         Must be 2. Default value is 2; one-photon ablations are unsupported.
     input_state : list of int or tuple of int
-        Must be (1, 0, 0, 1, 0, 0). Default value is (1, 0, 0, 1, 0, 0).
+        (1, 0, 0, 1, 0, 0), or (1, 0, 0, 1, 0, 0, 0) to add an unencoded
+        seventh reference mode. Default value is (1, 0, 0, 1, 0, 0).
     """
 
     def __init__(self, n_photons=2, input_state=(1, 0, 0, 1, 0, 0)):
         super().__init__()
         _validate_optical_state(n_photons, input_state)
-        builder = ml.CircuitBuilder(n_modes=6)
+        builder = ml.CircuitBuilder(n_modes=len(input_state))
         builder.add_entangling_layer()
         builder.add_angle_encoding(modes=list(range(6)), scale=1.0)
         builder.add_entangling_layer()
@@ -125,7 +135,7 @@ class PhotonicQCNN(nn.Module):
     n_photons : int
         Must be 2. Default value is 2; other photon counts are unsupported.
     input_state : sequence of int
-        Fixed six-mode occupations. Default value is (1, 0, 0, 1, 0, 0).
+        A key of ``PHASE_REFERENCE_MODES``. Default value is (1, 0, 0, 1, 0, 0).
 
     Notes
     -----
@@ -140,6 +150,7 @@ class PhotonicQCNN(nn.Module):
         _validate_optical_state(n_photons, input_state)
         self.n_photons = n_photons
         self.input_state = tuple(input_state)
+        self.phase_reference_mode = PHASE_REFERENCE_MODES[self.input_state]
         self.stage1 = PhotonicCell(n_photons, self.input_state)
         self.stage2 = PhotonicCell(n_photons, self.input_state)
         self.readout = nn.Linear(3, 1)
@@ -174,28 +185,6 @@ class PhotonicQCNN(nn.Module):
         return self.readout(self.stage2(pooled_angles, shots=shots)).squeeze(-1)
 
 
-class ReferencePhotonicCell(PhotonicCell):
-    """Encode six phases against a seventh, unencoded optical reference mode."""
-
-    def __init__(self):
-        nn.Module.__init__(self)
-        builder = ml.CircuitBuilder(n_modes=7)
-        builder.add_entangling_layer()
-        builder.add_angle_encoding(modes=list(range(6)), scale=1.0)
-        builder.add_entangling_layer()
-        # Deliberate seven-mode state, not a silent repair of the legacy state.
-        self.quantum = ml.QuantumLayer(
-            input_size=6,
-            builder=builder,
-            input_state=[1, 0, 0, 1, 0, 0, 0],
-            n_photons=2,
-            measurement_strategy=ml.MeasurementStrategy.probs(
-                computation_space=ml.ComputationSpace.FOCK
-            ),
-        )
-        self.projection = nn.Linear(self.quantum.output_size, 3)
-
-
 class ReferencePhotonicQCNN(PhotonicQCNN):
     """Information-corrected partial adaptation with two-photon reference cells.
 
@@ -209,9 +198,5 @@ class ReferencePhotonicQCNN(PhotonicQCNN):
     """
 
     def __init__(self):
-        nn.Module.__init__(self)
-        self.n_photons = 2
-        self.input_state = (1, 0, 0, 1, 0, 0, 0)
-        self.stage1 = ReferencePhotonicCell()
-        self.stage2 = ReferencePhotonicCell()
-        self.readout = nn.Linear(3, 1)
+        # Deliberate seven-mode state, not a silent repair of the legacy state.
+        super().__init__(input_state=(1, 0, 0, 1, 0, 0, 0))

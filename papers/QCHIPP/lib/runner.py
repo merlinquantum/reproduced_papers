@@ -76,7 +76,6 @@ def _initial_status(cfg: dict, run_dir: Path) -> dict:
 
 
 def _photonic_metadata(model, cfg: dict) -> dict:
-    name = cfg["model"]["name"]
     return {
         "status": "PARTIAL_MERLIN_TRANSLATION",
         "computation_space": "FOCK",
@@ -84,7 +83,7 @@ def _photonic_metadata(model, cfg: dict) -> dict:
         "n_photons": model.n_photons,
         "n_modes": len(model.input_state),
         "input_state": list(model.input_state),
-        "phase_reference_mode": 6 if name == "merlin_reference" else None,
+        "phase_reference_mode": model.phase_reference_mode,
         "encoding": (
             "residue-local QRAC angles, phase scale 1; measured features "
             "re-encoded at pi"
