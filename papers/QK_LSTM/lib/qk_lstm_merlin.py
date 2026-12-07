@@ -94,7 +94,9 @@ class PhotonicFidelityKernel(nn.Module):
 
         # Building the kernel must not consume the global torch RNG, so seeded
         # model initialisation stays identical to the qubit and RBF variants.
-        with torch.random.fork_rng():
+        # Only the CPU generator is forked: forking CUDA generators fails on a
+        # machine whose GPU is visible but unusable (e.g. a too-old driver).
+        with torch.random.fork_rng(devices=[]):
             builder = ml.CircuitBuilder(n_modes=n_modes)
             builder.add_entangling_layer(trainable=False, seed=self.mesh_seeds[0])
             builder.add_angle_encoding(

@@ -3,6 +3,7 @@ from __future__ import annotations
 import numpy as np
 import pytest
 import torch
+from common import requires_dataset
 from lib.metrics import regression_metrics
 from lib.models import (
     RidgeWindowRegressor,
@@ -111,6 +112,7 @@ def test_regression_metrics_match_definitions():
     assert metrics["r2"] == pytest.approx(1 - 8 / np.sum((y_true - y_true.mean()) ** 2))
 
 
+@requires_dataset
 def test_target_that_is_also_an_input_feature(tmp_path):
     """Known-answer configuration (target PM2.5, horizon 0) must load and score."""
     from common import load_runtime_ready_config

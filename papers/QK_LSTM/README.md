@@ -392,7 +392,8 @@ cd papers/QK_LSTM
 ../../.venv/bin/python -m pytest -q
 ```
 
-The 43 tests cover:
+The 43 tests cover the items below. Five of them (two closed-form baseline runs, the target-as-feature check and the two end-to-end runs) read `city_day.csv` and are skipped with a reason when it is not placed, as in CI.
+
 - kernel correctness against a dense simulation, plus fidelity properties;
 - text-circuit factorisation;
 - autograd vs parameter-shift gradients;

@@ -8,7 +8,7 @@ import merlin as ml
 import numpy as np
 import pytest
 import torch
-from common import PROJECT_DIR
+from common import PROJECT_DIR, requires_dataset
 from lib.models import (
     build_torch_model,
     count_trainable_parameters,
@@ -165,6 +165,7 @@ def test_forward_backward_and_gradient_reaches_compression():
     )
 
 
+@requires_dataset
 def test_reduced_merlin_run_through_shared_runtime(tmp_path):
     from runtime_lib import run_from_project
 

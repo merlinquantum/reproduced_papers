@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 
 import pytest
-from common import build_project_cli_parser, load_runtime_ready_config
+from common import build_project_cli_parser, load_runtime_ready_config, requires_dataset
 
 
 def test_cli_help_exits_cleanly():
@@ -13,6 +13,7 @@ def test_cli_help_exits_cleanly():
     assert exc.value.code == 0
 
 
+@requires_dataset
 @pytest.mark.parametrize("model_type", ["persistence", "ridge"])
 def test_closed_form_baselines_write_evidence(tmp_path, model_type):
     from lib import runner as qk_runner

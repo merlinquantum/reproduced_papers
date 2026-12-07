@@ -4,11 +4,12 @@ import json
 import os
 from pathlib import Path
 
-from common import PROJECT_DIR
+from common import PROJECT_DIR, requires_dataset
 
 from runtime_lib import run_from_project
 
 
+@requires_dataset
 def test_reduced_qklstm_run_through_shared_runtime(tmp_path):
     """One-epoch Q-B run on 16 training windows, end to end via the runtime."""
     original_cwd = Path.cwd()
