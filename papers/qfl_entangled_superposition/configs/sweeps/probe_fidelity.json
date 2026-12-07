@@ -1,0 +1,155 @@
+{
+  "sweep_id": "probe_fidelity",
+  "purpose": "Exploratory single-seed probe (seed 0, alpha 10, 17 dB, lr 0.2 unless noted) of fidelity-to-full-depth causes logged in LOG.md: initialisation, lambda, teacher gradient, observable scale. Not evidence; used only to choose the grid of a declared multi-seed sweep.",
+  "seeds": [
+    0
+  ],
+  "workers": 5,
+  "selection": null,
+  "comparisons": [],
+  "candidates": [
+    {
+      "name": "uniform2pi_lam0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        }
+      }
+    },
+    {
+      "name": "normal0.5_lam0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.5
+        }
+      }
+    },
+    {
+      "name": "identity_lam0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.0
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.01_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.01
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        }
+      }
+    },
+    {
+      "name": "uniform2pi_lam0.5",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2,
+          "balance_lambda": 0.5
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.1",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2,
+          "balance_lambda": 0.1
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.5",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2,
+          "balance_lambda": 0.5
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        }
+      }
+    },
+    {
+      "name": "uniform2pi_lam0.01_teacher_grad",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2,
+          "teacher_detached": false
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.01_scale5",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "observable_scale": 5.0
+        }
+      }
+    }
+  ]
+}

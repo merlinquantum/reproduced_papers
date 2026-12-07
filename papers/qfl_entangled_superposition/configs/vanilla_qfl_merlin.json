@@ -1,0 +1,6 @@
+{
+  "description": "MerLin photonic ADAPTATION of the Vanilla QFL baseline: fixed-mixing blocks (phase_fixed_mixing), full-depth training, single-message uplink, near-identity init N(0, 0.1^2), lr 0.01.",
+  "model": {"backend": "merlin", "architecture": "phase_fixed_mixing", "init": "normal", "init_scale": 0.1},
+  "training": {"distillation": "none", "loss_depths": "full_only"},
+  "federated": {"scheme": "single_message"}
+}

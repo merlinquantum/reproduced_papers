@@ -1,0 +1,747 @@
+{
+  "sweep_id": "main_comparison_init_normal0.1",
+  "purpose": "E1/E2/E3 and sensitivity: eSQFL accuracy vs average SNR and Dirichlet alpha (Fig. 4), eSQFL vs Vanilla QFL (Fig. 5), CU gates vs Vanilla SQNN (Fig. 6), ideal-channel control, and u' sensitivity. Fixed: u'=2.0 (except the sensitivity candidates), L=3, 100 rounds, E=10, lambda=0.01. Every candidate starts from N(0, 0.1^2) (near-identity init, chosen by the user after sweep F1); lr is the paper's 0.01.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 5,
+  "selection": null,
+  "comparisons": [
+    {
+      "name": "esqfl_vs_vanilla_qfl_a0.1_L3",
+      "a": "esqfl_snr17_a0.1",
+      "b": "vanilla_qfl_snr17_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a0.1_L1",
+      "a": "esqfl_snr17_a0.1",
+      "b": "vanilla_qfl_snr17_a0.1",
+      "metric": "final_test.accuracy[0]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a0.1_L3",
+      "a": "esqfl_snr17_a0.1",
+      "b": "vanilla_sqnn_snr17_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a0.1_entropy_L2",
+      "a": "esqfl_snr17_a0.1",
+      "b": "vanilla_sqnn_snr17_a0.1",
+      "metric": "final_test.entanglement_entropy[1]"
+    },
+    {
+      "name": "esqfl_vs_ideal_channel_a0.1_L3",
+      "a": "esqfl_snr17_a0.1",
+      "b": "esqfl_ideal_channel_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_snr19_vs_snr11_a0.1_L3",
+      "a": "esqfl_snr19_a0.1",
+      "b": "esqfl_snr11_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a1_L3",
+      "a": "esqfl_snr17_a1",
+      "b": "vanilla_qfl_snr17_a1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a1_L1",
+      "a": "esqfl_snr17_a1",
+      "b": "vanilla_qfl_snr17_a1",
+      "metric": "final_test.accuracy[0]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a1_L3",
+      "a": "esqfl_snr17_a1",
+      "b": "vanilla_sqnn_snr17_a1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a1_entropy_L2",
+      "a": "esqfl_snr17_a1",
+      "b": "vanilla_sqnn_snr17_a1",
+      "metric": "final_test.entanglement_entropy[1]"
+    },
+    {
+      "name": "esqfl_vs_ideal_channel_a1_L3",
+      "a": "esqfl_snr17_a1",
+      "b": "esqfl_ideal_channel_a1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_snr19_vs_snr11_a1_L3",
+      "a": "esqfl_snr19_a1",
+      "b": "esqfl_snr11_a1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a10_L3",
+      "a": "esqfl_snr17_a10",
+      "b": "vanilla_qfl_snr17_a10",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a10_L1",
+      "a": "esqfl_snr17_a10",
+      "b": "vanilla_qfl_snr17_a10",
+      "metric": "final_test.accuracy[0]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a10_L3",
+      "a": "esqfl_snr17_a10",
+      "b": "vanilla_sqnn_snr17_a10",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a10_entropy_L2",
+      "a": "esqfl_snr17_a10",
+      "b": "vanilla_sqnn_snr17_a10",
+      "metric": "final_test.entanglement_entropy[1]"
+    },
+    {
+      "name": "esqfl_vs_ideal_channel_a10_L3",
+      "a": "esqfl_snr17_a10",
+      "b": "esqfl_ideal_channel_a10",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_snr19_vs_snr11_a10_L3",
+      "a": "esqfl_snr19_a10",
+      "b": "esqfl_snr11_a10",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_uprime1_a10_L3",
+      "a": "esqfl_uprime1_snr17_a10",
+      "b": "vanilla_qfl_uprime1_snr17_a10",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_uprime3_a10_L3",
+      "a": "esqfl_uprime3_snr17_a10",
+      "b": "vanilla_qfl_uprime3_snr17_a10",
+      "metric": "final_test.accuracy[-1]"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "esqfl_snr11_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 11.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr13_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 13.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr15_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 15.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr17_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr19_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 19.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_snr17_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "scheme": "single_message",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "rotation_cnot"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "vanilla_sqnn_snr17_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "rotation_cnot"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "esqfl_ideal_channel_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "scheme": "ideal"
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr11_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 11.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr13_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 13.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr15_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 15.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr17_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr19_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 19.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_snr17_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "scheme": "single_message",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "rotation_cnot"
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_sqnn_snr17_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "rotation_cnot"
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_ideal_channel_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "scheme": "ideal"
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr11_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 11.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr13_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 13.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr15_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 15.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr19_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 19.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "scheme": "single_message",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "rotation_cnot"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_sqnn_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "rotation_cnot"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_ideal_channel_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "scheme": "ideal"
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_uprime1_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 1.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_uprime1_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 1.0
+          },
+          "scheme": "single_message"
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "rotation_cnot"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_uprime3_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 3.0
+          }
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_uprime3_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 3.0
+          },
+          "scheme": "single_message"
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "rotation_cnot"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    }
+  ],
+  "expected_runs": 140
+}

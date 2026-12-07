@@ -1,0 +1,19 @@
+{
+  "sweep_id": "coordinator_smoke",
+  "purpose": "Reduced 2x2 sweep that only checks the coordinator, aggregation and logging contract. Not a result.",
+  "seeds": [0, 1],
+  "workers": 2,
+  "selection": {
+    "metric": "final_validation.accuracy[-1]",
+    "direction": "maximize",
+    "tie_tolerance": 0.005,
+    "groups": {"all": ["esqfl", "vanilla_qfl"]}
+  },
+  "comparisons": [
+    {"name": "esqfl_vs_vanilla_qfl", "a": "esqfl", "b": "vanilla_qfl", "metric": "final_test.accuracy[-1]"}
+  ],
+  "candidates": [
+    {"name": "esqfl", "overrides": {"dataset": {"num_devices": 3, "validation_size": 200}, "training": {"rounds": 2, "local_iterations": 2}}},
+    {"name": "vanilla_qfl", "overrides": {"dataset": {"num_devices": 3, "validation_size": 200}, "training": {"rounds": 2, "local_iterations": 2, "distillation": "none", "loss_depths": "full_only"}, "model": {"architecture": "rotation_cnot"}, "federated": {"scheme": "single_message"}}}
+  ]
+}

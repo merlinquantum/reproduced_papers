@@ -1,0 +1,18 @@
+{
+  "description": "Entangled slimmable QFL with superposition coding (arXiv 2212.01732)",
+  "arguments": [
+    {"flags": ["--rounds"], "help": "Communication rounds T (paper: 100)", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "training.rounds"}},
+    {"flags": ["--local-iterations"], "help": "Local SGD iterations E per round (paper: 10)", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "training.local_iterations"}},
+    {"flags": ["--lr"], "help": "Base learning rate eta_1 (paper: 0.01)", "type": "float", "default": null, "apply": {"kind": "config_path", "path": "training.lr"}},
+    {"flags": ["--balance-lambda"], "help": "Cross-entropy weight lambda in the IPFD mix", "type": "float", "default": null, "apply": {"kind": "config_path", "path": "training.balance_lambda"}},
+    {"flags": ["--lambda-on"], "help": "Term that lambda multiplies: cross_entropy (Eq. 12) or distillation (Sec. VI-B text)", "type": "str", "choices": ["cross_entropy", "distillation"], "default": null, "apply": {"kind": "config_path", "path": "training.lambda_on"}},
+    {"flags": ["--distillation"], "help": "Inter-depth regulariser", "type": "str", "choices": ["fidelity", "kl", "none"], "default": null, "apply": {"kind": "config_path", "path": "training.distillation"}},
+    {"flags": ["--backend"], "help": "Model backend: statevector (gate-model reproduction), merlin (photonic adaptation) or classical (Phase 5 classical control)", "type": "str", "choices": ["statevector", "merlin", "classical"], "default": null, "apply": {"kind": "config_path", "path": "model.backend"}},
+    {"flags": ["--architecture"], "help": "Layer type: cu (eSQNN) or rotation_cnot (Vanilla SQNN) for statevector; mzi_mesh or phase_fixed_mixing for merlin; ring_residual for classical", "type": "str", "choices": ["cu", "rotation_cnot", "mzi_mesh", "phase_fixed_mixing", "ring_residual"], "default": null, "apply": {"kind": "config_path", "path": "model.architecture"}},
+    {"flags": ["--scheme"], "help": "Uplink scheme", "type": "str", "choices": ["superposition_coding", "single_message", "ideal"], "default": null, "apply": {"kind": "config_path", "path": "federated.scheme"}},
+    {"flags": ["--alpha"], "help": "Dirichlet concentration of the device label split", "type": "float", "default": null, "apply": {"kind": "config_path", "path": "dataset.dirichlet_alpha"}},
+    {"flags": ["--snr-db"], "help": "Average SNR in dB (paper: 11-19)", "type": "float", "default": null, "apply": {"kind": "config_path", "path": "federated.channel.avg_snr_db"}},
+    {"flags": ["--rate-threshold"], "help": "SINR threshold u' of the code rate", "type": "float", "default": null, "apply": {"kind": "config_path", "path": "federated.channel.rate_threshold_sinr"}},
+    {"flags": ["--num-devices"], "help": "Number of devices N (paper: 10)", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "dataset.num_devices"}}
+  ]
+}

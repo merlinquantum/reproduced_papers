@@ -1,0 +1,4 @@
+{
+  "description": "eSQFL with inplace KL distillation (IPKD) instead of IPFD (paper Fig. 7 comparison).",
+  "training": {"distillation": "kl"}
+}
