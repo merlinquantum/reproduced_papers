@@ -1,0 +1,64 @@
+{
+  "description": "MerLin adaptation, SMOKE of photonic_pqk_design_merlin.json (not a paper setting): QFMNIST d=8 and hidden manifold diff m=13; PhotonicBeamSplitter, 2 photons, 1 layer; PQK Gaussian N1, Matern 3/2 C2, RationalQuadratic N2; SVR / SVC; 3 Optuna trials; Gram matrices saved. 6 studies.",
+  "experiment": {
+    "name": "photonic_pqk_design_smoke_merlin",
+    "sweep_id": null,
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "qfmnist",
+      "variables": [
+        8
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "PhotonicBeamSplitter"
+  ],
+  "num_photons": [
+    2
+  ],
+  "num_layers": [
+    1
+  ],
+  "kernels": [
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "C2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "N2"
+    }
+  ],
+  "methods": [
+    "SVR",
+    "SVC"
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": []
+  },
+  "hpo": {
+    "n_trials": 3
+  },
+  "artifacts": {
+    "save_gram_matrices": true
+  }
+}

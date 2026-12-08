@@ -1,0 +1,71 @@
+{
+  "description": "MerLin adaptation, SMOKE of the full photonic grid (not a paper setting): Friedman d=5, two curves diff D=13 and QFMNIST d=2 (3 modes, so 5 photons are not enumerated); PhotonicMesh and PhotonicBeamSplitter, 2 or 5 photons, 8 layers; FQK and PQK C12, N1, N12 (Gaussian outer kernel); 3 Optuna trials, no classical baseline. 64 studies.",
+  "experiment": {
+    "name": "photonic_smoke_full_merlin",
+    "sweep_id": null,
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        2
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "PhotonicMesh",
+    "PhotonicBeamSplitter"
+  ],
+  "num_photons": [
+    2,
+    5
+  ],
+  "num_layers": [
+    8
+  ],
+  "kernels": [
+    {
+      "family": "FQK"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N12"
+    }
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": [
+      "gaussian"
+    ]
+  },
+  "hpo": {
+    "n_trials": 3
+  }
+}

@@ -1,0 +1,42 @@
+# Local working notes of the reproduction (LOG.md, CONFLUENCE.md, FEEDBACK.md
+# and VISITED_URLS.md are already ignored by the root .gitignore).
+ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md
+
+# Validation runs on reduced grids, superseded by the full grids in README.md.
+results/reduced_grid_*
+results/photonic_stage_a_*
+
+# Report deck (ppt-master project, internal; not part of the reproduction).
+presentation/
+
+# Intermediate analysis tables and appendix figures that README.md and
+# notebook.ipynb do not use; kept locally only. Every per-study table
+# (results/*_studies.csv.gz) stays in the repository.
+results/fair_comparison_pool_scores.csv
+results/fair_comparison_rbf_rerun_check.csv
+results/fair_comparison_timing.csv
+results/fair_comparison_verdict.json
+results/importance_offset0_importances.csv
+results/iteration_cap_check_reduced.csv
+results/original_grid_offset0_iteration_cap.csv
+results/original_grid_offset0_model_summary.csv
+results/original_grid_offset0_per_circuit.csv
+results/photonic_full_offset0_concentration_trend.csv
+results/photonic_full_offset0_correlations.csv
+results/photonic_full_offset0_encoding_summary.csv
+results/photonic_full_offset0_fig7_correlations_qfmnist.png
+results/photonic_full_offset0_figG11_correlations.png
+results/photonic_full_offset0_fqk_concentration.png
+results/photonic_full_offset0_gram_class_effect.csv
+results/photonic_full_offset0_gram_concentration.csv
+results/photonic_full_offset0_overfitting.csv
+results/photonic_full_offset0_photonic_best_by_kernel.csv
+results/photonic_full_offset0_photonic_per_encoding.csv
+results/photonic_full_offset0_score_correlations.csv
+results/photonic_importance_offset0_importance_medians.csv
+results/photonic_importance_offset0_importance_we_check.csv
+results/photonic_importance_offset0_importances.csv
+results/photonic_pqk_design_offset0_figG21_gram_qfmnist_d8.png
+results/photonic_pqk_design_offset0_figG22_gram_qfmnist_d8.png
+results/pqk_design_offset0_figG21_gram_qfmnist_d8.png
+results/pqk_design_offset0_figG22_gram_qfmnist_d8.png
