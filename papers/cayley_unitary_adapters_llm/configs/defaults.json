@@ -1,5 +1,5 @@
 {
-    "description": "Lightweight smoke run: original SmolLM2-135M (fp32, CPU), one 2-qubit sign-constrained Cayley adapter on layer 9 up_proj, self-distillation teacher, 60K-token training mix, WikiText test limited to 2 documents. Exercises the full pipeline; not a reproduction result.",
+    "description": "Lightweight smoke run: original SmolLM2-135M (fp32, CPU), one 2-qubit sign-constrained Cayley adapter on layer 9 up_proj, self-distillation teacher, 24K-token training mix, WikiText test limited to 2 documents. Exercises the full pipeline; not a reproduction result.",
     "experiment": {
         "id": "smoke",
         "kind": "train_adapter",
@@ -54,7 +54,7 @@
             "squad": 0.01,
             "boolq_train": 0.01
         },
-        "total_tokens": 60000,
+        "total_tokens": 24000,
         "seq_len": 256,
         "validation_sequences": 8,
         "seed": 0,

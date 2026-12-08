@@ -7,6 +7,7 @@ manifest="$1"; root="$2"
 unset HF_TOKEN HUGGING_FACE_HUB_TOKEN
 failures=0
 tail -n +2 "$manifest" | while IFS=$'\t' read -r slug kind repo rev path size htype hash; do
+  hash="${hash%$'\r'}"  # tolerate a manifest checked out with CRLF line endings
   prefix=""; [ "$kind" = "datasets" ] && prefix="datasets/"
   dest="$root/$slug/$path"; mkdir -p "$(dirname "$dest")"
   url="https://huggingface.co/${prefix}${repo}/resolve/${rev}/${path}"

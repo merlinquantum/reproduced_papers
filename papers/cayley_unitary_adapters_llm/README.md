@@ -94,8 +94,8 @@ the CUDA build of torch 2.4.1 first on a GPU machine.
 # From the repo root
 python implementation.py --paper cayley_unitary_adapters_llm --help
 
-# Smoke run (~1.5 min on CPU): original SmolLM2-135M, one 2-qubit adapter,
-# 60K training tokens, WikiText limited to 2 documents. Not a result.
+# Smoke run (~1 min on CPU): original SmolLM2-135M, one 2-qubit adapter,
+# 24K training tokens, WikiText limited to 2 documents. Not a result.
 # Needs the first data download (4.55 GB, see Data); without it the run stops
 # with a message pointing there.
 python implementation.py --paper cayley_unitary_adapters_llm --config configs/defaults.json
