@@ -1,5 +1,5 @@
 {
-  "description": "Phase 4 MerLin DIAGNOSTIC (basis phases re-uploaded before every layer; not the paper's Frozen Lake model) (linear optics, 6 modes, 3 photons, threshold detectors) of e1_frozenlake_l15_codefaithful: identical environment, training and evaluation settings; only the Q-function changes (LOG.md, Phase 4 Adaptation Plan).",
+  "description": "Phase 4 MerLin DIAGNOSTIC (basis phases re-uploaded before every layer; not the paper's Frozen Lake model) (linear optics, 6 modes, 3 photons, threshold detectors) of e1_frozenlake_l15_codefaithful: identical environment, training and evaluation settings; only the Q-function changes.",
   "experiment": {
     "id": "E1",
     "arm": "pqc_l15_merlin_reupload",

@@ -1,4 +1,4 @@
-Declared rule (Phase 5 Comparison Plan, LOG.md): per model, metric = median over the 5 selection agents (seeds 100-104) of the 0-based solve episode, unsolved censored at 5000; direction: lower is better; split: online interaction on selection seeds (evaluation seeds 0-9 are disjoint); checkpoint: final (agents stop at solve); aggregation: median over agents; tie tolerance 5% of the best median, ties go to the smaller batch, then the smaller target interval.
+Declared rule (fixed before the tuning-grid runs): per model, metric = median over the 5 selection agents (seeds 100-104) of the 0-based solve episode, unsolved censored at 5000; direction: lower is better; split: online interaction on selection seeds (evaluation seeds 0-9 are disjoint); checkpoint: final (agents stop at solve); aggregation: median over agents; tie tolerance 5% of the best median, ties go to the smaller batch, then the smaller target interval.
 
 | Model | Params | Batch | Target update | Median episodes | Solved (of 5) | Status |
 |---|---:|---:|---:|---:|---:|---|

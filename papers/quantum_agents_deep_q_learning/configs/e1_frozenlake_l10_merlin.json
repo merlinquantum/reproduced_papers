@@ -1,5 +1,5 @@
 {
-  "description": "Phase 4 MerLin adaptation (linear optics, 6 modes, 3 photons, threshold detectors) of e1_frozenlake_l10_codefaithful: identical environment, training and evaluation settings; only the Q-function changes (LOG.md, Phase 4 Adaptation Plan).",
+  "description": "Phase 4 MerLin adaptation (linear optics, 6 modes, 3 photons, threshold detectors) of e1_frozenlake_l10_codefaithful: identical environment, training and evaluation settings; only the Q-function changes.",
   "experiment": {
     "id": "E1",
     "arm": "pqc_l10_merlin",

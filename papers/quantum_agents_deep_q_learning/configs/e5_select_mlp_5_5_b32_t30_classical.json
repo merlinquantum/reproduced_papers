@@ -1,5 +1,5 @@
 {
-  "description": "Phase 5 selection grid (LOG.md, Phase 5 Comparison Plan): mlp_5_5 from e4_cartpole_mlp_5_5_codefaithful, batch 32, target update every 30; selection seeds 100-104.",
+  "description": "Phase 5 selection grid (rule in the README tuning-grid sweep section): mlp_5_5 from e4_cartpole_mlp_5_5_codefaithful, batch 32, target update every 30; selection seeds 100-104.",
   "experiment": {
     "id": "E5-select",
     "arm": "mlp_5_5_b32_t30",

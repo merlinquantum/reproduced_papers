@@ -1,5 +1,5 @@
 {
-  "description": "Phase 5 selection grid (LOG.md, Phase 5 Comparison Plan): pqc_l25 from e4_cartpole_pqc_l25_codefaithful, batch 16, target update every 1; selection seeds 100-104.",
+  "description": "Phase 5 selection grid (rule in the README tuning-grid sweep section): pqc_l25 from e4_cartpole_pqc_l25_codefaithful, batch 16, target update every 1; selection seeds 100-104.",
   "experiment": {
     "id": "E5-select",
     "arm": "pqc_l25_b16_t1",

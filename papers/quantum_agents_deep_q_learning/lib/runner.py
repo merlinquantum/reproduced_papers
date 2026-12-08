@@ -217,7 +217,7 @@ def train_and_evaluate(cfg: dict[str, Any], run_dir: Path) -> None:
         }
         if result.q_star_mae is not None:
             # Fig. 3b uses the 44 non-terminal pairs: with U[-0.05, 0.05] init this gives the
-            # paper's starting MAE of 0.54 (64 pairs would give 0.47). See LOG.md.
+            # paper's starting MAE of 0.54 (64 pairs would give 0.47).
             plot_q_star_mae(
                 result.q_star_mae["nonterminal_44"],
                 f"{experiment.get('arm')}: MAE to Q* over 44 non-terminal (s, a) pairs",

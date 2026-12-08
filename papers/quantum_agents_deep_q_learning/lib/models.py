@@ -135,7 +135,7 @@ class PQCQFunction(nn.Module):
         )
         # Variational angles ~ U[low, high]. Reference code: U[0, pi] for Cart Pole; Keras
         # RandomUniform default U[-0.05, 0.05] for Frozen Lake, which reproduces the paper's
-        # initial MAE of 0.54 in Fig. 3b (LOG.md). Input and output weights start at 1.
+        # initial MAE of 0.54 in Fig. 3b. Input and output weights start at 1.
         theta_low = float(require(cfg, "model.theta_init.low"))
         theta_high = float(require(cfg, "model.theta_init.high"))
         theta = _uniform(

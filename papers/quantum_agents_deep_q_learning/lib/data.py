@@ -10,7 +10,7 @@ that produces or stores those transitions:
   and yields replay batches; used to check the data pipeline (Phase 2) and in
   tests. Training itself fills the memory with epsilon-greedy actions.
 
-Environment facts (verified against gym 0.17.2 source, see LOG.md):
+Environment facts (verified against the gym 0.17.2 source):
 
 * CartPole-v0: 200-step limit, solved at mean score >= 195 over 100 episodes.
 * FrozenLake: the paper's FrozenLake-v0 is FrozenLake-v1 in Gymnasium; the

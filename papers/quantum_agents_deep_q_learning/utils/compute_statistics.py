@@ -4,7 +4,7 @@ Reads only structured artifacts (``sweep_status.json``, ``metrics.json``,
 ``scores.npz``) from the batch folders given on the command line and writes
 ``statistics.json`` and ``statistics.md`` to ``--output-dir``.
 
-Statistics (Fair Baseline Plan, LOG.md):
+Statistics (fair-baseline plan):
 
 * episodes-to-solve per agent: 0-based solve episode index (reference-code
   ``env_solved_at``), unsolved agents censored at the episode cap;

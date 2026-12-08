@@ -5,7 +5,7 @@ batches and the code-faithful qubit batches (passed on the command line), and
 writes ``merlin_comparison.json``, ``merlin_comparison.md`` and
 ``fig_merlin_vs_qubit.png`` to ``--output-dir``.
 
-Statistics follow the Phase 4 Adaptation Plan (LOG.md): per config solved
+Statistics follow the Phase 4 adaptation plan: per config solved
 fraction, mean episodes to solve (0-based, unsolved censored at 5000) with a
 95% percentile bootstrap interval (10000 resamples, fixed seed), two-sided
 Mann-Whitney U on censored episodes ("no clear separation" when p > 0.05),
@@ -136,7 +136,7 @@ def pair(merlin: dict, qubit: dict, rng) -> dict:
 
 
 def criteria(results: dict) -> dict:
-    """Preservation criteria declared in the Phase 4 Adaptation Plan (LOG.md)."""
+    """Preservation criteria declared in the Phase 4 adaptation plan."""
     cp = results["pairs"]
 
     def solved(name: str) -> int:

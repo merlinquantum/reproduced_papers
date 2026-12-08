@@ -3,7 +3,7 @@
 merlinquantum==0.4.2
 torch>=2.4
 numpy>=1.26
-# Environment package; dynamics verified equal to the authors' gym 0.17.2 (see LOG.md).
+# Environment package; dynamics verified equal to the authors' gym 0.17.2 (see README, Data).
 gymnasium==1.4.0
 matplotlib>=3.8
 pytest

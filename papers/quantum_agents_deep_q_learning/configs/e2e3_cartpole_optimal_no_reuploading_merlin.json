@@ -1,5 +1,5 @@
 {
-  "description": "Phase 4 MerLin adaptation (linear optics, 6 modes, 3 photons, threshold detectors) of e2e3_cartpole_optimal_no_reuploading_codefaithful: identical environment, training and evaluation settings; only the Q-function changes (LOG.md, Phase 4 Adaptation Plan).",
+  "description": "Phase 4 MerLin adaptation (linear optics, 6 modes, 3 photons, threshold detectors) of e2e3_cartpole_optimal_no_reuploading_codefaithful: identical environment, training and evaluation settings; only the Q-function changes.",
   "experiment": {
     "id": "E2",
     "arm": "optimal_no_reuploading_merlin",

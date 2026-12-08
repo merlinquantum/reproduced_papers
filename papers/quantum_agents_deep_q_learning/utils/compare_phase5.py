@@ -1,4 +1,4 @@
-"""Phase 5: parameter-matched PQC vs NN comparison (frozen protocol in LOG.md).
+"""Phase 5: parameter-matched PQC vs NN comparison (protocol fixed before the runs).
 
 Reads only structured artifacts (``sweep_status.json``, ``metrics.json``) of
 the batches given with ``--batches`` and the selections written by

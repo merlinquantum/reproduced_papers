@@ -3,8 +3,8 @@
 This is a Phase 4 *adaptation*, not part of the reproduction. It keeps the
 scientific role of the paper's circuit (bounded per-action outputs whose range
 is matched by output weights, data re-uploading with trainable input scaling)
-and replaces the qubit gates by linear optics (LOG.md, Phase 4 Photonic
-Assessment and Adaptation Plan).
+and replaces the qubit gates by linear optics (README, "Photonic Assessment and
+MerLin Extension").
 
 Circuit on ``n_modes`` modes with ``n_photons`` photons (default 6 modes,
 3 photons, input state ``[1, 0, 1, 0, 1, 0]``)::
@@ -227,7 +227,7 @@ class MerlinQFunction(nn.Module):
             self.encoding_activation = None
             # Re-uploading the basis phases is not in the paper's Frozen Lake model; it is
             # the Phase 4 diagnostic for the expressivity limit of a single phase encoding
-            # in linear optics (LOG.md, Phase 4 amendment).
+            # in linear optics.
             self.data_reuploading = bool(require(cfg, "model.data_reuploading"))
             train_input_weights = False
             if bool(require(cfg, "model.train_input_weights")):

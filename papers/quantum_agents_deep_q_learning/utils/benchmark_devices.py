@@ -1,7 +1,7 @@
 """Time vectorised DQN training on one device for several agent counts.
 
 Used to decide whether the remote L4 GPU or CPU workers run each experiment
-(LOG.md, Remote-execution decision). Each measurement trains ``--agents``
+Each measurement trains ``--agents``
 agents of the given config for ``--episodes`` episodes and reports the cost
 per lockstep iteration and per agent-environment-step.
 

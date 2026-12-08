@@ -1,6 +1,6 @@
 """Phase 5: apply the predeclared selection rule to the tuning-grid batches.
 
-Rule (LOG.md, Phase 5 Comparison Plan): for each model, the metric is the
+Rule (fixed before the tuning-grid runs): for each model, the metric is the
 median over the 5 selection agents (seeds 100-104) of the 0-based solve
 episode index, unsolved agents censored at 5000; lower is better. Candidates
 whose median is within 5% of the best median are tied; among tied candidates

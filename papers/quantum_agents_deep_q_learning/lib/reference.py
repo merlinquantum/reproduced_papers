@@ -6,7 +6,7 @@ the Bellman fixed point of the deterministic 4x4 lake with reward 1 on
 entering the goal and absorbing (zero-valued) holes and goal, which is what
 ``optimal_q_values`` computes. In particular ``Q*(14, RIGHT) = 1``; the
 paper's sentence "Q*(14, R) = gamma" contradicts its own formula, and the
-reference code also uses 1 (see LOG.md).
+reference code also uses 1.
 """
 
 from __future__ import annotations

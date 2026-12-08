@@ -1,11 +1,9 @@
 # Quantum agents in the Gym: a variational quantum algorithm for deep Q-learning - Reproduction
 
-Status: complete and handed over. The reproduction, the photonic MerLin
-adaptation, the fair comparison and the walkthrough notebook
-(`notebook.ipynb`) are finished and documented here. Full provenance in `LOG.md`;
-transferable lessons in `INSIGHTS.md`; workflow feedback in `FEEDBACK.md`;
-MerLin-team items in `ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md`; a page ready for
-Confluence in `CONFLUENCE.md`.
+The reproduction, the photonic MerLin adaptation, the fair comparison and the
+walkthrough notebook (`notebook.ipynb`) are documented here; transferable
+lessons are in `INSIGHTS.md`. In config names and below, "Phase 4" is the MerLin
+adaptation and "Phase 5" the fair-baseline comparison.
 
 ## Reference and Attribution
 
@@ -56,7 +54,7 @@ figures were produced by the code, and with these two settings the main
 numbers match (see Results).
 
 
-Claims and outcomes (full inventory with evidence in `LOG.md`; outcome labels
+Claims and outcomes (outcome labels
 follow the repository's validity policy; "partially supported" means the trend
 reproduces but a stated value or sub-claim does not):
 
@@ -105,8 +103,7 @@ Other updates and deviations:
 
 ```text
 papers/quantum_agents_deep_q_learning/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
-|-- ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md   # items for the MerLin team
+|-- README.md, INSIGHTS.md
 |-- requirements.txt, cli.json
 |-- configs/        # 125 JSON configs (naming table under "Configuration")
 |-- lib/            # runner.py (entry point), dqn.py (vectorised DQN), models.py (PQC, NN),
@@ -178,7 +175,8 @@ python utils/plot_paper_figures.py --set code-faithful --output-dir results/figu
 
 (`--set paper-table` with the batches `e1_frozenlake cartpole_optimal
 cartpole_optimal_red_full cartpole_suboptimal e4_pqc_depth e4_nn_width` for
-the paper-table set.) The exact batch commands are in `LOG.md`.
+the paper-table set.) The grouping into batches only affects scheduling:
+`compute_statistics.py` keys every run by its config name.
 
 Tables, selections and comparisons (from the paper folder; each script reads
 only structured artifacts):
@@ -231,12 +229,11 @@ indices become 4 bits (basis state, bit 0 most significant). **Path actually
 used:** Gymnasium's registered environments at run time; the replay buffer
 holds the interaction history of each agent. Dynamics equality between gym
 0.17.2 and Gymnasium 1.4.0 was checked by source comparison (episode cap,
-float32 observations and random streams differ; see LOG.md, Data Acquisition
-Log). Reference copies of the gym 0.17.2 and Gymnasium 1.4.0 environment sources
-(provenance only, not imported) are under
-`data/quantum_agents_deep_q_learning/gym_environments/` with `SHA256SUMS`; the
-paper PDF and the authors' repository clone (read-only reference, no license)
-are under `data/quantum_agents_deep_q_learning/sources/`.
+float32 observations and random streams differ). Reference copies of the gym 0.17.2 and Gymnasium 1.4.0 environment sources
+(provenance only, not imported) and the paper PDF and the authors' repository
+clone (read-only reference, no license) were kept locally under
+`data/quantum_agents_deep_q_learning/`; they are not committed and no run needs
+them.
 
 Outputs: each run writes `outdir/run_YYYYMMDD-HHMMSS/` (or
 `outdir/batches/<batch>/runs/<config>/run_*` inside a batch) with `run.log`,
@@ -258,7 +255,7 @@ average PQC and NN (both given). Full tables: `results/statistics.md`,
 `results/statistics*.json` (`results/readme_results_table.md`). "Delta" is
 reproduced minus paper mean episodes (code-faithful set); "within CI" means
 the paper value lies in our 95% interval. "Claim support" uses the claim
-inventory in `LOG.md`; per-claim verdicts are summarised under "What matches
+table under "Reproduction Scope, Claims, and Deviations"; per-claim verdicts are summarised under "What matches
 and what does not".
 
 | Paper item | Claim tested | Paper value | Reproduced value (code-faithful) | Delta | Metric agreement | Trend agreement | Claim support | Seeds | Comment (paper-table value) |
@@ -420,7 +417,7 @@ reference and are only partially commensurable with the matched pairs.
 
 ### Tuning-grid sweep: complete candidate table
 
-Declared rule (Phase 5 Comparison Plan, LOG.md): per model, metric = median over the 5 selection agents (seeds 100-104) of the 0-based solve episode, unsolved censored at 5000; direction: lower is better; split: online interaction on selection seeds (evaluation seeds 0-9 are disjoint); checkpoint: final (agents stop at solve); aggregation: median over agents; tie tolerance 5% of the best median, ties go to the smaller batch, then the smaller target interval.
+Declared rule (fixed before the tuning-grid runs): per model, metric = median over the 5 selection agents (seeds 100-104) of the 0-based solve episode, unsolved censored at 5000; direction: lower is better; split: online interaction on selection seeds (evaluation seeds 0-9 are disjoint); checkpoint: final (agents stop at solve); aggregation: median over agents; tie tolerance 5% of the best median, ties go to the smaller batch, then the smaller target interval.
 
 | Model | Params | Batch | Target update | Median episodes | Solved (of 5) | Status |
 |---|---:|---:|---:|---:|---:|---|
@@ -464,7 +461,7 @@ Uncertainty: each candidate has only 5 agents, so medians carry large sampling n
 the E4 depth scan and E5 are not run photonically). This is an
 *adaptation*, labelled `merlin-adaptation`, not part of the reproduction.
 
-Mappings considered (details in `LOG.md`, Phase 4 Photonic Assessment): the
+Mappings considered: the
 chosen angle-encoded re-uploading interferometer with per-action click
 probabilities; rejected: grouping the output distribution into actions
 (couples the Q-values of different actions), dual-rail qubit emulation
@@ -570,8 +567,8 @@ occupancy_readout=True)`); detector model threshold (click / no-click per
 mode); post-selection none; simulator MerLin 0.4.2 analytic (exact
 probabilities, no shots), exact autograd gradients; ideal lossless
 components, indistinguishable photons, no noise model; seeds 0-9 (10 agents
-per configuration). Per-configuration rows are in `LOG.md` ("Hardware-aware
-report", "Design study results").
+per configuration). Per-configuration results are in
+`results/merlin_comparison.md`.
 
 | Configuration group | Configs | Photons | Modes | Input state | Encoding | Measurement | Machine | Wall-clock per config (s) |
 |---|---:|---:|---:|---|---|---|---|---|
