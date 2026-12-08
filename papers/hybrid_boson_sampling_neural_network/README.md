@@ -202,6 +202,9 @@ select the same samples.
 Integrity and provenance:
 - Files are verified against upstream checksums where the source publishes one (OpenML
   md5, Keras sha256, Zalando md5).
+- `ionosphere/data.csv` (77 KB, CC BY 4.0) is committed, so the default run and the
+  smoke tests work on a fresh checkout. Download the other datasets with the commands
+  below; their tests skip until then.
 - The commands below check the published MNIST sha256 and Spambase md5.
 - No fallback or synthetic data was used.
 

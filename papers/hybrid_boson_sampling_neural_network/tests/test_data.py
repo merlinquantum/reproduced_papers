@@ -1,4 +1,8 @@
-"""Data loaders and reference splits (requires the datasets under data/hybrid_boson_sampling_neural_network)."""
+"""Data loaders and reference splits.
+
+Ionosphere is committed under data/hybrid_boson_sampling_neural_network; tests of the
+other datasets skip until they are downloaded (README, Data section).
+"""
 
 from __future__ import annotations
 
@@ -6,10 +10,16 @@ from pathlib import Path
 
 import pytest
 import torch
-from lib.data import build_dataloader, make_split
+from lib.data import build_dataloader, make_split, resolve_dataset_root
 from sklearn.model_selection import train_test_split
 
 UCI = {"ionosphere": (34, 280, 71, 2), "spambase": (57, 3680, 921, 2)}
+DATASET_FILES = {
+    "ionosphere": "ionosphere/data.csv",
+    "spambase": "spambase/spambase.arff",
+    "mnist": "mnist/mnist.npz",
+    "fashion_mnist": "fashion_mnist/train-images-idx3-ubyte.gz",
+}
 
 
 def config(name: str) -> dict:
@@ -25,8 +35,15 @@ def config(name: str) -> dict:
     }
 
 
+def require_dataset(name: str) -> None:
+    """Skip the test when the dataset has not been downloaded."""
+    if not (resolve_dataset_root(config(name)) / DATASET_FILES[name]).is_file():
+        pytest.skip(f"{name} not downloaded; see the README Data section")
+
+
 @pytest.mark.parametrize("name", ["ionosphere", "spambase"])
 def test_uci_split_sizes_and_normalisation(name):
+    require_dataset(name)
     features, n_train, n_test, n_classes = UCI[name]
     data = make_split(config(name), 0)
     assert data.x_train.shape == (n_train, features)
@@ -49,6 +66,7 @@ def test_ionosphere_labels_follow_reference():
 
 @pytest.mark.parametrize("name", ["mnist", "fashion_mnist"])
 def test_image_split_follows_reference(name):
+    require_dataset(name)
     data = make_split(config(name), 2)
     assert data.x_train.shape == (4286, 784)
     assert data.x_test.shape == (714, 784)

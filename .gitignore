@@ -21,6 +21,12 @@ data/*
 !data/generative_quantum_embeddings/**
 !data/QNN_STOCK/
 !data/QNN_STOCK/**
+# Only the small Ionosphere table (CC BY 4.0) that the default run and tests use.
+!data/hybrid_boson_sampling_neural_network/
+data/hybrid_boson_sampling_neural_network/*
+!data/hybrid_boson_sampling_neural_network/ionosphere/
+data/hybrid_boson_sampling_neural_network/ionosphere/*
+!data/hybrid_boson_sampling_neural_network/ionosphere/data.csv
 !data/bve_qnn/
 data/bve_qnn/*
 !data/bve_qnn/.gitkeep
