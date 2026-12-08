@@ -18,7 +18,7 @@ Variants:
   ``FidelityKernel`` (Phase 4 adaptation, ``lib/kernels_merlin.py``); optional
   MerLin-native imperfections through ``merlin_noise``.
 
-Imperfections (Fig. 8; LOG.md records the assumptions):
+Imperfections (Fig. 8; the README lists the assumptions):
 
 - ``shots``: each entry replaced by ``Binomial(M, K) / M`` (Eq. 18); in training
   the noisy value is used in the forward pass with a straight-through gradient,

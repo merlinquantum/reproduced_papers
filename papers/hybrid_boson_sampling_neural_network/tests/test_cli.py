@@ -144,7 +144,7 @@ def test_merlin_smoke(tmp_path):
     assert len(record["history"]) == 2
     noise = record["merlin_noise_eval"]
     assert set(noise) == {"transmittance_0p7", "indistinguishability_0p9"}
-    # MerLin's lossy-kernel definition at x1 = x2 for n = 2 (LOG.md Phase 4 amendment).
+    # MerLin's lossy-kernel definition at x1 = x2 for n = 2 (Phase 4 amendment).
     eta = 0.7
     self_overlap = eta**4 + 2 * eta**2 * (1 - eta) ** 2 + (1 - eta) ** 4
     assert noise["transmittance_0p7"]["diagonal_mean"] == pytest.approx(

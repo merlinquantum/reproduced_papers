@@ -8,7 +8,7 @@ Paper baselines (reference ``bsnn_simulation.ipynb``, Table I):
   ``d = 2 N_TBU``, cross-entropy on sigmoid outputs, Adam lr 1e-3, full batch,
   50 steps; test accuracy after the last step.
 
-Fair baselines (LOG.md, Fair Baseline Plan):
+Fair baselines (Fair Baseline Plan, fixed before any result):
 
 - B1: linear, sigmoid and RBF SVMs tuned by stratified 5-fold CV on the training
   split, one-vs-rest for multiclass (as the quantum SVM);

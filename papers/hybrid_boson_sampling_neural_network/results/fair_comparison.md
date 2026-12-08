@@ -1,6 +1,6 @@
 # Phase 5: fair paired comparison
 
-Protocol: LOG.md, Phase 5 Comparison Plan (2026-12-04T21:40:00Z). Test accuracy in %, mean ± sample std over the paired repetitions; Δ = first system − second, same split and seed. Verdict for the first system: **higher** or **lower** when |mean Δ| > 2 SE(Δ), otherwise **tie**. No overall leader is selected.
+Protocol: Phase 5 Comparison Plan (2026-12-04T21:40:00Z). Test accuracy in %, mean ± sample std over the paired repetitions; Δ = first system − second, same split and seed. Verdict for the first system: **higher** or **lower** when |mean Δ| > 2 SE(Δ), otherwise **tie**. No overall leader is selected.
 
 ## Ionosphere
 

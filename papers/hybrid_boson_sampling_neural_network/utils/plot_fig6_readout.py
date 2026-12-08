@@ -7,7 +7,7 @@ Usage (from the paper folder)::
 Reads the ``readout`` field of the ``table1_<dataset>_original`` records. Each record
 holds several random readout subsets per N_readout; they are averaged within a
 repetition first, then mean and std are taken over the 5 repetitions. The readout
-protocol is an assumption (see LOG.md, Reproducibility Assessment).
+protocol is an assumption (see the README, Deviations).
 """
 
 from __future__ import annotations
@@ -77,9 +77,7 @@ def main(argv: list[str] | None = None) -> int:
         "Fig. 6: accuracy against readout points (mean ± std, 5 repetitions)"
     )
     figure.tight_layout(rect=(0, 0.07, 1, 0.97))
-    scope_note(
-        figure, f"scope: {scope_label(used[0])}; readout protocol assumed (LOG.md)"
-    )
+    scope_note(figure, f"scope: {scope_label(used[0])}; readout protocol assumed")
     for path in save_figure(figure, "fig6_readout", used):
         print(path)
     return 0

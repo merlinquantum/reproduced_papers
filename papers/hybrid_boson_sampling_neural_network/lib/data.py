@@ -1,7 +1,7 @@
 """Datasets and train/test splits, following the authors' ``data_loader.py``.
 
 The four datasets live under ``<data_root>/hybrid_boson_sampling_neural_network/``
-(see ``LOG.md``, Data Acquisition Log). Splits reproduce the reference code at
+(see the README, Data section). Splits reproduce the reference code at
 commit 4d425bf exactly:
 
 - UCI datasets (Ionosphere, Spambase): min-max normalisation over the whole

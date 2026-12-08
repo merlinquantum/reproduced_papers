@@ -111,7 +111,7 @@ def readout_accuracies(
 ) -> list[dict]:
     """Fig. 6: SVM fitted on ``N_readout`` random training points.
 
-    Assumption (LOG.md, Reproducibility Assessment): the trained network is
+    Assumption: the trained network is
     unchanged; the SVM is refitted on the kernel restricted to a uniformly random
     subset of the training points, and each test point needs only its kernel
     with that subset.

@@ -6,7 +6,7 @@ full batch, so every epoch is exactly one Adam step on the loss over the whole
 embeds train and test points, the kernels are recomputed and a
 precomputed-kernel SVM gives the test accuracy (Fig. 4). The reference code
 uses train embeddings from before the step and test embeddings from after it;
-here both come from the updated network (documented deviation, LOG.md).
+here both come from the updated network (a deviation listed in the README).
 """
 
 from __future__ import annotations

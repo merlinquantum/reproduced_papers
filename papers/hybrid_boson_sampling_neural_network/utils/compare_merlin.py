@@ -6,7 +6,7 @@ Usage (from the paper folder)::
 
 Pairs every MerLin run with the Phase 3 run of the same dataset, photon number and
 repetition (same split, seed and network initialisation) and applies the rule
-predeclared in LOG.md (Phase 4 Adaptation Plan): the adaptation preserves the
+predeclared in the Phase 4 Adaptation Plan: the adaptation preserves the
 original behaviour at a grid point when ``|mean delta| <= 1`` percentage point
 and ``|mean delta| <= 2 SE`` of the paired differences. Also reports the MerLin
 noise-extension table and per-run wall-clock. Writes
@@ -144,7 +144,7 @@ def markdown(report: dict) -> str:
     lines = [
         "# Phase 4: MerLin kernel vs Phase 3 permanent kernel (paired)",
         "",
-        "Rule (LOG.md, Phase 4 Adaptation Plan): preserved when |mean Δ| ≤ "
+        "Rule (Phase 4 Adaptation Plan): preserved when |mean Δ| ≤ "
         f"{TOLERANCE_PP} pp and |mean Δ| ≤ 2 SE. Accuracies in %; Δ = MerLin − Phase 3, "
         "same split, seed and initialisation.",
     ]

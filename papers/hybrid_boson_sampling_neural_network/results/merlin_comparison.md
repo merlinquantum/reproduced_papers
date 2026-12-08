@@ -1,6 +1,6 @@
 # Phase 4: MerLin kernel vs Phase 3 permanent kernel (paired)
 
-Rule (LOG.md, Phase 4 Adaptation Plan): preserved when |mean Δ| ≤ 1.0 pp and |mean Δ| ≤ 2 SE. Accuracies in %; Δ = MerLin − Phase 3, same split, seed and initialisation.
+Rule (Phase 4 Adaptation Plan): preserved when |mean Δ| ≤ 1.0 pp and |mean Δ| ≤ 2 SE. Accuracies in %; Δ = MerLin − Phase 3, same split, seed and initialisation.
 
 ## merlin_ionosphere (scope paper-accurate; COMPLETE SWEEP 20/20)
 

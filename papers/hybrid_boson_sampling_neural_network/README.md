@@ -9,8 +9,7 @@
 >   Gaussian kernel on the same trained embedding matches the photonic kernel, and
 >   distinguishable photons give the same gain with photon number. Tuned RBF SVMs win on
 >   MNIST and Fashion-MNIST.
-> - Progress and decisions are tracked in [LOG.md](LOG.md); reusable lessons are in
->   [INSIGHTS.md](INSIGHTS.md).
+> - Reusable lessons are in [INSIGHTS.md](INSIGHTS.md).
 
 ## Reference and Attribution
 
@@ -203,9 +202,25 @@ select the same samples.
 Integrity and provenance:
 - Files are verified against upstream checksums where the source publishes one (OpenML
   md5, Keras sha256, Zalando md5).
-- `SHA256SUMS.txt` in the data folder lists every file.
-- The download commands are in [LOG.md](LOG.md) (Data Acquisition Log).
+- The commands below check the published MNIST sha256 and Spambase md5.
 - No fallback or synthetic data was used.
+
+Download, from the repository root (these are the sources the authors' `data_loader.py`
+calls):
+
+```bash
+D=data/hybrid_boson_sampling_neural_network; mkdir -p $D/{ionosphere,spambase,mnist,fashion_mnist}
+curl -sSfL -o $D/ionosphere/uci_api_dataset_52.json "https://archive.ics.uci.edu/api/dataset?id=52"
+curl -sSfL -o $D/ionosphere/data.csv https://archive.ics.uci.edu/static/public/52/data.csv
+curl -sSfL -o $D/ionosphere/ionosphere.zip https://archive.ics.uci.edu/static/public/52/ionosphere.zip
+curl -sSfL -o $D/spambase/openml_data_44_description.json https://www.openml.org/api/v1/json/data/44
+curl -sSfL -o $D/spambase/spambase.arff https://api.openml.org/data/v1/download/44
+B=https://storage.googleapis.com/tensorflow/tf-keras-datasets
+curl -sSfL -o $D/mnist/mnist.npz $B/mnist.npz
+for f in train-labels-idx1-ubyte.gz train-images-idx3-ubyte.gz t10k-labels-idx1-ubyte.gz t10k-images-idx3-ubyte.gz; do curl -sSfL -o $D/fashion_mnist/$f $B/$f; done
+echo "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1  $D/mnist/mnist.npz" | sha256sum -c
+echo "d9ace01aeac3461e326a8e1b2d53fd84  $D/spambase/spambase.arff" | md5sum -c
+```
 
 Transformations and splits:
 - UCI datasets: min-max normalisation, 80/20 split, seeds 110-114.
@@ -414,8 +429,7 @@ Reduced scope and assumptions:
 - Fig. 3b runs on 2 repetitions instead of 5.
 - Fig. 6 (readout protocol) relies on a documented assumption.
 - Fig. 8b (loss), Fig. 8c (phase noise) and Table II (MI estimator) also rely on
-  interpretations, but their results agree with the paper (see LOG.md, Phase 3
-  ambiguities).
+  interpretations, but their results agree with the paper.
 - Figure-read paper values (Figs. 2, 3b, 8, 9) carry about ±1 point of reading
   uncertainty.
 - C13's premise, Nyström with 20 landmarks *and* 100 shots together, was never tested,

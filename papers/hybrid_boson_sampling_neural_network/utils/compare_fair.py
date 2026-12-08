@@ -4,7 +4,7 @@ Usage (from the paper folder)::
 
     python utils/compare_fair.py --sweeps results/sweep_index.json
 
-Applies the protocol frozen in LOG.md ("Phase 5 Comparison Plan - 2026-12-04T21:40:00Z"):
+Applies the Phase 5 Comparison Plan, frozen 2026-12-04T21:40:00Z:
 
 - every comparison is paired by repetition (same split, seed and, for kernel models,
   network initialisation); seeds are checked, not assumed;
@@ -432,7 +432,7 @@ def markdown(report: dict) -> str:
     lines = [
         "# Phase 5: fair paired comparison",
         "",
-        "Protocol: LOG.md, Phase 5 Comparison Plan (2026-12-04T21:40:00Z). Test accuracy in %, "
+        "Protocol: Phase 5 Comparison Plan (2026-12-04T21:40:00Z). Test accuracy in %, "
         "mean ± sample std over the paired repetitions; Δ = first system − second, same "
         "split and seed. Verdict for the first system: **higher** or **lower** when "
         "|mean Δ| > 2 SE(Δ), otherwise **tie**. No overall leader is selected.",
@@ -503,7 +503,7 @@ def main(argv: list[str] | None = None) -> int:
                 row["verdict"]
             ] += 1
     report = {
-        "protocol": "LOG.md Phase 5 Comparison Plan 2026-12-04T21:40:00Z",
+        "protocol": "Phase 5 Comparison Plan 2026-12-04T21:40:00Z",
         "rule": "difference when |mean delta| > 2 SE of paired per-seed deltas, else tie",
         "datasets": blocks,
         "verdict_counts": counts,

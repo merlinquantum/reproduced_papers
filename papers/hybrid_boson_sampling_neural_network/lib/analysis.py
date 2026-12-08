@@ -86,7 +86,7 @@ def feature_adaptation_diagnostics(
 ) -> dict:
     """Table II: mutual information, ridge reconstruction error, linear separability.
 
-    Assumptions (LOG.md): MI per feature with ``mutual_info_classif`` (kNN
+    Assumptions: MI per feature with ``mutual_info_classif`` (kNN
     estimator) on the training split; Eq. 30 ridge with alpha = 1 fitted on the
     training split and Eq. 31 evaluated on the test split; the linear SVM uses the
     paper's linear-kernel baseline settings.

@@ -132,7 +132,7 @@ def test_kernel_uses_fock_space_threshold_detectors_and_input_state():
 @pytest.mark.parametrize("n_photons", [2, 3])
 def test_transmittance_follows_merlin_overlap_definition(n_photons):
     # With loss, MerLin's FidelityKernel returns sum_k p(k | x1, x2) w(k), where w is
-    # the lossy click distribution of the input state (LOG.md, Phase 4 amendment).
+    # the lossy click distribution of the input state (Phase 4 amendment).
     # At x1 = x2 the composed circuit is the identity, so every surviving subset of
     # j photons gives a distinct click pattern with probability eta^j (1-eta)^(n-j).
     eta = 0.7
