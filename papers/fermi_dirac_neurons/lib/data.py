@@ -4,12 +4,12 @@ The paper's data are generated, not downloaded: a random target Hamiltonian
 ``H* = sum_j zeta_j P_j`` with ``zeta_j ~ U[low, high]`` (Sec. VI D1: [-2, 2])
 and a set of input density matrices ``rho_m``. Regression targets are
 ``y_m = Tr[phi(H*) rho_m]`` (Eq. (120)); classification labels are a sign
-(Sec. VI A, LOG.md D3):
+(Sec. VI A, decision D3):
 
 * ``sign_activation``: ``y_m = sgn Tr[g_T(H*) rho_m]`` (paper text, p. 19),
 * ``sign_linear``: ``y_m = sgn Tr[H* rho_m]`` (``logloss_nqubits.ipynb``).
 
-State sets (LOG.md D6):
+State sets (decision D6):
 
 * ``code_squared_loss``: ``mse_nqubits.ipynb`` set, 2**(n+1) + 5 states:
   computational and |+-> product states, GHZ, I/2**n, 3 Ginibre mixed states.
@@ -414,13 +414,13 @@ def reference_outputs_dir(cfg: dict) -> Path:
     Raises
     ------
     FileNotFoundError
-        If the directory is missing (see LOG.md Data Acquisition Log for the
+        If the directory is missing (see the README Data section for the
         acquisition command).
     """
     path = Path(cfg["data_root"]) / PAPER_NAME / "reference_outputs" / "outputs"
     if not path.is_dir():
         raise FileNotFoundError(
-            f"Reference outputs not found at {path}; run the acquisition command in LOG.md"
+            f"Reference outputs not found at {path}; see the Data section of papers/fermi_dirac_neurons/README.md"
         )
     return path
 

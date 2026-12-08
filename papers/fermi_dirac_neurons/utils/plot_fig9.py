@@ -11,7 +11,7 @@ sensitivity variants). Each panel shows the tanh, linear and commuting
 neurons (median and min-max band over seeds), B2 from the ``_classical``
 config (original variant only, same data), and the paper's value at epoch
 10 000 read from the figure by pixel position (hollow diamonds). Fig. 9 has
-no released code: settings are inferred (LOG.md D9).
+no released code: settings are inferred (decision D9).
 """
 
 from __future__ import annotations

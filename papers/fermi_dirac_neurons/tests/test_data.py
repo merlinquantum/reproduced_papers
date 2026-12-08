@@ -1,4 +1,4 @@
-"""Data generator contract from the LOG.md Data Acquisition Log specification."""
+"""Data generator contract (README, Data)."""
 
 from __future__ import annotations
 
@@ -101,7 +101,7 @@ def test_reference_curves_are_readable():
     try:
         curve = load_reference_curve(cfg, "mse_tanh_2qubit_ising.csv")
     except FileNotFoundError:
-        pytest.skip("authors' reference outputs not cached (see LOG.md)")
+        pytest.skip("authors' reference outputs not cached (see README, Data)")
     assert len(curve["Quantum_Loss"]) == 2000
     assert curve["Quantum_Loss"][-1] < curve["Classical_Loss"][-1]
 

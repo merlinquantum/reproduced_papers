@@ -8,7 +8,7 @@ Usage (from the repository root)::
     python3 papers/fermi_dirac_neurons/utils/analyze_e16.py teacher \
         papers/fermi_dirac_neurons/outdir/sweeps/e16_teacher_v1
 
-Rules declared in LOG.md ("Pre-declared design: E16") before any E16 run.
+Rules declared before any E16 run ("Pre-declared design: E16").
 
 * E16a: gap R(n) = K_eps(contextual) / K_eps(noncontextual) for TFIM vs
   ising_x0 and for the random contextual vs random noncontextual classes

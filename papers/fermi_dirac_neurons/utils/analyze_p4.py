@@ -9,7 +9,7 @@ Usage (from the repository root)::
     python3 papers/fermi_dirac_neurons/utils/analyze_p4.py kerr \
         papers/fermi_dirac_neurons/outdir/sweeps/p4_kerr_v1
 
-Rules declared in LOG.md ("Phase 4 Adaptation Plan — 2026-11-10T12:30:08Z")
+Rules declared in the plan ("Phase 4 Adaptation Plan — 2026-11-10T12:30:08Z")
 before any Phase 4 run:
 
 * P4-L: paired advantage of ``photonic_tanh`` over each baseline with

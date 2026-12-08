@@ -23,7 +23,7 @@
   ],
   "max_workers": 3,
   "plan": {
-    "decision_rule": "see LOG.md 'Phase 4 Adaptation Plan \u2014 2026-11-10T12:30:08Z' (paired photonic_tanh advantages, Wilcoxon, 0.1-decade tolerance; preservation criteria (i)-(iii))",
+    "decision_rule": "pre-declared plan 'Phase 4 Adaptation Plan \u2014 2026-11-10T12:30:08Z' (paired photonic_tanh advantages, Wilcoxon, 0.1-decade tolerance; preservation criteria (i)-(iii))",
     "selection": "none",
     "expected_runs": 60,
     "memory_budget_gib": 2.0

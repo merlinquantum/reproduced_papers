@@ -1,6 +1,6 @@
 {
   "sweep_id": "e10_gradient_variance_v1",
-  "description": "E10 (extension X1): gradient variance of the Fermi-Dirac neuron over random parameters, scope as amended in LOG.md 2026-11-09T16:00Z.",
+  "description": "E10 (extension X1): gradient variance of the Fermi-Dirac neuron over random parameters, scope as amended on 2026-11-09T16:00Z.",
   "configs": [
     "e10_heisenberg_12q_a05",
     "e10_tfim_12q_a05",

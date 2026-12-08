@@ -8,8 +8,8 @@ Each config overlays ``configs/defaults.json``. Suffixes:
 
 * ``_original``: the protocol of the authors' released notebooks (commit
   9c2094c), which produced Figs. 7, 8 and Table II. For Fig. 9 (no code
-  released) the settings are inferred from Fig. 7 (LOG.md D9).
-* ``_papertext``: the protocol as written in the paper text (LOG.md D1, D3,
+  released) the settings are inferred from Fig. 7 (decision D9).
+* ``_papertext``: the protocol as written in the paper text (decisions D1, D3,
   D6): paper state sets, softplus target, activation-sign labels.
 * ``_classical``: fair baselines B2 (classical neuron on the same Pauli
   features) and B3 (quantum linear model), on exactly the ``_original`` data
@@ -194,7 +194,7 @@ def figure9_configs() -> dict:
 
     No code was released; settings follow Fig. 7 (state set, eta, init, T)
     with 10 000 epochs. Panels (c), (d) use the Heisenberg target and model
-    without identity and FCIM as classical model (plot labels, LOG.md D9).
+    without identity and FCIM as classical model (plot labels, decision D9).
     """
     configs = {}
     for model_name, n_qubits, panel in (
@@ -256,7 +256,7 @@ def figure9_configs() -> dict:
         ]
         configs[f"{stem}_classical"] = classical
         # Pre-declared sensitivity variants from the Fig. 9 gap diagnosis
-        # (LOG.md): the settings that move the tanh convergence rate most.
+        # the settings that move the tanh convergence rate most.
         faster_learning = copy.deepcopy(original)
         faster_learning["description"] = (
             f"Fig. 9{panel} sensitivity: eta = 0.3 instead of 0.1"
@@ -339,7 +339,7 @@ def _e10_config(
 def extension_configs() -> dict:
     """E10, E11, E12: the user-requested trainability and contextuality extensions.
 
-    Scope as pre-declared in LOG.md (2026-11-09T16:00Z amendment).
+    Scope as pre-declared in the 2026-11-09T16:00Z amendment.
     """
     configs = {}
     for n_qubits in range(2, 11):

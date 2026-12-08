@@ -16,7 +16,7 @@ its own code and compares with the stored summaries:
   selection, claim outcomes),
 * ``results/p5_selection.json`` (selected learning rates).
 
-Declared definitions (LOG.md): ``train_loss`` is the loss logged before the
+Declared definitions: ``train_loss`` is the loss logged before the
 last update; ``validation_*`` the final held-out metric; losses are compared
 as log10(other) - log10(better), accuracies as 100 * (better - other);
 two-sided Wilcoxon; tolerance 0.1 decade or 1 point. Prints one line per

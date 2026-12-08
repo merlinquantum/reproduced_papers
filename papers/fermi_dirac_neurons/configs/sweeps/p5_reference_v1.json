@@ -31,7 +31,7 @@
   ],
   "max_workers": 1,
   "plan": {
-    "decision_rule": "see LOG.md 'Phase 5 Comparison Plan \u2014 2026-11-10T13:44:36Z'",
+    "decision_rule": "pre-declared plan 'Phase 5 Comparison Plan \u2014 2026-11-10T13:44:36Z'",
     "selection": "none",
     "expected_runs": 140,
     "memory_budget_gib": 1.2

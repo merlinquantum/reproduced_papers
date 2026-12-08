@@ -31,7 +31,7 @@
   ],
   "max_workers": 2,
   "plan": {
-    "decision_rule": "see LOG.md 'Phase 4 Adaptation Plan' (slope of log10 Var vs log10 d; X2(a), X2(b) rules)",
+    "decision_rule": "pre-declared plan 'Phase 4 Adaptation Plan' (slope of log10 Var vs log10 d; X2(a), X2(b) rules)",
     "selection": "none",
     "expected_runs": 23,
     "memory_budget_gib": 2.5

@@ -47,9 +47,8 @@ This notebook lays out the reproduction as a scientific argument:
 - what does and does not survive.
 
 It re-runs small experiments live (about a minute on a laptop CPU). Every
-large result is loaded from the committed artifacts in `results/`. Full
-provenance (commands, sweeps, rules declared before each run, audits) is in
-`LOG.md`.
+large result is loaded from the committed artifacts in `results/`. The
+README lists the commands, sweeps and rules declared before each run.
 
 **Research question (falsifiable).** Do quantized neurons learn functions of
 quantum states better than classical neurons that see the same measurement
@@ -304,7 +303,7 @@ depends on them.
 were not checked.
 
 **Claim impact.** C1 and C3 are reproduced (C3's convolution identities
-hold with the stated temperature conventions; see `LOG.md`). C2 is only
+hold with the stated temperature conventions). C2 is only
 partially supported.
 """)
 
@@ -431,7 +430,7 @@ md(r"""
 - **At η = 0.1, on this 2-qubit task**, the quantum neuron already beats
   both the commuting model (B1) and the classical neuron on the same
   features (B2), by 1–3 decades. At 7 qubits, Phase 3 found it tied with
-  B2 at this rate (`LOG.md`).
+  B2 at this rate.
 - **Tuned:** the quantum neuron recovers the teacher's coefficients
   exactly, and its test MSE drops to round-off. B2, B3 and B1 stay at
   1e-3 to 1e-1.
@@ -526,7 +525,7 @@ md(r"""
 
 **Inference.** The paper's experiments are reproducible in trend and
 mostly in value. The Fig. 9 settings cannot be identified from one
-unseeded run (two sensitivity variants were tried; see `LOG.md`).
+unseeded run (two sensitivity variants were tried).
 
 **Remaining uncertainty.** Fig. 9's unstated settings.
 
@@ -542,8 +541,7 @@ md(r"""
 The paper's baselines (IM, FCIM) only see Z measurements, so its
 comparisons mix "quantization" with "measurement access". This section
 compares the quantum neuron with B2 instead. The plan was declared in
-Phase 1 and frozen before any comparison run (`LOG.md`, "Phase 5
-Comparison Plan").
+Phase 1 and frozen before any comparison run (README, Fair Baselines).
 
 Fairness of the quantum neuron vs B2, dimension by dimension:
 
@@ -859,7 +857,7 @@ md(r"""
 | Item | Kind | Likely impact on the conclusions |
 |---|---|---|
 | 10 seeds instead of the paper's single unseeded run | deviation | Strengthens the evidence. Paper values can only be placed inside or outside our seed range, not matched exactly (Section 7) |
-| Code protocol used here (paper-text protocol also run, `LOG.md`) | deviation | Low. Both protocols give the same rankings vs the paper's baselines; absolute values differ (paper text: larger Fig. 7 softplus margins) |
+| Code protocol used here (paper-text protocol also run) | deviation | Low. Both protocols give the same rankings vs the paper's baselines; absolute values differ (paper text: larger Fig. 7 softplus margins) |
 | Fig. 9 settings inferred (no released code) | deviation | High for Fig. 9 absolute values (not reproducible); none for the ordering, which holds under both sensitivity variants |
 | Exact gradients instead of sampled estimators | deviation | Low. With 1000 shots, training matches exact gradients (Section 10); fewer shots raise the final loss but keep the ranking |
 | CPU simulation in float64, no QPU or noise | deviation | Losses near 1e-30 are round-off, not physical. Hardware noise would raise the floors and could shrink the round-off-level wins (Sections 6, 8) |

@@ -39,7 +39,7 @@
   ],
   "max_workers": 3,
   "plan": {
-    "decision_rule": "see LOG.md 'Pre-declared design: E16' (contextual-minus-noncontextual student advantage per teacher class, sign counts over 4 teachers x 5 seeds)",
+    "decision_rule": "pre-declared plan 'Pre-declared design: E16' (contextual-minus-noncontextual student advantage per teacher class, sign counts over 4 teachers x 5 seeds)",
     "selection": "none",
     "expected_runs": 135,
     "memory_budget_gib": 4

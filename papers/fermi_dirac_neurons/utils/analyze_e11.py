@@ -141,7 +141,7 @@ def plot(rows: list[dict], sweep_dir: Path) -> None:
         handles,
         labels,
         "E11: Fig. 7a protocol (tanh, η = 0.1, 2000 epochs) vs qubit count — median over 5 seeds (band: min–max)",
-        "extension (not in the paper); seeds 0–4; n = 2…8 (n = 9 dropped for run time, LOG.md)",
+        "extension (not in the paper); seeds 0–4; n = 2…8 (n = 9 dropped for run time)",
         columns=2,
     )
     for path in save(figure, "e11_training_vs_n", sweep_dir):

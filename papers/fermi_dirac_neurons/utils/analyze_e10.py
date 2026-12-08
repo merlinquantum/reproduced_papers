@@ -206,7 +206,7 @@ def plot(cells: dict, haar_checks: dict, sweep_dir: Path) -> None:
         handles,
         labels,
         "E10: gradient variance of the Fermi–Dirac neuron vs qubit count (θ ~ U[−0.5, 0.5], T = 2, first coupling; band: 95 % bootstrap CI)",
-        "extension (not in the paper); 200 θ draws per point (50 at n = 11), seed 0; 12-qubit cells not run (eigensolver failure, LOG.md)",
+        "extension (not in the paper); 200 θ draws per point (50 at n = 11), seed 0; 12-qubit cells not run (eigensolver failure)",
         columns=6,
     )
     for path in save(figure, "e10_gradient_variance_vs_n", sweep_dir):

@@ -6,7 +6,7 @@ rho is ``Tr[phi(H(theta)) rho]`` with ``H(theta) = sum_j theta_j H_j``
 its "classical" model (IM, FCIM, all terms diagonal) are both instances; only
 the term set differs.
 
-``PauliFeatureNeuron`` is baseline B2 of the LOG.md fair-baseline plan: a
+``PauliFeatureNeuron`` is baseline B2 of the fair-baseline plan (README): a
 classical neuron ``phi(sum_j theta_j <H_j>_rho)`` on the expectation values of
 the same Pauli terms. It sees exactly the measurement data a classical learner
 gets from local Pauli measurements of rho and has the same parameter count.
@@ -20,7 +20,7 @@ Losses:
   for the Hamiltonian neuron, and the classical logistic loss Eq. (52) on the
   features for B2. The activation is not used by the logistic loss.
 
-Classification prediction rules (LOG.md D4):
+Classification prediction rules (decision D4):
 
 * ``activation``: sign of ``Tr[g_T(H(theta)) rho]`` with ``g_T = tanh(./T)``,
   the paper's rule (p. 19: compare ``Tr[phi(H_Q(theta)) rho_m]`` with ``y_m``,

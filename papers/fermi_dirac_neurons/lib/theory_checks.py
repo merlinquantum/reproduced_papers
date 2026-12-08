@@ -276,7 +276,7 @@ def check_theorem8_as_printed(theta, terms, rho, temperature) -> dict:
     """Theorem 8, Eq. (76), p. 14, as printed: SiLU gradient.
 
     ``d_j Tr[SiLU_T(H) rho] = (1/2) Tr[H_j rho] + (1/(2T)) E_{t~xi, s}[s Re
-    Tr[H H_j e^{iHt/(2T)} U_{st/(2T)}(rho)]]``. LOG.md D14 predicts a mismatch.
+    Tr[H H_j e^{iHt/(2T)} U_{st/(2T)}(rho)]]``. Decision D14 predicts a mismatch.
     """
     hamiltonian = np.einsum("j,jab->ab", theta, terms)
     lhs = exact_trace_gradient("silu", temperature, theta, terms, rho)
@@ -306,7 +306,7 @@ def check_theorem13(
     Corrected (chain rule ``d/dlambda H^(j,lambda) = theta_j H_j`` and the
     constant ``T Tr[ln(2 I) rho] = T ln 2`` at ``theta = 0``):
     ``T ln 2 - (y/2) Tr[H rho] + (1/(2T)) sum_j theta_j int dlambda K_j``.
-    LOG.md D16.
+    See decision D16.
     """
     nodes, weights = np.polynomial.legendre.leggauss(lambda_nodes)
     nodes, weights = 0.5 * (nodes + 1.0), 0.5 * weights

@@ -22,7 +22,7 @@
   ],
   "max_workers": 1,
   "plan": {
-    "decision_rule": "see LOG.md 'Phase 4 Adaptation Plan' (X2(c): slope difference kappa vs 0 > 2 combined SE); NOT MerLin",
+    "decision_rule": "pre-declared plan 'Phase 4 Adaptation Plan' (X2(c): slope difference kappa vs 0 > 2 combined SE); NOT MerLin",
     "selection": "none",
     "expected_runs": 14,
     "memory_budget_gib": 1.5

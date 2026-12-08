@@ -15,8 +15,8 @@ complete (Phases 3–5, all audits passed), run on a local CPU.
 - **Photonic version (MerLin, simulation):** the passive-Hamiltonian
   neuron, exact in MerLin, shows the same pattern.
 
-The full record, including every sweep, rule, deviation and audit, is in
-[LOG.md](LOG.md); reusable lessons are in [INSIGHTS.md](INSIGHTS.md).
+Sweep records, decision rules and deviations are in the sections below;
+reusable lessons are in [INSIGHTS.md](INSIGHTS.md).
 
 ## Reference and Attribution
 
@@ -96,7 +96,7 @@ Updates and deviations:
 - **Settings resolved from the code.** Where the paper text and the code
   disagree, both versions were run. These cover the softplus target, label
   and prediction rules, training-state sets, the logistic-loss scale, and
-  the 6-qubit epochs (`LOG.md`, D1-D20).
+  the 6-qubit epochs (decisions D1-D20).
 - **Fig. 9 settings.** No code was released for Fig. 9. Its settings are
   inferred from Fig. 7, with two sensitivity variants: η = 0.3, and target
   coefficients ζ ~ U[−1, 1].
@@ -126,7 +126,7 @@ Not run:
 - The two 12-qubit E10 cells. They failed twice, and a retry was not
   authorized.
 
-Claims and outcomes (details in the sections below and in `LOG.md`):
+Claims and outcomes (details in the sections below):
 
 | Claim | Statement (short) | Outcome |
 |---|---|---|
@@ -144,7 +144,7 @@ Claims and outcomes (details in the sections below and in `LOG.md`):
 
 ```text
 papers/fermi_dirac_neurons/
-|-- README.md, LOG.md, VISITED_URLS.md, requirements.txt, notebook.ipynb
+|-- README.md, INSIGHTS.md, requirements.txt, notebook.ipynb
 |-- cli.json                  # paper-specific CLI flags
 |-- configs/                  # defaults.json (smoke), 396 generated configs, sweeps/*.json
 |-- lib/runner.py             # train_and_evaluate: tasks train, theory_checks,
@@ -221,8 +221,8 @@ Approximate wall-clock times on an 8-core M2:
 | `e11_training_vs_n_v4` | 35 min |
 | `e16_teacher_v1` | 1 h 42 min |
 
-The analysis command for each sweep is listed in `LOG.md` next to that
-sweep's result.
+Each sweep's analysis script is under `utils/` (`analyze_*.py`,
+`select_p5.py`).
 
 Phase 4 (MerLin) and Phase 5 (fair comparison) sweeps run the same way.
 
@@ -365,7 +365,7 @@ from `results/paper_seeds_v1_paper_placement.csv` and
 
 ### Sweep records
 
-Every sweep ran under a plan recorded in `LOG.md` before its launch, with at
+Every sweep ran under a plan recorded before its launch, with at
 most 2 attempts per planned run.
 
 - **Comparison sweeps** make no selection: their rows are the paired
@@ -386,7 +386,7 @@ most 2 attempts per planned run.
 | e16_structure_v1, e16_teacher_v1 | gap scaling, decay rate, cross-class learning | 30 / 30, 135 / 135 | COMPLETE | Pauli-count ratio, slopes, log10 loss | bootstrap CI, 2-SE rule, sign counts | `results/e16_structure_summary.json`, `results/e16_teacher_summary.json` |
 | p4_learning_v1 | photonic learning (MerLin) | 60 / 60 | COMPLETE | test MSE ↓, training loss ↓ | paired median, Wilcoxon, tie 0.1 dec | `results/p4_learning_summary.json` |
 | p4_trainability_v1, p4_kerr_v1 | photonic gradient variance; Kerr (not MerLin) | 23 / 23, 14 / 14 | COMPLETE | slope of log Var vs log d | weighted LS, 2-SE rules | `results/p4_trainability_summary.json`, `results/p4_kerr_summary.json` |
-| p5_select_v1 | learning-rate selection (qubit) | 378 / 378 | runs COMPLETE; coordinator FAILED in its summary step (bug, fixed; runs kept, see `LOG.md`) | selection-split log10 MSE or own loss ↓; final epoch | median over seeds 0–2; diverged = ineligible; tie → smaller η | `results/p5_selection.json` |
+| p5_select_v1 | learning-rate selection (qubit) | 378 / 378 | runs COMPLETE; coordinator FAILED in its summary step (bug, fixed; runs kept) | selection-split log10 MSE or own loss ↓; final epoch | median over seeds 0–2; diverged = ineligible; tie → smaller η | `results/p5_selection.json` |
 | p5_photonic_select_v1 | learning-rate selection (photonic, Adam) | 36 / 36 | COMPLETE | as above | as above | `results/p5_selection.json` |
 | p5_reference_v1 | B4 reference | 140 / 140 | COMPLETE | λ by the same rule; test metric | as Phase 5 | `results/p5_comparison.json` |
 | p5_final_v1, p5_photonic_final_v1 | tuned comparison | 140 / 140, 30 / 30 | COMPLETE | test MSE ↓ / test accuracy ↑ (500 held-out states); final epoch | paired median over 10 seeds, Wilcoxon, tie 0.1 dec / 1 pt | `results/p5_comparison.json` |
@@ -461,7 +461,7 @@ Paper values were read by pixel position from the figure.
   under both sensitivity variants as well.
 - **Absolute values not reproduced.** Some paper values lie below our range,
   and no single variant matches all panels, so the settings cannot be
-  identified from one unseeded run (`LOG.md`, Fig. 9 gap diagnosis).
+  identified from one unseeded run.
 - **The 2-qubit Heisenberg exception is not reproduced.** tanh beats linear
   by +1.27 decades (minimum +0.21). The paper's "algebra closure"
   explanation is wrong: tanh(H) has 7 Pauli strings that H lacks (D20).
@@ -552,7 +552,7 @@ count. Every comparison also includes:
 - B4: a ridge or logistic-regression reference on all ≤ 2-local Pauli
   expectations, with more parameters.
 
-**Protocol (frozen in `LOG.md` before any run):**
+**Protocol (frozen before any run):**
 - **Tuning:** every model's learning rate is tuned separately. Stage A
   tries η ∈ {0.01 … 100} with seeds 0–2 on a 20 % selection split held out
   of the training states. Stage B re-runs each model at its selected rate
@@ -603,7 +603,7 @@ advantage over 10 seeds (`results/p5_comparison.json`,
 - **Per model at Fig. 7 tanh 7q:** the quantum neuron takes 35.6 s per
   2000 epochs, B2 0.12 s. Exact simulation of the quantum model costs
   O(d³) per step; B2 needs only J measured expectations.
-- **Per sweep:** 15–49 min (`LOG.md`).
+- **Per sweep:** 15–49 min.
 
 **Not compared:**
 - qubit vs photonic models (different tasks);

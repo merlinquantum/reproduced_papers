@@ -7,7 +7,7 @@ Usage (from the repository root)::
         papers/fermi_dirac_neurons/outdir/sweeps/p5_photonic_final_v1 \
         papers/fermi_dirac_neurons/outdir/sweeps/p5_reference_v1
 
-Applies the protocol frozen in LOG.md ("Phase 5 Comparison Plan —
+Applies the protocol frozen in the plan ("Phase 5 Comparison Plan —
 2026-11-10T13:44:36Z"). The quantum neuron of each task is compared with every
 other model of the task, paired by seed (seeds 0-9), with
 ``utils/sweep_statistics.paired_comparison`` (two-sided Wilcoxon, tolerance

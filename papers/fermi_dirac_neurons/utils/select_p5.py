@@ -6,7 +6,7 @@ Usage (from the repository root)::
         papers/fermi_dirac_neurons/outdir/sweeps/p5_select_v1 \
         papers/fermi_dirac_neurons/outdir/sweeps/p5_photonic_select_v1
 
-Rule frozen in LOG.md ("Phase 5 Comparison Plan — 2026-11-10T13:44:36Z"),
+Rule frozen in the plan ("Phase 5 Comparison Plan — 2026-11-10T13:44:36Z"),
 per task and model: selection metric = log10 MSE on the selection split
 (regression) or the model's own loss on the selection split
 (classification); median over the stage-A seeds; the minimum wins; a
@@ -54,7 +54,7 @@ def _read(sweep_dir: Path, pattern: re.Pattern) -> tuple[dict, list[int]]:
     status = json.loads((sweep_dir / "sweep_status.json").read_text())
     # Coverage, not the coordinator's final status, decides inclusion: the
     # p5_select_v1 coordinator ended FAILED in its summary step after every
-    # planned run had COMPLETED (LOG.md, Phase 5 ledger).
+    # planned run had COMPLETED (Phase 5 ledger).
     incomplete = [
         run["run_id"] for run in status["runs"] if run["status"] != "COMPLETED"
     ]
@@ -186,7 +186,7 @@ def main() -> None:
             "seeds": FINAL_SEEDS,
             "max_workers": workers,
             "plan": {
-                "decision_rule": "see LOG.md 'Phase 5 Comparison Plan — 2026-11-10T13:44:36Z' (paired comparisons and claim outcome rules)",
+                "decision_rule": "pre-declared plan 'Phase 5 Comparison Plan — 2026-11-10T13:44:36Z' (paired comparisons and claim outcome rules)",
                 "selection": "none (learning rates fixed by utils/select_p5.py from stage A)",
                 "expected_runs": len(configs) * len(FINAL_SEEDS),
                 "memory_budget_gib": budget,
