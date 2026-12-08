@@ -1,6 +1,6 @@
 {
   "sweep_id": "e10_flip_probability_gpu",
-  "purpose": "Fig. 2d success-reading test at n = 8, 10, 12: Haar-initialised classifier, independent u3 adversaries, depths {2, n, 2n, 3n, 50}; records sign_flip, flip_probability and correct_to_wrong. Pre-registered in LOG.md.",
+  "purpose": "Fig. 2d success-reading test at n = 8, 10, 12: Haar-initialised classifier, independent u3 adversaries, depths {2, n, 2n, 3n, 50}; records sign_flip, flip_probability and correct_to_wrong. Pre-registered before the runs.",
   "workers": 2,
   "selection": {
     "rule": "none"

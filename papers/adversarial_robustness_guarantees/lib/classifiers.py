@@ -1,6 +1,6 @@
 """Trainable classifiers for Fig. 2d (quantum) and the fair classical baseline.
 
-Quantum model (Fig. 2d; architecture not stated in the paper, see LOG.md):
+Quantum model (Fig. 2d; architecture not stated in the paper, our choice):
 angle encoding (Eq. 3) of ``n`` PCA features into ``n`` qubits, then
 ``depth`` brickwork layers of general nearest-neighbour two-qubit unitaries
 ``exp(-i H)`` with ``H`` Hermitian from 16 real parameters (the trainable

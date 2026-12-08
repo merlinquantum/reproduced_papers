@@ -1,6 +1,6 @@
 {
   "sweep_id": "photonic_merlin_gpu",
-  "purpose": "Phase 04 MerLin adaptation (pre-registered in LOG.md, Phase 4 Adaptation Plan 2026-11-27): E11 Fig. 2c analogue n = 2-6 photons, E12 Fig. 2d analogue n = 2, 4, 6, E13 LOE n = 2-4.",
+  "purpose": "Phase 04 MerLin adaptation (pre-registered 2026-11-27): E11 Fig. 2c analogue n = 2-6 photons, E12 Fig. 2d analogue n = 2, 4, 6, E13 LOE n = 2-4.",
   "workers": 2,
   "selection": {
     "rule": "none"

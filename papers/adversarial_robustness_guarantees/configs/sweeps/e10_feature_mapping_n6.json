@@ -1,6 +1,6 @@
 {
   "sweep_id": "e10_feature_mapping_n6",
-  "purpose": "Fig. 2d gap diagnosis: vary only the PCA-to-qubit feature mapping (scaling or placement, one at a time) for the Haar-initialised classifier, n = 6, depths {2, 12, 18, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered in LOG.md.",
+  "purpose": "Fig. 2d gap diagnosis: vary only the PCA-to-qubit feature mapping (scaling or placement, one at a time) for the Haar-initialised classifier, n = 6, depths {2, 12, 18, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered before the runs.",
   "workers": 2,
   "selection": {
     "rule": "none"

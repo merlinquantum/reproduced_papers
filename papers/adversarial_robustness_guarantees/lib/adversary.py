@@ -7,13 +7,13 @@ label is flipped", batch 32, one epoch, then scored on held-out states by the
 universal attack success fraction: the fraction of test states whose
 predicted sign changes.
 
-Interpretation choices (see LOG.md, Reproducibility Assessment):
+Interpretation choices:
 * the flip target is the model's own clean prediction ``sgn y(x)``; the
   paper's "random labels" do not enter a universal flip attack;
 * the probability of measuring the flipped label is
   ``p_flip = (1 - sgn(y(x)) y(W x)) / 2`` for ``Z`` measured on qubit 0.
 
-Fig. 2d gap-diagnosis options (Phase 03, LOG.md): the single-qubit gates can
+Fig. 2d gap-diagnosis options (Phase 03): the single-qubit gates can
 instead be parametrised by a rotation vector ``r`` (``W_i = exp(-i r.sigma / 2)``,
 Bloch rotation angle ``|r|``) whose length is projected onto ``|r| <= max_rotation``
 after every optimiser step (a per-qubit attack budget), and each ensemble

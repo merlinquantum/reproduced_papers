@@ -1,7 +1,7 @@
 # Insights: Adversarial robustness guarantees for quantum classifiers
 
 Durable lessons from this reproduction. Evidence and numbers are in
-`README.md` and `LOG.md`.
+`README.md`.
 
 ## Scientific findings
 

@@ -1,6 +1,6 @@
 {
   "sweep_id": "e10_adversary_budget_n6",
-  "purpose": "Fig. 2d gap diagnosis: adversary independence, gate parametrisation and per-qubit rotation budget (one change at a time), Haar-initialised classifier, n = 6, depths {2, 12, 18, 50}, classifier seed 0, 20 adversaries (lr 0.05). Every run also records the flip-probability and correct-to-wrong success readings. Pre-registered in LOG.md.",
+  "purpose": "Fig. 2d gap diagnosis: adversary independence, gate parametrisation and per-qubit rotation budget (one change at a time), Haar-initialised classifier, n = 6, depths {2, 12, 18, 50}, classifier seed 0, 20 adversaries (lr 0.05). Every run also records the flip-probability and correct-to-wrong success readings. Pre-registered before the runs.",
   "workers": 2,
   "selection": {
     "rule": "none"

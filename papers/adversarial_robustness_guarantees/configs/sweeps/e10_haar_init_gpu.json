@@ -1,6 +1,6 @@
 {
   "sweep_id": "e10_haar_init_gpu",
-  "purpose": "Fig. 2d Haar-init reading on gpu-reproduced-papers-2, n = 8, 10, 12, depths {2, 2n, 3n, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered in LOG.md.",
+  "purpose": "Fig. 2d Haar-init reading on gpu-reproduced-papers-2, n = 8, 10, 12, depths {2, 2n, 3n, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered before the runs.",
   "workers": 2,
   "selection": {
     "rule": "none"

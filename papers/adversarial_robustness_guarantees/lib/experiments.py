@@ -1,4 +1,4 @@
-"""One function per planned experiment (LOG.md, Experiment Inventory E1-E10).
+"""One function per planned experiment (E1-E10, listed in the README).
 
 Every function takes the resolved config and the run directory, logs its own
 ``DATASET_READY``, training and evaluation events, writes any raw arrays it
@@ -96,8 +96,8 @@ def _mean_std(
     }
 
 
-# Experiments whose numerics were checked to be insensitive to complex64 (see
-# LOG.md, Phase 03); every other experiment is pinned to complex128.
+# Experiments whose numerics were checked to be insensitive to complex64 (Phase
+# 03 check); every other experiment is pinned to complex128.
 REDUCED_PRECISION_EXPERIMENTS = {"E7_loe_vs_depth"}
 
 _COMPLEX_FROM_PRECISION = {"float64": torch.complex128, "float32": torch.complex64}

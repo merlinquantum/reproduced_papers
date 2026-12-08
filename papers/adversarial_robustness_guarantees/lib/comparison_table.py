@@ -3,7 +3,7 @@
 Everything here reads structured artifacts (``sweep_status.json``,
 ``config_snapshot.json``, ``metrics.json``); nothing is parsed from logs. The
 protocol (metric, aggregation, tie tolerance, deep cells, outcome rule) is the
-one frozen in LOG.md, "Phase 5 Comparison Plan — 2026-11-30T10:39:05Z".
+one frozen on 2026-11-30, before the comparison runs.
 """
 
 from __future__ import annotations
@@ -16,7 +16,7 @@ from statistics import mean, stdev
 from typing import Any
 
 PAPER_FIG2D_LARGE_DEPTH = {6: 0.9, 8: 0.8, 10: 0.75, 12: 0.7}
-"""Fig. 2d large-depth success read from the plot (LOG.md Experiment Inventory)."""
+"""Fig. 2d large-depth success read from the plot."""
 
 
 def targeted_epsilons(record: dict[str, Any]) -> list[str]:

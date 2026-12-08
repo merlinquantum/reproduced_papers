@@ -14,7 +14,7 @@ Families
     Hardware-efficient ansatz of Fig. 2a: random single-qubit rotations
     ``Rz Rx Rz`` with angles uniform in ``[0, 2 pi)`` on every qubit, then a
     CNOT ladder ``(0,1), (1,2), ..., (n-2, n-1)`` (open chain). The rotation
-    set is not stated in the paper; this choice is recorded in LOG.md.
+    set is not stated in the paper; this is our choice.
 ``clifford``
     Same layout as ``hea`` with random single-qubit Clifford gates instead of
     rotations: a zero-LOE control for Corollary 4.

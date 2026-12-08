@@ -1,7 +1,7 @@
 # Adversarial Robustness Guarantees for Quantum Classifiers - Reproduction
 
 Status: Phases 01-06 complete and audited; the Phase 07 notebook
-([`notebook.ipynb`](notebook.ipynb)) is written (audit records in `LOG.md`). All experiments E1-E10 ran at paper settings (E7-E10 on a remote
+([`notebook.ipynb`](notebook.ipynb)) is written. All experiments E1-E10 ran at paper settings (E7-E10 on a remote
 NVIDIA L4). The analytic claims and Fig. 2a-2c are reproduced. Fig. 2d is
 reproduced only partially, under stated assumptions (Haar-random classifier
 start, success read as flip probability). The MerLin adaptation (E11-E13,
@@ -9,8 +9,7 @@ status PARTIAL_MERLIN_TRANSLATION) finds that the robustness mechanism does
 not carry over to passive linear optics. A matched classical control (E14)
 does not support the claim that this robustness is something classical
 models lack: under the same input-space attack, quantum and photonic
-classifiers are less robust than parameter-matched classical ones. Planning,
-evidence and audits are in [`LOG.md`](LOG.md); durable lessons in
+classifiers are less robust than parameter-matched classical ones. Durable lessons are in
 [`INSIGHTS.md`](INSIGHTS.md).
 
 ## Reference and Attribution
@@ -58,7 +57,7 @@ data are "available on request" and were not used.
 
 ## Reproduction Scope, Claims, and Deviations
 
-Planned experiments (full inventory and claim mapping in `LOG.md`):
+Planned experiments:
 
 | ID | Paper item | Config |
 |---|---|---|
@@ -82,7 +81,7 @@ reproduction; see "Photonic Assessment and MerLin Extension". E14 is an
 independent control added in Phase 05 (the paper has no classical
 comparator); see "Fair Baselines".
 
-Deviations and interpretation choices (details in `LOG.md`):
+Deviations and interpretation choices:
 
 - Exact statevector simulation in PyTorch at n <= 12 instead of the paper's
   quimb MPS simulator (same model, no truncation).
@@ -120,7 +119,7 @@ about robustness *guarantees*; no code was reused, only the MNIST context.
 
 ```text
 papers/adversarial_robustness_guarantees/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, VISITED_URLS.md
+|-- README.md, INSIGHTS.md
 |-- cli.json                  paper CLI schema (--n-qubits, --depth, --epochs, --lr, --adversary-lr)
 |-- configs/                  defaults.json, e1-e14 experiment configs, sweeps/ (sweep specs)
 |-- lib/
@@ -141,8 +140,8 @@ papers/adversarial_robustness_guarantees/
 ## Install and How to Run
 
 ```bash
-python -m venv .smoke_envs/adversarial_robustness_guarantees
-.smoke_envs/adversarial_robustness_guarantees/bin/pip install -r papers/adversarial_robustness_guarantees/requirements.txt
+python -m venv .venv
+.venv/bin/pip install -r papers/adversarial_robustness_guarantees/requirements.txt
 ```
 
 Smoke commands (seconds each):
@@ -179,7 +178,7 @@ python utils/run_sweep.py configs/sweeps/e8_approx_attack.json       # Fig. 2b, 
 python utils/run_sweep.py configs/sweeps/e9_lr_grid.json             # adversary lr grid, 30 min CPU
 python utils/run_sweep.py configs/sweeps/e9_adversary_gpu.json       # Fig. 2c, about 1-2 days on an L4
 python utils/run_sweep.py configs/sweeps/e10_mnist_gpu.json          # Fig. 2d, about 1 day on an L4
-# Fig. 2d gap diagnosis (one change at a time, pre-registered in LOG.md)
+# Fig. 2d gap diagnosis (one change at a time, pre-registered)
 python utils/run_sweep.py configs/sweeps/e10_haar_init_n6.json        # Haar-random start, n = 6, minutes on CPU
 python utils/run_sweep.py configs/sweeps/e10_haar_init_gpu.json       # Haar-random start, n = 8-12, 5 h on an L4
 python utils/run_sweep.py configs/sweeps/e10_feature_mapping_n6.json  # PCA scaling / qubit placement, n = 6, minutes on CPU
@@ -271,8 +270,8 @@ done
 ```
 
 Limitation: the paper does not specify how PCA features are scaled to rotation
-angles or assigned to qubits, so the Fig. 2d preprocessing is our own choice
-(see `LOG.md`). It is set by the required keys `data.feature_scaling`
+angles or assigned to qubits, so the Fig. 2d preprocessing is our own choice.
+It is set by the required keys `data.feature_scaling`
 (`per_component_minmax`, the main setting; `global_minmax`; `standardise`) and
 `data.feature_placement` (`pc1_on_measured`, PC k on qubit k, the main
 setting; `reversed`). The classifier start is set by `training.init`
@@ -282,8 +281,8 @@ circuit).
 ## Results Obtained and Comparison with the Paper
 
 Scope labels follow the repository policy. Paper values for Fig. 2 are read
-by eye from the published plots. Full tables, sweep paths and validation
-records are in `LOG.md` (Phase 03 sections).
+by eye from the published plots. Curated tables are in
+`results/`.
 
 **Summary by paper item.** Paper values for Fig. 2 are plot readings
 (about +-0.05); "-" means the paper gives no number. Seeds: classifier or
@@ -308,7 +307,7 @@ further repetitions.
 
 **Sweep ledger.** Every reported sweep with its run counts, read from
 `outdir/sweeps/<sweep>/sweep_status.json` (raw runs are gitignored; the curated
-numbers are in the tables of this README and `LOG.md`). Only `e9_lr_grid`
+numbers are in the tables of this README and in `results/`). Only `e9_lr_grid`
 selects a candidate; every other sweep has `selection: none` and reports all
 its runs.
 
@@ -328,7 +327,7 @@ its runs.
 | e10_adversary_budget_n6 | rotation budget | 6 / 6 | complete | follow-up |
 | e10_flip_probability_gpu | flip-probability reading | 3 / 3 | complete | follow-up |
 | photonic_merlin_gpu | E11-E13 (MerLin) | 11 / 11 | complete | adaptation |
-| e14_matched_attack_smoke | E14 smoke | 3 / 3 | complete | smoke only (the earlier attempt `e14_matched_attack_smoke_20261130-114521` also shows COMPLETED 3/3 but is INVALID: the logging validator rejected its free-text `selection.direction`; recorded in `LOG.md`, "Phase 5 implementation, tests and smoke") |
+| e14_matched_attack_smoke | E14 smoke | 3 / 3 | complete | smoke only (the earlier attempt `e14_matched_attack_smoke_20261130-114521` also shows COMPLETED 3/3 but is INVALID: the logging validator rejected its free-text `selection.direction`) |
 | e14_matched_attack_gpu | E14 fair comparison | 8 / 8 | complete | reported |
 | e9_adversary, e10_mnist, gpu_cost_probe (CPU, early) | first attempts and cost probe | 0 / 4, 0 / 8, 3 / 4 | stopped | excluded |
 
@@ -404,7 +403,7 @@ within 0.003.
 
 **Not reproduced with the near-identity start.** The paper reports a transition near 2n layers and
 large-depth success falling with n; our trained classifiers stay 0.98-1.00
-attackable at every depth. Diagnosis (details in `LOG.md`): the attack code
+attackable at every depth. Diagnosis: the attack code
 reproduces Fig. 2c, the trained circuits do reach the Page LOE, and neither
 the initialisation scale (0.1-2.0) nor the angle range (pi/4-pi) changes the
 outcome. Mechanism: with angle encoding a Y rotation on one qubit shifts its
@@ -463,7 +462,7 @@ The paper suggests that the robustness of scrambling quantum classifiers is
 something classical ML lacks (abstract, Discussion; claim C14) but gives no
 classical comparator. Phase 05 adds one as an independent control. The plan,
 the eight defects found in the Phase 03 classical baseline and their fixes,
-and the decision rule were frozen in `LOG.md` ("Phase 5 Comparison Plan")
+and the decision rule were frozen
 before any run.
 
 Protocol (identical for every family):
@@ -531,8 +530,8 @@ acting on the quantum state.
 Phase 04 adaptation (E11-E13), not part of the literal reproduction.
 
 Status **PARTIAL_MERLIN_TRANSLATION**, reduced-scope validation, simulation
-only. Pre-registered plan, amendment and full tables are in `LOG.md`
-(Phase 4 Adaptation Plan and Phase 4 Results).
+only. The plan and its amendment were
+pre-registered before the runs; tables are in `results/`.
 
 Mapping: each logical qubit is one photon in a pair of modes (dual rail).
 The paper's inputs `cos x|0> + e^{i phi} sin x|1>` (the E9 Haar product
@@ -579,7 +578,7 @@ All photonic results are simulations; no QPU was used.
 | Loss and distinguishability | lossless, indistinguishable photons | same |
 | Simulator and device | MerLin analytic simulator on an NVIDIA L4; E13 exact permanents on CPU | MerLin on an NVIDIA L4 |
 | Seeds | 42 (E12 classifier seed 0) | classifier seeds 0, 1, 2; run seed 42 |
-| Wall-clock | 0.2-1.2 h per run (table in `LOG.md`) | 2.2 h training and 1.4 h attacks in total (`results/fair_comparison/comparison.md`) |
+| Wall-clock | 0.2-1.2 h per run | 2.2 h training and 1.4 h attacks in total (`results/fair_comparison/comparison.md`) |
 
 ## Limitations
 

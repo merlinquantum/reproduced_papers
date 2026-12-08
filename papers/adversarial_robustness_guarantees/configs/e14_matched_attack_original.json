@@ -20,7 +20,7 @@
     "batch_size": 64,
     "min_validation_accuracy": 0.9,
     "max_attempts": 3,
-    "_comment": "Same Eq. 6 training for every family (LOG.md Phase 5 plan, A2 and A7): re-initialise when validation accuracy < 0.90, at most 3 attempts."
+    "_comment": "Same Eq. 6 training for every family (Phase 5 comparison plan): re-initialise when validation accuracy < 0.90, at most 3 attempts."
   },
   "experiment": {
     "name": "E14_matched_input_attack",

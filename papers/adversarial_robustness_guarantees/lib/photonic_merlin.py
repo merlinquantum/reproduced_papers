@@ -1,8 +1,8 @@
 """MerLin photonic adaptation (Phase 04): dual-rail inputs, product adversaries
 and passive interferometer classifiers.
 
-This is an adaptation, not part of the reproduction. Mapping (LOG.md, Phase 4
-Adaptation Plan):
+This is an adaptation, not part of the reproduction. Mapping (Phase 4
+adaptation plan):
 
 - Logical qubit ``k`` is one photon in modes ``(2k, 2k + 1)``; ``|0>`` is the
   photon in mode ``2k``. ``n`` photons occupy ``m = 2n`` modes.

@@ -78,7 +78,7 @@ def apply_single_qubit_gate(
     left = 2**qubit
     right = 2 ** (n_qubits - qubit - 1)
     # Batched matmul over (batch x left) blocks; several times faster than the
-    # equivalent einsum on CPU (Phase 03 benchmark in LOG.md).
+    # equivalent einsum on CPU (Phase 03 benchmark).
     psi = states.reshape(ensemble, batch * left, 2, right)
     psi = torch.matmul(gate[:, None], psi)
     return psi.reshape(ensemble, batch, 2**n_qubits)
@@ -109,7 +109,7 @@ def apply_two_qubit_gate(
     left = 2**first_qubit
     right = 2 ** (n_qubits - first_qubit - 2)
     # Batched matmul over (batch x left) blocks; several times faster than the
-    # equivalent einsum on CPU (Phase 03 benchmark in LOG.md).
+    # equivalent einsum on CPU (Phase 03 benchmark).
     psi = states.reshape(ensemble, batch * left, 4, right)
     psi = torch.matmul(gate[:, None], psi)
     return psi.reshape(ensemble, batch, 2**n_qubits)

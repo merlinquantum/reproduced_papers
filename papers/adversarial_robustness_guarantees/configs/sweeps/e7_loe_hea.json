@@ -1,6 +1,6 @@
 {
   "sweep_id": "e7_loe_hea",
-  "purpose": "Fig. 2a: LOE of W_univ and Z_U vs HEA depth 0-16, 10 random circuits per n. n=12 uses complex64 (max deviation 3.1e-4 bits vs complex128 at n=10, LOG.md).",
+  "purpose": "Fig. 2a: LOE of W_univ and Z_U vs HEA depth 0-16, 10 random circuits per n. n=12 uses complex64 (max deviation 3.1e-4 bits vs complex128 at n=10).",
   "workers": 2,
   "selection": {
     "rule": "none"

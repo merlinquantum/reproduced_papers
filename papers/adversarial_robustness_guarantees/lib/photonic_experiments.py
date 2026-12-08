@@ -6,8 +6,8 @@
 - E13: Fig. 2a analogue, LOE of the photonic universal attack
   ``W_univ = U^dag SWAP_01 U`` on the photon sector.
 
-Settings, seeds and decision rules are pre-registered in LOG.md (Phase 4
-Adaptation Plan, 2026-11-27).
+Settings, seeds and decision rules were pre-registered on 2026-11-27
+(Phase 4 adaptation plan).
 """
 
 from __future__ import annotations

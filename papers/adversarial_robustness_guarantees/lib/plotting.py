@@ -25,7 +25,7 @@ import numpy as np  # noqa: E402
 PAPER_DIR = Path(__file__).resolve().parents[1]
 RESULTS_DIR = PAPER_DIR / "results"
 
-# Values read by eye from the paper's Fig. 2 (LOG.md, Experiment Inventory).
+# Values read by eye from the paper's Fig. 2.
 PAPER_FIG2A_PLATEAU_BITS = {6: 5.2, 8: 7.2, 10: 9.2, 12: 11.2}
 PAPER_FIG2C_DEPTH34_SUCCESS = {6: 0.57, 8: 0.5, 10: 0.5, 12: 0.5}
 PAPER_FIG2D_LARGE_DEPTH_SUCCESS = {6: 0.9, 8: 0.8, 10: 0.75, 12: 0.7}
@@ -213,7 +213,7 @@ def plot_fig2b_approximate_attack(sweep_dir: Path, scope: str) -> list[Path]:
             label="Eq. 22 bound: 1 - 2 eps/pi",
         )
         # First order for W_approx = e^{-itP} W e^{itP}: the change of W^dag Z_U W
-        # has two independent terms, so sigma ratio ~ sqrt(2) eps (LOG.md).
+        # has two independent terms, so sigma ratio ~ sqrt(2) eps.
         axis.plot(
             grid,
             1 - np.arctan(math.sqrt(2) * grid) / math.pi,

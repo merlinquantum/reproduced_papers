@@ -6,7 +6,7 @@ The paper's threat model lets the adversary change only the classical input
 the dual-rail ``Ry(2 x_j)`` preparation of the MerLin adaptation composes the
 same way. So one attack implementation, evaluating ``model(x + w)``, attacks
 the qubit classifier, the photonic mesh and the classical models under the
-same threat budget ``w in [-pi, pi]^n`` (LOG.md, Phase 5 Comparison Plan,
+same threat budget ``w in [-pi, pi]^n`` (Phase 5 comparison plan,
 amendment A1).
 
 Families (``experiment.model_family``):
@@ -526,7 +526,7 @@ def matched_input_attack(cfg: dict, run_dir: Path) -> ExperimentResult:
                 records.append(record)
     metrics = {
         "experiment": "E14_matched_input_attack",
-        "role": "Phase 05 fair comparison (LOG.md, Phase 5 Comparison Plan)",
+        "role": "Phase 05 fair comparison",
         "model_family": family,
         "match_to": match_to,
         "n_features": n_features,

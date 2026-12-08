@@ -1,4 +1,4 @@
-"""Adversary options added for the Fig. 2d budget test (Phase 03, LOG.md)."""
+"""Adversary options added for the Fig. 2d budget test (Phase 03)."""
 
 from __future__ import annotations
 

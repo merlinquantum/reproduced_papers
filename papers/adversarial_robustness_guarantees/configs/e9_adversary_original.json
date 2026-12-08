@@ -33,7 +33,7 @@
   },
   "adversary": {
     "learning_rate": 0.05,
-    "_comment_learning_rate": "Not stated in the paper; 0.05 selected by the predeclared Phase 03 grid {1e-3, 1e-2, 5e-2} (sweep e9_lr_grid, n=8, LOG.md).",
+    "_comment_learning_rate": "Not stated in the paper; 0.05 selected by the predeclared Phase 03 grid {1e-3, 1e-2, 5e-2} (sweep e9_lr_grid, n=8).",
     "batch_size": 32,
     "epochs": 1,
     "init": "identity",
@@ -42,7 +42,7 @@
     "parametrisation": "u3",
     "max_rotation": null,
     "batch_order": "shared",
-    "_comment_budget": "parametrisation u3 (Eq. 106) | rotation_vector (exp(-i r.sigma/2), needed for max_rotation, a per-qubit Bloch-angle budget; null = unbounded). batch_order shared (one shuffle for all adversaries, used by every run before the Phase 03 budget test; makes identity-initialised adversaries identical) | per_adversary. See lib/adversary.py and LOG.md."
+    "_comment_budget": "parametrisation u3 (Eq. 106) | rotation_vector (exp(-i r.sigma/2), needed for max_rotation, a per-qubit Bloch-angle budget; null = unbounded). batch_order shared (one shuffle for all adversaries, used by every run before the Phase 03 budget test; makes identity-initialised adversaries identical) | per_adversary. See lib/adversary.py."
   },
   "selection": {
     "name": "universal_attack_success_fraction",

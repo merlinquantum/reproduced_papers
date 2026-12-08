@@ -1,7 +1,7 @@
 """Device handling: CPU/CUDA parity of the simulation kernels and runner device rules.
 
 The parity tests need a CUDA GPU and are skipped elsewhere; they run on the
-remote L4 machine before any GPU experiment (LOG.md, Phase 03).
+remote L4 machine before any GPU experiment (Phase 03).
 """
 
 from __future__ import annotations

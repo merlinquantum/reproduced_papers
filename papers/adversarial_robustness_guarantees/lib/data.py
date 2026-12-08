@@ -77,7 +77,7 @@ def load_mnist_split(data_root: Path, split: str) -> tuple[np.ndarray, np.ndarra
     Raises
     ------
     FileNotFoundError
-        If the IDX files are missing (see LOG.md, Data Acquisition Log).
+        If the IDX files are missing (see the README, Data, for the download).
     """
     raw_dir = data_root / PAPER_NAME / "mnist" / "MNIST" / "raw"
     image_file, label_file = _IDX_FILES[split]
@@ -85,7 +85,7 @@ def load_mnist_split(data_root: Path, split: str) -> tuple[np.ndarray, np.ndarra
     for path in (images_path, labels_path):
         if not path.is_file():
             raise FileNotFoundError(
-                f"Missing MNIST file {path}; see LOG.md Data Acquisition Log"
+                f"Missing MNIST file {path}; see the README's Data section for the download"
             )
     return _read_idx(images_path), _read_idx(labels_path)
 
@@ -93,8 +93,8 @@ def load_mnist_split(data_root: Path, split: str) -> tuple[np.ndarray, np.ndarra
 def mnist_pca_splits(cfg: dict) -> dict[str, tuple[torch.Tensor, torch.Tensor]]:
     """Build MNIST two-digit PCA angle features for train, validation and test.
 
-    Preprocessing (Fig. 2d; scaling and placement are our assumptions, see
-    LOG.md): pixels divided by 255, PCA to ``n_qubits`` components fitted on
+    Preprocessing (Fig. 2d; scaling and placement are our assumptions):
+    pixels divided by 255, PCA to ``n_qubits`` components fitted on
     the training split, scores mapped to ``[0, angle_max]`` with training
     statistics (test and validation values clipped), then assigned to qubits.
 

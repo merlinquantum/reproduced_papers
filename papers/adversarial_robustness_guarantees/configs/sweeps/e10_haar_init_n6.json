@@ -1,6 +1,6 @@
 {
   "sweep_id": "e10_haar_init_n6",
-  "purpose": "Fig. 2d Haar-init reading (classifier starts as the Fig. 2c random Haar brickwork, then trained), n = 6, depths {2, 2n, 3n, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered in LOG.md.",
+  "purpose": "Fig. 2d Haar-init reading (classifier starts as the Fig. 2c random Haar brickwork, then trained), n = 6, depths {2, 2n, 3n, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered before the runs.",
   "workers": 1,
   "selection": {
     "rule": "none"
