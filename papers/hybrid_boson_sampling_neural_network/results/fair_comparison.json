@@ -1,0 +1,7059 @@
+{
+  "protocol": "LOG.md Phase 5 Comparison Plan 2026-12-04T21:40:00Z",
+  "rule": "difference when |mean delta| > 2 SE of paired per-seed deltas, else tie",
+  "datasets": [
+    {
+      "dataset": "ionosphere",
+      "missing_evidence": [],
+      "systems": [
+        {
+          "system": "Photonic kernel n = 5",
+          "role": "method (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163355",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 25/25",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "reference",
+          "trainable_params": 1050,
+          "seconds_per_run": 6.599408401362598,
+          "status": "reference"
+        },
+        {
+          "system": "paper_linear",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163554",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 0,
+          "seconds_per_run": 0.002674465999007225,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "paper_sigmoid",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163554",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 0,
+          "seconds_per_run": 0.004678678885102272,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "paper_nn",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163554",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 1112,
+          "seconds_per_run": 0.2738600458949804,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_linear",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163554",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 5 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 1.1036988219246269,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_rbf",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163554",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 25 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 0.1612091600894928,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_sigmoid",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163554",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 50 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 0.28501008115708826,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_nn",
+          "role": "B2",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163554",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same NN architecture as the paper; lr grid, early stopping",
+          "trainable_params": 1112,
+          "seconds_per_run": 0.49777068477123976,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Gaussian kernel on trained embedding",
+          "role": "B3",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-214859",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same network, loss, 50 steps, SVM protocol",
+          "trainable_params": 1050,
+          "seconds_per_run": 0.6550187846645713,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Distinguishable-photon kernel n = 1..5",
+          "role": "B4",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-215102",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 25/25",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same circuit, network, loss, 50 steps, n",
+          "trainable_params": 1050,
+          "seconds_per_run": 2.525650407075882,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "MerLin FidelityKernel n = [2, 3, 4, 5]",
+          "role": "MerLin adaptation (Phase 4)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-115207",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 20/20",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same network, loss, SVM protocol; repetitions [0, 1, 2, 3, 4]",
+          "trainable_params": 1050,
+          "seconds_per_run": 11.157699839491396,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Paper Table I",
+          "role": "paper-reported",
+          "provenance": "paper (arXiv:2510.13332v2)",
+          "sweep": null,
+          "scope": "paper-reported",
+          "runs": "single values, no seeds",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "not paired",
+          "trainable_params": null,
+          "seconds_per_run": null,
+          "status": "INCOMPARABLE (no per-seed values; context only)"
+        }
+      ],
+      "rows": [
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 85.91549295774648,
+          "theirs_std": 4.106304151299506,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            91.54929577464789,
+            83.09859154929578,
+            84.50704225352112,
+            88.73239436619718,
+            81.69014084507043
+          ],
+          "delta_values": [
+            5.633802816901408,
+            8.450704225352112,
+            9.859154929577471,
+            4.225352112676049,
+            9.859154929577457
+          ],
+          "mean_delta": 7.605633802816899,
+          "se_delta": 1.1442307612163334,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 93.52112676056338,
+          "theirs_std": 2.5585777640260474,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            97.1830985915493,
+            90.14084507042254,
+            92.95774647887323,
+            92.95774647887323,
+            94.36619718309859
+          ],
+          "delta_values": [
+            0.0,
+            1.408450704225345,
+            1.4084507042253591,
+            0.0,
+            -2.816901408450704
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.7714402218382621,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 85.35211267605635,
+          "theirs_std": 3.8054242496074058,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            91.54929577464789,
+            83.09859154929578,
+            84.50704225352112,
+            85.91549295774648,
+            81.69014084507043
+          ],
+          "delta_values": [
+            5.633802816901408,
+            8.450704225352112,
+            9.859154929577471,
+            7.042253521126753,
+            9.859154929577457
+          ],
+          "mean_delta": 8.16901408450704,
+          "se_delta": 0.8212608302599018,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 86.19718309859154,
+          "theirs_std": 4.607162601069327,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            92.95774647887323,
+            83.09859154929578,
+            84.50704225352112,
+            88.73239436619718,
+            81.69014084507043
+          ],
+          "delta_values": [
+            4.225352112676063,
+            8.450704225352112,
+            9.859154929577471,
+            4.225352112676049,
+            9.859154929577457
+          ],
+          "mean_delta": 7.32394366197183,
+          "se_delta": 1.290866392945307,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 64.7887323943662,
+          "theirs_std": 7.18171762477857,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            74.64788732394366,
+            66.19718309859155,
+            66.19718309859155,
+            61.97183098591549,
+            54.929577464788736
+          ],
+          "delta_values": [
+            22.535211267605632,
+            25.352112676056336,
+            28.16901408450704,
+            30.985915492957744,
+            36.61971830985915
+          ],
+          "mean_delta": 28.732394366197184,
+          "se_delta": 2.4231902160683454,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 64.78873133659363,
+          "theirs_std": 7.181716468183375,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            74.64788556098938,
+            66.19718074798584,
+            66.19718074798584,
+            61.97183132171631,
+            54.92957830429077
+          ],
+          "delta_values": [
+            22.535213030559916,
+            25.352115026662048,
+            28.169016435112752,
+            30.985915157156924,
+            36.619717470357116
+          ],
+          "mean_delta": 28.732395423969752,
+          "se_delta": 2.4231896471179186,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 85.91549277305603,
+          "theirs_std": 3.9837006283322887,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            92.95774698257446,
+            84.50704216957092,
+            84.50704216957092,
+            84.50704216957092,
+            83.09859037399292
+          ],
+          "delta_values": [
+            4.225351608974833,
+            7.042253605076965,
+            9.859155013527669,
+            8.45070430930231,
+            8.450705400654968
+          ],
+          "mean_delta": 7.605633987507349,
+          "se_delta": 0.9552578963488991,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B3 gaussian",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 93.52112676056338,
+          "theirs_std": 3.2424970234426254,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            97.1830985915493,
+            90.14084507042254,
+            95.77464788732394,
+            94.36619718309859,
+            90.14084507042254
+          ],
+          "delta_values": [
+            0.0,
+            1.408450704225345,
+            -1.408450704225345,
+            -1.4084507042253591,
+            1.408450704225345
+          ],
+          "mean_delta": -2.842170943040401e-15,
+          "se_delta": 0.6298783035210659,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=1",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 87.6056338028169,
+          "ours_std": 3.507013971264432,
+          "theirs_mean": 87.6056338028169,
+          "theirs_std": 3.507013971264432,
+          "ours_values": [
+            92.95774647887323,
+            87.32394366197182,
+            84.50704225352112,
+            88.73239436619718,
+            84.50704225352112
+          ],
+          "theirs_values": [
+            92.95774647887323,
+            87.32394366197182,
+            84.50704225352112,
+            88.73239436619718,
+            84.50704225352112
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.0,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=2",
+          "theirs": "B4 n=2",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 88.7323943661972,
+          "ours_std": 3.5908588123892837,
+          "theirs_mean": 89.01408450704226,
+          "theirs_std": 3.0534483646026485,
+          "ours_values": [
+            92.95774647887323,
+            90.14084507042254,
+            88.73239436619718,
+            88.73239436619718,
+            83.09859154929578
+          ],
+          "theirs_values": [
+            92.95774647887323,
+            88.73239436619718,
+            88.73239436619718,
+            90.14084507042254,
+            84.50704225352112
+          ],
+          "delta_values": [
+            0.0,
+            1.4084507042253591,
+            0.0,
+            -1.4084507042253591,
+            -1.408450704225345
+          ],
+          "mean_delta": -0.281690140845069,
+          "se_delta": 0.526993998137176,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=3",
+          "theirs": "B4 n=3",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 91.83098591549296,
+          "ours_std": 2.709209022770607,
+          "theirs_mean": 90.98591549295774,
+          "theirs_std": 2.1360212518455057,
+          "ours_values": [
+            95.77464788732394,
+            90.14084507042254,
+            92.95774647887323,
+            91.54929577464789,
+            88.73239436619718
+          ],
+          "theirs_values": [
+            94.36619718309859,
+            90.14084507042254,
+            91.54929577464789,
+            90.14084507042254,
+            88.73239436619718
+          ],
+          "delta_values": [
+            1.408450704225345,
+            0.0,
+            1.408450704225345,
+            1.408450704225345,
+            0.0
+          ],
+          "mean_delta": 0.8450704225352069,
+          "se_delta": 0.3449985553215726,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=4",
+          "theirs": "B4 n=4",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.39436619718309,
+          "ours_std": 2.558577764026046,
+          "theirs_mean": 91.54929577464789,
+          "theirs_std": 2.226956098710124,
+          "ours_values": [
+            95.77464788732394,
+            91.54929577464789,
+            92.95774647887323,
+            92.95774647887323,
+            88.73239436619718
+          ],
+          "theirs_values": [
+            94.36619718309859,
+            90.14084507042254,
+            92.95774647887323,
+            91.54929577464789,
+            88.73239436619718
+          ],
+          "delta_values": [
+            1.408450704225345,
+            1.408450704225345,
+            0.0,
+            1.408450704225345,
+            0.0
+          ],
+          "mean_delta": 0.8450704225352069,
+          "se_delta": 0.3449985553215726,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B4 n=5",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 92.95774647887325,
+          "theirs_std": 1.9918500878494272,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            94.36619718309859,
+            91.54929577464789,
+            94.36619718309859,
+            94.36619718309859,
+            90.14084507042254
+          ],
+          "delta_values": [
+            2.816901408450704,
+            0.0,
+            0.0,
+            -1.4084507042253591,
+            1.408450704225345
+          ],
+          "mean_delta": 0.563380281690138,
+          "se_delta": 0.7181717624778575,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "photonic n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 87.6056338028169,
+          "theirs_std": 3.507013971264432,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            92.95774647887323,
+            87.32394366197182,
+            84.50704225352112,
+            88.73239436619718,
+            84.50704225352112
+          ],
+          "delta_values": [
+            4.225352112676063,
+            4.225352112676063,
+            9.859154929577471,
+            4.225352112676049,
+            7.042253521126767
+          ],
+          "mean_delta": 5.9154929577464825,
+          "se_delta": 1.1267605633802826,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "C=1",
+          "ours": "B4 n=5",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.95774647887325,
+          "ours_std": 1.9918500878494272,
+          "theirs_mean": 87.6056338028169,
+          "theirs_std": 3.507013971264432,
+          "ours_values": [
+            94.36619718309859,
+            91.54929577464789,
+            94.36619718309859,
+            94.36619718309859,
+            90.14084507042254
+          ],
+          "theirs_values": [
+            92.95774647887323,
+            87.32394366197182,
+            84.50704225352112,
+            88.73239436619718,
+            84.50704225352112
+          ],
+          "delta_values": [
+            1.4084507042253591,
+            4.225352112676063,
+            9.859154929577471,
+            5.633802816901408,
+            5.633802816901422
+          ],
+          "mean_delta": 5.352112676056345,
+          "se_delta": 1.3655436218074164,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain diff",
+          "metric": "C=1",
+          "ours": "photonic gain (n5-n1)",
+          "theirs": "B4 gain (n5-n1)",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 5.9154929577464825,
+          "ours_std": 2.5195132140842724,
+          "theirs_mean": 5.352112676056345,
+          "theirs_std": 3.0534483646026476,
+          "ours_values": [
+            4.225352112676063,
+            4.225352112676063,
+            9.859154929577471,
+            4.225352112676049,
+            7.042253521126767
+          ],
+          "theirs_values": [
+            1.4084507042253591,
+            4.225352112676063,
+            9.859154929577471,
+            5.633802816901408,
+            5.633802816901422
+          ],
+          "delta_values": [
+            2.816901408450704,
+            0.0,
+            0.0,
+            -1.4084507042253591,
+            1.408450704225345
+          ],
+          "mean_delta": 0.563380281690138,
+          "se_delta": 0.7181717624778575,
+          "verdict": "tie"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "C=1",
+          "ours": "MerLin n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 85.91549295774648,
+          "theirs_std": 4.106304151299506,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            91.54929577464789,
+            83.09859154929578,
+            84.50704225352112,
+            88.73239436619718,
+            81.69014084507043
+          ],
+          "delta_values": [
+            5.633802816901408,
+            8.450704225352112,
+            9.859154929577471,
+            4.225352112676049,
+            9.859154929577457
+          ],
+          "mean_delta": 7.605633802816899,
+          "se_delta": 1.1442307612163334,
+          "verdict": "higher"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "C=1",
+          "ours": "MerLin n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 93.52112676056338,
+          "theirs_std": 2.5585777640260474,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            97.1830985915493,
+            90.14084507042254,
+            92.95774647887323,
+            92.95774647887323,
+            94.36619718309859
+          ],
+          "delta_values": [
+            0.0,
+            1.408450704225345,
+            1.4084507042253591,
+            0.0,
+            -2.816901408450704
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.7714402218382621,
+          "verdict": "tie"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "C=1",
+          "ours": "MerLin n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 85.35211267605635,
+          "theirs_std": 3.8054242496074058,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            91.54929577464789,
+            83.09859154929578,
+            84.50704225352112,
+            85.91549295774648,
+            81.69014084507043
+          ],
+          "delta_values": [
+            5.633802816901408,
+            8.450704225352112,
+            9.859154929577471,
+            7.042253521126753,
+            9.859154929577457
+          ],
+          "mean_delta": 8.16901408450704,
+          "se_delta": 0.8212608302599018,
+          "verdict": "higher"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "C=1",
+          "ours": "MerLin n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.52112676056336,
+          "ours_std": 2.356788807138241,
+          "theirs_mean": 85.91549277305603,
+          "theirs_std": 3.9837006283322887,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            92.95774698257446,
+            84.50704216957092,
+            84.50704216957092,
+            84.50704216957092,
+            83.09859037399292
+          ],
+          "delta_values": [
+            4.225351608974833,
+            7.042253605076965,
+            9.859155013527669,
+            8.45070430930231,
+            8.450705400654968
+          ],
+          "mean_delta": 7.605633987507349,
+          "se_delta": 0.9552578963488991,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 85.91549295774648,
+          "theirs_std": 4.106304151299506,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            91.54929577464789,
+            83.09859154929578,
+            84.50704225352112,
+            88.73239436619718,
+            81.69014084507043
+          ],
+          "delta_values": [
+            5.633802816901408,
+            8.450704225352112,
+            9.859154929577471,
+            4.225352112676049,
+            11.267605633802802
+          ],
+          "mean_delta": 7.887323943661968,
+          "se_delta": 1.306143450069817,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 93.52112676056338,
+          "theirs_std": 2.5585777640260474,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            97.1830985915493,
+            90.14084507042254,
+            92.95774647887323,
+            92.95774647887323,
+            94.36619718309859
+          ],
+          "delta_values": [
+            0.0,
+            1.408450704225345,
+            1.4084507042253591,
+            0.0,
+            -1.4084507042253591
+          ],
+          "mean_delta": 0.281690140845069,
+          "se_delta": 0.526993998137176,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 85.35211267605635,
+          "theirs_std": 3.8054242496074058,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            91.54929577464789,
+            83.09859154929578,
+            84.50704225352112,
+            85.91549295774648,
+            81.69014084507043
+          ],
+          "delta_values": [
+            5.633802816901408,
+            8.450704225352112,
+            9.859154929577471,
+            7.042253521126753,
+            11.267605633802802
+          ],
+          "mean_delta": 8.450704225352109,
+          "se_delta": 0.9959250439247137,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 85.91549277305603,
+          "theirs_std": 3.9837006283322887,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            92.95774698257446,
+            84.50704216957092,
+            84.50704216957092,
+            84.50704216957092,
+            83.09859037399292
+          ],
+          "delta_values": [
+            4.225351608974833,
+            7.042253605076965,
+            9.859155013527669,
+            8.45070430930231,
+            9.859156104880313
+          ],
+          "mean_delta": 7.887324128352418,
+          "se_delta": 1.0539882004477497,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B3 gaussian",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 93.80281690140843,
+          "theirs_std": 2.74557587177717,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            97.1830985915493,
+            90.14084507042254,
+            95.77464788732394,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "delta_values": [
+            0.0,
+            1.408450704225345,
+            -1.408450704225345,
+            0.0,
+            0.0
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.44539121974202295,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=1",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.14084507042253,
+          "ours_std": 3.5908588123892873,
+          "theirs_mean": 90.14084507042253,
+          "theirs_std": 3.5908588123892873,
+          "ours_values": [
+            94.36619718309859,
+            91.54929577464789,
+            90.14084507042254,
+            90.14084507042254,
+            84.50704225352112
+          ],
+          "theirs_values": [
+            94.36619718309859,
+            91.54929577464789,
+            90.14084507042254,
+            90.14084507042254,
+            84.50704225352112
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.0,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=2",
+          "theirs": "B4 n=2",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.14084507042254,
+          "ours_std": 1.408450704225352,
+          "theirs_mean": 91.26760563380282,
+          "theirs_std": 4.033189031908831,
+          "ours_values": [
+            91.54929577464789,
+            90.14084507042254,
+            91.54929577464789,
+            88.73239436619718,
+            88.73239436619718
+          ],
+          "theirs_values": [
+            97.1830985915493,
+            91.54929577464789,
+            90.14084507042254,
+            91.54929577464789,
+            85.91549295774648
+          ],
+          "delta_values": [
+            -5.633802816901408,
+            -1.408450704225345,
+            1.408450704225345,
+            -2.816901408450704,
+            2.816901408450704
+          ],
+          "mean_delta": -1.1267605633802815,
+          "se_delta": 1.5038138383142683,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=3",
+          "theirs": "B4 n=3",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 91.26760563380282,
+          "ours_std": 3.0534483646026467,
+          "theirs_mean": 91.83098591549296,
+          "theirs_std": 2.709209022770607,
+          "ours_values": [
+            95.77464788732394,
+            90.14084507042254,
+            91.54929577464789,
+            91.54929577464789,
+            87.32394366197182
+          ],
+          "theirs_values": [
+            95.77464788732394,
+            90.14084507042254,
+            91.54929577464789,
+            92.95774647887323,
+            88.73239436619718
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            -1.408450704225345,
+            -1.4084507042253591
+          ],
+          "mean_delta": -0.5633802816901408,
+          "se_delta": 0.3449985553215743,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=4",
+          "theirs": "B4 n=4",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.95774647887323,
+          "ours_std": 1.724992776607869,
+          "theirs_mean": 91.26760563380282,
+          "theirs_std": 3.053448364602643,
+          "ours_values": [
+            95.77464788732394,
+            91.54929577464789,
+            92.95774647887323,
+            92.95774647887323,
+            91.54929577464789
+          ],
+          "theirs_values": [
+            95.77464788732394,
+            90.14084507042254,
+            92.95774647887323,
+            88.73239436619718,
+            88.73239436619718
+          ],
+          "delta_values": [
+            0.0,
+            1.408450704225345,
+            0.0,
+            4.225352112676049,
+            2.816901408450704
+          ],
+          "mean_delta": 1.6901408450704196,
+          "se_delta": 0.8212608302599004,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B4 n=5",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 92.95774647887323,
+          "theirs_std": 2.8169014084507022,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            91.54929577464789,
+            90.14084507042254
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            1.408450704225345,
+            2.81690140845069
+          ],
+          "mean_delta": 0.8450704225352069,
+          "se_delta": 0.563380281690138,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "photonic n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 90.14084507042253,
+          "theirs_std": 3.5908588123892873,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            94.36619718309859,
+            91.54929577464789,
+            90.14084507042254,
+            90.14084507042254,
+            84.50704225352112
+          ],
+          "delta_values": [
+            2.816901408450704,
+            0.0,
+            4.225352112676049,
+            2.81690140845069,
+            8.450704225352112
+          ],
+          "mean_delta": 3.661971830985911,
+          "se_delta": 1.3799942212862977,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "tuned C",
+          "ours": "B4 n=5",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.95774647887323,
+          "ours_std": 2.8169014084507022,
+          "theirs_mean": 90.14084507042253,
+          "theirs_std": 3.5908588123892873,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            91.54929577464789,
+            90.14084507042254
+          ],
+          "theirs_values": [
+            94.36619718309859,
+            91.54929577464789,
+            90.14084507042254,
+            90.14084507042254,
+            84.50704225352112
+          ],
+          "delta_values": [
+            2.816901408450704,
+            0.0,
+            4.225352112676049,
+            1.408450704225345,
+            5.633802816901422
+          ],
+          "mean_delta": 2.816901408450704,
+          "se_delta": 0.9959250439247167,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain diff",
+          "metric": "tuned C",
+          "ours": "photonic gain (n5-n1)",
+          "theirs": "B4 gain (n5-n1)",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 3.661971830985911,
+          "ours_std": 3.085760887353049,
+          "theirs_mean": 2.816901408450704,
+          "theirs_std": 2.2269560987101307,
+          "ours_values": [
+            2.816901408450704,
+            0.0,
+            4.225352112676049,
+            2.81690140845069,
+            8.450704225352112
+          ],
+          "theirs_values": [
+            2.816901408450704,
+            0.0,
+            4.225352112676049,
+            1.408450704225345,
+            5.633802816901422
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            1.408450704225345,
+            2.81690140845069
+          ],
+          "mean_delta": 0.8450704225352069,
+          "se_delta": 0.563380281690138,
+          "verdict": "tie"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "tuned C",
+          "ours": "MerLin n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 85.91549295774648,
+          "theirs_std": 4.106304151299506,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            91.54929577464789,
+            83.09859154929578,
+            84.50704225352112,
+            88.73239436619718,
+            81.69014084507043
+          ],
+          "delta_values": [
+            5.633802816901408,
+            8.450704225352112,
+            9.859154929577471,
+            4.225352112676049,
+            11.267605633802802
+          ],
+          "mean_delta": 7.887323943661968,
+          "se_delta": 1.306143450069817,
+          "verdict": "higher"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "tuned C",
+          "ours": "MerLin n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 93.52112676056338,
+          "theirs_std": 2.5585777640260474,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            97.1830985915493,
+            90.14084507042254,
+            92.95774647887323,
+            92.95774647887323,
+            94.36619718309859
+          ],
+          "delta_values": [
+            0.0,
+            1.408450704225345,
+            1.4084507042253591,
+            0.0,
+            -1.4084507042253591
+          ],
+          "mean_delta": 0.281690140845069,
+          "se_delta": 0.526993998137176,
+          "verdict": "tie"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "tuned C",
+          "ours": "MerLin n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 85.35211267605635,
+          "theirs_std": 3.8054242496074058,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            91.54929577464789,
+            83.09859154929578,
+            84.50704225352112,
+            85.91549295774648,
+            81.69014084507043
+          ],
+          "delta_values": [
+            5.633802816901408,
+            8.450704225352112,
+            9.859154929577471,
+            7.042253521126753,
+            11.267605633802802
+          ],
+          "mean_delta": 8.450704225352109,
+          "se_delta": 0.9959250439247137,
+          "verdict": "higher"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "tuned C",
+          "ours": "MerLin n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.80281690140843,
+          "ours_std": 2.136021251845509,
+          "theirs_mean": 85.91549277305603,
+          "theirs_std": 3.9837006283322887,
+          "ours_values": [
+            97.1830985915493,
+            91.54929577464789,
+            94.36619718309859,
+            92.95774647887323,
+            92.95774647887323
+          ],
+          "theirs_values": [
+            92.95774698257446,
+            84.50704216957092,
+            84.50704216957092,
+            84.50704216957092,
+            83.09859037399292
+          ],
+          "delta_values": [
+            4.225351608974833,
+            7.042253605076965,
+            9.859155013527669,
+            8.45070430930231,
+            9.859156104880313
+          ],
+          "mean_delta": 7.887324128352418,
+          "se_delta": 1.0539882004477497,
+          "verdict": "higher"
+        }
+      ],
+      "paper_table1": {
+        "quantum": 93.24,
+        "linear": 86.2,
+        "sigmoid": 64.79,
+        "nn": 64.79
+      },
+      "b4_n1_sanity_max_abs_diff_pp": 0.0
+    },
+    {
+      "dataset": "spambase",
+      "missing_evidence": [],
+      "systems": [
+        {
+          "system": "Photonic kernel n = 5",
+          "role": "method (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-163644",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 25/25",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "reference",
+          "trainable_params": 6380,
+          "seconds_per_run": 64.22201448213309,
+          "status": "reference"
+        },
+        {
+          "system": "paper_linear",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-170636",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 0,
+          "seconds_per_run": 0.20140076912939547,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "paper_sigmoid",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-170636",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 0,
+          "seconds_per_run": 0.30460044387727975,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "paper_nn",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-170636",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 6602,
+          "seconds_per_run": 0.24406756814569236,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_linear",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-170636",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 5 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 2.127129079401493,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_rbf",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-170636",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 25 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 8.001578565686941,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_sigmoid",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-170636",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 50 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 18.51332283690572,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_nn",
+          "role": "B2",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-170636",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same NN architecture as the paper; lr grid, early stopping",
+          "trainable_params": 6602,
+          "seconds_per_run": 7.567509431764483,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Gaussian kernel on trained embedding",
+          "role": "B3",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-215303",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same network, loss, 50 steps, SVM protocol",
+          "trainable_params": 6380,
+          "seconds_per_run": 7.902650989592075,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Distinguishable-photon kernel n = 1..5",
+          "role": "B4",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-215504",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 25/25",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same circuit, network, loss, 50 steps, n",
+          "trainable_params": 6380,
+          "seconds_per_run": 30.48279810860753,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Paper Table I",
+          "role": "paper-reported",
+          "provenance": "paper (arXiv:2510.13332v2)",
+          "sweep": null,
+          "scope": "paper-reported",
+          "runs": "single values, no seeds",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "not paired",
+          "trainable_params": null,
+          "seconds_per_run": null,
+          "status": "INCOMPARABLE (no per-seed values; context only)"
+        }
+      ],
+      "rows": [
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 92.55157437567861,
+          "theirs_std": 0.4383632842168588,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            92.72529858849077,
+            92.07383279044517,
+            92.18241042345277,
+            93.15960912052117,
+            92.61672095548317
+          ],
+          "delta_values": [
+            -2.2801302931596155,
+            -2.1715526601520168,
+            -1.9543973941368051,
+            -1.3029315960911987,
+            -0.6514657980456064
+          ],
+          "mean_delta": -1.6720955483170485,
+          "se_delta": 0.306335200427056,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 93.33333333333333,
+          "theirs_std": 0.5673116385499759,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            93.81107491856677,
+            93.26818675352877,
+            92.50814332247556,
+            93.91965255157437,
+            93.15960912052117
+          ],
+          "delta_values": [
+            -3.3659066232356167,
+            -3.3659066232356167,
+            -2.2801302931596013,
+            -2.062975027144404,
+            -1.1943539630836
+          ],
+          "mean_delta": -2.453854505971768,
+          "se_delta": 0.414305842092052,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 91.85667752442997,
+          "theirs_std": 0.6423539395330744,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            91.74809989142236,
+            90.87947882736157,
+            91.85667752442997,
+            92.61672095548317,
+            92.18241042345277
+          ],
+          "delta_values": [
+            -1.3029315960911987,
+            -0.9771986970684168,
+            -1.628664495114009,
+            -0.7600434310532052,
+            -0.2171552660151974
+          ],
+          "mean_delta": -0.9771986970684055,
+          "se_delta": 0.2403468362777273,
+          "verdict": "lower"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 89.48968512486428,
+          "theirs_std": 0.6208894008901535,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            88.70792616720955,
+            89.14223669923996,
+            89.46796959826275,
+            89.79370249728555,
+            90.33659066232356
+          ],
+          "delta_values": [
+            1.7372421281216077,
+            0.7600434310531909,
+            0.7600434310532052,
+            2.062975027144418,
+            1.628664495114009
+          ],
+          "mean_delta": 1.3897937024972862,
+          "se_delta": 0.26684485835927524,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 79.28338762214985,
+          "theirs_std": 1.0566115635789706,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            78.50162866449512,
+            80.34744842562432,
+            79.91313789359393,
+            77.85016286644951,
+            79.80456026058633
+          ],
+          "delta_values": [
+            11.943539630836042,
+            9.554831704668828,
+            10.314875135722033,
+            14.00651465798046,
+            12.16069489685124
+          ],
+          "mean_delta": 11.59609120521172,
+          "se_delta": 0.7764629393607458,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 60.49945950508118,
+          "theirs_std": 1.9383481653044121,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            58.84907841682434,
+            62.214988470077515,
+            59.17481184005737,
+            59.283387660980225,
+            62.97503113746643
+          ],
+          "delta_values": [
+            31.596089878506817,
+            27.687291660215635,
+            31.053201189258587,
+            32.573289863449745,
+            28.990224019971137
+          ],
+          "mean_delta": 30.380019322280383,
+          "se_delta": 0.8923214200858344,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 92.5732946395874,
+          "theirs_std": 0.2116570615454235,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            92.50814914703369,
+            92.39956736564636,
+            92.50814914703369,
+            92.94245839118958,
+            92.50814914703369
+          ],
+          "delta_values": [
+            -2.062980851702534,
+            -2.4972872353532125,
+            -2.2801361177177313,
+            -1.085780866759606,
+            -0.5428939895961236
+          ],
+          "mean_delta": -1.6938158122258415,
+          "se_delta": 0.3754962177905187,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C2",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B3 gaussian",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 92.48642779587405,
+          "theirs_std": 0.996314418845124,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            92.94245385450597,
+            90.77090119435395,
+            92.50814332247556,
+            93.26818675352877,
+            92.94245385450597
+          ],
+          "delta_values": [
+            -2.497285559174813,
+            -0.8686210640608039,
+            -2.2801302931596013,
+            -1.4115092290987974,
+            -0.9771986970684026
+          ],
+          "mean_delta": -1.6069489685124836,
+          "se_delta": 0.3336002496359873,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=1",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 87.3398479913138,
+          "ours_std": 2.0921982977800253,
+          "theirs_mean": 87.3398479913138,
+          "theirs_std": 2.0921982977800253,
+          "ours_values": [
+            86.21064060803475,
+            87.18783930510315,
+            87.29641693811075,
+            90.77090119435395,
+            85.23344191096635
+          ],
+          "theirs_values": [
+            86.21064060803475,
+            87.18783930510315,
+            87.29641693811075,
+            90.77090119435395,
+            85.23344191096635
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.0,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=2",
+          "theirs": "B4 n=2",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 88.79478827361564,
+          "ours_std": 1.4875531985496755,
+          "theirs_mean": 88.83821932681867,
+          "theirs_std": 1.3828204538486846,
+          "ours_values": [
+            86.64495114006515,
+            89.46796959826275,
+            88.92508143322475,
+            90.66232356134635,
+            88.27361563517914
+          ],
+          "theirs_values": [
+            88.05646036916394,
+            88.81650380021715,
+            88.38219326818675,
+            91.20521172638436,
+            87.73072747014115
+          ],
+          "delta_values": [
+            -1.4115092290987974,
+            0.6514657980456064,
+            0.5428881650379935,
+            -0.5428881650380077,
+            0.5428881650379935
+          ],
+          "mean_delta": -0.04343105320304232,
+          "se_delta": 0.4056795155758808,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=3",
+          "theirs": "B4 n=3",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 89.75027144408251,
+          "ours_std": 1.1273265887007504,
+          "theirs_mean": 89.79370249728555,
+          "theirs_std": 0.9620002794065886,
+          "ours_values": [
+            89.25081433224756,
+            90.33659066232356,
+            88.59934853420195,
+            91.42236699239956,
+            89.14223669923996
+          ],
+          "theirs_values": [
+            89.57654723127035,
+            90.22801302931596,
+            88.70792616720955,
+            91.20521172638436,
+            89.25081433224756
+          ],
+          "delta_values": [
+            -0.3257328990227961,
+            0.1085776330075987,
+            -0.1085776330075987,
+            0.2171552660151974,
+            -0.1085776330075987
+          ],
+          "mean_delta": -0.043431053203039485,
+          "se_delta": 0.09465578596179379,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=4",
+          "theirs": "B4 n=4",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.4885993485342,
+          "ours_std": 0.979006651800207,
+          "theirs_mean": 90.35830618892508,
+          "theirs_std": 0.77691829837126,
+          "ours_values": [
+            90.22801302931596,
+            89.79370249728555,
+            89.46796959826275,
+            91.09663409337676,
+            91.85667752442997
+          ],
+          "theirs_values": [
+            90.22801302931596,
+            90.55374592833876,
+            89.25081433224756,
+            91.42236699239956,
+            90.33659066232356
+          ],
+          "delta_values": [
+            0.0,
+            -0.7600434310532052,
+            0.2171552660151974,
+            -0.3257328990227961,
+            1.5200868621064103
+          ],
+          "mean_delta": 0.1302931596091213,
+          "se_delta": 0.38449362018731387,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B4 n=5",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 90.42345276872963,
+          "theirs_std": 0.7769182983712635,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            90.22801302931596,
+            89.68512486427795,
+            89.79370249728555,
+            91.53094462540716,
+            90.87947882736157
+          ],
+          "delta_values": [
+            0.2171552660151974,
+            0.2171552660151974,
+            0.43431053203040904,
+            0.32573289902281033,
+            1.0857763300760013
+          ],
+          "mean_delta": 0.4560260586319231,
+          "se_delta": 0.1625041210325268,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "photonic n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.87947882736157,
+          "ours_std": 0.9620002794065915,
+          "theirs_mean": 87.3398479913138,
+          "theirs_std": 2.0921982977800253,
+          "ours_values": [
+            90.44516829533116,
+            89.90228013029315,
+            90.22801302931596,
+            91.85667752442997,
+            91.96525515743757
+          ],
+          "theirs_values": [
+            86.21064060803475,
+            87.18783930510315,
+            87.29641693811075,
+            90.77090119435395,
+            85.23344191096635
+          ],
+          "delta_values": [
+            4.234527687296406,
+            2.714440825189996,
+            2.9315960912052077,
+            1.0857763300760155,
+            6.731813246471219
+          ],
+          "mean_delta": 3.539630836047769,
+          "se_delta": 0.9419383450291539,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "C=1",
+          "ours": "B4 n=5",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.42345276872963,
+          "ours_std": 0.7769182983712635,
+          "theirs_mean": 87.3398479913138,
+          "theirs_std": 2.0921982977800253,
+          "ours_values": [
+            90.22801302931596,
+            89.68512486427795,
+            89.79370249728555,
+            91.53094462540716,
+            90.87947882736157
+          ],
+          "theirs_values": [
+            86.21064060803475,
+            87.18783930510315,
+            87.29641693811075,
+            90.77090119435395,
+            85.23344191096635
+          ],
+          "delta_values": [
+            4.017372421281209,
+            2.4972855591747987,
+            2.4972855591747987,
+            0.7600434310532052,
+            5.646036916395218
+          ],
+          "mean_delta": 3.0836047774158457,
+          "se_delta": 0.8223277406628218,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain diff",
+          "metric": "C=1",
+          "ours": "photonic gain (n5-n1)",
+          "theirs": "B4 gain (n5-n1)",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 3.539630836047769,
+          "ours_std": 2.1062381700988393,
+          "theirs_mean": 3.0836047774158457,
+          "theirs_std": 1.8387807279058876,
+          "ours_values": [
+            4.234527687296406,
+            2.714440825189996,
+            2.9315960912052077,
+            1.0857763300760155,
+            6.731813246471219
+          ],
+          "theirs_values": [
+            4.017372421281209,
+            2.4972855591747987,
+            2.4972855591747987,
+            0.7600434310532052,
+            5.646036916395218
+          ],
+          "delta_values": [
+            0.2171552660151974,
+            0.2171552660151974,
+            0.43431053203040904,
+            0.32573289902281033,
+            1.0857763300760013
+          ],
+          "mean_delta": 0.4560260586319231,
+          "se_delta": 0.1625041210325268,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.87730727470141,
+          "ours_std": 0.9790066518002064,
+          "theirs_mean": 92.55157437567861,
+          "theirs_std": 0.4383632842168588,
+          "ours_values": [
+            91.96525515743757,
+            92.39956568946796,
+            92.29098805646036,
+            94.35396308360478,
+            93.37676438653637
+          ],
+          "theirs_values": [
+            92.72529858849077,
+            92.07383279044517,
+            92.18241042345277,
+            93.15960912052117,
+            92.61672095548317
+          ],
+          "delta_values": [
+            -0.7600434310532052,
+            0.3257328990227961,
+            0.1085776330075987,
+            1.1943539630836142,
+            0.7600434310531909
+          ],
+          "mean_delta": 0.32573289902279895,
+          "se_delta": 0.3293322668426306,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.87730727470141,
+          "ours_std": 0.9790066518002064,
+          "theirs_mean": 93.33333333333333,
+          "theirs_std": 0.5673116385499759,
+          "ours_values": [
+            91.96525515743757,
+            92.39956568946796,
+            92.29098805646036,
+            94.35396308360478,
+            93.37676438653637
+          ],
+          "theirs_values": [
+            93.81107491856677,
+            93.26818675352877,
+            92.50814332247556,
+            93.91965255157437,
+            93.15960912052117
+          ],
+          "delta_values": [
+            -1.8458197611292064,
+            -0.8686210640608039,
+            -0.2171552660151974,
+            0.43431053203040904,
+            0.2171552660151974
+          ],
+          "mean_delta": -0.45602605863192025,
+          "se_delta": 0.4125950054288821,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.87730727470141,
+          "ours_std": 0.9790066518002064,
+          "theirs_mean": 91.85667752442997,
+          "theirs_std": 0.6423539395330744,
+          "ours_values": [
+            91.96525515743757,
+            92.39956568946796,
+            92.29098805646036,
+            94.35396308360478,
+            93.37676438653637
+          ],
+          "theirs_values": [
+            91.74809989142236,
+            90.87947882736157,
+            91.85667752442997,
+            92.61672095548317,
+            92.18241042345277
+          ],
+          "delta_values": [
+            0.21715526601521162,
+            1.520086862106396,
+            0.4343105320303948,
+            1.7372421281216077,
+            1.1943539630836
+          ],
+          "mean_delta": 1.020629750271442,
+          "se_delta": 0.29853913322187714,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.87730727470141,
+          "ours_std": 0.9790066518002064,
+          "theirs_mean": 92.5732946395874,
+          "theirs_std": 0.2116570615454235,
+          "ours_values": [
+            91.96525515743757,
+            92.39956568946796,
+            92.29098805646036,
+            94.35396308360478,
+            93.37676438653637
+          ],
+          "theirs_values": [
+            92.50814914703369,
+            92.39956736564636,
+            92.50814914703369,
+            92.94245839118958,
+            92.50814914703369
+          ],
+          "delta_values": [
+            -0.5428939895961236,
+            -1.6761783996344093e-06,
+            -0.21716109057332744,
+            1.4115046924152068,
+            0.8686152395026738
+          ],
+          "mean_delta": 0.304012635114006,
+          "se_delta": 0.3623956637891125,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C2",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B3 gaussian",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.87730727470141,
+          "ours_std": 0.9790066518002064,
+          "theirs_mean": 93.35504885993484,
+          "theirs_std": 0.8563189643053375,
+          "ours_values": [
+            91.96525515743757,
+            92.39956568946796,
+            92.29098805646036,
+            94.35396308360478,
+            93.37676438653637
+          ],
+          "theirs_values": [
+            93.26818675352877,
+            92.29098805646036,
+            93.15960912052117,
+            94.67969598262758,
+            93.37676438653637
+          ],
+          "delta_values": [
+            -1.3029315960911987,
+            0.1085776330075987,
+            -0.8686210640608039,
+            -0.3257328990227961,
+            0.0
+          ],
+          "mean_delta": -0.47774158523344,
+          "se_delta": 0.2672862893613707,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=1",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 90.4885993485342,
+          "ours_std": 1.2722593124370964,
+          "theirs_mean": 90.46688382193267,
+          "theirs_std": 1.2947626654300877,
+          "ours_values": [
+            90.01085776330075,
+            89.46796959826275,
+            89.68512486427795,
+            92.61672095548317,
+            90.66232356134635
+          ],
+          "theirs_values": [
+            90.01085776330075,
+            89.35939196525516,
+            89.68512486427795,
+            92.61672095548317,
+            90.66232356134635
+          ],
+          "delta_values": [
+            0.0,
+            0.1085776330075987,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_delta": 0.021715526601519743,
+          "se_delta": 0.02171552660151974,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=2",
+          "theirs": "B4 n=2",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.03040173724212,
+          "ours_std": 1.1454811635094888,
+          "theirs_mean": 91.8783930510315,
+          "theirs_std": 1.1215601744726782,
+          "ours_values": [
+            91.42236699239956,
+            90.66232356134635,
+            91.74809989142236,
+            93.59391965255158,
+            92.72529858849077
+          ],
+          "theirs_values": [
+            91.31378935939196,
+            90.33659066232356,
+            91.96525515743757,
+            93.26818675352877,
+            92.50814332247556
+          ],
+          "delta_values": [
+            0.1085776330075987,
+            0.3257328990227961,
+            -0.21715526601521162,
+            0.32573289902281033,
+            0.21715526601521162
+          ],
+          "mean_delta": 0.15200868621064104,
+          "se_delta": 0.1006907545656455,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=3",
+          "theirs": "B4 n=3",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.50814332247556,
+          "ours_std": 1.0666060100102348,
+          "theirs_mean": 92.63843648208469,
+          "theirs_std": 0.7498934484183325,
+          "ours_values": [
+            91.63952225841476,
+            91.53094462540716,
+            92.18241042345277,
+            94.02823018458197,
+            93.15960912052117
+          ],
+          "theirs_values": [
+            92.18241042345277,
+            91.63952225841476,
+            92.83387622149837,
+            93.59391965255158,
+            92.94245385450597
+          ],
+          "delta_values": [
+            -0.5428881650380077,
+            -0.1085776330075987,
+            -0.6514657980456064,
+            0.4343105320303948,
+            0.2171552660151974
+          ],
+          "mean_delta": -0.13029315960912413,
+          "se_delta": 0.209979148814481,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=4",
+          "theirs": "B4 n=4",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.8555917480999,
+          "ours_std": 0.966279933172072,
+          "theirs_mean": 92.94245385450597,
+          "theirs_std": 0.5693859110587166,
+          "ours_values": [
+            91.96525515743757,
+            92.61672095548317,
+            91.96525515743757,
+            94.02823018458197,
+            93.70249728555918
+          ],
+          "theirs_values": [
+            92.83387622149837,
+            92.39956568946796,
+            92.50814332247556,
+            93.81107491856677,
+            93.15960912052117
+          ],
+          "delta_values": [
+            -0.8686210640608039,
+            0.21715526601521162,
+            -0.5428881650379935,
+            0.2171552660151974,
+            0.5428881650380077
+          ],
+          "mean_delta": -0.08686210640607613,
+          "se_delta": 0.2646266581314649,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B4 n=5",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.87730727470141,
+          "ours_std": 0.9790066518002064,
+          "theirs_mean": 93.0944625407166,
+          "theirs_std": 0.8501011566151288,
+          "ours_values": [
+            91.96525515743757,
+            92.39956568946796,
+            92.29098805646036,
+            94.35396308360478,
+            93.37676438653637
+          ],
+          "theirs_values": [
+            92.61672095548317,
+            92.83387622149837,
+            92.07383279044517,
+            94.02823018458197,
+            93.91965255157437
+          ],
+          "delta_values": [
+            -0.6514657980456064,
+            -0.43431053203040904,
+            0.2171552660151974,
+            0.32573289902281033,
+            -0.5428881650380077
+          ],
+          "mean_delta": -0.2171552660152031,
+          "se_delta": 0.20313015129066123,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "photonic n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 92.87730727470141,
+          "ours_std": 0.9790066518002064,
+          "theirs_mean": 90.4885993485342,
+          "theirs_std": 1.2722593124370964,
+          "ours_values": [
+            91.96525515743757,
+            92.39956568946796,
+            92.29098805646036,
+            94.35396308360478,
+            93.37676438653637
+          ],
+          "theirs_values": [
+            90.01085776330075,
+            89.46796959826275,
+            89.68512486427795,
+            92.61672095548317,
+            90.66232356134635
+          ],
+          "delta_values": [
+            1.9543973941368193,
+            2.9315960912052077,
+            2.6058631921824116,
+            1.7372421281216077,
+            2.7144408251900103
+          ],
+          "mean_delta": 2.3887079261672115,
+          "se_delta": 0.23032794175457405,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "tuned C",
+          "ours": "B4 n=5",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 93.0944625407166,
+          "ours_std": 0.8501011566151288,
+          "theirs_mean": 90.46688382193267,
+          "theirs_std": 1.2947626654300877,
+          "ours_values": [
+            92.61672095548317,
+            92.83387622149837,
+            92.07383279044517,
+            94.02823018458197,
+            93.91965255157437
+          ],
+          "theirs_values": [
+            90.01085776330075,
+            89.35939196525516,
+            89.68512486427795,
+            92.61672095548317,
+            90.66232356134635
+          ],
+          "delta_values": [
+            2.605863192182426,
+            3.4744842562432154,
+            2.388707926167214,
+            1.4115092290987974,
+            3.257328990228018
+          ],
+          "mean_delta": 2.6275787187839343,
+          "se_delta": 0.3640185583982691,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain diff",
+          "metric": "tuned C",
+          "ours": "photonic gain (n5-n1)",
+          "theirs": "B4 gain (n5-n1)",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "ours_mean": 2.3887079261672115,
+          "ours_std": 0.5150289348808398,
+          "theirs_mean": 2.6275787187839343,
+          "theirs_std": 0.8139702416500066,
+          "ours_values": [
+            1.9543973941368193,
+            2.9315960912052077,
+            2.6058631921824116,
+            1.7372421281216077,
+            2.7144408251900103
+          ],
+          "theirs_values": [
+            2.605863192182426,
+            3.4744842562432154,
+            2.388707926167214,
+            1.4115092290987974,
+            3.257328990228018
+          ],
+          "delta_values": [
+            -0.6514657980456064,
+            -0.5428881650380077,
+            0.2171552660151974,
+            0.32573289902281033,
+            -0.5428881650380077
+          ],
+          "mean_delta": -0.23887079261672284,
+          "se_delta": 0.20997914881448318,
+          "verdict": "tie"
+        }
+      ],
+      "paper_table1": {
+        "quantum": 90.84,
+        "linear": 89.49,
+        "sigmoid": 79.28,
+        "nn": 60.5
+      },
+      "b4_n1_sanity_max_abs_diff_pp": 0.1085776330075987
+    },
+    {
+      "dataset": "mnist",
+      "missing_evidence": [],
+      "systems": [
+        {
+          "system": "Photonic kernel n = 5",
+          "role": "method (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-171025",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 25/25",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "reference",
+          "trainable_params": 103620,
+          "seconds_per_run": 126.12039812672883,
+          "status": "reference"
+        },
+        {
+          "system": "paper_linear",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-174919",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 0,
+          "seconds_per_run": 0.6992337992414832,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "paper_sigmoid",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-174919",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 0,
+          "seconds_per_run": 1.9827144077047705,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "paper_nn",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-174919",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 104950,
+          "seconds_per_run": 0.2614789273589849,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_linear",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-174919",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 5 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 48.86122983060777,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_rbf",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-174919",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 25 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 1044.7801076803357,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_sigmoid",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-174919",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 50 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 693.7309228574857,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_nn",
+          "role": "B2",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-174919",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same NN architecture as the paper; lr grid, early stopping",
+          "trainable_params": 104950,
+          "seconds_per_run": 6.788555642217398,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Gaussian kernel on trained embedding",
+          "role": "B3",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-220807",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same network, loss, 50 steps, SVM protocol",
+          "trainable_params": 103620,
+          "seconds_per_run": 38.616851651854816,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Distinguishable-photon kernel n = 1..5",
+          "role": "B4",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-221158",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 25/25",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same circuit, network, loss, 50 steps, n",
+          "trainable_params": 103620,
+          "seconds_per_run": 71.26361295606941,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "MerLin FidelityKernel n = [3]",
+          "role": "MerLin adaptation (Phase 4)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-115624",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 3/3",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same network, loss, SVM protocol; repetitions [0, 1, 2]",
+          "trainable_params": 103620,
+          "seconds_per_run": 10634.555009394264,
+          "status": "PARTIALLY_COMMENSURABLE"
+        },
+        {
+          "system": "Paper Table I",
+          "role": "paper-reported",
+          "provenance": "paper (arXiv:2510.13332v2)",
+          "sweep": null,
+          "scope": "paper-reported",
+          "runs": "single values, no seeds",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "not paired",
+          "trainable_params": null,
+          "seconds_per_run": null,
+          "status": "INCOMPARABLE (no per-seed values; context only)"
+        }
+      ],
+      "rows": [
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 90.0280112044818,
+          "theirs_std": 1.4399230434145527,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            92.15686274509804,
+            88.37535014005601,
+            90.19607843137256,
+            90.33613445378151,
+            89.07563025210085
+          ],
+          "delta_values": [
+            1.4005602240896309,
+            4.201680672268921,
+            3.221288515406158,
+            2.1008403361344534,
+            3.221288515406158
+          ],
+          "mean_delta": 2.829131652661064,
+          "se_delta": 0.48799023501917155,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 95.91036414565828,
+          "theirs_std": 0.5183965132583135,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            96.77871148459384,
+            95.7983193277311,
+            95.51820728291317,
+            95.51820728291317,
+            95.93837535014006
+          ],
+          "delta_values": [
+            -3.2212885154061723,
+            -3.221288515406158,
+            -2.1008403361344534,
+            -3.081232492997202,
+            -3.6414565826330545
+          ],
+          "mean_delta": -3.053221288515408,
+          "se_delta": 0.25596172104337667,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 89.88795518207283,
+          "theirs_std": 1.446718376315599,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            92.01680672268907,
+            88.23529411764706,
+            90.33613445378151,
+            89.91596638655463,
+            88.93557422969187
+          ],
+          "delta_values": [
+            1.540616246498601,
+            4.341736694677877,
+            3.081232492997202,
+            2.5210084033613356,
+            3.3613445378151425
+          ],
+          "mean_delta": 2.9691876750700317,
+          "se_delta": 0.46324468931488205,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 91.82072829131653,
+          "theirs_std": 0.4708049387667133,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            91.73669467787114,
+            91.87675070028011,
+            92.57703081232494,
+            91.59663865546219,
+            91.31652661064426
+          ],
+          "delta_values": [
+            1.8207282913165272,
+            0.7002801120448225,
+            0.8403361344537785,
+            0.8403361344537785,
+            0.9803921568627487
+          ],
+          "mean_delta": 1.036414565826331,
+          "se_delta": 0.20101820860514455,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 83.16526610644259,
+          "theirs_std": 0.9363873753751714,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            84.03361344537815,
+            81.9327731092437,
+            84.17366946778712,
+            82.77310924369748,
+            82.91316526610645
+          ],
+          "delta_values": [
+            9.523809523809518,
+            10.644257703081237,
+            9.243697478991592,
+            9.663865546218489,
+            9.383753501400562
+          ],
+          "mean_delta": 9.69187675070028,
+          "se_delta": 0.24817990401497822,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 80.30812621116638,
+          "theirs_std": 1.987118427443829,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            78.5714328289032,
+            80.39215803146362,
+            83.61344933509827,
+            79.97199296951294,
+            78.99159789085388
+          ],
+          "delta_values": [
+            14.985990140284471,
+            12.184872780861312,
+            9.803917611680447,
+            12.464981820403025,
+            13.305320876653127
+          ],
+          "mean_delta": 12.549016645976476,
+          "se_delta": 0.8422014965494387,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 93.64145755767822,
+          "theirs_std": 0.7384555515102603,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            94.39775943756104,
+            93.97759437561035,
+            94.11764740943909,
+            92.71708726882935,
+            92.9971992969513
+          ],
+          "delta_values": [
+            -0.8403364683733656,
+            -1.4005635632854165,
+            -0.7002804626603734,
+            -0.28011247891338087,
+            -0.7002805294442851
+          ],
+          "mean_delta": -0.7843147005353643,
+          "se_delta": 0.1804500588316843,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C2",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B3 gaussian",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 93.0812324929972,
+          "theirs_std": 0.690406585090549,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            93.69747899159664,
+            92.99719887955182,
+            93.69747899159664,
+            92.01680672268907,
+            92.99719887955182
+          ],
+          "delta_values": [
+            -0.1400560224089702,
+            -0.42016806722688216,
+            -0.2801120448179262,
+            0.42016806722689637,
+            -0.7002801120448083
+          ],
+          "mean_delta": -0.2240896358543381,
+          "se_delta": 0.1858053103840551,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=1",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 88.17927170868346,
+          "ours_std": 1.8169536395327452,
+          "theirs_mean": 88.17927170868346,
+          "theirs_std": 1.8169536395327452,
+          "ours_values": [
+            88.23529411764706,
+            85.57422969187675,
+            89.49579831932773,
+            87.39495798319328,
+            90.19607843137256
+          ],
+          "theirs_values": [
+            88.23529411764706,
+            85.57422969187675,
+            89.49579831932773,
+            87.39495798319328,
+            90.19607843137256
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.0,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=2",
+          "theirs": "B4 n=2",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 91.1204481792717,
+          "ours_std": 1.194998823960867,
+          "theirs_mean": 91.14845938375352,
+          "theirs_std": 1.2813403934434364,
+          "ours_values": [
+            92.43697478991596,
+            89.35574229691878,
+            91.87675070028011,
+            91.31652661064426,
+            90.61624649859944
+          ],
+          "theirs_values": [
+            92.57703081232494,
+            90.75630252100841,
+            92.43697478991596,
+            90.05602240896359,
+            89.91596638655463
+          ],
+          "delta_values": [
+            -0.1400560224089702,
+            -1.4005602240896309,
+            -0.5602240896358524,
+            1.260504201680675,
+            0.7002801120448083
+          ],
+          "mean_delta": -0.02801120448179404,
+          "se_delta": 0.4674599234811931,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=3",
+          "theirs": "B4 n=3",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.68907563025209,
+          "ours_std": 0.5460388988688538,
+          "theirs_mean": 92.38095238095238,
+          "theirs_std": 1.1098942720537242,
+          "ours_values": [
+            92.85714285714286,
+            92.85714285714286,
+            93.13725490196079,
+            91.73669467787114,
+            92.85714285714286
+          ],
+          "theirs_values": [
+            93.69747899159664,
+            91.31652661064426,
+            93.13725490196079,
+            91.17647058823529,
+            92.57703081232494
+          ],
+          "delta_values": [
+            -0.8403361344537785,
+            1.540616246498601,
+            0.0,
+            0.5602240896358524,
+            0.2801120448179262
+          ],
+          "mean_delta": 0.30812324929972024,
+          "se_delta": 0.38712254792955864,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=4",
+          "theirs": "B4 n=4",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.80112044817926,
+          "ours_std": 1.0965590549615352,
+          "theirs_mean": 92.88515406162465,
+          "theirs_std": 0.6818297728088559,
+          "ours_values": [
+            93.97759103641457,
+            91.59663865546219,
+            93.69747899159664,
+            91.73669467787114,
+            92.99719887955182
+          ],
+          "theirs_values": [
+            93.69747899159664,
+            92.85714285714286,
+            93.27731092436974,
+            91.87675070028011,
+            92.71708683473389
+          ],
+          "delta_values": [
+            0.2801120448179262,
+            -1.260504201680675,
+            0.42016806722689637,
+            -0.1400560224089702,
+            0.2801120448179262
+          ],
+          "mean_delta": -0.08403361344537927,
+          "se_delta": 0.3087592112751914,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B4 n=5",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 92.94117647058823,
+          "theirs_std": 0.7317843404825305,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            93.69747899159664,
+            92.99719887955182,
+            93.27731092436974,
+            91.73669467787114,
+            92.99719887955182
+          ],
+          "delta_values": [
+            -0.1400560224089702,
+            -0.42016806722688216,
+            0.1400560224089702,
+            0.7002801120448225,
+            -0.7002801120448083
+          ],
+          "mean_delta": -0.08403361344537359,
+          "se_delta": 0.24096149207402245,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "photonic n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.85714285714286,
+          "ours_std": 0.5858963771246999,
+          "theirs_mean": 88.17927170868346,
+          "theirs_std": 1.8169536395327452,
+          "ours_values": [
+            93.55742296918767,
+            92.57703081232494,
+            93.41736694677871,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            88.23529411764706,
+            85.57422969187675,
+            89.49579831932773,
+            87.39495798319328,
+            90.19607843137256
+          ],
+          "delta_values": [
+            5.3221288515406115,
+            7.002801120448183,
+            3.9215686274509807,
+            5.042016806722685,
+            2.1008403361344534
+          ],
+          "mean_delta": 4.677871148459383,
+          "se_delta": 0.8113584514263442,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "C=1",
+          "ours": "B4 n=5",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.94117647058823,
+          "ours_std": 0.7317843404825305,
+          "theirs_mean": 88.17927170868346,
+          "theirs_std": 1.8169536395327452,
+          "ours_values": [
+            93.69747899159664,
+            92.99719887955182,
+            93.27731092436974,
+            91.73669467787114,
+            92.99719887955182
+          ],
+          "theirs_values": [
+            88.23529411764706,
+            85.57422969187675,
+            89.49579831932773,
+            87.39495798319328,
+            90.19607843137256
+          ],
+          "delta_values": [
+            5.462184873949582,
+            7.422969187675065,
+            3.7815126050420105,
+            4.341736694677863,
+            2.8011204481792618
+          ],
+          "mean_delta": 4.7619047619047565,
+          "se_delta": 0.7922765055311468,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain diff",
+          "metric": "C=1",
+          "ours": "photonic gain (n5-n1)",
+          "theirs": "B4 gain (n5-n1)",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 4.677871148459383,
+          "ours_std": 1.8142526515082669,
+          "theirs_mean": 4.7619047619047565,
+          "theirs_std": 1.7715841233436325,
+          "ours_values": [
+            5.3221288515406115,
+            7.002801120448183,
+            3.9215686274509807,
+            5.042016806722685,
+            2.1008403361344534
+          ],
+          "theirs_values": [
+            5.462184873949582,
+            7.422969187675065,
+            3.7815126050420105,
+            4.341736694677863,
+            2.8011204481792618
+          ],
+          "delta_values": [
+            -0.1400560224089702,
+            -0.42016806722688216,
+            0.1400560224089702,
+            0.7002801120448225,
+            -0.7002801120448083
+          ],
+          "mean_delta": -0.08403361344537359,
+          "se_delta": 0.24096149207402245,
+          "verdict": "tie"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "C=1",
+          "ours": "MerLin n=3",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "seeds": [
+            135,
+            136,
+            137
+          ],
+          "ours_mean": 92.95051353874884,
+          "ours_std": 0.1617227644788862,
+          "theirs_mean": 90.24276377217554,
+          "theirs_std": 1.8911885247926363,
+          "ours_values": [
+            92.85714285714286,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "theirs_values": [
+            92.15686274509804,
+            88.37535014005601,
+            90.19607843137256
+          ],
+          "delta_values": [
+            0.7002801120448225,
+            4.481792717086847,
+            2.941176470588232
+          ],
+          "mean_delta": 2.7077497665733006,
+          "se_delta": 1.0978502349491006,
+          "verdict": "higher"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "C=1",
+          "ours": "MerLin n=3",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "seeds": [
+            135,
+            136,
+            137
+          ],
+          "ours_mean": 92.95051353874884,
+          "ours_std": 0.1617227644788862,
+          "theirs_mean": 96.03174603174604,
+          "theirs_std": 0.6618789392510672,
+          "ours_values": [
+            92.85714285714286,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "theirs_values": [
+            96.77871148459384,
+            95.7983193277311,
+            95.51820728291317
+          ],
+          "delta_values": [
+            -3.9215686274509807,
+            -2.941176470588232,
+            -2.3809523809523796
+          ],
+          "mean_delta": -3.0812324929971973,
+          "se_delta": 0.45021712236195,
+          "verdict": "lower"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "C=1",
+          "ours": "MerLin n=3",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "seeds": [
+            135,
+            136,
+            137
+          ],
+          "ours_mean": 92.95051353874884,
+          "ours_std": 0.1617227644788862,
+          "theirs_mean": 90.19607843137256,
+          "theirs_std": 1.8946427532869274,
+          "ours_values": [
+            92.85714285714286,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "theirs_values": [
+            92.01680672268907,
+            88.23529411764706,
+            90.33613445378151
+          ],
+          "delta_values": [
+            0.8403361344537927,
+            4.621848739495803,
+            2.801120448179276
+          ],
+          "mean_delta": 2.7544351073762905,
+          "se_delta": 1.0918782038773558,
+          "verdict": "higher"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "C=1",
+          "ours": "MerLin n=3",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "seeds": [
+            135,
+            136,
+            137
+          ],
+          "ours_mean": 92.95051353874884,
+          "ours_std": 0.1617227644788862,
+          "theirs_mean": 94.16433374087016,
+          "theirs_std": 0.21393779464572008,
+          "ours_values": [
+            92.85714285714286,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "theirs_values": [
+            94.39775943756104,
+            93.97759437561035,
+            94.11764740943909
+          ],
+          "delta_values": [
+            -1.540616580418174,
+            -1.1204515184674904,
+            -0.9803925074782995
+          ],
+          "mean_delta": -1.2138202021213214,
+          "se_delta": 0.16832610838366924,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 93.0812324929972,
+          "ours_std": 0.7182566613421876,
+          "theirs_mean": 90.0280112044818,
+          "theirs_std": 1.4399230434145527,
+          "ours_values": [
+            93.55742296918767,
+            93.13725490196079,
+            93.97759103641457,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            92.15686274509804,
+            88.37535014005601,
+            90.19607843137256,
+            90.33613445378151,
+            89.07563025210085
+          ],
+          "delta_values": [
+            1.4005602240896309,
+            4.761904761904773,
+            3.7815126050420105,
+            2.1008403361344534,
+            3.221288515406158
+          ],
+          "mean_delta": 3.053221288515405,
+          "se_delta": 0.5965137097772246,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 93.0812324929972,
+          "ours_std": 0.7182566613421876,
+          "theirs_mean": 95.91036414565828,
+          "theirs_std": 0.5183965132583135,
+          "ours_values": [
+            93.55742296918767,
+            93.13725490196079,
+            93.97759103641457,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            96.77871148459384,
+            95.7983193277311,
+            95.51820728291317,
+            95.51820728291317,
+            95.93837535014006
+          ],
+          "delta_values": [
+            -3.2212885154061723,
+            -2.6610644257703058,
+            -1.540616246498601,
+            -3.081232492997202,
+            -3.6414565826330545
+          ],
+          "mean_delta": -2.8291316526610673,
+          "se_delta": 0.35817120035138494,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 93.0812324929972,
+          "ours_std": 0.7182566613421876,
+          "theirs_mean": 89.88795518207283,
+          "theirs_std": 1.446718376315599,
+          "ours_values": [
+            93.55742296918767,
+            93.13725490196079,
+            93.97759103641457,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            92.01680672268907,
+            88.23529411764706,
+            90.33613445378151,
+            89.91596638655463,
+            88.93557422969187
+          ],
+          "delta_values": [
+            1.540616246498601,
+            4.901960784313729,
+            3.6414565826330545,
+            2.5210084033613356,
+            3.3613445378151425
+          ],
+          "mean_delta": 3.1932773109243726,
+          "se_delta": 0.5626697318375549,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 93.0812324929972,
+          "ours_std": 0.7182566613421876,
+          "theirs_mean": 93.64145755767822,
+          "theirs_std": 0.7384555515102603,
+          "ours_values": [
+            93.55742296918767,
+            93.13725490196079,
+            93.97759103641457,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            94.39775943756104,
+            93.97759437561035,
+            94.11764740943909,
+            92.71708726882935,
+            92.9971992969513
+          ],
+          "delta_values": [
+            -0.8403364683733656,
+            -0.8403394736495642,
+            -0.140056373024521,
+            -0.28011247891338087,
+            -0.7002805294442851
+          ],
+          "mean_delta": -0.5602250646810234,
+          "se_delta": 0.1468922741253117,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C2",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B3 gaussian",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 93.0812324929972,
+          "ours_std": 0.7182566613421876,
+          "theirs_mean": 93.92156862745098,
+          "theirs_std": 0.7044692627428147,
+          "ours_values": [
+            93.55742296918767,
+            93.13725490196079,
+            93.97759103641457,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            94.25770308123249,
+            94.39775910364145,
+            94.53781512605042,
+            92.85714285714286,
+            93.55742296918767
+          ],
+          "delta_values": [
+            -0.7002801120448225,
+            -1.2605042016806607,
+            -0.5602240896358524,
+            -0.42016806722689637,
+            -1.2605042016806607
+          ],
+          "mean_delta": -0.8403361344537785,
+          "se_delta": 0.17715841233435956,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=1",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 88.62745098039215,
+          "ours_std": 1.6133821571803033,
+          "theirs_mean": 88.65546218487394,
+          "theirs_std": 1.6242876057063302,
+          "ours_values": [
+            89.07563025210085,
+            85.99439775910365,
+            89.49579831932773,
+            88.37535014005601,
+            90.19607843137256
+          ],
+          "theirs_values": [
+            89.2156862745098,
+            85.99439775910365,
+            89.49579831932773,
+            88.37535014005601,
+            90.19607843137256
+          ],
+          "delta_values": [
+            -0.14005602240895598,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_delta": -0.028011204481791195,
+          "se_delta": 0.028011204481791195,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=2",
+          "theirs": "B4 n=2",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 91.26050420168067,
+          "ours_std": 1.5551895397749318,
+          "theirs_mean": 91.45658263305322,
+          "theirs_std": 1.615204845191985,
+          "ours_values": [
+            93.27731092436974,
+            89.07563025210085,
+            91.87675070028011,
+            90.61624649859944,
+            91.45658263305322
+          ],
+          "theirs_values": [
+            93.69747899159664,
+            91.03641456582633,
+            92.43697478991596,
+            90.47619047619048,
+            89.6358543417367
+          ],
+          "delta_values": [
+            -0.42016806722689637,
+            -1.9607843137254832,
+            -0.5602240896358524,
+            0.14005602240895598,
+            1.820728291316513
+          ],
+          "mean_delta": -0.1960784313725526,
+          "se_delta": 0.6114532199703908,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=3",
+          "theirs": "B4 n=3",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.60504201680672,
+          "ours_std": 0.5808526989727674,
+          "theirs_mean": 92.57703081232492,
+          "theirs_std": 1.1842811292218334,
+          "ours_values": [
+            92.99719887955182,
+            92.85714285714286,
+            93.13725490196079,
+            91.73669467787114,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            93.69747899159664,
+            91.45658263305322,
+            93.55742296918767,
+            91.17647058823529,
+            92.99719887955182
+          ],
+          "delta_values": [
+            -0.7002801120448225,
+            1.400560224089645,
+            -0.42016806722688216,
+            0.5602240896358524,
+            -0.7002801120448083
+          ],
+          "mean_delta": 0.02801120448179688,
+          "se_delta": 0.41405449577295517,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=4",
+          "theirs": "B4 n=4",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 93.0812324929972,
+          "ours_std": 0.9000710931686075,
+          "theirs_mean": 92.74509803921569,
+          "theirs_std": 0.8989807583126717,
+          "ours_values": [
+            93.97759103641457,
+            92.85714285714286,
+            93.8375350140056,
+            91.73669467787114,
+            92.99719887955182
+          ],
+          "theirs_values": [
+            93.69747899159664,
+            92.71708683473389,
+            93.27731092436974,
+            91.31652661064426,
+            92.71708683473389
+          ],
+          "delta_values": [
+            0.2801120448179262,
+            0.1400560224089702,
+            0.5602240896358524,
+            0.42016806722688216,
+            0.2801120448179262
+          ],
+          "mean_delta": 0.3361344537815114,
+          "se_delta": 0.07141483912594772,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B4 n=5",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 93.0812324929972,
+          "ours_std": 0.7182566613421876,
+          "theirs_mean": 92.91316526610643,
+          "theirs_std": 0.9529986462859403,
+          "ours_values": [
+            93.55742296918767,
+            93.13725490196079,
+            93.97759103641457,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            93.55742296918767,
+            93.69747899159664,
+            93.55742296918767,
+            91.73669467787114,
+            92.01680672268907
+          ],
+          "delta_values": [
+            0.0,
+            -0.5602240896358524,
+            0.42016806722689637,
+            0.7002801120448225,
+            0.2801120448179404
+          ],
+          "mean_delta": 0.1680672268907614,
+          "se_delta": 0.214244517377849,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "photonic n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 93.0812324929972,
+          "ours_std": 0.7182566613421876,
+          "theirs_mean": 88.62745098039215,
+          "theirs_std": 1.6133821571803033,
+          "ours_values": [
+            93.55742296918767,
+            93.13725490196079,
+            93.97759103641457,
+            92.43697478991596,
+            92.29691876750701
+          ],
+          "theirs_values": [
+            89.07563025210085,
+            85.99439775910365,
+            89.49579831932773,
+            88.37535014005601,
+            90.19607843137256
+          ],
+          "delta_values": [
+            4.481792717086819,
+            7.142857142857139,
+            4.481792717086833,
+            4.061624649859951,
+            2.1008403361344534
+          ],
+          "mean_delta": 4.453781512605039,
+          "se_delta": 0.8038288432650827,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "tuned C",
+          "ours": "B4 n=5",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 92.91316526610643,
+          "ours_std": 0.9529986462859403,
+          "theirs_mean": 88.65546218487394,
+          "theirs_std": 1.6242876057063302,
+          "ours_values": [
+            93.55742296918767,
+            93.69747899159664,
+            93.55742296918767,
+            91.73669467787114,
+            92.01680672268907
+          ],
+          "theirs_values": [
+            89.2156862745098,
+            85.99439775910365,
+            89.49579831932773,
+            88.37535014005601,
+            90.19607843137256
+          ],
+          "delta_values": [
+            4.341736694677863,
+            7.703081232492991,
+            4.061624649859937,
+            3.3613445378151283,
+            1.820728291316513
+          ],
+          "mean_delta": 4.257703081232487,
+          "se_delta": 0.9658789719645197,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain diff",
+          "metric": "tuned C",
+          "ours": "photonic gain (n5-n1)",
+          "theirs": "B4 gain (n5-n1)",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 4.453781512605039,
+          "ours_std": 1.797415935815749,
+          "theirs_mean": 4.257703081232487,
+          "theirs_std": 2.1597710393502796,
+          "ours_values": [
+            4.481792717086819,
+            7.142857142857139,
+            4.481792717086833,
+            4.061624649859951,
+            2.1008403361344534
+          ],
+          "theirs_values": [
+            4.341736694677863,
+            7.703081232492991,
+            4.061624649859937,
+            3.3613445378151283,
+            1.820728291316513
+          ],
+          "delta_values": [
+            0.14005602240895598,
+            -0.5602240896358524,
+            0.42016806722689637,
+            0.7002801120448225,
+            0.2801120448179404
+          ],
+          "mean_delta": 0.1960784313725526,
+          "se_delta": 0.21055036944499955,
+          "verdict": "tie"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "tuned C",
+          "ours": "MerLin n=3",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "seeds": [
+            135,
+            136,
+            137
+          ],
+          "ours_mean": 92.99719887955182,
+          "ours_std": 0.1400560224089631,
+          "theirs_mean": 90.24276377217554,
+          "theirs_std": 1.8911885247926363,
+          "ours_values": [
+            92.99719887955182,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "theirs_values": [
+            92.15686274509804,
+            88.37535014005601,
+            90.19607843137256
+          ],
+          "delta_values": [
+            0.8403361344537785,
+            4.481792717086847,
+            2.941176470588232
+          ],
+          "mean_delta": 2.754435107376286,
+          "se_delta": 1.0553365597999402,
+          "verdict": "higher"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "tuned C",
+          "ours": "MerLin n=3",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "seeds": [
+            135,
+            136,
+            137
+          ],
+          "ours_mean": 92.99719887955182,
+          "ours_std": 0.1400560224089631,
+          "theirs_mean": 96.03174603174604,
+          "theirs_std": 0.6618789392510672,
+          "ours_values": [
+            92.99719887955182,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "theirs_values": [
+            96.77871148459384,
+            95.7983193277311,
+            95.51820728291317
+          ],
+          "delta_values": [
+            -3.7815126050420247,
+            -2.941176470588232,
+            -2.3809523809523796
+          ],
+          "mean_delta": -3.0345471521942122,
+          "se_delta": 0.4069933654099631,
+          "verdict": "lower"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "tuned C",
+          "ours": "MerLin n=3",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "seeds": [
+            135,
+            136,
+            137
+          ],
+          "ours_mean": 92.99719887955182,
+          "ours_std": 0.1400560224089631,
+          "theirs_mean": 90.19607843137256,
+          "theirs_std": 1.8946427532869274,
+          "ours_values": [
+            92.99719887955182,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "theirs_values": [
+            92.01680672268907,
+            88.23529411764706,
+            90.33613445378151
+          ],
+          "delta_values": [
+            0.9803921568627487,
+            4.621848739495803,
+            2.801120448179276
+          ],
+          "mean_delta": 2.801120448179276,
+          "se_delta": 1.0511979691127644,
+          "verdict": "higher"
+        },
+        {
+          "claim": "MerLin",
+          "metric": "tuned C",
+          "ours": "MerLin n=3",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2
+          ],
+          "seeds": [
+            135,
+            136,
+            137
+          ],
+          "ours_mean": 92.99719887955182,
+          "ours_std": 0.1400560224089631,
+          "theirs_mean": 94.16433374087016,
+          "theirs_std": 0.21393779464572008,
+          "ours_values": [
+            92.99719887955182,
+            92.85714285714286,
+            93.13725490196079
+          ],
+          "theirs_values": [
+            94.39775943756104,
+            93.97759437561035,
+            94.11764740943909
+          ],
+          "delta_values": [
+            -1.400560558009218,
+            -1.1204515184674904,
+            -0.9803925074782995
+          ],
+          "mean_delta": -1.1671348613183359,
+          "se_delta": 0.12351760811929516,
+          "verdict": "lower"
+        }
+      ],
+      "paper_table1": {
+        "quantum": 92.94,
+        "linear": 91.82,
+        "sigmoid": 83.17,
+        "nn": 80.31
+      },
+      "b4_n1_sanity_max_abs_diff_pp": 0.14005602240895598
+    },
+    {
+      "dataset": "fashion_mnist",
+      "missing_evidence": [],
+      "systems": [
+        {
+          "system": "Photonic kernel n = 5",
+          "role": "method (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-201936",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 25/25",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "reference",
+          "trainable_params": 103620,
+          "seconds_per_run": 128.88430904373527,
+          "status": "reference"
+        },
+        {
+          "system": "paper_linear",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-205931",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 0,
+          "seconds_per_run": 0.9370221158489584,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "paper_sigmoid",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-205931",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 0,
+          "seconds_per_run": 2.608653668873012,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "paper_nn",
+          "role": "paper baseline (reproduced)",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-205931",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "paper protocol (C = 1, untuned)",
+          "trainable_params": 104950,
+          "seconds_per_run": 0.2606817152351141,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_linear",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-205931",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 5 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 59.795324925147,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_rbf",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-205931",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 25 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 997.267980738543,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_sigmoid",
+          "role": "B1",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-205931",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same data; 50 CV configurations",
+          "trainable_params": 0,
+          "seconds_per_run": 708.1627214694396,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "tuned_nn",
+          "role": "B2",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261203-205931",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same NN architecture as the paper; lr grid, early stopping",
+          "trainable_params": 104950,
+          "seconds_per_run": 6.579080818593502,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Gaussian kernel on trained embedding",
+          "role": "B3",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-224222",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 5/5",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same network, loss, 50 steps, SVM protocol",
+          "trainable_params": 103620,
+          "seconds_per_run": 42.002864472568035,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Distinguishable-photon kernel n = 1..5",
+          "role": "B4",
+          "provenance": "local run (rp-2)",
+          "sweep": "outdir\\run_20261204-224611",
+          "scope": "paper-accurate",
+          "runs": "COMPLETE 25/25",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "same circuit, network, loss, 50 steps, n",
+          "trainable_params": 103620,
+          "seconds_per_run": 73.4593972516805,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "Paper Table I",
+          "role": "paper-reported",
+          "provenance": "paper (arXiv:2510.13332v2)",
+          "sweep": null,
+          "scope": "paper-reported",
+          "runs": "single values, no seeds",
+          "metric": "test accuracy (%), higher is better",
+          "variability": "sample std over repetitions; paired SE of per-seed deltas",
+          "matching": "not paired",
+          "trainable_params": null,
+          "seconds_per_run": null,
+          "status": "INCOMPARABLE (no per-seed values; context only)"
+        }
+      ],
+      "rows": [
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 81.70868347338936,
+          "theirs_std": 0.9055030742433929,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            81.23249299719888,
+            80.3921568627451,
+            82.6330532212885,
+            82.35294117647058,
+            81.9327731092437
+          ],
+          "delta_values": [
+            2.2408963585434236,
+            2.52100840336135,
+            1.6806722689075713,
+            -0.8403361344537785,
+            0.42016806722688216
+          ],
+          "mean_delta": 1.2044817927170897,
+          "se_delta": 0.6257229104674713,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 84.39775910364145,
+          "theirs_std": 0.5202850314007456,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            84.17366946778712,
+            83.75350140056022,
+            84.31372549019608,
+            85.15406162464986,
+            84.593837535014
+          ],
+          "delta_values": [
+            -0.7002801120448225,
+            -0.8403361344537785,
+            0.0,
+            -3.6414565826330545,
+            -2.2408963585434236
+          ],
+          "mean_delta": -1.4845938375350158,
+          "se_delta": 0.6503185863441965,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C1",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 79.77591036414567,
+          "theirs_std": 1.1186961091157346,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            78.43137254901961,
+            80.25210084033614,
+            79.69187675070029,
+            81.37254901960785,
+            79.13165266106442
+          ],
+          "delta_values": [
+            5.042016806722685,
+            2.6610644257703058,
+            4.621848739495789,
+            0.14005602240895598,
+            3.221288515406158
+          ],
+          "mean_delta": 3.137254901960779,
+          "se_delta": 0.8674432810757435,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 80.36414565826331,
+          "theirs_std": 0.8542269289622878,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            80.3921568627451,
+            81.79271708683473,
+            80.11204481792717,
+            79.97198879551821,
+            79.55182072829132
+          ],
+          "delta_values": [
+            3.081232492997202,
+            1.120448179271719,
+            4.201680672268907,
+            1.5406162464985869,
+            2.8011204481792618
+          ],
+          "mean_delta": 2.5490196078431353,
+          "se_delta": 0.5538857124169517,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 35.7703081232493,
+          "theirs_std": 3.949728824891007,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            35.294117647058826,
+            34.593837535014,
+            36.69467787114846,
+            41.596638655462186,
+            30.672268907563026
+          ],
+          "delta_values": [
+            48.17927170868347,
+            48.31932773109244,
+            47.61904761904762,
+            39.915966386554615,
+            51.68067226890756
+          ],
+          "mean_delta": 47.14285714285714,
+          "se_delta": 1.9429965477143423,
+          "verdict": "higher"
+        },
+        {
+          "claim": "paper",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "paper_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 60.7563042640686,
+          "theirs_std": 1.5795946693540683,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            61.90476417541504,
+            58.1232488155365,
+            60.5042040348053,
+            61.90476417541504,
+            61.34454011917114
+          ],
+          "delta_values": [
+            21.56862518032726,
+            24.789916450569947,
+            23.80952145539078,
+            19.607840866601762,
+            21.008401057299437
+          ],
+          "mean_delta": 22.156861002037836,
+          "se_delta": 0.9441067960403624,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 82.74510025978088,
+          "theirs_std": 1.1265604184453901,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            81.79271817207336,
+            82.07283020019531,
+            84.45378541946411,
+            83.33333730697632,
+            82.07283020019531
+          ],
+          "delta_values": [
+            1.6806711836689345,
+            0.8403350659111339,
+            -0.140059929268034,
+            -1.820732264959517,
+            0.2801109762752674
+          ],
+          "mean_delta": 0.16806500632555696,
+          "se_delta": 0.5832124116623386,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C2",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B3 gaussian",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 82.10084033613445,
+          "theirs_std": 0.6056512131775849,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            81.9327731092437,
+            82.07282913165265,
+            82.07282913165265,
+            83.05322128851542,
+            81.37254901960785
+          ],
+          "delta_values": [
+            1.540616246498601,
+            0.8403361344537927,
+            2.2408963585434236,
+            -1.5406162464986153,
+            0.9803921568627345
+          ],
+          "mean_delta": 0.8123249299719874,
+          "se_delta": 0.6378317947751129,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=1",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 77.56302521008404,
+          "ours_std": 0.6960657501282443,
+          "theirs_mean": 77.56302521008404,
+          "theirs_std": 0.6960657501282443,
+          "ours_values": [
+            77.59103641456583,
+            78.15126050420169,
+            78.29131652661064,
+            77.17086834733894,
+            76.61064425770309
+          ],
+          "theirs_values": [
+            77.59103641456583,
+            78.15126050420169,
+            78.29131652661064,
+            77.17086834733894,
+            76.61064425770309
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.0,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=2",
+          "theirs": "B4 n=2",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 80.58823529411765,
+          "ours_std": 0.9478388972374533,
+          "theirs_mean": 79.77591036414566,
+          "theirs_std": 0.7835630661456243,
+          "ours_values": [
+            79.69187675070029,
+            80.67226890756302,
+            81.5126050420168,
+            81.5126050420168,
+            79.55182072829132
+          ],
+          "theirs_values": [
+            79.55182072829132,
+            81.09243697478992,
+            79.27170868347339,
+            79.83193277310924,
+            79.13165266106442
+          ],
+          "delta_values": [
+            0.1400560224089702,
+            -0.42016806722689637,
+            2.2408963585434094,
+            1.680672268907557,
+            0.42016806722689637
+          ],
+          "mean_delta": 0.8123249299719874,
+          "se_delta": 0.4959644596533814,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=3",
+          "theirs": "B4 n=3",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.24089635854341,
+          "ours_std": 1.1692790736550027,
+          "theirs_mean": 81.84873949579833,
+          "theirs_std": 1.2273894846054114,
+          "ours_values": [
+            81.9327731092437,
+            82.77310924369748,
+            83.4733893557423,
+            82.6330532212885,
+            80.3921568627451
+          ],
+          "theirs_values": [
+            82.49299719887955,
+            80.812324929972,
+            82.91316526610645,
+            82.77310924369748,
+            80.25210084033614
+          ],
+          "delta_values": [
+            -0.5602240896358524,
+            1.9607843137254832,
+            0.5602240896358524,
+            -0.1400560224089702,
+            0.14005602240895598
+          ],
+          "mean_delta": 0.3921568627450938,
+          "se_delta": 0.43258950172214194,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=4",
+          "theirs": "B4 n=4",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.63305322128852,
+          "ours_std": 1.2329703684635205,
+          "theirs_mean": 82.7170868347339,
+          "theirs_std": 1.1446956157816586,
+          "ours_values": [
+            82.91316526610645,
+            82.77310924369748,
+            84.45378151260505,
+            81.79271708683473,
+            81.23249299719888
+          ],
+          "theirs_values": [
+            81.65266106442577,
+            82.49299719887955,
+            84.17366946778712,
+            83.61344537815127,
+            81.65266106442577
+          ],
+          "delta_values": [
+            1.260504201680675,
+            0.2801120448179262,
+            0.2801120448179262,
+            -1.8207282913165415,
+            -0.42016806722689637
+          ],
+          "mean_delta": -0.08403361344538211,
+          "se_delta": 0.5100039623538719,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "B4 n=5",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 83.02521008403362,
+          "theirs_std": 0.920542113454064,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            83.05322128851542,
+            82.6330532212885,
+            84.45378151260505,
+            83.05322128851542,
+            81.9327731092437
+          ],
+          "delta_values": [
+            0.42016806722688216,
+            0.2801120448179404,
+            -0.1400560224089702,
+            -1.5406162464986153,
+            0.42016806722688216
+          ],
+          "mean_delta": -0.11204481792717616,
+          "se_delta": 0.3716106207681145,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "C=1",
+          "ours": "photonic n=5",
+          "theirs": "photonic n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.91316526610645,
+          "ours_std": 1.0666348887764605,
+          "theirs_mean": 77.56302521008404,
+          "theirs_std": 0.6960657501282443,
+          "ours_values": [
+            83.4733893557423,
+            82.91316526610645,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            77.59103641456583,
+            78.15126050420169,
+            78.29131652661064,
+            77.17086834733894,
+            76.61064425770309
+          ],
+          "delta_values": [
+            5.882352941176464,
+            4.761904761904759,
+            6.022408963585434,
+            4.341736694677863,
+            5.742296918767494
+          ],
+          "mean_delta": 5.350140056022402,
+          "se_delta": 0.3355503795717352,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "C=1",
+          "ours": "B4 n=5",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 83.02521008403362,
+          "ours_std": 0.920542113454064,
+          "theirs_mean": 77.56302521008404,
+          "theirs_std": 0.6960657501282443,
+          "ours_values": [
+            83.05322128851542,
+            82.6330532212885,
+            84.45378151260505,
+            83.05322128851542,
+            81.9327731092437
+          ],
+          "theirs_values": [
+            77.59103641456583,
+            78.15126050420169,
+            78.29131652661064,
+            77.17086834733894,
+            76.61064425770309
+          ],
+          "delta_values": [
+            5.462184873949582,
+            4.481792717086819,
+            6.162464985994404,
+            5.882352941176478,
+            5.3221288515406115
+          ],
+          "mean_delta": 5.462184873949579,
+          "se_delta": 0.287029433220161,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain diff",
+          "metric": "C=1",
+          "ours": "photonic gain (n5-n1)",
+          "theirs": "B4 gain (n5-n1)",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 5.350140056022402,
+          "ours_std": 0.7503134585982567,
+          "theirs_mean": 5.462184873949579,
+          "theirs_std": 0.6418173242235163,
+          "ours_values": [
+            5.882352941176464,
+            4.761904761904759,
+            6.022408963585434,
+            4.341736694677863,
+            5.742296918767494
+          ],
+          "theirs_values": [
+            5.462184873949582,
+            4.481792717086819,
+            6.162464985994404,
+            5.882352941176478,
+            5.3221288515406115
+          ],
+          "delta_values": [
+            0.42016806722688216,
+            0.2801120448179404,
+            -0.1400560224089702,
+            -1.5406162464986153,
+            0.42016806722688216
+          ],
+          "mean_delta": -0.11204481792717616,
+          "se_delta": 0.3716106207681145,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_linear",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.82913165266106,
+          "ours_std": 1.0830596598981093,
+          "theirs_mean": 81.70868347338936,
+          "theirs_std": 0.9055030742433929,
+          "ours_values": [
+            83.4733893557423,
+            82.49299719887955,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            81.23249299719888,
+            80.3921568627451,
+            82.6330532212885,
+            82.35294117647058,
+            81.9327731092437
+          ],
+          "delta_values": [
+            2.2408963585434236,
+            2.1008403361344534,
+            1.6806722689075713,
+            -0.8403361344537785,
+            0.42016806722688216
+          ],
+          "mean_delta": 1.1204481792717105,
+          "se_delta": 0.5858963771247038,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_rbf",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.82913165266106,
+          "ours_std": 1.0830596598981093,
+          "theirs_mean": 84.39775910364145,
+          "theirs_std": 0.5202850314007456,
+          "ours_values": [
+            83.4733893557423,
+            82.49299719887955,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            84.17366946778712,
+            83.75350140056022,
+            84.31372549019608,
+            85.15406162464986,
+            84.593837535014
+          ],
+          "delta_values": [
+            -0.7002801120448225,
+            -1.260504201680675,
+            0.0,
+            -3.6414565826330545,
+            -2.2408963585434236
+          ],
+          "mean_delta": -1.568627450980395,
+          "se_delta": 0.6347489744327541,
+          "verdict": "lower"
+        },
+        {
+          "claim": "C1",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "tuned_sigmoid",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.82913165266106,
+          "ours_std": 1.0830596598981093,
+          "theirs_mean": 79.77591036414567,
+          "theirs_std": 1.1186961091157346,
+          "ours_values": [
+            83.4733893557423,
+            82.49299719887955,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            78.43137254901961,
+            80.25210084033614,
+            79.69187675070029,
+            81.37254901960785,
+            79.13165266106442
+          ],
+          "delta_values": [
+            5.042016806722685,
+            2.2408963585434094,
+            4.621848739495789,
+            0.14005602240895598,
+            3.221288515406158
+          ],
+          "mean_delta": 3.0532212885153998,
+          "se_delta": 0.882908544116218,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C2",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B2 tuned_nn",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.82913165266106,
+          "ours_std": 1.0830596598981093,
+          "theirs_mean": 82.74510025978088,
+          "theirs_std": 1.1265604184453901,
+          "ours_values": [
+            83.4733893557423,
+            82.49299719887955,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            81.79271817207336,
+            82.07283020019531,
+            84.45378541946411,
+            83.33333730697632,
+            82.07283020019531
+          ],
+          "delta_values": [
+            1.6806711836689345,
+            0.42016699868423757,
+            -0.140059929268034,
+            -1.820732264959517,
+            0.2801109762752674
+          ],
+          "mean_delta": 0.08403139288017769,
+          "se_delta": 0.5647581111826817,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C2",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B3 gaussian",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.82913165266106,
+          "ours_std": 1.0830596598981093,
+          "theirs_mean": 83.22128851540616,
+          "theirs_std": 1.4967002809403416,
+          "ours_values": [
+            83.4733893557423,
+            82.49299719887955,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            85.71428571428571,
+            82.07282913165265,
+            82.91316526610645,
+            83.33333333333334,
+            82.07282913165265
+          ],
+          "delta_values": [
+            -2.2408963585434094,
+            0.42016806722689637,
+            1.4005602240896309,
+            -1.8207282913165415,
+            0.2801120448179262
+          ],
+          "mean_delta": -0.3921568627450995,
+          "se_delta": 0.6994392711027324,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=1",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 77.92717086834733,
+          "ours_std": 1.3419091951824635,
+          "theirs_mean": 77.92717086834733,
+          "theirs_std": 1.3419091951824635,
+          "ours_values": [
+            79.41176470588235,
+            78.15126050420169,
+            78.8515406162465,
+            77.17086834733894,
+            76.05042016806722
+          ],
+          "theirs_values": [
+            79.41176470588235,
+            78.15126050420169,
+            78.8515406162465,
+            77.17086834733894,
+            76.05042016806722
+          ],
+          "delta_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_delta": 0.0,
+          "se_delta": 0.0,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=2",
+          "theirs": "B4 n=2",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 80.14005602240897,
+          "ours_std": 0.9311355819940945,
+          "theirs_mean": 79.77591036414566,
+          "theirs_std": 0.7835630661456243,
+          "ours_values": [
+            79.69187675070029,
+            79.27170868347339,
+            80.67226890756302,
+            81.5126050420168,
+            79.55182072829132
+          ],
+          "theirs_values": [
+            79.55182072829132,
+            81.09243697478992,
+            79.27170868347339,
+            79.83193277310924,
+            79.13165266106442
+          ],
+          "delta_values": [
+            0.1400560224089702,
+            -1.8207282913165272,
+            1.4005602240896309,
+            1.680672268907557,
+            0.42016806722689637
+          ],
+          "mean_delta": 0.36414565826330547,
+          "se_delta": 0.617835994400917,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=3",
+          "theirs": "B4 n=3",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.24089635854341,
+          "ours_std": 1.1692790736550027,
+          "theirs_mean": 81.9327731092437,
+          "theirs_std": 1.2249898938750625,
+          "ours_values": [
+            81.9327731092437,
+            82.77310924369748,
+            83.4733893557423,
+            82.6330532212885,
+            80.3921568627451
+          ],
+          "theirs_values": [
+            82.77310924369748,
+            80.812324929972,
+            82.91316526610645,
+            82.77310924369748,
+            80.3921568627451
+          ],
+          "delta_values": [
+            -0.8403361344537785,
+            1.9607843137254832,
+            0.5602240896358524,
+            -0.1400560224089702,
+            0.0
+          ],
+          "mean_delta": 0.30812324929971735,
+          "se_delta": 0.46955335053894004,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=4",
+          "theirs": "B4 n=4",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.35294117647058,
+          "ours_std": 1.3101041270216927,
+          "theirs_mean": 82.7170868347339,
+          "theirs_std": 1.1446956157816586,
+          "ours_values": [
+            81.5126050420168,
+            82.77310924369748,
+            84.45378151260505,
+            81.79271708683473,
+            81.23249299719888
+          ],
+          "theirs_values": [
+            81.65266106442577,
+            82.49299719887955,
+            84.17366946778712,
+            83.61344537815127,
+            81.65266106442577
+          ],
+          "delta_values": [
+            -0.1400560224089702,
+            0.2801120448179262,
+            0.2801120448179262,
+            -1.8207282913165415,
+            -0.42016806722689637
+          ],
+          "mean_delta": -0.36414565826331113,
+          "se_delta": 0.3876289216554099,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "B4 n=5",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.82913165266106,
+          "ours_std": 1.0830596598981093,
+          "theirs_mean": 83.02521008403362,
+          "theirs_std": 0.920542113454064,
+          "ours_values": [
+            83.4733893557423,
+            82.49299719887955,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            83.05322128851542,
+            82.6330532212885,
+            84.45378151260505,
+            83.05322128851542,
+            81.9327731092437
+          ],
+          "delta_values": [
+            0.42016806722688216,
+            -0.14005602240895598,
+            -0.1400560224089702,
+            -1.5406162464986153,
+            0.42016806722688216
+          ],
+          "mean_delta": -0.19607843137255543,
+          "se_delta": 0.3587184446741106,
+          "verdict": "tie"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "tuned C",
+          "ours": "photonic n=5",
+          "theirs": "photonic n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 82.82913165266106,
+          "ours_std": 1.0830596598981093,
+          "theirs_mean": 77.92717086834733,
+          "theirs_std": 1.3419091951824635,
+          "ours_values": [
+            83.4733893557423,
+            82.49299719887955,
+            84.31372549019608,
+            81.5126050420168,
+            82.35294117647058
+          ],
+          "theirs_values": [
+            79.41176470588235,
+            78.15126050420169,
+            78.8515406162465,
+            77.17086834733894,
+            76.05042016806722
+          ],
+          "delta_values": [
+            4.061624649859951,
+            4.341736694677863,
+            5.462184873949582,
+            4.341736694677863,
+            6.30252100840336
+          ],
+          "mean_delta": 4.901960784313724,
+          "se_delta": 0.4248109492465858,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain",
+          "metric": "tuned C",
+          "ours": "B4 n=5",
+          "theirs": "B4 n=1",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 83.02521008403362,
+          "ours_std": 0.920542113454064,
+          "theirs_mean": 77.92717086834733,
+          "theirs_std": 1.3419091951824635,
+          "ours_values": [
+            83.05322128851542,
+            82.6330532212885,
+            84.45378151260505,
+            83.05322128851542,
+            81.9327731092437
+          ],
+          "theirs_values": [
+            79.41176470588235,
+            78.15126050420169,
+            78.8515406162465,
+            77.17086834733894,
+            76.05042016806722
+          ],
+          "delta_values": [
+            3.6414565826330687,
+            4.481792717086819,
+            5.602240896358552,
+            5.882352941176478,
+            5.882352941176478
+          ],
+          "mean_delta": 5.0980392156862795,
+          "se_delta": 0.4464251386697266,
+          "verdict": "higher"
+        },
+        {
+          "claim": "C3 gain diff",
+          "metric": "tuned C",
+          "ours": "photonic gain (n5-n1)",
+          "theirs": "B4 gain (n5-n1)",
+          "repetitions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "seeds": [
+            135,
+            136,
+            137,
+            138,
+            139
+          ],
+          "ours_mean": 4.901960784313724,
+          "ours_std": 0.949906160101579,
+          "theirs_mean": 5.0980392156862795,
+          "theirs_std": 0.9982369569302788,
+          "ours_values": [
+            4.061624649859951,
+            4.341736694677863,
+            5.462184873949582,
+            4.341736694677863,
+            6.30252100840336
+          ],
+          "theirs_values": [
+            3.6414565826330687,
+            4.481792717086819,
+            5.602240896358552,
+            5.882352941176478,
+            5.882352941176478
+          ],
+          "delta_values": [
+            0.42016806722688216,
+            -0.14005602240895598,
+            -0.1400560224089702,
+            -1.5406162464986153,
+            0.42016806722688216
+          ],
+          "mean_delta": -0.19607843137255543,
+          "se_delta": 0.3587184446741106,
+          "verdict": "tie"
+        }
+      ],
+      "paper_table1": {
+        "quantum": 82.89,
+        "linear": 80.36,
+        "sigmoid": 35.77,
+        "nn": 60.76
+      },
+      "b4_n1_sanity_max_abs_diff_pp": 0.0
+    }
+  ],
+  "verdict_counts": [
+    {
+      "claim": "C1",
+      "metric": "C=1",
+      "higher": 5,
+      "tie": 2,
+      "lower": 5
+    },
+    {
+      "claim": "paper",
+      "metric": "C=1",
+      "higher": 12,
+      "tie": 0,
+      "lower": 0
+    },
+    {
+      "claim": "C2",
+      "metric": "C=1",
+      "higher": 1,
+      "tie": 4,
+      "lower": 3
+    },
+    {
+      "claim": "C3",
+      "metric": "C=1",
+      "higher": 3,
+      "tie": 17,
+      "lower": 0
+    },
+    {
+      "claim": "C3 gain",
+      "metric": "C=1",
+      "higher": 8,
+      "tie": 0,
+      "lower": 0
+    },
+    {
+      "claim": "C3 gain diff",
+      "metric": "C=1",
+      "higher": 1,
+      "tie": 3,
+      "lower": 0
+    },
+    {
+      "claim": "MerLin",
+      "metric": "C=1",
+      "higher": 5,
+      "tie": 1,
+      "lower": 2
+    },
+    {
+      "claim": "C1",
+      "metric": "tuned C",
+      "higher": 6,
+      "tie": 4,
+      "lower": 2
+    },
+    {
+      "claim": "C2",
+      "metric": "tuned C",
+      "higher": 1,
+      "tie": 5,
+      "lower": 2
+    },
+    {
+      "claim": "C3",
+      "metric": "tuned C",
+      "higher": 2,
+      "tie": 18,
+      "lower": 0
+    },
+    {
+      "claim": "C3 gain",
+      "metric": "tuned C",
+      "higher": 8,
+      "tie": 0,
+      "lower": 0
+    },
+    {
+      "claim": "C3 gain diff",
+      "metric": "tuned C",
+      "higher": 0,
+      "tie": 4,
+      "lower": 0
+    },
+    {
+      "claim": "MerLin",
+      "metric": "tuned C",
+      "higher": 5,
+      "tie": 1,
+      "lower": 2
+    }
+  ]
+}

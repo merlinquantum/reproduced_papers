@@ -1,0 +1,20 @@
+{
+  "description": "Smoke run (Phase 4 MerLin adaptation): Ionosphere, m=l=6, n=2, MerLin FidelityKernel (FOCK space, threshold detectors), 2 epochs, one repetition, two evaluation-only MerLin noise settings.",
+  "experiment": {
+    "name": "smoke_merlin",
+    "n_runs": 1
+  },
+  "model": {
+    "kernel": "merlin_fidelity",
+    "n_photons": 2
+  },
+  "training": {
+    "epochs": 2
+  },
+  "evaluation": {
+    "merlin_noise_eval": [
+      {"name": "transmittance_0p7", "transmittance": 0.7},
+      {"name": "indistinguishability_0p9", "indistinguishability": 0.9}
+    ]
+  }
+}

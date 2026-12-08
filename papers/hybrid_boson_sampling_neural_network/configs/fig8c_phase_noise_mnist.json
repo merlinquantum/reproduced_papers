@@ -1,0 +1,36 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "model": {
+    "kernel": "boson_indistinguishable",
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "n_photons": 3
+  },
+  "description": "Fig. 8c: MNIST, m=l=12, n=3, Gaussian phase noise sigma in [0, 0.06] rad, fresh draw per circuit evaluation, 5 repetitions.",
+  "experiment": {
+    "name": "fig8c_phase_noise_mnist",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "imperfections": {
+    "phase_noise": [
+      0.0,
+      0.02,
+      0.04,
+      0.06
+    ]
+  },
+  "training": {
+    "block_size": 256
+  },
+  "evaluation": {
+    "every_n_epochs": 0,
+    "block_size": 256
+  }
+}

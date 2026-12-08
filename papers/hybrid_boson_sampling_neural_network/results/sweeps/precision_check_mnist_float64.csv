@@ -1,0 +1,3 @@
+dataset,depth,final_loss_mean,final_loss_std,hidden_dims,kernel,n_modes,n_photons,n_repetitions,phase_noise,separation.test.jsd_mean,separation.test.jsd_std,separation.train.jsd_mean,separation.train.jsd_std,shots,tbu_loss,test_accuracy_mean,test_accuracy_std,train_accuracy_mean,train_accuracy_std,v_hom
+mnist,12,0.03698993431033859,,,boson_indistinguishable,12,3,1,0.0,0.42944821985631854,,0.47992633489874004,,,0.0,0.9285714285714286,,0.9687354176388241,,1.0
+mnist,12,0.03116004540245363,,,boson_indistinguishable,12,5,1,0.0,0.4732202894228849,,0.5403915026845527,,,0.0,0.9355742296918768,,0.9815678954736351,,1.0
