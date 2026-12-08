@@ -1,9 +1,9 @@
 # Dependencies for the hybrid boson sampling-neural network reproduction.
-# Built on the remote GPU with Python 3.12 (see LOG.md, Dependency Additions).
-# Versions are pinned to the environment that produced all Phase 2-5 evidence
-# (outdir/remote/env/reproduced-papers-2-freeze-phases2to5.txt).
-numpy==2.5.5
-scipy==1.18.1
+# Pinned to versions that install and pass on Python 3.11, as CI uses (tested
+# 2026-12-08). The evidence was produced on the remote GPU with Python 3.12,
+# numpy 2.5.5 and scipy 1.18.1, which need Python 3.12 or later.
+numpy==2.4.6
+scipy==1.17.1
 torch==2.12.1
 scikit-learn==1.9.1
 pandas==3.1.2
@@ -12,5 +12,5 @@ merlinquantum==0.4.2
 perceval-quandela==1.3.2
 pytest==9.2.0
 # Executing notebook.ipynb (Phase 7).
-ipykernel
-nbconvert
+ipykernel==7.4.0
+nbconvert==7.17.2
