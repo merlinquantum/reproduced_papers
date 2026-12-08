@@ -1,0 +1,14 @@
+# Dependencies for the QuaRK reproduction. Results were produced on 2026-10-24 with
+# Python 3.14.2, numpy 2.5.4 and scipy 1.18.1; numpy and scipy are pinned to the last
+# releases that install on Python 3.11 (the repository CI version).
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+# Photonic adaptation (lib/quark_merlin.py)
+merlinquantum==0.4.2
+perceval-quandela==1.3.1
+torch==2.12.1
+# Figures (utils/plot_*.py, notebook.ipynb)
+matplotlib==3.11.2
+# Tests
+pytest==9.1.1
