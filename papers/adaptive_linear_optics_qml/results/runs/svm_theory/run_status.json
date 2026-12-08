@@ -1,0 +1,69 @@
+{
+  "candidate": {
+    "description": "Post-handoff extension E8-theory: consistency checks T1-T4 of Algorithms 2-5 (Eq. 24 vs post-selection; kernel validity of Eq. 39 and of Algorithm 4 as printed; Algorithm 5 vs 4). No training, no feature map.",
+    "experiment": "svm_theory"
+  },
+  "code": {
+    "commit": "7c60cde3baba6271ae0053396355dd702f8cbc6e",
+    "dirty": false
+  },
+  "completed_at": "2026-12-08T17:59:04Z",
+  "config_path": "config_snapshot.json",
+  "config_sha256": "9d2fb90929bd2ba10d7fd5b15ee0b740703a1943d6ea3cb1a09227c1ab4aeaa2",
+  "dataset": {
+    "name": "haar_random_adaptive_interferometers (full_prefix family)",
+    "preprocessing": "none; U_0 and each outcome-dependent U_j drawn Haar-random from SeedSequence([seed, j, *prefix])",
+    "splits": [
+      "instances"
+    ],
+    "subset": {
+      "grid": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          6,
+          4,
+          2
+        ]
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "error": null,
+  "log_path": "run.log",
+  "metrics_path": "metrics.json",
+  "metrics_sha256": "0a7ea8d4547b526013ed13a8e95836de3084d4548edccc85380f5cc3a0e6acd1",
+  "repetition": null,
+  "run_id": "run_20261208-175744",
+  "schema_version": 1,
+  "seed": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": {
+    "checkpoint": "not applicable (no training)",
+    "direction": "minimize",
+    "name": "no model selection; primary metric: consistency gaps of Algorithms 2-5 (Eq. 24 vs post-selected label probability; kernel symmetry, diagonal, spectrum; train/predict kernel mismatch)",
+    "split": "instances (seeded Haar draws; no train/test split)"
+  },
+  "started_at": "2026-12-08T17:57:44Z",
+  "status": "COMPLETED",
+  "sweep_id": null
+}

@@ -1,0 +1,1046 @@
+{
+  "inputs": {
+    "scaling_probability": "outdir/phase03/scaling_probability/run_20261105-114736",
+    "scaling_overlap": "outdir/phase03/scaling_overlap/run_20261105-114819",
+    "adaptive_outcomes": "outdir/phase03/adaptive_outcomes/run_20261105-114629",
+    "algorithm1": "outdir/phase03/algorithm1_shots/run_20261105-114629",
+    "merlin": "outdir/phase04/merlin_crosscheck/run_20261105-152941"
+  },
+  "hoeffding": {
+    "delta": 0.05,
+    "shots": {
+      "0.01": 18445,
+      "0.05": 738
+    }
+  },
+  "commensurability": [
+    {
+      "comparison": "Quantum device cost (shots / runs) vs paper's classical algorithms (permanent terms)",
+      "status": "PARTIALLY_COMMENSURABLE",
+      "reason": "Same quantity and the same additive eps and delta, but different cost units (a device run vs a permanent term). Only scaling in m is compared, not absolute cost."
+    },
+    {
+      "comparison": "Quantum device wall-clock vs classical wall-clock",
+      "status": "EVIDENCE_MISSING",
+      "reason": "No hardware execution. Simulated shots carry no physical time."
+    },
+    {
+      "comparison": "Lemma 1 vs Eq. 34 (vs brute-force state vector)",
+      "status": "COMMENSURABLE",
+      "reason": "Same instances, same quantity, same permanent routine and hardware (E4b)."
+    },
+    {
+      "comparison": "MerLin adaptation vs classical algorithms (advantage axis)",
+      "status": "INCOMPARABLE",
+      "reason": "MerLin FeedForwardBlock is itself a classical simulator of the device, not the quantum device. Phase 4 compared it with the oracle for correctness (COMMENSURABLE there, max difference 1.8e-15)."
+    },
+    {
+      "comparison": "Paper-reported values",
+      "status": "N/A",
+      "reason": "The paper reports no numerical results. Its claims are asymptotic."
+    }
+  ],
+  "regime_map": [
+    {
+      "n_scale": "O(1)",
+      "k_scale": "O(1)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 1,
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.0,
+        "exponent_64_128": 0.0
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 1,
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.0,
+        "exponent_64_128": 0.0
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 2,
+          "32": 2,
+          "64": 2,
+          "128": 2
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.0,
+        "exponent_64_128": 0.0
+      },
+      "classical_probability_efficient": true,
+      "classical_overlap_efficient": true,
+      "quantum_overlap_efficient": true,
+      "probability_window": false,
+      "overlap_window": false
+    },
+    {
+      "n_scale": "O(1)",
+      "k_scale": "O(log m)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 4,
+          "32": 5,
+          "64": 6,
+          "128": 7
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.32192809488736235,
+        "exponent_64_128": 0.22239242133644802
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 1,
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.0,
+        "exponent_64_128": 0.0
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 5,
+          "32": 6,
+          "64": 7,
+          "128": 8
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.2630344058337938,
+        "exponent_64_128": 0.19264507794239583
+      },
+      "classical_probability_efficient": true,
+      "classical_overlap_efficient": true,
+      "quantum_overlap_efficient": true,
+      "probability_window": false,
+      "overlap_window": false
+    },
+    {
+      "n_scale": "O(1)",
+      "k_scale": "O(m)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 8,
+          "32": 16,
+          "64": 32,
+          "128": 64
+        },
+        "class": "polynomial",
+        "exponent_16_32": 1.0,
+        "exponent_64_128": 1.0
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 1,
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.0,
+        "exponent_64_128": 0.0
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 9,
+          "32": 17,
+          "64": 33,
+          "128": 65
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.9175378398080271,
+        "exponent_64_128": 0.9779736936700011
+      },
+      "classical_probability_efficient": true,
+      "classical_overlap_efficient": true,
+      "quantum_overlap_efficient": true,
+      "probability_window": false,
+      "overlap_window": false
+    },
+    {
+      "n_scale": "O(log m)",
+      "k_scale": "O(1)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 1,
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.0,
+        "exponent_64_128": 0.0
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 36,
+          "32": 100,
+          "64": 400,
+          "128": 1225
+        },
+        "class": "polynomial",
+        "exponent_16_32": 1.4739311883324122,
+        "exponent_64_128": 1.6147098441152081
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 5,
+          "32": 6,
+          "64": 7,
+          "128": 8
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.2630344058337938,
+        "exponent_64_128": 0.19264507794239583
+      },
+      "classical_probability_efficient": true,
+      "classical_overlap_efficient": true,
+      "quantum_overlap_efficient": true,
+      "probability_window": false,
+      "overlap_window": false
+    },
+    {
+      "n_scale": "O(log m)",
+      "k_scale": "O(log m)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 35,
+          "32": 126,
+          "64": 462,
+          "128": 1716
+        },
+        "class": "polynomial",
+        "exponent_16_32": 1.84799690655495,
+        "exponent_64_128": 1.893084796083488
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 36,
+          "32": 100,
+          "64": 400,
+          "128": 1225
+        },
+        "class": "polynomial",
+        "exponent_16_32": 1.4739311883324122,
+        "exponent_64_128": 1.6147098441152081
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 70,
+          "32": 252,
+          "64": 924,
+          "128": 3432
+        },
+        "class": "polynomial",
+        "exponent_16_32": 1.84799690655495,
+        "exponent_64_128": 1.893084796083488
+      },
+      "classical_probability_efficient": true,
+      "classical_overlap_efficient": true,
+      "quantum_overlap_efficient": true,
+      "probability_window": false,
+      "overlap_window": false
+    },
+    {
+      "n_scale": "O(log m)",
+      "k_scale": "O(m)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 330,
+          "32": 15504,
+          "64": 2324784,
+          "128": 1198774720
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 5.554030641169265,
+        "exponent_64_128": 9.01024817113553
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 36,
+          "32": 100,
+          "64": 400,
+          "128": 1225
+        },
+        "class": "polynomial",
+        "exponent_16_32": 1.4739311883324122,
+        "exponent_64_128": 1.6147098441152081
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 495,
+          "32": 20349,
+          "64": 2760681,
+          "128": 1329890705
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 5.36138556322687,
+        "exponent_64_128": 8.912067777196626
+      },
+      "classical_probability_efficient": false,
+      "classical_overlap_efficient": true,
+      "quantum_overlap_efficient": false,
+      "probability_window": true,
+      "overlap_window": false
+    },
+    {
+      "n_scale": "O(m)",
+      "k_scale": "O(1)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 1,
+          "32": 1,
+          "64": 1,
+          "128": 1
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.0,
+        "exponent_64_128": 0.0
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 4900,
+          "32": 165636900,
+          "64": 361297635242552100,
+          "128": 3358511241965567934376258434786405156
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 15.044882832326197,
+        "exponent_64_128": 63.01126784881676
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 9,
+          "32": 17,
+          "64": 33,
+          "128": 65
+        },
+        "class": "polynomial",
+        "exponent_16_32": 0.9175378398080271,
+        "exponent_64_128": 0.9779736936700011
+      },
+      "classical_probability_efficient": true,
+      "classical_overlap_efficient": false,
+      "quantum_overlap_efficient": true,
+      "probability_window": false,
+      "overlap_window": true
+    },
+    {
+      "n_scale": "O(m)",
+      "k_scale": "O(log m)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 165,
+          "32": 4845,
+          "64": 435897,
+          "128": 131115985
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 4.875958736056628,
+        "exponent_64_128": 8.232640592471979
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 4900,
+          "32": 165636900,
+          "64": 361297635242552100,
+          "128": 3358511241965567934376258434786405156
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 15.044882832326197,
+        "exponent_64_128": 63.01126784881676
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 495,
+          "32": 20349,
+          "64": 2760681,
+          "128": 1329890705
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 5.36138556322687,
+        "exponent_64_128": 8.912067777196626
+      },
+      "classical_probability_efficient": false,
+      "classical_overlap_efficient": false,
+      "quantum_overlap_efficient": false,
+      "probability_window": true,
+      "overlap_window": false
+    },
+    {
+      "n_scale": "O(m)",
+      "k_scale": "O(m)",
+      "probability_worst_terms": {
+        "counts": {
+          "16": 6435,
+          "32": 300540195,
+          "64": 916312070471295267,
+          "128": 11975573020964041433067793888190275875
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 15.511258279486997,
+        "exponent_64_128": 63.502817563170346
+      },
+      "lemma1_worst_terms": {
+        "counts": {
+          "16": 4900,
+          "32": 165636900,
+          "64": 361297635242552100,
+          "128": 3358511241965567934376258434786405156
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 15.044882832326197,
+        "exponent_64_128": 63.01126784881676
+      },
+      "quantum_outcomes_eq16": {
+        "counts": {
+          "16": 12870,
+          "32": 601080390,
+          "64": 1832624140942590534,
+          "128": 23951146041928082866135587776380551750
+        },
+        "class": "super-polynomial",
+        "exponent_16_32": 15.511258279486997,
+        "exponent_64_128": 63.502817563170346
+      },
+      "classical_probability_efficient": false,
+      "classical_overlap_efficient": false,
+      "quantum_overlap_efficient": false,
+      "probability_window": true,
+      "overlap_window": false
+    }
+  ],
+  "paper_agreement": {
+    "cells": {
+      "n=O(1), k=O(1)": {
+        "classical_probability_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        }
+      },
+      "n=O(1), k=O(log m)": {
+        "classical_probability_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        }
+      },
+      "n=O(1), k=O(m)": {
+        "classical_probability_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        }
+      },
+      "n=O(log m), k=O(1)": {
+        "classical_probability_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        }
+      },
+      "n=O(log m), k=O(log m)": {
+        "classical_probability_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        }
+      },
+      "n=O(log m), k=O(m)": {
+        "classical_probability_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        }
+      },
+      "n=O(m), k=O(1)": {
+        "classical_probability_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": true,
+          "paper": true,
+          "agrees": true
+        }
+      },
+      "n=O(m), k=O(log m)": {
+        "classical_probability_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        }
+      },
+      "n=O(m), k=O(m)": {
+        "classical_probability_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "classical_overlap_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "quantum_overlap_efficient": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        },
+        "overlap_window": {
+          "observed": false,
+          "paper": false,
+          "agrees": true
+        }
+      }
+    },
+    "agreeing": 36,
+    "total": 36
+  },
+  "instance_costs": [
+    {
+      "m": 5,
+      "n": 3,
+      "k": 1,
+      "instances": 5,
+      "r": {
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "prob_p": {
+        "median": 0.538699993724063,
+        "q25": 0.3118836396210221,
+        "q75": 0.5672387152563827
+      },
+      "prob_q": {
+        "median": 0.5720119589217773,
+        "q25": 0.4345160171079139,
+        "q75": 0.6400183542911023
+      },
+      "lemma1_terms": {
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eq34_terms": {
+        "median": 20.0,
+        "q25": 20.0,
+        "q75": 20.0
+      },
+      "brute_force_dimension": {
+        "median": 35.0,
+        "q25": 35.0,
+        "q75": 35.0
+      },
+      "runs_printed_eps0.01": {
+        "median": 34239.83704267136,
+        "q25": 32517.173993779954,
+        "q75": 59140.64624362149
+      },
+      "runs_corrected_eps0.01": {
+        "median": 172226.99130409604,
+        "q25": 145724.61804069538,
+        "q75": 180748.97730278928
+      },
+      "runs_printed_eps0.05": {
+        "median": 1369.9647458656254,
+        "q25": 1301.039544993744,
+        "q75": 2366.2671145455492
+      },
+      "runs_corrected_eps0.05": {
+        "median": 6890.9471175073395,
+        "q25": 5830.564820495158,
+        "q75": 7231.918961748901
+      }
+    },
+    {
+      "m": 6,
+      "n": 3,
+      "k": 2,
+      "instances": 5,
+      "r": {
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "prob_p": {
+        "median": 0.5226452779004697,
+        "q25": 0.30029925510188626,
+        "q75": 0.5250355088700576
+      },
+      "prob_q": {
+        "median": 0.3964496632011584,
+        "q25": 0.20929310794926465,
+        "q75": 0.4187729552535996
+      },
+      "lemma1_terms": {
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eq34_terms": {
+        "median": 20.0,
+        "q25": 20.0,
+        "q75": 20.0
+      },
+      "brute_force_dimension": {
+        "median": 56.0,
+        "q25": 56.0,
+        "q75": 56.0
+      },
+      "runs_printed_eps0.01": {
+        "median": 35291.622788779096,
+        "q25": 35130.957217914576,
+        "q75": 61422.06378015135
+      },
+      "runs_corrected_eps0.01": {
+        "median": 806730.4130617593,
+        "q25": 201240.03079890454,
+        "q75": 939189.3452397474
+      },
+      "runs_printed_eps0.05": {
+        "median": 1412.0475802721048,
+        "q25": 1405.6192153332045,
+        "q75": 2457.5485535240823
+      },
+      "runs_corrected_eps0.05": {
+        "median": 32277.96393817177,
+        "q25": 8051.783287047523,
+        "q75": 37577.75748370472
+      }
+    },
+    {
+      "m": 6,
+      "n": 4,
+      "k": 2,
+      "instances": 5,
+      "r": {
+        "median": 0.0,
+        "q25": 0.0,
+        "q75": 0.0
+      },
+      "prob_p": {
+        "median": 0.24390231813872876,
+        "q25": 0.2405425710717315,
+        "q75": 0.25922162399886095
+      },
+      "prob_q": {
+        "median": 0.2740790578735923,
+        "q25": 0.19419573139125265,
+        "q75": 0.3152937718797419
+      },
+      "lemma1_terms": {
+        "median": 1.0,
+        "q25": 1.0,
+        "q75": 1.0
+      },
+      "eq34_terms": {
+        "median": 35.0,
+        "q25": 35.0,
+        "q75": 35.0
+      },
+      "brute_force_dimension": {
+        "median": 126.0,
+        "q25": 126.0,
+        "q75": 126.0
+      },
+      "runs_printed_eps0.01": {
+        "median": 75624.53748188118,
+        "q25": 71155.3292331856,
+        "q75": 76680.81337045146
+      },
+      "runs_corrected_eps0.01": {
+        "median": 921048.7289077052,
+        "q25": 806534.5795483453,
+        "q75": 2005318.556320702
+      },
+      "runs_printed_eps0.05": {
+        "median": 3025.801499681665,
+        "q25": 2846.984709899213,
+        "q75": 3068.0639884734715
+      },
+      "runs_corrected_eps0.05": {
+        "median": 36851.93613086942,
+        "q25": 32270.128474203244,
+        "q75": 80234.48601597604
+      }
+    }
+  ],
+  "lemma1_seconds_small_n": 3.7895999867032515e-05,
+  "lemma1_vs_eq34": {
+    "half_r_photon_sweep": [
+      {
+        "m": 4,
+        "n": 2,
+        "k": 2,
+        "r": 1,
+        "lemma1_terms": 4,
+        "eq34_terms": 2,
+        "brute_force_dimension": 10,
+        "lemma1_seconds_median": 3.904100049112458e-05,
+        "eq34_seconds_median": 3.058299989788793e-05
+      },
+      {
+        "m": 6,
+        "n": 3,
+        "k": 2,
+        "r": 1,
+        "lemma1_terms": 9,
+        "eq34_terms": 10,
+        "brute_force_dimension": 56,
+        "lemma1_seconds_median": 6.129200028226478e-05,
+        "eq34_seconds_median": 0.0001441669992345851
+      },
+      {
+        "m": 8,
+        "n": 4,
+        "k": 2,
+        "r": 2,
+        "lemma1_terms": 36,
+        "eq34_terms": 21,
+        "brute_force_dimension": 330,
+        "lemma1_seconds_median": 0.00014629199995397357,
+        "eq34_seconds_median": 0.0002579580004749005
+      },
+      {
+        "m": 10,
+        "n": 5,
+        "k": 2,
+        "r": 2,
+        "lemma1_terms": 100,
+        "eq34_terms": 120,
+        "brute_force_dimension": 2002,
+        "lemma1_seconds_median": 0.0003988329999629059,
+        "eq34_seconds_median": 0.0015382920000774902
+      },
+      {
+        "m": 12,
+        "n": 6,
+        "k": 2,
+        "r": 3,
+        "lemma1_terms": 400,
+        "eq34_terms": 220,
+        "brute_force_dimension": 12376,
+        "lemma1_seconds_median": 0.0013261670001156745,
+        "eq34_seconds_median": 0.0030303329995149397
+      },
+      {
+        "m": 14,
+        "n": 7,
+        "k": 2,
+        "r": 3,
+        "lemma1_terms": 1225,
+        "eq34_terms": 1365,
+        "brute_force_dimension": 77520,
+        "lemma1_seconds_median": 0.0029932910001662094,
+        "eq34_seconds_median": 0.021417625000140106
+      },
+      {
+        "m": 16,
+        "n": 8,
+        "k": 2,
+        "r": 4,
+        "lemma1_terms": 4900,
+        "eq34_terms": 2380,
+        "brute_force_dimension": 490314,
+        "lemma1_seconds_median": 0.01097145800031285,
+        "eq34_seconds_median": 0.04703445799987094
+      },
+      {
+        "m": 18,
+        "n": 9,
+        "k": 2,
+        "r": 4,
+        "lemma1_terms": 15876,
+        "eq34_terms": 15504,
+        "brute_force_dimension": 3124550,
+        "lemma1_seconds_median": 0.039848041999903216,
+        "eq34_seconds_median": 0.4319173329995465
+      },
+      {
+        "m": 20,
+        "n": 10,
+        "k": 2,
+        "r": 5,
+        "lemma1_terms": 63504,
+        "eq34_terms": 26334,
+        "brute_force_dimension": 20030010,
+        "lemma1_seconds_median": 0.1515257909995853,
+        "eq34_seconds_median": 1.2100244169996586
+      },
+      {
+        "m": 22,
+        "n": 11,
+        "k": 2,
+        "r": 5,
+        "lemma1_terms": 213444,
+        "eq34_terms": 177100,
+        "brute_force_dimension": 129024480,
+        "lemma1_seconds_median": 0.553026958999908,
+        "eq34_seconds_median": 14.272299416999886
+      },
+      {
+        "m": 24,
+        "n": 12,
+        "k": 2,
+        "r": 6,
+        "lemma1_terms": 853776,
+        "eq34_terms": 296010,
+        "brute_force_dimension": 834451800,
+        "lemma1_seconds_median": 2.1977395839985547,
+        "eq34_seconds_median": 45.314609916000336
+      }
+    ],
+    "adaptive_sweep": [
+      {
+        "k": 1,
+        "lemma1_terms": 4900,
+        "eq34_terms": 3060,
+        "lemma1_seconds_median": 0.01043783400018583,
+        "eq34_seconds_median": 0.05897208399983356
+      },
+      {
+        "k": 2,
+        "lemma1_terms": 4900,
+        "eq34_terms": 2380,
+        "lemma1_seconds_median": 0.010420832999443519,
+        "eq34_seconds_median": 0.045358084000326926
+      },
+      {
+        "k": 3,
+        "lemma1_terms": 4900,
+        "eq34_terms": 1820,
+        "lemma1_seconds_median": 0.010415167000246583,
+        "eq34_seconds_median": 0.034461665998605895
+      },
+      {
+        "k": 4,
+        "lemma1_terms": 4900,
+        "eq34_terms": 1365,
+        "lemma1_seconds_median": 0.010380249999798252,
+        "eq34_seconds_median": 0.025629290999859222
+      },
+      {
+        "k": 5,
+        "lemma1_terms": 4900,
+        "eq34_terms": 1001,
+        "lemma1_seconds_median": 0.010316166999473353,
+        "eq34_seconds_median": 0.01876408300086041
+      },
+      {
+        "k": 6,
+        "lemma1_terms": 4900,
+        "eq34_terms": 715,
+        "lemma1_seconds_median": 0.010312417000022833,
+        "eq34_seconds_median": 0.0133395830016525
+      }
+    ],
+    "n_where_eq34_has_fewer_terms": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "first_n_from_which_eq34_always_slower": 3
+  },
+  "lemma1_vs_eq34_m_sweep": [
+    {
+      "n": 8,
+      "r": 4,
+      "k": 2,
+      "lemma1_terms": 4900,
+      "eq34_terms_by_m": {
+        "16": 2380,
+        "32": 40920,
+        "64": 677040,
+        "128": 11009376,
+        "256": 177556160
+      },
+      "first_m_where_eq34_has_more_terms": 20
+    },
+    {
+      "n": 12,
+      "r": 6,
+      "k": 2,
+      "lemma1_terms": 853776,
+      "eq34_terms_by_m": {
+        "16": 27132,
+        "32": 1623160,
+        "64": 99795696,
+        "128": 6249655776,
+        "256": 395488590784
+      },
+      "first_m_where_eq34_has_more_terms": 29
+    }
+  ],
+  "wall_clock": [
+    {
+      "workload": "Eq. 28 probability, m=16, n=8, k 1-8, r 0-8 (E4a)",
+      "median_seconds": 0.00048141699971893104,
+      "max_seconds": 0.24378675000025396,
+      "total_run_seconds": 23.59908083299979
+    },
+    {
+      "workload": "Lemma 1 inner product, n 2-12 (E4b)",
+      "median_seconds": 0.0012295834999349609,
+      "max_seconds": 2.231456084000456,
+      "total_run_seconds": 2344.6391100420005
+    },
+    {
+      "workload": "Eq. 34 inner product, timed points <= 1e6 terms (E4b)",
+      "median_seconds": 0.010588104000362364,
+      "max_seconds": 57.55188199999975,
+      "total_run_seconds": null
+    },
+    {
+      "workload": "MerLin FeedForwardBlock, 3 blocks per instance, m 4-8 (Phase 4)",
+      "median_seconds": 0.05176829199990607,
+      "max_seconds": 0.48902641699896776,
+      "total_run_seconds": 1097.7828357090002
+    },
+    {
+      "workload": "Brute-force oracle, branches of U and V, m 4-8 (Phase 4)",
+      "median_seconds": 0.00659845799964387,
+      "max_seconds": 0.4251795830023184,
+      "total_run_seconds": null
+    },
+    {
+      "workload": "Quantum device (Algorithm 1 / probability shots)",
+      "median_seconds": null,
+      "max_seconds": null,
+      "total_run_seconds": null
+    }
+  ]
+}

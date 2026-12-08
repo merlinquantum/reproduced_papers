@@ -1,0 +1,229 @@
+{
+  "candidate": {
+    "description": "Phase 04 MerLin adaptation (PARTIAL_MERLIN_TRANSLATION): MerLin FeedForwardBlock vs oracle and closed forms on the last-outcome family; m 4..8, n 2..4, k 1..3 with n <= m-k (35 points), 5 Haar seeds.",
+    "experiment": "merlin_crosscheck"
+  },
+  "code": {
+    "commit": "7c60cde3baba6271ae0053396355dd702f8cbc6e",
+    "dirty": false
+  },
+  "completed_at": "2026-12-08T17:41:49Z",
+  "config_path": "config_snapshot.json",
+  "config_sha256": "0509d04374974ed2e4fcf4e6fe772e9c559258a39577418292dbc75d5b8401a6",
+  "dataset": {
+    "name": "haar_random_adaptive_interferometers (last_outcome family)",
+    "preprocessing": "none; U_0 and each outcome-dependent U_j drawn Haar-random from SeedSequence([seed, j, *prefix])",
+    "splits": [
+      "instances"
+    ],
+    "subset": {
+      "grid": [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          1
+        ],
+        [
+          6,
+          2,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          2,
+          3
+        ],
+        [
+          6,
+          3,
+          1
+        ],
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          4,
+          2
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          7,
+          2,
+          2
+        ],
+        [
+          7,
+          2,
+          3
+        ],
+        [
+          7,
+          3,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          3,
+          3
+        ],
+        [
+          7,
+          4,
+          1
+        ],
+        [
+          7,
+          4,
+          2
+        ],
+        [
+          7,
+          4,
+          3
+        ],
+        [
+          8,
+          2,
+          1
+        ],
+        [
+          8,
+          2,
+          2
+        ],
+        [
+          8,
+          2,
+          3
+        ],
+        [
+          8,
+          3,
+          1
+        ],
+        [
+          8,
+          3,
+          2
+        ],
+        [
+          8,
+          3,
+          3
+        ],
+        [
+          8,
+          4,
+          1
+        ],
+        [
+          8,
+          4,
+          2
+        ],
+        [
+          8,
+          4,
+          3
+        ]
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "error": null,
+  "log_path": "run.log",
+  "metrics_path": "metrics.json",
+  "metrics_sha256": "be578f861c9dde42b51e0516539073b97c3b3df1a05ef043c8f3f7bbd45ff393",
+  "repetition": null,
+  "run_id": "run_20261208-171440",
+  "schema_version": 1,
+  "seed": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": {
+    "checkpoint": "not applicable (no training)",
+    "direction": "minimize",
+    "name": "no model selection; primary metric: max abs difference of MerLin FeedForwardBlock vs oracle and closed forms (pass if <= tolerance)",
+    "split": "instances (seeded Haar draws; no train/test split)"
+  },
+  "started_at": "2026-12-08T17:14:41Z",
+  "status": "COMPLETED",
+  "sweep_id": null
+}

@@ -1,0 +1,3011 @@
+{
+  "analytic": [
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 1,
+      "m": 16,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 2
+    },
+    {
+      "k": 4,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 1,
+      "m": 16,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 4,
+      "quantum_outcomes_eq16": 5
+    },
+    {
+      "k": 8,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 1,
+      "m": 16,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 8,
+      "quantum_outcomes_eq16": 9
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 36,
+      "m": 16,
+      "n": 4,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 5
+    },
+    {
+      "k": 4,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 36,
+      "m": 16,
+      "n": 4,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 35,
+      "quantum_outcomes_eq16": 70
+    },
+    {
+      "k": 8,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 36,
+      "m": 16,
+      "n": 4,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 330,
+      "quantum_outcomes_eq16": 495
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 4900,
+      "m": 16,
+      "n": 8,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 9
+    },
+    {
+      "k": 4,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 4900,
+      "m": 16,
+      "n": 8,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 165,
+      "quantum_outcomes_eq16": 495
+    },
+    {
+      "k": 8,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 4900,
+      "m": 16,
+      "n": 8,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 6435,
+      "quantum_outcomes_eq16": 12870
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 1,
+      "m": 32,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 2
+    },
+    {
+      "k": 5,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 1,
+      "m": 32,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 5,
+      "quantum_outcomes_eq16": 6
+    },
+    {
+      "k": 16,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 1,
+      "m": 32,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 16,
+      "quantum_outcomes_eq16": 17
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 100,
+      "m": 32,
+      "n": 5,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 6
+    },
+    {
+      "k": 5,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 100,
+      "m": 32,
+      "n": 5,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 126,
+      "quantum_outcomes_eq16": 252
+    },
+    {
+      "k": 16,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 100,
+      "m": 32,
+      "n": 5,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 15504,
+      "quantum_outcomes_eq16": 20349
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 165636900,
+      "m": 32,
+      "n": 16,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 17
+    },
+    {
+      "k": 5,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 165636900,
+      "m": 32,
+      "n": 16,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 4845,
+      "quantum_outcomes_eq16": 20349
+    },
+    {
+      "k": 16,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 165636900,
+      "m": 32,
+      "n": 16,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 300540195,
+      "quantum_outcomes_eq16": 601080390
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 1,
+      "m": 64,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 2
+    },
+    {
+      "k": 6,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 1,
+      "m": 64,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 6,
+      "quantum_outcomes_eq16": 7
+    },
+    {
+      "k": 32,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 1,
+      "m": 64,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 32,
+      "quantum_outcomes_eq16": 33
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 400,
+      "m": 64,
+      "n": 6,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 7
+    },
+    {
+      "k": 6,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 400,
+      "m": 64,
+      "n": 6,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 462,
+      "quantum_outcomes_eq16": 924
+    },
+    {
+      "k": 32,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 400,
+      "m": 64,
+      "n": 6,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 2324784,
+      "quantum_outcomes_eq16": 2760681
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 361297635242552100,
+      "m": 64,
+      "n": 32,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 33
+    },
+    {
+      "k": 6,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 361297635242552100,
+      "m": 64,
+      "n": 32,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 435897,
+      "quantum_outcomes_eq16": 2760681
+    },
+    {
+      "k": 32,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 361297635242552100,
+      "m": 64,
+      "n": 32,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 916312070471295267,
+      "quantum_outcomes_eq16": 1832624140942590534
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 1,
+      "m": 128,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 2
+    },
+    {
+      "k": 7,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 1,
+      "m": 128,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 7,
+      "quantum_outcomes_eq16": 8
+    },
+    {
+      "k": 64,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 1,
+      "m": 128,
+      "n": 1,
+      "n_scale": "O(1)",
+      "probability_worst_terms": 64,
+      "quantum_outcomes_eq16": 65
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 1225,
+      "m": 128,
+      "n": 7,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 8
+    },
+    {
+      "k": 7,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 1225,
+      "m": 128,
+      "n": 7,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 1716,
+      "quantum_outcomes_eq16": 3432
+    },
+    {
+      "k": 64,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 1225,
+      "m": 128,
+      "n": 7,
+      "n_scale": "O(log m)",
+      "probability_worst_terms": 1198774720,
+      "quantum_outcomes_eq16": 1329890705
+    },
+    {
+      "k": 1,
+      "k_scale": "O(1)",
+      "lemma1_worst_terms": 3358511241965567934376258434786405156,
+      "m": 128,
+      "n": 64,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 1,
+      "quantum_outcomes_eq16": 65
+    },
+    {
+      "k": 7,
+      "k_scale": "O(log m)",
+      "lemma1_worst_terms": 3358511241965567934376258434786405156,
+      "m": 128,
+      "n": 64,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 131115985,
+      "quantum_outcomes_eq16": 1329890705
+    },
+    {
+      "k": 64,
+      "k_scale": "O(m)",
+      "lemma1_worst_terms": 3358511241965567934376258434786405156,
+      "m": 128,
+      "n": 64,
+      "n_scale": "O(m)",
+      "probability_worst_terms": 11975573020964041433067793888190275875,
+      "quantum_outcomes_eq16": 23951146041928082866135587776380551750
+    }
+  ],
+  "elapsed_seconds": 6.079243974061683,
+  "experiment": "adaptive_outcomes",
+  "records": [
+    {
+      "detected_distribution": [
+        0.9766309320486314,
+        0.023369067951368526
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.9766309320486314,
+      "mean_detected_fraction": 0.023369067951368526,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.0478291125592862,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.9741669223440936,
+        0.02583307765590636
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.9741669223440936,
+      "mean_detected_fraction": 0.02583307765590636,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.0529989752882227,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.9927325060110086,
+        0.007267493988991438
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.9927325060110086,
+      "mean_detected_fraction": 0.007267493988991438,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.0146406095940608,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.43504749453995895,
+        0.5649525054600412
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.5649525054600412,
+      "mean_detected_fraction": 0.5649525054600412,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.966809476707141,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.8743994001330357,
+        0.12560059986696376
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.8743994001330357,
+      "mean_detected_fraction": 0.12560059986696376,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.2814765535518897,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.905915025561386,
+        0.0940849744386138
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.905915025561386,
+      "mean_detected_fraction": 0.0940849744386138,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.2103183713074799,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.8625309774835952,
+        0.1374690225164046
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.8625309774835952,
+      "mean_detected_fraction": 0.1374690225164046,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.3208475913990663,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.7825744304424154,
+        0.2174255695575847
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.7825744304424154,
+      "mean_detected_fraction": 0.2174255695575847,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.5228999090307607,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.3515602199102942,
+        0.6484397800897057
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.5649525054600412,
+      "mean_detected_fraction": 0.6484397800897057,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 2.2235264604546536,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.3967470272271983,
+        0.6032529727728012
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.47765237290583745,
+      "mean_detected_fraction": 0.6032529727728012,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 2.4916808777754866,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.45602795338596436,
+        0.5439720466140355
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.45602795338596436,
+      "mean_detected_fraction": 0.5439720466140355,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 2.4043852635656364,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.7715727815427278,
+        0.22842721845727207
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.7715727815427278,
+      "mean_detected_fraction": 0.22842721845727207,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.621460660416121,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.5222679044066278,
+        0.47773209559337215
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.5222679044066278,
+      "mean_detected_fraction": 0.47773209559337215,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 2.599141087496306,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.26834562058479994,
+        0.7316543794152001
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.5649525054600412,
+      "mean_detected_fraction": 0.7316543794152001,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 2.468675592095635,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.3738420511497794,
+        0.6261579488502202
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.47765237290583745,
+      "mean_detected_fraction": 0.6261579488502202,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 2.6027445299937337,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.2735970372557106,
+        0.7264029627442894
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.44988707217542173,
+      "mean_detected_fraction": 0.7264029627442894,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 3.1637399118458416,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.13751817143575304,
+        0.8624818285642466
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.6340546101069746,
+      "mean_detected_fraction": 0.8624818285642466,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.2607053474308456,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.5072188772781193,
+        0.4927811227218808
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.5072188772781193,
+      "mean_detected_fraction": 0.4927811227218808,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.706534399212237,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.12558077370947815,
+        0.8744192262905219
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.5649525054600412,
+      "mean_detected_fraction": 0.8744192262905219,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.7084236237893737,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.1400886147084803,
+        0.8599113852915192
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.47765237290583745,
+      "mean_detected_fraction": 0.8599113852915192,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 3.1375755304087005,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.9679150300466761,
+        0.03165763195982527,
+        0.00042733799349889634
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.9679150300466761,
+      "mean_detected_fraction": 0.016256153973411534,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.0662550709759264,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.7213378985318519,
+        0.26488772898868385,
+        0.013774372479464014
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.7213378985318519,
+      "mean_detected_fraction": 0.14621823697380593,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.6929537057810107,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.8975668808953461,
+        0.10102948609881514,
+        0.0014036330058387447
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.8975668808953461,
+      "mean_detected_fraction": 0.05191837605524632,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.2257376975642655,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.46674738526526544,
+        0.25752910628456366,
+        0.27572350845017113
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.46674738526526544,
+      "mean_detected_fraction": 0.404488061592453,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 2.77625226303644,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.8428145363187108,
+        0.14658961913563504,
+        0.010595844545653467
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.8428145363187108,
+      "mean_detected_fraction": 0.08389065411347099,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.366237560112987,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.8565828620941953,
+        0.1251186053412855,
+        0.018298532564519118
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.8565828620941953,
+      "mean_detected_fraction": 0.08085783523516185,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 1.3418016109756892,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.5972494444203061,
+        0.2835320814649347,
+        0.11921847411475868
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.5972494444203061,
+      "mean_detected_fraction": 0.260984514847226,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 2.4530200603100414,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.6742416555571092,
+        0.2827682481076172,
+        0.042990096335273814
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.6742416555571092,
+      "mean_detected_fraction": 0.18437422038908238,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 1.99440550637834,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.14114144848827465,
+        0.37871459873994473,
+        0.4801439527717806
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.27572350845017113,
+      "mean_detected_fraction": 0.6695012521417529,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 5.063626617872702,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.4355185462202888,
+        0.23589873278785298,
+        0.3285827209918573
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.4355185462202888,
+      "mean_detected_fraction": 0.44653208738578376,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 3.3633301551790433,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.43036137771616745,
+        0.5280309661413475,
+        0.04160765614248477
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.43036137771616745,
+      "mean_detected_fraction": 0.30562313921315853,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 2.672557014673623,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.4269000549276324,
+        0.3545574555970651,
+        0.21854248947530164
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.4269000549276324,
+      "mean_detected_fraction": 0.3958212172738342,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 4.186831240106433,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.42418891074196263,
+        0.3753302126026526,
+        0.2004808766553849
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.42418891074196263,
+      "mean_detected_fraction": 0.3881459829567112,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 3.9438389568820624,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.05049994739151881,
+        0.3049114164170156,
+        0.6445886361914656
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.27572350845017113,
+      "mean_detected_fraction": 0.7970443443999734,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 6.755651392048681,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.3843599697453091,
+        0.19602583733806908,
+        0.41961419291662105
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.3843599697453091,
+      "mean_detected_fraction": 0.5176271115856556,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 4.081431125542073,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.22191564808012898,
+        0.47021635167022596,
+        0.3078680002496448
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.410339596988747,
+      "mean_detected_fraction": 0.5429761760847575,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 3.889343266938515,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.11785611438748105,
+        0.45184976701392615,
+        0.4302941185985917
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.20109302382206148,
+      "mean_detected_fraction": 0.6562190021055547,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 9.399340139066297,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.2163748080678546,
+        0.4632443900218487,
+        0.32038080191029683
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.2163748080678546,
+      "mean_detected_fraction": 0.5520029969212212,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 7.417394615923877,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.012110298353365358,
+        0.1183732855891831,
+        0.8695164160574514
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.27572350845017113,
+      "mean_detected_fraction": 0.928703058852043,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 7.596595800361692,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.048344712797022814,
+        0.29154749594801516,
+        0.6601077912549612
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.2793103119634595,
+      "mean_detected_fraction": 0.8058815392289689,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 6.635717965805316,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.8185408730164252,
+        0.17106658317261725,
+        0.010188006300195108,
+        0.00020453751076253206
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.8185408730164252,
+      "mean_detected_fraction": 0.06401873610176502,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.4298444518000495,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.6800130672715814,
+        0.26074333807589845,
+        0.05550239578956651,
+        0.0037411988629536576
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.6800130672715814,
+      "mean_detected_fraction": 0.12765724208129747,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.8744164501628302,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.7623548503777421,
+        0.20241858758195572,
+        0.03451176294840508,
+        0.0007147990918974923
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.7623548503777421,
+      "mean_detected_fraction": 0.09119550358481947,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.6042357593837129,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.45587729069284627,
+        0.2702898088209942,
+        0.2308566276581667,
+        0.04297627282799369
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.45587729069284627,
+      "mean_detected_fraction": 0.2869772942071029,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 2.9759918333251214,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.6644321877791322,
+        0.2552850366292104,
+        0.07213837460212537,
+        0.008144400989530802
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.6644321877791322,
+      "mean_detected_fraction": 0.14133166293401786,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.953465107273874,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.5226452779004694,
+        0.3568226936218573,
+        0.11167525490092603,
+        0.00885677357674684
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.5226452779004694,
+      "mean_detected_fraction": 0.20224784138465,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 2.859044695055047,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.5319276661616232,
+        0.2902761408385386,
+        0.1584389832941604,
+        0.01935720970567769
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.5319276661616232,
+      "mean_detected_fraction": 0.22174191218129746,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 2.9730289213456444,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.5250355088700585,
+        0.3322438268647169,
+        0.1200677600739056,
+        0.022652904191319358
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.5250355088700585,
+      "mean_detected_fraction": 0.21344601986216205,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 2.9732377736453595,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.14547022926526332,
+        0.303396388418284,
+        0.3653017827910009,
+        0.1858315995254522
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.2198257074026524,
+      "mean_detected_fraction": 0.5304982508588808,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 6.874543418380618,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.30029925510188615,
+        0.27599197487546395,
+        0.337209818735979,
+        0.08649895128666972
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.30029925510188615,
+      "mean_detected_fraction": 0.4033028220691437,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 5.66458288471,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.22771908343246305,
+        0.3678064268434762,
+        0.30582323194003813,
+        0.0986512577840221
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.22771908343246305,
+      "mean_detected_fraction": 0.42513555469187286,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 7.630617958247176,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.24189046986182627,
+        0.30740691648439805,
+        0.3569281398049268,
+        0.0937744738488486
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.24189046986182627,
+      "mean_detected_fraction": 0.43419553921359916,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 7.993171569905596,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.342314778004426,
+        0.33236255779915214,
+        0.20948017594061222,
+        0.11584248825580942
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.342314778004426,
+      "mean_detected_fraction": 0.3662834581492682,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 6.021850821320346,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.05718718905187502,
+        0.17532171075606795,
+        0.37752520236272724,
+        0.3899658978293303
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.18709173335512558,
+      "mean_detected_fraction": 0.7000899363231711,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 11.647977717955813,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.24225856656997685,
+        0.2044972950907742,
+        0.3102912467376754,
+        0.24295289160157243
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.24225856656997685,
+      "mean_detected_fraction": 0.5179794877902807,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 9.322858951440626,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.1338669085631165,
+        0.1346332192235555,
+        0.3985637236224964,
+        0.332936148590831
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.1338669085631165,
+      "mean_detected_fraction": 0.6435230374136804,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 14.144459328402615,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.0612263053463856,
+        0.2996008652733686,
+        0.29725810641119493,
+        0.34191472296905023
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.11659251707171485,
+      "mean_detected_fraction": 0.6399537490009698,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 16.40584962404774,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.08378330414412472,
+        0.21489481101055627,
+        0.4678623097227664,
+        0.23345957512255233
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.20510490858078448,
+      "mean_detected_fraction": 0.616999385274582,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 11.660858631233403,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.011895435396932033,
+        0.052976817465601594,
+        0.3020925411607592,
+        0.6330352059767075
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.10777750734213837,
+      "mean_detected_fraction": 0.8520891725724143,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 17.637478592096645,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.03100759998110747,
+        0.15500348103786699,
+        0.3047058122196638,
+        0.5092831067613606
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.08777338121679709,
+      "mean_detected_fraction": 0.7640881419204253,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 20.987886536109,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.7302477756723863,
+        0.21548313415434758,
+        0.049980353202463634,
+        0.004177169604304143,
+        0.00011156736649802782
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.7302477756723863,
+      "mean_detected_fraction": 0.08210540470954486,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 1.7175924471772288,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.5643107371515104,
+        0.26316844542044,
+        0.12592731602203874,
+        0.04246379305127938,
+        0.004129708354730932
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.5643107371515104,
+      "mean_detected_fraction": 0.16473332250931982,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.466808135338574,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.4743079589682582,
+        0.3177135352589769,
+        0.15510539318280345,
+        0.051402261922956355,
+        0.0014708506670051916
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.4743079589682582,
+      "mean_detected_fraction": 0.1970036275153684,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.835978602289907,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.45146518611540265,
+        0.2728269666902134,
+        0.2193317302842829,
+        0.052289293636174836,
+        0.004086823273927467
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.45146518611540265,
+      "mean_detected_fraction": 0.22117640031575336,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 3.0384733166414453,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.5479329554327481,
+        0.2674870963178291,
+        0.12177123800311994,
+        0.05353266899283298,
+        0.009276041253468755
+      ],
+      "k": 1,
+      "m": 6,
+      "max_outcome_probability": 0.5479329554327481,
+      "mean_detected_fraction": 0.17718293607911073,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.566999348217012,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.30444157626361457,
+        0.3204375334474437,
+        0.25692889807550684,
+        0.08702608003544961,
+        0.03116591217798463
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.30444157626361457,
+      "mean_detected_fraction": 0.30500930460418607,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 5.480662988538423,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.24054257107173144,
+        0.3721385433250476,
+        0.2597394870007876,
+        0.11140387707038027,
+        0.01617552153205255
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.24054257107173144,
+      "mean_detected_fraction": 0.3226328086664934,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 6.489030517294033,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.2592216239988613,
+        0.3806352648040057,
+        0.23319876520351912,
+        0.10722509635607047,
+        0.01971924963754347
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.2592216239988613,
+      "mean_detected_fraction": 0.3118962707073573,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 5.859896357013607,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.15220766872576524,
+        0.28349589468595415,
+        0.33700066034857395,
+        0.1949378660114281,
+        0.03235791022827937
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.1934195384993685,
+      "mean_detected_fraction": 0.417935613582626,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 7.869748807266505,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.2439023181387287,
+        0.25154905422234974,
+        0.33496889533817903,
+        0.12996878101682954,
+        0.03961095128391154
+      ],
+      "k": 2,
+      "m": 6,
+      "max_outcome_probability": 0.2439023181387287,
+      "mean_detected_fraction": 0.3674592482712107,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 7.321060179397937,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.14059573796157196,
+        0.24255259399242812,
+        0.33070616724494983,
+        0.19839664314644898,
+        0.08774885765460042
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.14059573796157196,
+      "mean_detected_fraction": 0.46253757213501906,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 13.761506042528698,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.1121015520505796,
+        0.31696134300770756,
+        0.22496144972925297,
+        0.24149594074055497,
+        0.10447971447190393
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.13195725456440185,
+      "mean_detected_fraction": 0.47732273064387354,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 15.194319826137134,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.15025163683948023,
+        0.17951445169924407,
+        0.24914636092798084,
+        0.2805040572754308,
+        0.14058349325786393
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.15025163683948023,
+      "mean_detected_fraction": 0.5204133296032384,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 16.207147176671217,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.08287890779485481,
+        0.15054781446227242,
+        0.2605153705326852,
+        0.36699035965004256,
+        0.13906754756014572
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.08689662131140326,
+      "mean_detected_fraction": 0.5822049561795883,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 19.640122176458362,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.17971915668492552,
+        0.178339481169614,
+        0.24029068921532565,
+        0.26526968139352913,
+        0.13638099153660418
+      ],
+      "k": 3,
+      "m": 6,
+      "max_outcome_probability": 0.17971915668492552,
+      "mean_detected_fraction": 0.5000634674818173,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 15.036596836614137,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.06950993777980871,
+        0.07100020733088366,
+        0.31986975323168126,
+        0.27970921655140624,
+        0.25991088510621946
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.07502005086689639,
+      "mean_detected_fraction": 0.6473777259683356,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 31.10670472050426,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.03336071621739531,
+        0.22048528701900424,
+        0.20598413520529216,
+        0.2937040848087268,
+        0.2464657767495803
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.1027963504099034,
+      "mean_detected_fraction": 0.6248572297135224,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 31.645385552087724,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.04952514440609859,
+        0.07768053117889956,
+        0.2639473037745019,
+        0.3181632918247209,
+        0.29068372881577886
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.07263444542182337,
+      "mean_detected_fraction": 0.6806999823662951,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 33.72633039946992,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.01563583669612263,
+        0.04737690572823958,
+        0.19269630196160217,
+        0.41554410142220055,
+        0.3287468541918357
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.08574848384536403,
+      "mean_detected_fraction": 0.7485973076713471,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 34.53476129152756,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.039553307154151625,
+        0.1523970891531307,
+        0.15002821252914408,
+        0.3247091525576905,
+        0.3333122386058815
+      ],
+      "k": 4,
+      "m": 6,
+      "max_outcome_probability": 0.06925896130017514,
+      "mean_detected_fraction": 0.689957481577004,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 38.51484517582438,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.9873440709152874,
+        0.012655929084712636
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.9873440709152874,
+      "mean_detected_fraction": 0.012655929084712636,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.0256320980000573,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.9899219070127925,
+        0.010078092987207594
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.9899219070127925,
+      "mean_detected_fraction": 0.010078092987207594,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.0203592797866228,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.9702852255149907,
+        0.029714774485009667
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.9702852255149907,
+      "mean_detected_fraction": 0.029714774485009667,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.0611921752571498,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.642826449002992,
+        0.35717355099700787
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.642826449002992,
+      "mean_detected_fraction": 0.35717355099700787,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.849116566478269,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.9832647295575812,
+        0.01673527044241832
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.9832647295575812,
+      "mean_detected_fraction": 0.01673527044241832,
+      "n": 1,
+      "outcome_count_eq16": 2,
+      "outcome_count_nonzero": 2,
+      "participation_ratio": 1.0340303550059995,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.8883826118916239,
+        0.11161738810837572
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.8883826118916239,
+      "mean_detected_fraction": 0.11161738810837572,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.2512869360625922,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.9644088734684617,
+        0.03559112653153803
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.9644088734684617,
+      "mean_detected_fraction": 0.03559112653153803,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.0743019938532286,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.9435788238324657,
+        0.05642117616753435
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.9435788238324657,
+      "mean_detected_fraction": 0.05642117616753435,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.121155170930904,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.33847749104507163,
+        0.6615225089549284
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.35717355099700787,
+      "mean_detected_fraction": 0.6615225089549284,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 2.987141142824552,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.8449855684843022,
+        0.1550144315156978
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.8449855684843022,
+      "mean_detected_fraction": 0.1550144315156978,
+      "n": 1,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.3635090491819337,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.5219473684380795,
+        0.4780526315619202
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.5219473684380795,
+      "mean_detected_fraction": 0.4780526315619202,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 2.400053457960971,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.9033726906595736,
+        0.09662730934042582
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.9033726906595736,
+      "mean_detected_fraction": 0.09662730934042582,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.2186797526129622,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.8196209733712218,
+        0.18037902662877833
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.8196209733712218,
+      "mean_detected_fraction": 0.18037902662877833,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.451926098778234,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.29436890104570945,
+        0.7056310989542904
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.35717355099700787,
+      "mean_detected_fraction": 0.7056310989542904,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 3.238343527716315,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.7959161100578308,
+        0.2040838899421685
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.7959161100578308,
+      "mean_detected_fraction": 0.2040838899421685,
+      "n": 1,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.5260385011900315,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.47690231264389926,
+        0.5230976873561004
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.47690231264389926,
+      "mean_detected_fraction": 0.5230976873561004,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.6759919390095854,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.5561114085370285,
+        0.44388859146297077
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.5561114085370285,
+      "mean_detected_fraction": 0.44388859146297077,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.302406362312967,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.5488897795677297,
+        0.4511102204322702
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.5488897795677297,
+      "mean_detected_fraction": 0.4511102204322702,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.5540362701148323,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.29343083658995406,
+        0.7065691634100457
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.35717355099700787,
+      "mean_detected_fraction": 0.7065691634100457,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 3.244127007125675,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.680027663373122,
+        0.3199723366268773
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.680027663373122,
+      "mean_detected_fraction": 0.3199723366268773,
+      "n": 1,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.009336331263369,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.9801092152155362,
+        0.01970290146723784,
+        0.0001878833172264066
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.9801092152155362,
+      "mean_detected_fraction": 0.010039334050845327,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.0405802213796829,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.929901914336002,
+        0.06886342548932592,
+        0.0012346601746723292
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.929901914336002,
+      "mean_detected_fraction": 0.03566637291933529,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.150137492096304,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.9127849301305031,
+        0.08358193785200589,
+        0.0036331320174909877
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.9127849301305031,
+      "mean_detected_fraction": 0.04542410094349393,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.1902275623434138,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.6258877822973098,
+        0.33175281033342496,
+        0.04235940736926495
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.6258877822973098,
+      "mean_detected_fraction": 0.20823581253597742,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.985743305950412,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.9677859191600514,
+        0.031678055629983506,
+        0.0005360252099645776
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.9677859191600514,
+      "mean_detected_fraction": 0.01637505302495633,
+      "n": 2,
+      "outcome_count_eq16": 3,
+      "outcome_count_nonzero": 3,
+      "participation_ratio": 1.0665376902854098,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.8690558733376132,
+        0.1269415081291948,
+        0.004002618533191422
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.8690558733376132,
+      "mean_detected_fraction": 0.06747337259778884,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 1.303379071249959,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.4835563544948429,
+        0.4818573014220102,
+        0.034586344083147286
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.4835563544948429,
+      "mean_detected_fraction": 0.27551499479415237,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 2.3973244036986032,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.8334751231876802,
+        0.13511041410687433,
+        0.031414462705445276
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.8334751231876802,
+      "mean_detected_fraction": 0.09896966975888244,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 1.4192527502217251,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.3180556219657924,
+        0.5645267091969165,
+        0.11741766883729096
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.3180556219657924,
+      "mean_detected_fraction": 0.39968102343574924,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 3.761919480575931,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.8020047457156674,
+        0.17932708795897154,
+        0.018668166325360537
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.8020047457156674,
+      "mean_detected_fraction": 0.10833171030484631,
+      "n": 2,
+      "outcome_count_eq16": 6,
+      "outcome_count_nonzero": 6,
+      "participation_ratio": 1.4977319472664672,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.49542643290248084,
+        0.4429496254072057,
+        0.061623941690312906
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.49542643290248084,
+      "mean_detected_fraction": 0.2830987543939158,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 2.712643903950901,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.34650640973371283,
+        0.5426085507475252,
+        0.11088503951876225
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.3633236578059158,
+      "mean_detected_fraction": 0.38218931489252483,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 3.637178243420054,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.6645517487685259,
+        0.2534886683230198,
+        0.0819595829084538
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.6645517487685259,
+      "mean_detected_fraction": 0.20870391706996372,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 2.1172288244089903,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.16367528423349667,
+        0.5712535329200944,
+        0.2650711828464088
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.25768541920626525,
+      "mean_detected_fraction": 0.550697949306456,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 6.283104459842181,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.6950016177402936,
+        0.25596821978727613,
+        0.049030162472429265
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.6950016177402936,
+      "mean_detected_fraction": 0.17701427236606732,
+      "n": 2,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 1.9521576506632452,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.37272773674170173,
+        0.4889559870248654,
+        0.1383162762334321
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.37272773674170173,
+      "mean_detected_fraction": 0.3827942697458649,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 4.048762331792624,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.2102880357187198,
+        0.5877518410422131,
+        0.20196012323906715
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.33768589171547164,
+      "mean_detected_fraction": 0.4958360437601737,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 5.3072625307524675,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.4164315691605193,
+        0.44226834604517173,
+        0.1413000847943086
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.4164315691605193,
+      "mean_detected_fraction": 0.36243425781689453,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 4.043263329407797,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.15572085681059722,
+        0.4576016109988462,
+        0.38667753219055634
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.18526708494979394,
+      "mean_detected_fraction": 0.6154783376899795,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 8.205771539777368,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.40830766265398877,
+        0.43559669553109376,
+        0.15609564181491606
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.40830766265398877,
+      "mean_detected_fraction": 0.373893989580463,
+      "n": 2,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 4.148678171944471,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.7559096733031648,
+        0.23479117855968476,
+        0.009167568347267917,
+        0.00013157978988310803
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.7559096733031648,
+      "mean_detected_fraction": 0.08450701820795664,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.595887988166201,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.8225126369068166,
+        0.15938329618549346,
+        0.017642104060222985,
+        0.00046196284746661
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.8225126369068166,
+      "mean_detected_fraction": 0.06535113094944642,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.4240114789097453,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.713571587598291,
+        0.24438039527149522,
+        0.039429472407855264,
+        0.002618544722359479
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.713571587598291,
+      "mean_detected_fraction": 0.11036499141809474,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 1.7529475383209614,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.5817826353612526,
+        0.28906964729845874,
+        0.11009250734259611,
+        0.019055209997692616
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.5817826353612526,
+      "mean_detected_fraction": 0.18880676399224294,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 2.3014125124217286,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.40033173808440814,
+        0.5613765975159618,
+        0.03731687369951929,
+        0.0009747907001101018
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.5613765975159618,
+      "mean_detected_fraction": 0.21297823900511023,
+      "n": 3,
+      "outcome_count_eq16": 4,
+      "outcome_count_nonzero": 4,
+      "participation_ratio": 2.0973036299533807,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.6693195432109584,
+        0.28891888656866127,
+        0.035996273341797086,
+        0.005765296878582546
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.6693195432109584,
+      "mean_detected_fraction": 0.1260691079626677,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 2.0080758325175982,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.39111368288391335,
+        0.44571394134545883,
+        0.14729059977658734,
+        0.015881775994040004
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.39111368288391335,
+      "mean_detected_fraction": 0.2626468229602512,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 3.4943815776941913,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.6198618289817777,
+        0.25898548639204844,
+        0.10248976968277868,
+        0.018662914943395423
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.6198618289817777,
+      "mean_detected_fraction": 0.17331792352926403,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 2.343387952609608,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.3505820455141441,
+        0.39080368781182506,
+        0.21484463579113294,
+        0.04376963088289791
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.3505820455141441,
+      "mean_detected_fraction": 0.3172672840142616,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 4.568073431567405,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.25275593631032295,
+        0.584182410884085,
+        0.15011630769799045,
+        0.012945345107600792
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.47111052048389834,
+      "mean_detected_fraction": 0.3077503538676228,
+      "n": 3,
+      "outcome_count_eq16": 10,
+      "outcome_count_nonzero": 10,
+      "participation_ratio": 3.247807419063539,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.37007939174874527,
+        0.2953131314444098,
+        0.24860248390173342,
+        0.08600499290511074
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.37007939174874527,
+      "mean_detected_fraction": 0.35017769265440307,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 5.093831733247356,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.28432747906409406,
+        0.3882649639250904,
+        0.2699888450308941,
+        0.05741871197992087
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.28432747906409406,
+      "mean_detected_fraction": 0.3668329299755471,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 6.074388216955356,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.3722622157232401,
+        0.2566240257484698,
+        0.305695772720549,
+        0.06541798580774111
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.3722622157232401,
+      "mean_detected_fraction": 0.354756509537597,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 5.022666680727214,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.1845491314818072,
+        0.362245613008958,
+        0.37168307258392963,
+        0.08152218292530512
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.1845491314818072,
+      "mean_detected_fraction": 0.45005943565091094,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 9.427480806934202,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.1629527435766344,
+        0.4441638845964191,
+        0.3333923378907415,
+        0.05949103393620407
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.2948951374028213,
+      "mean_detected_fraction": 0.4298072207288381,
+      "n": 3,
+      "outcome_count_eq16": 20,
+      "outcome_count_nonzero": 20,
+      "participation_ratio": 6.362955052510919,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.26628401045487426,
+        0.2831718737144098,
+        0.341187524198404,
+        0.1093565916323109
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.26628401045487426,
+      "mean_detected_fraction": 0.4312055656693836,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 8.181409336699389,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.15844451138016782,
+        0.3677649337524867,
+        0.35001284012403533,
+        0.12377771474330938
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.1710348087044297,
+      "mean_detected_fraction": 0.47970791941016183,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 11.433917250150127,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.27322298534483175,
+        0.27942993638557967,
+        0.30467332827638405,
+        0.14267374999320462
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.27322298534483175,
+      "mean_detected_fraction": 0.4389326143059871,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 8.028393069432099,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.16686168795564482,
+        0.21514538005147063,
+        0.4246754329772298,
+        0.1933174990156545
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.16686168795564482,
+      "mean_detected_fraction": 0.5481495810176312,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 14.499063060324602,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.08642188610620952,
+        0.34767212989908514,
+        0.4544839494744285,
+        0.11142203452027599
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.20122370765185318,
+      "mean_detected_fraction": 0.5303020441362567,
+      "n": 3,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 10.91971294671491,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.6689337274369858,
+        0.24645286440280775,
+        0.07995744288290377,
+        0.0045681213278182895,
+        8.78439494847696e-05
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.6689337274369858,
+      "mean_detected_fraction": 0.1051058724875023,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 1.9431609330086357,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.6919597049002191,
+        0.23412591463264015,
+        0.06330544777587413,
+        0.010245138779513052,
+        0.0003637939117535019
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.6919597049002191,
+      "mean_detected_fraction": 0.0982318505424854,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 1.8596491124864611,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.5121307109441988,
+        0.26983547232873056,
+        0.16800245395940744,
+        0.0455344160810553,
+        0.004496946686609112
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.5121307109441988,
+      "mean_detected_fraction": 0.19010785380928694,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.736670873018879,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.5762534755053433,
+        0.28783728130668607,
+        0.1116951254164767,
+        0.022774355185454065,
+        0.0014397625860394405
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.5762534755053433,
+      "mean_detected_fraction": 0.14632741201003985,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.33691317562804,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.41585191146566164,
+        0.44484732884943035,
+        0.12781891962269434,
+        0.01110607095714357,
+        0.000375769105069068
+      ],
+      "k": 1,
+      "m": 8,
+      "max_outcome_probability": 0.44484732884943035,
+      "mean_detected_fraction": 0.18382661434663147,
+      "n": 4,
+      "outcome_count_eq16": 5,
+      "outcome_count_nonzero": 5,
+      "participation_ratio": 2.582090329046693,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.5320554849600045,
+        0.2543152015713283,
+        0.14878301063552074,
+        0.05033748448705027,
+        0.014508818346095376
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.5320554849600045,
+      "mean_detected_fraction": 0.19023223742197556,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 3.063462390327374,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.3514673563724484,
+        0.3554052704136636,
+        0.21735038878802904,
+        0.06547751244909875,
+        0.01029947197675953
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.3514673563724484,
+      "mean_detected_fraction": 0.256934118311014,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 4.82418225032896,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.4228139442964654,
+        0.27770064615908446,
+        0.21940380552149738,
+        0.07036004219677255,
+        0.009721561826181387
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.4228139442964654,
+      "mean_detected_fraction": 0.24161865777428063,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 3.9513150900493934,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.33053809198306094,
+        0.3318453911512361,
+        0.24922904484290967,
+        0.07946173169404418,
+        0.00892574032874892
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.33053809198306094,
+      "mean_detected_fraction": 0.276097909308546,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 5.341074863329314,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.2689289080415963,
+        0.4208865143149939,
+        0.2461668991427194,
+        0.05511503951411312,
+        0.008902638986576046
+      ],
+      "k": 2,
+      "m": 8,
+      "max_outcome_probability": 0.30965105424148753,
+      "mean_detected_fraction": 0.2785439967722691,
+      "n": 4,
+      "outcome_count_eq16": 15,
+      "outcome_count_nonzero": 15,
+      "participation_ratio": 4.854017194485444,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.2950241981456896,
+        0.2593547795661683,
+        0.29475588242790685,
+        0.10959450894738236,
+        0.041270630912852276
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.2950241981456896,
+      "mean_detected_fraction": 0.3356831487288845,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 7.566759709623529,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.16582463910083392,
+        0.3601232848630938,
+        0.32653693864401195,
+        0.11848927554980043,
+        0.029025861842259134
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.16582463910083392,
+      "mean_detected_fraction": 0.3711921090423889,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 10.672286139469636,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.11376602906423545,
+        0.24199374773609117,
+        0.40969488389600994,
+        0.17911200786173995,
+        0.05543333144192434
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.14875971775239855,
+      "mean_detected_fraction": 0.45511321622025697,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 11.148847163488572,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.15142588410026603,
+        0.2793364535175126,
+        0.31981816804407065,
+        0.19807387723970557,
+        0.05134561709844488
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.15142588410026603,
+      "mean_detected_fraction": 0.42964422242963757,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 13.856077710899399,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.15542169860933336,
+        0.31245547609910695,
+        0.3624118863116994,
+        0.1418425015807341,
+        0.0278684373991246
+      ],
+      "k": 3,
+      "m": 8,
+      "max_outcome_probability": 0.1573649644370618,
+      "mean_detected_fraction": 0.3935701257653017,
+      "n": 4,
+      "outcome_count_eq16": 35,
+      "outcome_count_nonzero": 35,
+      "participation_ratio": 10.739503356684095,
+      "seed": 4
+    },
+    {
+      "detected_distribution": [
+        0.17606405638222059,
+        0.2579694708852517,
+        0.30392404158321906,
+        0.19113656138930255,
+        0.07090586976000526
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.17606405638222059,
+      "mean_detected_fraction": 0.4307126793149046,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 14.779431799990617,
+      "seed": 0
+    },
+    {
+      "detected_distribution": [
+        0.06686264777961311,
+        0.26574639840568937,
+        0.3690787424368262,
+        0.2235359112122504,
+        0.07477630016562004
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.09377625853253158,
+      "mean_detected_fraction": 0.4934042043946433,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 22.92695598017271,
+      "seed": 1
+    },
+    {
+      "detected_distribution": [
+        0.08627357666625858,
+        0.16732398950077967,
+        0.33945859060873795,
+        0.24118993203968286,
+        0.16575391118454172
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.08627357666625858,
+      "mean_detected_fraction": 0.5582066528938678,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 21.845108647010274,
+      "seed": 2
+    },
+    {
+      "detected_distribution": [
+        0.13103320801568946,
+        0.15289127070089556,
+        0.33771653259888623,
+        0.2520864606237668,
+        0.12627252806076145
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.13103320801568946,
+      "mean_detected_fraction": 0.5224184575032534,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 23.334936673154928,
+      "seed": 3
+    },
+    {
+      "detected_distribution": [
+        0.0859178932797641,
+        0.23857440068427607,
+        0.39789981793054957,
+        0.21472262152714766,
+        0.0628852665782611
+      ],
+      "k": 4,
+      "m": 8,
+      "max_outcome_probability": 0.10015151216194021,
+      "mean_detected_fraction": 0.4825207418599657,
+      "n": 4,
+      "outcome_count_eq16": 70,
+      "outcome_count_nonzero": 70,
+      "participation_ratio": 20.33809411144196,
+      "seed": 4
+    }
+  ],
+  "summary": {
+    "instances": 160
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "candidate": {
+    "description": "E4a (Table 2): term count and wall-clock of Eq. 28 over k 1..8 and r 0..8 at m=16, n=8; 3 Haar seeds.",
+    "experiment": "scaling_probability"
+  },
+  "code": {
+    "commit": "7c60cde3baba6271ae0053396355dd702f8cbc6e",
+    "dirty": false
+  },
+  "completed_at": "2026-12-08T16:14:17Z",
+  "config_path": "config_snapshot.json",
+  "config_sha256": "dbc9f0987c622bf1fd7133536009aa894f1f27b3f412fd781bcb8e65ce7645e7",
+  "dataset": {
+    "name": "haar_random_adaptive_interferometers (full_prefix family)",
+    "preprocessing": "none; U_0 and each outcome-dependent U_j drawn Haar-random from SeedSequence([seed, j, *prefix])",
+    "splits": [
+      "instances"
+    ],
+    "subset": {
+      "grid": [
+        [
+          16,
+          8,
+          8
+        ]
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "error": null,
+  "log_path": "run.log",
+  "metrics_path": "metrics.json",
+  "metrics_sha256": "bbab25853f1173e04d8600ae7e942109b22dfcb230d92650854ef081b58198aa",
+  "repetition": null,
+  "run_id": "run_20261208-161343",
+  "schema_version": 1,
+  "seed": [
+    0,
+    1,
+    2
+  ],
+  "selection": {
+    "checkpoint": "not applicable (no training)",
+    "direction": "minimize",
+    "name": "no model selection; primary metric: Eq. 28 term count and median seconds per probability",
+    "split": "instances (seeded Haar draws; no train/test split)"
+  },
+  "started_at": "2026-12-08T16:13:43Z",
+  "status": "COMPLETED",
+  "sweep_id": null
+}

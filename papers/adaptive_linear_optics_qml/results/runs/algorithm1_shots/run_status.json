@@ -1,0 +1,69 @@
+{
+  "candidate": {
+    "description": "E6 (Eq. 17, Algorithm 1): shot-based overlap estimate vs T for three small adaptive interferometers; 5 Haar seeds, 20 repeats per T.",
+    "experiment": "algorithm1_shots"
+  },
+  "code": {
+    "commit": "7c60cde3baba6271ae0053396355dd702f8cbc6e",
+    "dirty": false
+  },
+  "completed_at": "2026-12-08T17:14:30Z",
+  "config_path": "config_snapshot.json",
+  "config_sha256": "55086f0ed205f5b1b15acf400634c750115240f58455d5982eac38bef47d1880",
+  "dataset": {
+    "name": "haar_random_adaptive_interferometers (full_prefix family)",
+    "preprocessing": "none; U_0 and each outcome-dependent U_j drawn Haar-random from SeedSequence([seed, j, *prefix])",
+    "splits": [
+      "instances"
+    ],
+    "subset": {
+      "grid": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          6,
+          4,
+          2
+        ]
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "error": null,
+  "log_path": "run.log",
+  "metrics_path": "metrics.json",
+  "metrics_sha256": "9d2cbeccbbdcac9c445e25563263bb788b22f767a5aad53da5b190aa328e0c34",
+  "repetition": null,
+  "run_id": "run_20261208-171429",
+  "schema_version": 1,
+  "seed": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": {
+    "checkpoint": "not applicable (no training)",
+    "direction": "minimize",
+    "name": "no model selection; primary metric: mean abs error of the Algorithm 1 estimate vs exact targets",
+    "split": "instances (seeded Haar draws; no train/test split)"
+  },
+  "started_at": "2026-12-08T17:14:29Z",
+  "status": "COMPLETED",
+  "sweep_id": null
+}
