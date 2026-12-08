@@ -7,8 +7,8 @@ polynomially in ``M`` past its peak. On the decaying branch we fit
 * exponential: ``log Var = a + c M``;
 
 by least squares in log space and compare them with AIC
-(``n log(RSS / n) + 2k``, ``k = 2`` for both). The predeclared rule (LOG.md, Fair
-Baseline Plan) is: polynomial decay is preferred when the power-law AIC is lower
+(``n log(RSS / n) + 2k``, ``k = 2`` for both). The predeclared rule is:
+polynomial decay is preferred when the power-law AIC is lower
 than the exponential AIC by more than 2; the exponential is preferred when the
 reverse holds; otherwise the comparison is inconclusive.
 """

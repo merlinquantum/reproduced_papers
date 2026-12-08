@@ -331,7 +331,7 @@ class QuadraticNetworkObservable:
     the read-out. A squared output would make the observable non-negative, but
     Fig. 7 reports negative losses, and its "3-layer network" has order 8; three
     squaring hidden layers plus a linear read-out satisfy both, so that is the
-    reading used here (LOG.md, Reproducibility Assessment).
+    reading used here.
 
     Parameters
     ----------

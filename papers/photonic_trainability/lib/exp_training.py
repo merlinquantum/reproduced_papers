@@ -29,7 +29,7 @@ The loss reported per iteration is always the exact loss at the current
 parameters. Optional learning-rate selection (``learning_rate_grid``) runs
 ``gpsr_exact`` on ``selection_seed`` for each candidate and keeps the one with
 the lowest final exact loss (ties within 1e-12 go to the smaller rate), as
-predeclared in LOG.md.
+predeclared.
 
 Artifacts: ``losses.csv`` (method, seed, iteration, exact and estimated loss),
 ``trajectories.csv`` (15 randomly chosen parameters of the first seed, paper

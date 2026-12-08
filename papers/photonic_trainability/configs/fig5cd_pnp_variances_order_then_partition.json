@@ -6,7 +6,7 @@
     -1,
     1
   ],
-  "description": "Gap diagnosis H5 alternative (LOG.md): as fig5cd_pnp_variances_original.json but order uniform in 1-4, then a uniform integer partition of that order, placed on random distinct modes.",
+  "description": "Gap diagnosis H5 alternative: as fig5cd_pnp_variances_original.json but order uniform in 1-4, then a uniform integer partition of that order, placed on random distinct modes.",
   "input": "alternating",
   "modes": [
     10,

@@ -1,6 +1,6 @@
 """E13 / Phase 05 comparison for claim C9: samples to estimate a PNP loss.
 
-Protocol frozen in LOG.md ("Phase 5 Comparison Plan"). For each Haar unitary U
+Protocol frozen before the runs ("Phase 5 Comparison Plan"). For each Haar unitary U
 (Fock input ``|1,0,1,0,...>``) and each PNP ``C = sum_alpha c_alpha M_alpha``
 drawn from a fixed pool of PNMs:
 

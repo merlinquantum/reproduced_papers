@@ -14,7 +14,7 @@ coordinator alone writes ``sweep.log`` and ``sweep_status.json`` in
 its own ``run.log``, ``run_status.json``, ``config_snapshot.json`` and
 ``metrics.json``.
 
-Selection rule (predeclared in LOG.md): lowest finite final exact loss on the
+Selection rule (predeclared): lowest finite final exact loss on the
 selection seed; ties within 1e-12 go to the smaller rate. The summary table
 ``summary.csv`` is generated from the candidates' ``metrics.json`` files.
 """

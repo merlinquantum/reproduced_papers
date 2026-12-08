@@ -6,7 +6,7 @@
     -1,
     1
   ],
-  "description": "Gap diagnosis H5 (LOG.md): as fig5cd_pnp_variances_original.json but each term's exponent pattern is drawn uniformly from the 11 integer partitions of orders 1-4 and placed on random distinct modes.",
+  "description": "Gap diagnosis H5: as fig5cd_pnp_variances_original.json but each term's exponent pattern is drawn uniformly from the 11 integer partitions of orders 1-4 and placed on random distinct modes.",
   "input": "alternating",
   "modes": [
     10,

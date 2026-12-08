@@ -1,5 +1,5 @@
 {
-  "description": "Phase 04 MerLin adaptation (reduced-scope validation): Var_samp, Var_circ and ratio of photon-number observables under ideal PNR, partial distinguishability, loss (post-selected or not) and threshold detection, for Haar-random Clements meshes in MerLin (FOCK space), M=4,6,8, input |1,0,1,0,...>. Plan: LOG.md Phase 4 Adaptation Plan.",
+  "description": "Phase 04 MerLin adaptation (reduced-scope validation): Var_samp, Var_circ and ratio of photon-number observables under ideal PNR, partial distinguishability, loss (post-selected or not) and threshold detection, for Haar-random Clements meshes in MerLin (FOCK space), M=4,6,8, input |1,0,1,0,...>. Plan fixed before the runs (Phase 4 adaptation plan).",
   "experiment": "merlin_variance",
   "seed": 41,
   "observable_seed": 3,

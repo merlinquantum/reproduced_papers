@@ -3,8 +3,7 @@
 Status: reproduction complete at the scope below. The analytic and numerical
 variance results reproduce quantitatively. The training demonstrations are
 reproduced at reduced size or as simulated substitutes. A MerLin hardware-aware
-adaptation and a fair classical comparison were added. `LOG.md` holds the plans,
-decisions, run ledgers and phase audits; `INSIGHTS.md` holds the durable
+adaptation and a fair classical comparison were added. `INSIGHTS.md` holds the durable
 lessons.
 
 ## Reference and Attribution
@@ -59,8 +58,8 @@ PT-2 photonic processor (Fig. 9: 48 time-bin modes, 6 post-selected photons).
 
 ## Reproduction Scope, Claims, and Deviations
 
-Thirteen claims (C1-C13) and thirteen experiments (E1-E13) are inventoried in
-`LOG.md`. Final status per claim:
+Thirteen claims (C1-C13) and thirteen experiments (E1-E13) were inventoried.
+Final status per claim:
 
 | Claim | Statement (short) | Experiments | Outcome |
 |---|---|---|---|
@@ -78,8 +77,7 @@ Thirteen claims (C1-C13) and thirteen experiments (E1-E13) are inventoried in
 | C12 | PT-2 hardware trains (Fig. 9) | E9 | partially supported (16-mode simulated substitute) |
 | C13 | Loss concentration ⇔ gradient barren plateaus (Thm. 2) | E11 | unresolved (E11 not run) |
 
-Deviations and assumptions (details in `LOG.md`, "Reproducibility Assessment"
-and "Scientific Ambiguity Resolution"):
+Deviations and assumptions:
 
 - Second moments follow Mhiri et al. (Cor. 1) in exact rational arithmetic,
   truncated at irreps `k <= order`. This truncation is exact for PNMs, and the
@@ -105,7 +103,7 @@ and "Scientific Ambiguity Resolution"):
 
 ```text
 papers/photonic_trainability/
-├── README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
+├── README.md, INSIGHTS.md
 ├── cli.json, requirements.txt, implementation.py
 ├── notebook.ipynb      guided walkthrough of the claims and evidence (start here)
 ├── configs/            one JSON per experiment and variant (see Configuration)
@@ -209,8 +207,8 @@ jupyter nbconvert --to notebook --execute --inplace notebook.ipynb
 
 ## Data
 
-The paper uses no external dataset, and none exists (searched 2026-10-19; see
-`VISITED_URLS.md`). Every input is synthetic by the paper's own protocol and is
+The paper uses no external dataset, and none exists (searched 2026-10-19).
+Every input is synthetic by the paper's own protocol and is
 regenerated from the config seed:
 
 - Haar-random interferometers (QR of a Ginibre matrix with phase correction),
@@ -245,7 +243,8 @@ How to read this section:
 - "Exact" results are deterministic rational arithmetic, so seeds do not apply.
   Monte Carlo results carry batch-means errors. "± std" is over instances or
   seeds as stated.
-- Run directories and commands are in `LOG.md` (Phase 03 Run Log).
+- The source run, seed and commit of every curated table are in
+  `results/PROVENANCE.md`.
 
 ### Main results table
 
@@ -297,8 +296,8 @@ coefficients the expected variances decompose exactly into per-pattern terms
 (Eqs. 18-19 hold with equality). That decomposition predicted, and full runs
 then confirmed under a predeclared factor-1.5 test, that drawing the exponent
 pattern uniformly reproduces the paper's magnitudes. The known-answer check
-(exact against Monte Carlo on an instance) ruled out a code error. Details are
-in `LOG.md`, "Gap Diagnosis: Fig. 5c,d".
+(exact against Monte Carlo on an instance) ruled out a code error. The tested
+variants are the `configs/fig5cd_pnp_variances_*.json` configs.
 
 **Eq. 16.** The lower bound Var_samp ≥ (2^K - 1) nu^{2K} for order-growing
 monomials does not hold at any density tested (e.g. nu = 2, M = 16: bound
@@ -357,8 +356,8 @@ in Phase 01 were implemented:
 - **B2:** exact classical evaluation from permanents.
 
 Both use the same Haar interferometers, Fock input and polynomials as the
-quantum side, and the same N = Var / eps^2 rule. The protocol was frozen in
-`LOG.md` ("Phase 5 Comparison Plan") before any run.
+quantum side, and the same N = Var / eps^2 rule. The protocol was frozen
+before any run.
 
 Scope: M = 16, n = 8, PNPs drawn from the 152 PNMs of order <= 2,
 |A| = 10-150, 3 Haar unitaries × 5 draws, simulator, Apple M2 CPU.
@@ -422,8 +421,8 @@ paper's model and adds one effect at a time:
 
 Considered and rejected: `ComputationSpace.UNBUNCHED` as a stand-in for
 threshold detection, because it drops bunched events rather than modelling
-detectors. Not modelled: PT-2's heralded squeezed-light input. Plan, amendment,
-commands and per-observable factors are in `LOG.md` (Phase 4 sections).
+detectors. Not modelled: PT-2's heralded squeezed-light input. The configuration is
+`configs/merlin_variance_hardware.json`.
 
 Results (reduced-scope validation, simulator; `results/merlin_hardware_hardware_variance_ratio.png`):
 
@@ -440,8 +439,7 @@ Results (reduced-scope validation, simulator; `results/merlin_hardware_hardware_
 
   Post-selected loss gives exactly the ideal statistics because uniform loss
   commutes with linear optics; the cost is the t^n accepted-shot fraction. In
-  the figure, the ideal and both post-selected-loss curves coincide. Results
-  for n0 n1 and a random PNP are in `LOG.md`.
+  the figure, the ideal and both post-selected-loss curves coincide.
 - Threshold detection bounds the observable (Var_samp of n0^2 at M = 8 drops
   from 3.28 to 0.22), but it shrinks the circuit variance by a similar factor.
   The variance ratio, and with it the trainability diagnosis, barely changes.

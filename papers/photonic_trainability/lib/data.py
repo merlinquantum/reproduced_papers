@@ -1,6 +1,6 @@
 """Synthetic ensembles used as this paper's "data".
 
-The paper uses no external dataset (LOG.md, Data Acquisition Log): every
+The paper uses no external dataset: every
 experiment averages over Haar-random interferometers. ``build_dataloader``
 yields those interferometers in batches, reproducibly from the run seed, so the
 Monte Carlo code consumes them like any other dataset.
