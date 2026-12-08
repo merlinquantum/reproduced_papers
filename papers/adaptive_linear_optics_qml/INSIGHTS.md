@@ -1,7 +1,7 @@
 # Insights — Quantum Machine Learning with Adaptive Linear Optics
 
 Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
-496, 2021). Evidence pointers refer to `LOG.md` sections and `results/`.
+496, 2021). Evidence pointers refer to `results/`, `tests/` and `configs/`.
 
 ## I-01: For analytical papers, verify identities against an oracle that does not share the formula
 
@@ -13,8 +13,7 @@ Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
   - Perceval SLOS at k = 0 matches with U and fails with U^T (5.6e-17 vs
     0.16).
   - Perceval's feed-forward simulator matches the oracle at k = 2 (2.6e-16).
-- Evidence: `results/phase03_summary.md`; LOG.md "Phase 4 Photonic
-  Assessment".
+- Evidence: `results/phase03_summary.md`; `results/phase04_merlin_summary.md`.
 
 ## I-02: Simulate a measurement protocol step by step before trusting its stated target
 
@@ -33,7 +32,7 @@ Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
   `K_{l,l'} = Pr[q_{l'}] O_{l,l'}`: not symmetric, with diagonal != 1.
 - **General lesson.** Any post-selected swap-test or inversion-test estimator
   built on adaptive branches needs the same check.
-- Evidence: LOG.md "Phase 03 Results", A1; `results/estimators.png`.
+- Evidence: `results/phase03_summary.md`; `results/estimators.png`.
 
 ## I-03: Fewer terms is not the same as faster; check what a "term" costs
 
@@ -60,7 +59,7 @@ Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
   mode.
 - Random circuits say nothing about whether that window is reachable. Probing
   it is the open experimental question.
-- Evidence: `results/adaptive_outcomes.png`; LOG.md "Phase 5 Results".
+- Evidence: `results/adaptive_outcomes.png`; `results/phase05_comparison.md`.
 
 ## I-05: MerLin FeedForwardBlock, use per-stage providers and pin the keying bug
 
@@ -82,8 +81,7 @@ Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
 - **Second bug.** n > m - k raises `Cannot place N photons into M modes`.
 - **Constraints.** Only FOCK space; no noise model; `output_keys` is
   available only after `forward()`.
-- Evidence: `tests/test_adaptive_merlin.py`;
-  `ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md`.
+- Evidence: `tests/test_adaptive_merlin.py` (reported to the MerLin team).
 
 ## I-06: Fair comparison for complexity papers is in cost units, not accuracy
 
@@ -97,7 +95,7 @@ Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
   It is reusable for other counting claims.
 - At every simulable size, classical is far cheaper. No advantage statement
   is possible without hardware or much larger m.
-- Evidence: LOG.md "Phase 5 Comparison Plan" and "Phase 5 Results".
+- Evidence: `utils/compare_costs.py`; `results/phase05_comparison.md`.
 
 ## I-07: Practical pitfalls
 
@@ -132,5 +130,4 @@ Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
   that the conditioning on the heralding outcome and its normalisation appear
   in *every* formula, not just in the simulation.
 - Evidence: `configs/svm_theory.json`, run
-  `outdir/extension/svm_theory/run_20261106-100129`; LOG.md "Post-handoff
-  extension E8-theory".
+  `outdir/extension/svm_theory/run_20261106-100129`; `lib/svm_checks.py`.

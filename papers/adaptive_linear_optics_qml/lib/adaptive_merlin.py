@@ -10,8 +10,8 @@ forms (``lib.formulas``). This module builds the same physical device as a
   ``pcvl.FFCircuitProvider(1, 0, identity)`` holding one
   ``pcvl.Unitary(U_j(p_j))`` per outcome p_j = 0..n, acting on modes j..m-1.
 
-Supported family (MerLin 0.4.1 limitations, see LOG.md "Phase 4 Photonic
-Assessment"):
+Supported family (MerLin 0.4.1 limitations, pinned by
+``tests/test_adaptive_merlin.py``):
 
 - U_j may depend on the latest outcome p_j only ("last_outcome" family).
   Bug 1: a provider keyed on earlier outcomes is silently replaced by its

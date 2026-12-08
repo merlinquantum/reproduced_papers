@@ -14,8 +14,7 @@ directly, which makes it an independent check of Eqs. 26-38.
 
 Note: Eq. 8 of the paper, read literally, maps ``a_i^dagger -> sum_k u_ik
 a_k^dagger`` (row action). That reading gives ``Per(U_{t,s})`` instead of
-Eq. 10. We follow Eq. 10, the formula all later results are built on; see
-LOG.md, "Reproducibility Assessment".
+Eq. 10. We follow Eq. 10, the formula all later results are built on.
 """
 
 from __future__ import annotations

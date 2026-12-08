@@ -1,4 +1,4 @@
-"""Experiments E1-E7 of the reproduction plan (LOG.md, Experiment Inventory).
+"""Experiments E1-E7 of the reproduction plan (README, Results).
 
 Every experiment is evaluation only, with no training. Each one returns a JSON-ready
 dict ``{"records": [...], "summary": {...}}`` and reports progress through

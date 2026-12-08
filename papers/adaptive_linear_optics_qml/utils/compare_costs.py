@@ -10,7 +10,7 @@ Usage (from the paper folder):
         --merlin outdir/phase04/merlin_crosscheck/run_... \
         --results results
 
-Applies the frozen protocol of LOG.md "Phase 5 Comparison Plan":
+Applies the comparison protocol frozen before any table was generated:
 
 - the Hoeffding shot model T(eps, delta) = ceil(ln(2/delta) / (2 eps^2));
 - Algorithm 1 runs T / Pr_U[p] (as printed) and T / (Pr_U[p] Pr_V[q]^2)

@@ -5,7 +5,7 @@
 > exactly, its cost trends are reproduced, Algorithm 1 is partially
 > supported, and the MerLin adaptation is `PARTIAL_MERLIN_TRANSLATION`.
 > Start with [`notebook.ipynb`](notebook.ipynb), which runs in under a
-> minute on CPU. The decision log is [`LOG.md`](LOG.md).
+> minute on CPU.
 
 ## Reference and Attribution
 
@@ -15,8 +15,7 @@
 - DOI: [10.22331/q-2021-07-05-496](https://doi.org/10.22331/q-2021-07-05-496).
 - arXiv: [2102.04579](https://arxiv.org/abs/2102.04579) (v2 used).
 - Original repository: none. The paper releases no code, and searches of
-  GitHub, Hugging Face, Semantic Scholar and the journal page found none (see
-  `VISITED_URLS.md`).
+  GitHub, Hugging Face, Semantic Scholar and the journal page found none.
 - License and attribution: the paper is open access in *Quantum* (CC BY 4.0).
   All code here is written from scratch for this reproduction. Cite the
   original paper when using it.
@@ -116,8 +115,7 @@ papers/adaptive_linear_optics_qml/
 |-- utils/                   summaries, plots, cost comparison (read run artifacts)
 |-- results/                 curated tables and figures (README figures)
 |-- outdir/                  raw runs (gitignored)
-|-- LOG.md, VISITED_URLS.md, FEEDBACK.md, INSIGHTS.md, CONFLUENCE.md
-`-- ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md
+`-- INSIGHTS.md             durable lessons from the reproduction
 ```
 
 ## Install and How to Run
@@ -283,7 +281,7 @@ adaptive device versus simulating it with the paper's own classical
 algorithms (Eq. 28, Lemma 1, Gurvits). Those algorithms are the fair baseline
 for these claims, and they were reproduced above, so the baseline state is
 `FAIR_AND_REPRODUCED`. No new baseline was needed. The protocol was frozen
-before the comparison (`LOG.md`, "Phase 5 Comparison Plan"). It matches the
+before the comparison, in `utils/compare_costs.py`. It matches the
 same quantity at the same additive precision ε (0.01, 0.05) and failure
 probability δ = 0.05, and uses a predeclared polynomial/super-polynomial
 rule. The tables come from `utils/compare_costs.py` and are in
@@ -346,8 +344,7 @@ Every check passes the 1e-10 tolerance. Tables are in
 [`results/phase04_merlin_summary.md`](results/phase04_merlin_summary.md).
 
 **Why partial.** MerLin 0.4.1 has two limitations, both pinned by tests in
-`tests/test_adaptive_merlin.py` and reported in
-`ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md`:
+`tests/test_adaptive_merlin.py` and reported to the MerLin team:
 
 1. **Silent wrong results.** When a stage's interferometer depends on
    *earlier* outcomes (the paper's general U_j(p_1..p_j)), MerLin silently

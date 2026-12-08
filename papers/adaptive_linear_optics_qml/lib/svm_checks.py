@@ -1,6 +1,6 @@
 """Theoretical consistency checks of the paper's SVM prescriptions (Algorithms 2-5).
 
-Post-handoff extension E8-theory (LOG.md). No classifier is trained and no
+Extension E8-theory (README). No classifier is trained and no
 feature map is invented. The checks test properties that Algorithms 2-5
 need for *any* feature map, so random adaptive devices can falsify them:
 
@@ -15,8 +15,7 @@ need for *any* feature map, so random adaptive devices can falsify them:
 
 Convention: the binning observable N acts on the final outcome s of the m-k
 unmeasured modes, and the trainable interferometer BS(theta) acts on those
-modes after U_k (the measured modes no longer exist). See LOG.md for the
-reading and its justification.
+modes after U_k (the measured modes no longer exist).
 """
 
 from __future__ import annotations
