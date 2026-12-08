@@ -1,0 +1,718 @@
+{
+  "runs": {
+    "cayley_lr1e-4": {
+      "run_dir": "outdir/run_20261202-142218",
+      "started_at": "2026-12-02T14:22:19Z",
+      "completed_at": "2026-12-02T18:38:55Z",
+      "code": {
+        "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+        "dirty": true
+      },
+      "backbone": "cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct",
+      "adapter_type": "cayley_bdu",
+      "init_skew_std": 0.0,
+      "site": [
+        "model.layers.7.self_attn.v_proj"
+      ],
+      "lr": 0.0001,
+      "seed": 0,
+      "params": 6144,
+      "eval_task": "wikitext_test",
+      "before": 8.87665385708054,
+      "after": 8.867087478658236,
+      "change": -0.001077700964386974,
+      "noisy": {
+        "heron_r2_noise_8192": 8.870686056905795
+      },
+      "curve": [
+        {
+          "step": 50,
+          "validation_ppl": 8.918523481018369
+        },
+        {
+          "step": 100,
+          "validation_ppl": 8.915113533730976
+        },
+        {
+          "step": 150,
+          "validation_ppl": 8.914002076713304
+        }
+      ],
+      "heldout_ce": [
+        {
+          "step": 50,
+          "ce": 2.2896339053199406
+        },
+        {
+          "step": 100,
+          "ce": 2.288892145587702
+        },
+        {
+          "step": 150,
+          "ce": 2.2888946495941123
+        },
+        {
+          "step": 151,
+          "ce": 2.2888216756930135
+        }
+      ],
+      "optimizer_steps": 151,
+      "tokens_seen": 9895936,
+      "tokens_per_second": 658.886961907012,
+      "train_wall_clock_s": 15019.171075047925,
+      "lr_sum_movement_bound": 0.0076500000000000005,
+      "adapter_abs_max": 0.007717804024887932,
+      "adapter_abs_mean": 0.005077732177449191
+    },
+    "cayley_lr2.5e-3": {
+      "run_dir": "outdir/run_20261203-131612",
+      "started_at": "2026-12-03T13:16:13Z",
+      "completed_at": "2026-12-03T17:33:46Z",
+      "code": {
+        "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+        "dirty": true
+      },
+      "backbone": "cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct",
+      "adapter_type": "cayley_bdu",
+      "init_skew_std": 0.0,
+      "site": [
+        "model.layers.7.self_attn.v_proj"
+      ],
+      "lr": 0.0025,
+      "seed": 0,
+      "params": 6144,
+      "eval_task": "wikitext_test",
+      "before": 8.87665385708054,
+      "after": 8.78548165685463,
+      "change": -0.010271009965448497,
+      "noisy": {
+        "heron_r2_noise_8192": 8.795321022750956
+      },
+      "curve": [
+        {
+          "step": 50,
+          "validation_ppl": 8.855168590361098
+        },
+        {
+          "step": 100,
+          "validation_ppl": 8.842141399279225
+        },
+        {
+          "step": 150,
+          "validation_ppl": 8.839621012966075
+        }
+      ],
+      "heldout_ce": [
+        {
+          "step": 50,
+          "ce": 2.2760506542611036
+        },
+        {
+          "step": 100,
+          "ce": 2.2722267532814406
+        },
+        {
+          "step": 150,
+          "ce": 2.271396958347642
+        },
+        {
+          "step": 151,
+          "ce": 2.2713421757550174
+        }
+      ],
+      "optimizer_steps": 151,
+      "tokens_seen": 9895936,
+      "tokens_per_second": 655.7928587601025,
+      "train_wall_clock_s": 15090.033183206804,
+      "lr_sum_movement_bound": 0.19125,
+      "adapter_abs_max": 0.1799816187804999,
+      "adapter_abs_mean": 0.0936591264116724
+    },
+    "lora_r1": {
+      "run_dir": "outdir/run_20261207-101354",
+      "started_at": "2026-12-07T10:13:55Z",
+      "completed_at": "2026-12-07T14:27:22Z",
+      "code": {
+        "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+        "dirty": true
+      },
+      "backbone": "cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct",
+      "adapter_type": "lora",
+      "init_skew_std": 0.0,
+      "site": [
+        "model.layers.7.self_attn.v_proj"
+      ],
+      "lr": 0.0025,
+      "seed": 0,
+      "params": 5120,
+      "eval_task": "wikitext_test",
+      "before": 8.87665385708054,
+      "after": 8.74663942006421,
+      "change": -0.0146467846003282,
+      "noisy": {},
+      "curve": [
+        {
+          "step": 50,
+          "validation_ppl": 8.811841173363458
+        },
+        {
+          "step": 100,
+          "validation_ppl": 8.805689816442086
+        },
+        {
+          "step": 150,
+          "validation_ppl": 8.800923676907335
+        }
+      ],
+      "heldout_ce": [
+        {
+          "step": 50,
+          "ce": 2.228753118084173
+        },
+        {
+          "step": 100,
+          "ce": 2.2245689382774345
+        },
+        {
+          "step": 150,
+          "ce": 2.2243632147745918
+        },
+        {
+          "step": 151,
+          "ce": 2.224412266471593
+        }
+      ],
+      "optimizer_steps": 151,
+      "tokens_seen": 9895936,
+      "tokens_per_second": 661.0260885335624,
+      "train_wall_clock_s": 14970.567987646908,
+      "lr_sum_movement_bound": 0.19125,
+      "adapter_abs_max": 0.1686460203306274,
+      "adapter_abs_mean": 0.03393647559389082
+    },
+    "diagonal": {
+      "run_dir": "outdir/run_20261207-143905",
+      "started_at": "2026-12-07T14:39:06Z",
+      "completed_at": "2026-12-07T18:53:31Z",
+      "code": {
+        "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+        "dirty": true
+      },
+      "backbone": "cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct",
+      "adapter_type": "diagonal_scale",
+      "init_skew_std": 0.0,
+      "site": [
+        "model.layers.7.self_attn.v_proj"
+      ],
+      "lr": 0.0025,
+      "seed": 0,
+      "params": 4096,
+      "eval_task": "wikitext_test",
+      "before": 8.87665385708054,
+      "after": 8.819911998750472,
+      "change": -0.006392257628116016,
+      "noisy": {},
+      "curve": [
+        {
+          "step": 50,
+          "validation_ppl": 8.88790297254546
+        },
+        {
+          "step": 100,
+          "validation_ppl": 8.873459806603202
+        },
+        {
+          "step": 150,
+          "validation_ppl": 8.868893019441009
+        }
+      ],
+      "heldout_ce": [
+        {
+          "step": 50,
+          "ce": 2.2824156820555745
+        },
+        {
+          "step": 100,
+          "ce": 2.2787961556943492
+        },
+        {
+          "step": 150,
+          "ce": 2.2773739322201236
+        },
+        {
+          "step": 151,
+          "ce": 2.2775011297838446
+        }
+      ],
+      "optimizer_steps": 151,
+      "tokens_seen": 9895936,
+      "tokens_per_second": 658.5864528644802,
+      "train_wall_clock_s": 15026.024232594296,
+      "lr_sum_movement_bound": 0.19125,
+      "adapter_abs_max": 1.1868869585663777,
+      "adapter_abs_mean": 0.9942170282686491
+    },
+    "photonic_n2m8": {
+      "run_dir": "outdir/run_20261204-103510",
+      "started_at": "2026-12-04T10:35:11Z",
+      "completed_at": "2026-12-04T19:49:56Z",
+      "code": {
+        "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+        "dirty": true
+      },
+      "backbone": "cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct",
+      "adapter_type": "photonic_bdu",
+      "init_skew_std": 0.0,
+      "site": [
+        "model.layers.7.self_attn.v_proj"
+      ],
+      "lr": 0.0025,
+      "seed": 0,
+      "params": 6370,
+      "eval_task": "wikitext_test",
+      "before": 8.876816075042194,
+      "after": 8.814378108968171,
+      "change": -0.007033824464333871,
+      "noisy": {
+        "phase_noise_0p01_shots_8192": 8.813477386041548,
+        "shots_8192": 8.814791119229689
+      },
+      "curve": [
+        {
+          "step": 50,
+          "validation_ppl": 8.870573335734392
+        },
+        {
+          "step": 100,
+          "validation_ppl": 8.863124505922846
+        },
+        {
+          "step": 150,
+          "validation_ppl": 8.862322276759949
+        }
+      ],
+      "heldout_ce": [
+        {
+          "step": 50,
+          "ce": 2.2787266993260644
+        },
+        {
+          "step": 100,
+          "ce": 2.2763609498411745
+        },
+        {
+          "step": 150,
+          "ce": 2.275608197818891
+        },
+        {
+          "step": 151,
+          "ce": 2.2760325300242292
+        }
+      ],
+      "optimizer_steps": 151,
+      "tokens_seen": 9895936,
+      "tokens_per_second": 308.230676464236,
+      "train_wall_clock_s": 32105.61685007438,
+      "lr_sum_movement_bound": 0.19125,
+      "adapter_abs_max": 3.3188286018325344,
+      "adapter_abs_mean": 3.140165231993174
+    },
+    "photonic_n3m8": {
+      "run_dir": "outdir/run_20261204-195012",
+      "started_at": "2026-12-04T19:50:13Z",
+      "completed_at": "2026-12-05T01:59:32Z",
+      "code": {
+        "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+        "dirty": true
+      },
+      "backbone": "cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct",
+      "adapter_type": "photonic_bdu",
+      "init_skew_std": 0.0,
+      "site": [
+        "model.layers.7.self_attn.v_proj"
+      ],
+      "lr": 0.0025,
+      "seed": 0,
+      "params": 1922,
+      "eval_task": "wikitext_test",
+      "before": 8.87681946163022,
+      "after": 8.821486214515389,
+      "change": -0.006233454150330164,
+      "noisy": {
+        "phase_noise_0p01_shots_8192": 8.821898753241701,
+        "shots_8192": 8.820300524123857
+      },
+      "curve": [
+        {
+          "step": 50,
+          "validation_ppl": 8.877771120965859
+        },
+        {
+          "step": 100,
+          "validation_ppl": 8.873841254910118
+        },
+        {
+          "step": 150,
+          "validation_ppl": 8.874409612524849
+        }
+      ],
+      "heldout_ce": [
+        {
+          "step": 50,
+          "ce": 2.2803316109346383
+        },
+        {
+          "step": 100,
+          "ce": 2.278884787087912
+        },
+        {
+          "step": 150,
+          "ce": 2.2784152113619887
+        },
+        {
+          "step": 151,
+          "ce": 2.2784969194759235
+        }
+      ],
+      "optimizer_steps": 151,
+      "tokens_seen": 9895936,
+      "tokens_per_second": 464.7563153286619,
+      "train_wall_clock_s": 21292.74132187292,
+      "lr_sum_movement_bound": 0.19125,
+      "adapter_abs_max": 3.310144589042373,
+      "adapter_abs_mean": 3.142473247466904
+    },
+    "smollm2_cayley_100M": {
+      "run_dir": "outdir/run_20261201-091215",
+      "started_at": "2026-12-01T09:12:16Z",
+      "completed_at": "2026-12-01T14:08:24Z",
+      "code": {
+        "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+        "dirty": true
+      },
+      "backbone": "cayley_unitary_adapters_llm/smollm2-135m",
+      "adapter_type": "cayley_bdu",
+      "init_skew_std": 0.0,
+      "site": [
+        "model.layers.9.mlp.up_proj"
+      ],
+      "lr": 0.003,
+      "seed": 0,
+      "params": 864,
+      "eval_task": "wikitext_validation",
+      "before": 54.31493611707141,
+      "after": 54.337691917513496,
+      "change": 0.0004189602726041297,
+      "noisy": {},
+      "curve": [
+        {
+          "step": 50,
+          "validation_ppl": 54.32561282563128
+        },
+        {
+          "step": 100,
+          "validation_ppl": 54.337564375102126
+        },
+        {
+          "step": 150,
+          "validation_ppl": 54.3304535302295
+        },
+        {
+          "step": 200,
+          "validation_ppl": 54.33642695178956
+        },
+        {
+          "step": 250,
+          "validation_ppl": 54.33114821588542
+        },
+        {
+          "step": 300,
+          "validation_ppl": 54.33433788413626
+        },
+        {
+          "step": 350,
+          "validation_ppl": 54.33622763086341
+        },
+        {
+          "step": 400,
+          "validation_ppl": 54.33444877589343
+        },
+        {
+          "step": 450,
+          "validation_ppl": 54.335812781614656
+        },
+        {
+          "step": 500,
+          "validation_ppl": 54.33529327146752
+        },
+        {
+          "step": 550,
+          "validation_ppl": 54.33896865989418
+        },
+        {
+          "step": 600,
+          "validation_ppl": 54.3328774688699
+        },
+        {
+          "step": 650,
+          "validation_ppl": 54.33527479953606
+        },
+        {
+          "step": 700,
+          "validation_ppl": 54.33784561968963
+        },
+        {
+          "step": 750,
+          "validation_ppl": 54.33766622304008
+        }
+      ],
+      "heldout_ce": [
+        {
+          "step": 25,
+          "ce": 2.9431189185596516
+        },
+        {
+          "step": 50,
+          "ce": 2.9427754988535177
+        },
+        {
+          "step": 75,
+          "ce": 2.9426100163166122
+        },
+        {
+          "step": 100,
+          "ce": 2.942538540151229
+        },
+        {
+          "step": 125,
+          "ce": 2.9424428781339733
+        },
+        {
+          "step": 150,
+          "ce": 2.942407535318056
+        },
+        {
+          "step": 175,
+          "ce": 2.9423795310399865
+        },
+        {
+          "step": 200,
+          "ce": 2.942404477593952
+        },
+        {
+          "step": 225,
+          "ce": 2.9423912622595347
+        },
+        {
+          "step": 250,
+          "ce": 2.942369507671218
+        },
+        {
+          "step": 275,
+          "ce": 2.9423514074360986
+        },
+        {
+          "step": 300,
+          "ce": 2.9423225753351625
+        },
+        {
+          "step": 325,
+          "ce": 2.942363086450601
+        },
+        {
+          "step": 350,
+          "ce": 2.9423561506373908
+        },
+        {
+          "step": 375,
+          "ce": 2.942338564994864
+        },
+        {
+          "step": 400,
+          "ce": 2.9423322631000657
+        },
+        {
+          "step": 425,
+          "ce": 2.9423457916647573
+        },
+        {
+          "step": 450,
+          "ce": 2.942362005060369
+        },
+        {
+          "step": 475,
+          "ce": 2.9423601182208614
+        },
+        {
+          "step": 500,
+          "ce": 2.9423904642681222
+        },
+        {
+          "step": 525,
+          "ce": 2.9423748251280126
+        },
+        {
+          "step": 550,
+          "ce": 2.9423819026406326
+        },
+        {
+          "step": 575,
+          "ce": 2.942389979506984
+        },
+        {
+          "step": 600,
+          "ce": 2.9423933430034976
+        },
+        {
+          "step": 625,
+          "ce": 2.942389017442571
+        },
+        {
+          "step": 650,
+          "ce": 2.9423791730625304
+        },
+        {
+          "step": 675,
+          "ce": 2.9423744074876472
+        },
+        {
+          "step": 700,
+          "ce": 2.9423733260974156
+        },
+        {
+          "step": 725,
+          "ce": 2.94237542921497
+        },
+        {
+          "step": 750,
+          "ce": 2.9423762346642457
+        },
+        {
+          "step": 762,
+          "ce": 2.9423763838215193
+        }
+      ],
+      "optimizer_steps": 762,
+      "tokens_seen": 99876864,
+      "tokens_per_second": 5662.289460532115,
+      "train_wall_clock_s": 17638.954118501395,
+      "lr_sum_movement_bound": 1.1460000000000001,
+      "adapter_abs_max": 0.5276230573654175,
+      "adapter_abs_mean": 0.04846624195077446
+    },
+    "smollm2_known_answer": {
+      "run_dir": "outdir/run_20261203-094610",
+      "started_at": "2026-12-03T09:46:11Z",
+      "completed_at": "2026-12-03T10:17:02Z",
+      "code": {
+        "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+        "dirty": true
+      },
+      "backbone": "cayley_unitary_adapters_llm/smollm2-135m",
+      "adapter_type": "cayley_bdu",
+      "init_skew_std": 0.5,
+      "site": [
+        "model.layers.9.mlp.up_proj"
+      ],
+      "lr": 0.003,
+      "seed": 0,
+      "params": 864,
+      "eval_task": "wikitext_validation",
+      "before": 56.28425944333767,
+      "after": 55.671037128395206,
+      "change": -0.010895094312465825,
+      "noisy": {},
+      "curve": [
+        {
+          "step": 25,
+          "validation_ppl": 55.9004667982157
+        },
+        {
+          "step": 50,
+          "validation_ppl": 55.72234485473451
+        },
+        {
+          "step": 75,
+          "validation_ppl": 55.671037128395206
+        }
+      ],
+      "heldout_ce": [
+        {
+          "step": 25,
+          "ce": 3.119515024671806
+        },
+        {
+          "step": 50,
+          "ce": 3.117533380801144
+        },
+        {
+          "step": 75,
+          "ce": 3.116932687172093
+        }
+      ],
+      "optimizer_steps": 75,
+      "tokens_seen": 9830400,
+      "tokens_per_second": 5553.5962305197645,
+      "train_wall_clock_s": 1770.0962749104947,
+      "lr_sum_movement_bound": 0.1155,
+      "adapter_abs_max": 1.6078903675079346,
+      "adapter_abs_mean": 0.35564480764130874
+    }
+  },
+  "diagnostics": {
+    "bf16_sums": {
+      "source": "outdir/diagnose_adapter_sensitivity_llama_lmeval.json",
+      "reference": {
+        "wikitext_test": {
+          "word_perplexity": 10.796179634649013,
+          "byte_perplexity": 1.5845344806102686,
+          "bits_per_byte": 0.6640590541437463
+        }
+      },
+      "perturbed_adapter": {
+        "wikitext_test": {
+          "word_perplexity": 10.796179634649013,
+          "byte_perplexity": 1.5845344806102686,
+          "bits_per_byte": 0.6640590541437463
+        }
+      },
+      "variants": {
+        "heron_r2_noise_8192": {
+          "wikitext_test": {
+            "word_perplexity": 10.796179634649013,
+            "byte_perplexity": 1.5845344806102686,
+            "bits_per_byte": 0.6640590541437463
+          }
+        }
+      },
+      "logit_change_mean_abs": 0.03010136999601754
+    },
+    "float32_sums": {
+      "source": "outdir/diagnose_adapter_sensitivity_llama_float32.json",
+      "reference": {
+        "wikitext_test": {
+          "word_perplexity": 10.805749648201802,
+          "byte_perplexity": 1.584806119261817,
+          "bits_per_byte": 0.664306355892557
+        }
+      },
+      "perturbed_adapter": {
+        "wikitext_test": {
+          "word_perplexity": 10.798500855227077,
+          "byte_perplexity": 1.584600384790755,
+          "bits_per_byte": 0.6641190576705218
+        }
+      },
+      "variants": {
+        "heron_r2_noise_8192": {
+          "wikitext_test": {
+            "word_perplexity": 10.791122581818868,
+            "byte_perplexity": 1.5843908609993138,
+            "bits_per_byte": 0.6639282847009197
+          }
+        }
+      },
+      "logit_change_mean_abs": 0.03010136999601754
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "description": "Smoke companion for classical baselines: same as defaults.json with a LoRA rank-1 adapter and no QPU emulation (emulation needs block-diagonal adapters). Not a result.",
+    "experiment": {
+        "id": "smoke_lora",
+        "kind": "train_adapter",
+        "label": "Smoke: LoRA r=1 on SmolLM2-135M layer 9 up_proj"
+    },
+    "adapter": {
+        "type": "lora",
+        "rank": 1
+    },
+    "evaluation": {
+        "emulation_variants": []
+    }
+}

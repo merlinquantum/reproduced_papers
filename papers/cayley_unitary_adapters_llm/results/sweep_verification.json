@@ -1,0 +1,2112 @@
+[
+  {
+    "sweep_dir": "outdir/sweep_s0b_rank_fraction",
+    "sweep_id": "s0b_rank_fraction",
+    "spec": "/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/configs/sweeps/s0b_rank_fraction.json",
+    "selection_rule": {
+      "metric": "degradation.abs_log_ratio_error",
+      "direction": "minimize",
+      "group_by": null,
+      "tie_tolerance": 0.0,
+      "tie_break": null
+    },
+    "expected_runs": 8,
+    "observed_completed_runs": 8,
+    "missing": [],
+    "unplanned": [],
+    "problems": [],
+    "classification": "COMPLETE SWEEP",
+    "recorded_status": "COMPLETED",
+    "validation": {
+      "run_20261126-125301": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-125335": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-125406": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-125438": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-125509": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-125542": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-125613": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-125646": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      }
+    },
+    "all_validations_passed": true,
+    "undeclared_config_differences": [],
+    "keys_differing_between_candidate_configs": [],
+    "launch": {
+      "stamp": "20261126-124634-gpu-reproduced-papers-1",
+      "machine": "gpu-reproduced-papers-1",
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true,
+      "outcome": null,
+      "exit_code": 0
+    },
+    "code": {
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true
+    },
+    "rows": [
+      {
+        "candidate": "rho_0.50",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.50",
+          "rank_fraction": 0.5
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          16.883929153460162
+        ],
+        "mean": 16.883929153460162,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.60",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.60",
+          "rank_fraction": 0.6
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          17.6468686359223
+        ],
+        "mean": 17.6468686359223,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.70",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.70",
+          "rank_fraction": 0.7
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          14.03011184556864
+        ],
+        "mean": 14.03011184556864,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.75",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.75",
+          "rank_fraction": 0.75
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          14.130370821680685
+        ],
+        "mean": 14.130370821680685,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.80",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.80",
+          "rank_fraction": 0.8
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          12.784938124392685
+        ],
+        "mean": 12.784938124392685,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.85",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.85",
+          "rank_fraction": 0.85
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          11.400547132617765
+        ],
+        "mean": 11.400547132617765,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.90",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.90",
+          "rank_fraction": 0.9
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          11.552510171547054
+        ],
+        "mean": 11.552510171547054,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.95",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.95",
+          "rank_fraction": 0.95
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          10.44591560382998
+        ],
+        "mean": 10.44591560382998,
+        "sd": null
+      }
+    ],
+    "groups": {
+      "all": {
+        "best_observed": "rho_0.95",
+        "best_mean": 10.44591560382998,
+        "tied": [
+          "rho_0.95"
+        ],
+        "selected": [
+          "rho_0.95"
+        ]
+      }
+    },
+    "recomputed_selected": [
+      "rho_0.95"
+    ],
+    "recorded_selected": [
+      "rho_0.95"
+    ],
+    "selection_matches_record": true
+  },
+  {
+    "sweep_dir": "outdir/sweep_s0b_rank_fraction_refine",
+    "sweep_id": "s0b_rank_fraction_refine",
+    "spec": "/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/configs/sweeps/s0b_rank_fraction_refine.json",
+    "selection_rule": {
+      "metric": "degradation.abs_log_ratio_error",
+      "direction": "minimize",
+      "group_by": null,
+      "tie_tolerance": 0.0,
+      "tie_break": null
+    },
+    "expected_runs": 4,
+    "observed_completed_runs": 4,
+    "missing": [],
+    "unplanned": [],
+    "problems": [],
+    "classification": "COMPLETE SWEEP",
+    "recorded_status": "COMPLETED",
+    "validation": {
+      "run_20261126-132212": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-132245": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-132318": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261126-132350": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      }
+    },
+    "all_validations_passed": true,
+    "undeclared_config_differences": [],
+    "keys_differing_between_candidate_configs": [],
+    "launch": {
+      "stamp": "20261126-132150-gpu-reproduced-papers-1",
+      "machine": "gpu-reproduced-papers-1",
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true,
+      "outcome": null,
+      "exit_code": 0
+    },
+    "code": {
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true
+    },
+    "rows": [
+      {
+        "candidate": "rho_0.96",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.96",
+          "rank_fraction": 0.96
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          9.443972247085206
+        ],
+        "mean": 9.443972247085206,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.97",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.97",
+          "rank_fraction": 0.97
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          9.104535364743233
+        ],
+        "mean": 9.104535364743233,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.98",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.98",
+          "rank_fraction": 0.98
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          8.744463265793641
+        ],
+        "mean": 8.744463265793641,
+        "sd": null
+      },
+      {
+        "candidate": "rho_0.99",
+        "group": "all",
+        "fields": {
+          "name": "rho_0.99",
+          "rank_fraction": 0.99
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          7.440798235856001
+        ],
+        "mean": 7.440798235856001,
+        "sd": null
+      }
+    ],
+    "groups": {
+      "all": {
+        "best_observed": "rho_0.99",
+        "best_mean": 7.440798235856001,
+        "tied": [
+          "rho_0.99"
+        ],
+        "selected": [
+          "rho_0.99"
+        ]
+      }
+    },
+    "recomputed_selected": [
+      "rho_0.99"
+    ],
+    "recorded_selected": [
+      "rho_0.99"
+    ],
+    "selection_matches_record": true
+  },
+  {
+    "sweep_dir": "outdir/sweep_s2_lr_tuning",
+    "sweep_id": "s2_lr_tuning",
+    "spec": "/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/configs/sweeps/s2_lr_tuning.json",
+    "selection_rule": {
+      "metric": "after_training.wikitext_validation.word_perplexity",
+      "direction": "minimize",
+      "group_by": "method",
+      "tie_tolerance": 0.005,
+      "tie_break": {
+        "field": "lr",
+        "value": 0.0001,
+        "fallback_min_field": "lr"
+      }
+    },
+    "expected_runs": 20,
+    "observed_completed_runs": 20,
+    "missing": [],
+    "unplanned": [],
+    "problems": [],
+    "classification": "COMPLETE SWEEP",
+    "recorded_status": "COMPLETED",
+    "validation": {
+      "run_20261130-102221": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-092921": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-083620": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-095551": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-090250": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-144302": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-135108": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-125844": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-141705": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-132458": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-123241": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-114041": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-104844": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-120641": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-111443": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-165410": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-160125": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-150859": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-162749": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261130-153505": {
+        "passed": true,
+        "require_training": true,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      }
+    },
+    "all_validations_passed": true,
+    "undeclared_config_differences": [],
+    "keys_differing_between_candidate_configs": [
+      "adapter.rank",
+      "adapter.readout",
+      "adapter.type",
+      "description",
+      "experiment.id",
+      "experiment.label"
+    ],
+    "launch": {
+      "stamp": "20261130-083558-gpu-reproduced-papers-1",
+      "machine": "gpu-reproduced-papers-1",
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true,
+      "outcome": null,
+      "exit_code": 0
+    },
+    "code": {
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true
+    },
+    "rows": [
+      {
+        "candidate": "cayley_lr1e-4",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr1e-4",
+          "method": "cayley",
+          "lr": 0.0001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.41070100068294
+        ],
+        "mean": 54.41070100068294,
+        "sd": null
+      },
+      {
+        "candidate": "cayley_lr3e-4",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr3e-4",
+          "method": "cayley",
+          "lr": 0.0003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.43511433044136
+        ],
+        "mean": 54.43511433044136,
+        "sd": null
+      },
+      {
+        "candidate": "cayley_lr1e-3",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr1e-3",
+          "method": "cayley",
+          "lr": 0.001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.41883756046975
+        ],
+        "mean": 54.41883756046975,
+        "sd": null
+      },
+      {
+        "candidate": "cayley_lr3e-3",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr3e-3",
+          "method": "cayley",
+          "lr": 0.003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.4513959688235
+        ],
+        "mean": 54.4513959688235,
+        "sd": null
+      },
+      {
+        "candidate": "cayley_lr1e-2",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr1e-2",
+          "method": "cayley",
+          "lr": 0.01
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.42290629662876
+        ],
+        "mean": 54.42290629662876,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr1e-4",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr1e-4",
+          "method": "lora_r1",
+          "lr": 0.0001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.44325454099011
+        ],
+        "mean": 54.44325454099011,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr3e-4",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr3e-4",
+          "method": "lora_r1",
+          "lr": 0.0003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.44325454099011
+        ],
+        "mean": 54.44325454099011,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr1e-3",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr1e-3",
+          "method": "lora_r1",
+          "lr": 0.001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.46361039338045
+        ],
+        "mean": 54.46361039338045,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr3e-3",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr3e-3",
+          "method": "lora_r1",
+          "lr": 0.003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.481937167747546
+        ],
+        "mean": 54.481937167747546,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr1e-2",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr1e-2",
+          "method": "lora_r1",
+          "lr": 0.01
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.53083872089717
+        ],
+        "mean": 54.53083872089717,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr1e-4",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr1e-4",
+          "method": "diagonal",
+          "lr": 0.0001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.40256565745291
+        ],
+        "mean": 54.40256565745291,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr3e-4",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr3e-4",
+          "method": "diagonal",
+          "lr": 0.0003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.44325454099011
+        ],
+        "mean": 54.44325454099011,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr1e-3",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr1e-3",
+          "method": "diagonal",
+          "lr": 0.001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.49212137363187
+        ],
+        "mean": 54.49212137363187,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr3e-3",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr3e-3",
+          "method": "diagonal",
+          "lr": 0.003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.48397385664435
+        ],
+        "mean": 54.48397385664435,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr1e-2",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr1e-2",
+          "method": "diagonal",
+          "lr": 0.01
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.43918428356653
+        ],
+        "mean": 54.43918428356653,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr1e-4",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr1e-4",
+          "method": "unconstrained",
+          "lr": 0.0001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.42697533699522
+        ],
+        "mean": 54.42697533699522,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr3e-4",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr3e-4",
+          "method": "unconstrained",
+          "lr": 0.0003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.4513959688235
+        ],
+        "mean": 54.4513959688235,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr1e-3",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr1e-3",
+          "method": "unconstrained",
+          "lr": 0.001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.45546713927881
+        ],
+        "mean": 54.45546713927881,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr3e-3",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr3e-3",
+          "method": "unconstrained",
+          "lr": 0.003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.44732510273485
+        ],
+        "mean": 54.44732510273485,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr1e-2",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr1e-2",
+          "method": "unconstrained",
+          "lr": 0.01
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.441219374239616
+        ],
+        "mean": 54.441219374239616,
+        "sd": null
+      }
+    ],
+    "groups": {
+      "cayley": {
+        "best_observed": "cayley_lr1e-4",
+        "best_mean": 54.41070100068294,
+        "tied": [
+          "cayley_lr1e-2",
+          "cayley_lr1e-3",
+          "cayley_lr1e-4",
+          "cayley_lr3e-3",
+          "cayley_lr3e-4"
+        ],
+        "selected": [
+          "cayley_lr1e-4"
+        ]
+      },
+      "lora_r1": {
+        "best_observed": "lora_r1_lr1e-4",
+        "best_mean": 54.44325454099011,
+        "tied": [
+          "lora_r1_lr1e-2",
+          "lora_r1_lr1e-3",
+          "lora_r1_lr1e-4",
+          "lora_r1_lr3e-3",
+          "lora_r1_lr3e-4"
+        ],
+        "selected": [
+          "lora_r1_lr1e-4"
+        ]
+      },
+      "diagonal": {
+        "best_observed": "diagonal_lr1e-4",
+        "best_mean": 54.40256565745291,
+        "tied": [
+          "diagonal_lr1e-2",
+          "diagonal_lr1e-3",
+          "diagonal_lr1e-4",
+          "diagonal_lr3e-3",
+          "diagonal_lr3e-4"
+        ],
+        "selected": [
+          "diagonal_lr1e-4"
+        ]
+      },
+      "unconstrained": {
+        "best_observed": "unconstrained_lr1e-4",
+        "best_mean": 54.42697533699522,
+        "tied": [
+          "unconstrained_lr1e-2",
+          "unconstrained_lr1e-3",
+          "unconstrained_lr1e-4",
+          "unconstrained_lr3e-3",
+          "unconstrained_lr3e-4"
+        ],
+        "selected": [
+          "unconstrained_lr1e-4"
+        ]
+      }
+    },
+    "recomputed_selected": [
+      "cayley_lr1e-4",
+      "diagonal_lr1e-4",
+      "lora_r1_lr1e-4",
+      "unconstrained_lr1e-4"
+    ],
+    "recorded_selected": [
+      "cayley_lr1e-4",
+      "diagonal_lr1e-4",
+      "lora_r1_lr1e-4",
+      "unconstrained_lr1e-4"
+    ],
+    "selection_matches_record": true
+  },
+  {
+    "sweep_dir": "outdir/sweep_s2_controls",
+    "sweep_id": "s2_controls",
+    "spec": "/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/outdir/sweep_s2_controls/spec.json",
+    "selection_rule": {
+      "metric": "after_training.wikitext_test.word_perplexity",
+      "direction": "minimize",
+      "group_by": "kind",
+      "tie_tolerance": 0.005,
+      "tie_break": null
+    },
+    "expected_runs": 11,
+    "observed_completed_runs": 11,
+    "missing": [],
+    "unplanned": [],
+    "problems": [],
+    "classification": "COMPLETE SWEEP",
+    "recorded_status": "COMPLETED",
+    "validation": {
+      "run_20261201-090449": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-090603": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-090641": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-090718": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-090756": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-090833": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-090910": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-090948": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-091025": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-091102": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261201-090526": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      }
+    },
+    "all_validations_passed": true,
+    "undeclared_config_differences": [],
+    "keys_differing_between_candidate_configs": [],
+    "launch": {
+      "stamp": "20261201-090428-gpu-reproduced-papers-1",
+      "machine": "gpu-reproduced-papers-1",
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true,
+      "outcome": null,
+      "exit_code": 0
+    },
+    "code": {
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true
+    },
+    "rows": [
+      {
+        "candidate": "identity",
+        "group": "identity",
+        "fields": {
+          "name": "identity",
+          "kind": "identity",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.15652740041952
+        ],
+        "mean": 54.15652740041952,
+        "sd": null
+      },
+      {
+        "candidate": "signed_permutation",
+        "group": "signed_permutation",
+        "fields": {
+          "name": "signed_permutation",
+          "kind": "signed_permutation",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.15652740041952
+        ],
+        "mean": 54.15652740041952,
+        "sd": null
+      },
+      {
+        "candidate": "random_gaussian_s0",
+        "group": "random_gaussian",
+        "fields": {
+          "name": "random_gaussian_s0",
+          "kind": "random_gaussian",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          58.15593963425026
+        ],
+        "mean": 58.15593963425026,
+        "sd": null
+      },
+      {
+        "candidate": "random_gaussian_s1",
+        "group": "random_gaussian",
+        "fields": {
+          "name": "random_gaussian_s1",
+          "kind": "random_gaussian",
+          "fixed_seed": 1
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          59.61596610974519
+        ],
+        "mean": 59.61596610974519,
+        "sd": null
+      },
+      {
+        "candidate": "random_gaussian_s2",
+        "group": "random_gaussian",
+        "fields": {
+          "name": "random_gaussian_s2",
+          "kind": "random_gaussian",
+          "fixed_seed": 2
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          59.35370922715763
+        ],
+        "mean": 59.35370922715763,
+        "sd": null
+      },
+      {
+        "candidate": "random_orthogonal_s0",
+        "group": "random_orthogonal",
+        "fields": {
+          "name": "random_orthogonal_s0",
+          "kind": "random_orthogonal",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          57.33096177627363
+        ],
+        "mean": 57.33096177627363,
+        "sd": null
+      },
+      {
+        "candidate": "random_orthogonal_s1",
+        "group": "random_orthogonal",
+        "fields": {
+          "name": "random_orthogonal_s1",
+          "kind": "random_orthogonal",
+          "fixed_seed": 1
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          59.38544384994806
+        ],
+        "mean": 59.38544384994806,
+        "sd": null
+      },
+      {
+        "candidate": "random_orthogonal_s2",
+        "group": "random_orthogonal",
+        "fields": {
+          "name": "random_orthogonal_s2",
+          "kind": "random_orthogonal",
+          "fixed_seed": 2
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          59.97349210905118
+        ],
+        "mean": 59.97349210905118,
+        "sd": null
+      },
+      {
+        "candidate": "random_permutation_s0",
+        "group": "random_permutation",
+        "fields": {
+          "name": "random_permutation_s0",
+          "kind": "random_permutation",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          58.860936753025626
+        ],
+        "mean": 58.860936753025626,
+        "sd": null
+      },
+      {
+        "candidate": "random_permutation_s1",
+        "group": "random_permutation",
+        "fields": {
+          "name": "random_permutation_s1",
+          "kind": "random_permutation",
+          "fixed_seed": 1
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          58.68948330235547
+        ],
+        "mean": 58.68948330235547,
+        "sd": null
+      },
+      {
+        "candidate": "random_permutation_s2",
+        "group": "random_permutation",
+        "fields": {
+          "name": "random_permutation_s2",
+          "kind": "random_permutation",
+          "fixed_seed": 2
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          61.868354010446026
+        ],
+        "mean": 61.868354010446026,
+        "sd": null
+      }
+    ],
+    "groups": {
+      "identity": {
+        "best_observed": "identity",
+        "best_mean": 54.15652740041952,
+        "tied": [
+          "identity"
+        ],
+        "selected": [
+          "identity"
+        ]
+      },
+      "signed_permutation": {
+        "best_observed": "signed_permutation",
+        "best_mean": 54.15652740041952,
+        "tied": [
+          "signed_permutation"
+        ],
+        "selected": [
+          "signed_permutation"
+        ]
+      },
+      "random_gaussian": {
+        "best_observed": "random_gaussian_s0",
+        "best_mean": 58.15593963425026,
+        "tied": [
+          "random_gaussian_s0"
+        ],
+        "selected": [
+          "random_gaussian_s0"
+        ]
+      },
+      "random_orthogonal": {
+        "best_observed": "random_orthogonal_s0",
+        "best_mean": 57.33096177627363,
+        "tied": [
+          "random_orthogonal_s0"
+        ],
+        "selected": [
+          "random_orthogonal_s0"
+        ]
+      },
+      "random_permutation": {
+        "best_observed": "random_permutation_s1",
+        "best_mean": 58.68948330235547,
+        "tied": [
+          "random_permutation_s0",
+          "random_permutation_s1"
+        ],
+        "selected": [
+          "random_permutation_s0",
+          "random_permutation_s1"
+        ]
+      }
+    },
+    "recomputed_selected": [
+      "identity",
+      "random_gaussian_s0",
+      "random_orthogonal_s0",
+      "random_permutation_s0",
+      "random_permutation_s1",
+      "signed_permutation"
+    ],
+    "recorded_selected": [
+      "identity",
+      "random_gaussian_s0",
+      "random_orthogonal_s0",
+      "random_permutation_s0",
+      "random_permutation_s1",
+      "signed_permutation"
+    ],
+    "selection_matches_record": true
+  },
+  {
+    "sweep_dir": "outdir/sweep_s2_controls_float32",
+    "sweep_id": "s2_controls",
+    "spec": "/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/outdir/sweep_s2_controls_float32/spec.json",
+    "selection_rule": {
+      "metric": "after_training.wikitext_test.word_perplexity",
+      "direction": "minimize",
+      "group_by": "kind",
+      "tie_tolerance": 0.005,
+      "tie_break": null
+    },
+    "expected_runs": 11,
+    "observed_completed_runs": 11,
+    "missing": [],
+    "unplanned": [],
+    "problems": [],
+    "classification": "COMPLETE SWEEP",
+    "recorded_status": "COMPLETED",
+    "validation": {
+      "run_20261202-140317": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140438": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140518": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140558": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140638": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140718": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140758": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140838": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140917": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140957": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261202-140357": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      }
+    },
+    "all_validations_passed": true,
+    "undeclared_config_differences": [],
+    "keys_differing_between_candidate_configs": [],
+    "launch": {
+      "stamp": "20261202-140256-gpu-reproduced-papers-1",
+      "machine": "gpu-reproduced-papers-1",
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true,
+      "outcome": null,
+      "exit_code": 0
+    },
+    "code": {
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true
+    },
+    "rows": [
+      {
+        "candidate": "identity",
+        "group": "identity",
+        "fields": {
+          "name": "identity",
+          "kind": "identity",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.164605716443816
+        ],
+        "mean": 54.164605716443816,
+        "sd": null
+      },
+      {
+        "candidate": "signed_permutation",
+        "group": "signed_permutation",
+        "fields": {
+          "name": "signed_permutation",
+          "kind": "signed_permutation",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.164605716443816
+        ],
+        "mean": 54.164605716443816,
+        "sd": null
+      },
+      {
+        "candidate": "random_gaussian_s0",
+        "group": "random_gaussian",
+        "fields": {
+          "name": "random_gaussian_s0",
+          "kind": "random_gaussian",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          58.16394932066384
+        ],
+        "mean": 58.16394932066384,
+        "sd": null
+      },
+      {
+        "candidate": "random_gaussian_s1",
+        "group": "random_gaussian",
+        "fields": {
+          "name": "random_gaussian_s1",
+          "kind": "random_gaussian",
+          "fixed_seed": 1
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          59.65645657448229
+        ],
+        "mean": 59.65645657448229,
+        "sd": null
+      },
+      {
+        "candidate": "random_gaussian_s2",
+        "group": "random_gaussian",
+        "fields": {
+          "name": "random_gaussian_s2",
+          "kind": "random_gaussian",
+          "fixed_seed": 2
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          59.2184657694198
+        ],
+        "mean": 59.2184657694198,
+        "sd": null
+      },
+      {
+        "candidate": "random_orthogonal_s0",
+        "group": "random_orthogonal",
+        "fields": {
+          "name": "random_orthogonal_s0",
+          "kind": "random_orthogonal",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          57.328254866764354
+        ],
+        "mean": 57.328254866764354,
+        "sd": null
+      },
+      {
+        "candidate": "random_orthogonal_s1",
+        "group": "random_orthogonal",
+        "fields": {
+          "name": "random_orthogonal_s1",
+          "kind": "random_orthogonal",
+          "fixed_seed": 1
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          59.38367440294177
+        ],
+        "mean": 59.38367440294177,
+        "sd": null
+      },
+      {
+        "candidate": "random_orthogonal_s2",
+        "group": "random_orthogonal",
+        "fields": {
+          "name": "random_orthogonal_s2",
+          "kind": "random_orthogonal",
+          "fixed_seed": 2
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          59.916916185934035
+        ],
+        "mean": 59.916916185934035,
+        "sd": null
+      },
+      {
+        "candidate": "random_permutation_s0",
+        "group": "random_permutation",
+        "fields": {
+          "name": "random_permutation_s0",
+          "kind": "random_permutation",
+          "fixed_seed": 0
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          58.88552415632108
+        ],
+        "mean": 58.88552415632108,
+        "sd": null
+      },
+      {
+        "candidate": "random_permutation_s1",
+        "group": "random_permutation",
+        "fields": {
+          "name": "random_permutation_s1",
+          "kind": "random_permutation",
+          "fixed_seed": 1
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          58.56909032132566
+        ],
+        "mean": 58.56909032132566,
+        "sd": null
+      },
+      {
+        "candidate": "random_permutation_s2",
+        "group": "random_permutation",
+        "fields": {
+          "name": "random_permutation_s2",
+          "kind": "random_permutation",
+          "fixed_seed": 2
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          61.89449800420102
+        ],
+        "mean": 61.89449800420102,
+        "sd": null
+      }
+    ],
+    "groups": {
+      "identity": {
+        "best_observed": "identity",
+        "best_mean": 54.164605716443816,
+        "tied": [
+          "identity"
+        ],
+        "selected": [
+          "identity"
+        ]
+      },
+      "signed_permutation": {
+        "best_observed": "signed_permutation",
+        "best_mean": 54.164605716443816,
+        "tied": [
+          "signed_permutation"
+        ],
+        "selected": [
+          "signed_permutation"
+        ]
+      },
+      "random_gaussian": {
+        "best_observed": "random_gaussian_s0",
+        "best_mean": 58.16394932066384,
+        "tied": [
+          "random_gaussian_s0"
+        ],
+        "selected": [
+          "random_gaussian_s0"
+        ]
+      },
+      "random_orthogonal": {
+        "best_observed": "random_orthogonal_s0",
+        "best_mean": 57.328254866764354,
+        "tied": [
+          "random_orthogonal_s0"
+        ],
+        "selected": [
+          "random_orthogonal_s0"
+        ]
+      },
+      "random_permutation": {
+        "best_observed": "random_permutation_s1",
+        "best_mean": 58.56909032132566,
+        "tied": [
+          "random_permutation_s1"
+        ],
+        "selected": [
+          "random_permutation_s1"
+        ]
+      }
+    },
+    "recomputed_selected": [
+      "identity",
+      "random_gaussian_s0",
+      "random_orthogonal_s0",
+      "random_permutation_s1",
+      "signed_permutation"
+    ],
+    "recorded_selected": [
+      "identity",
+      "random_gaussian_s0",
+      "random_orthogonal_s0",
+      "random_permutation_s1",
+      "signed_permutation"
+    ],
+    "selection_matches_record": true
+  },
+  {
+    "sweep_dir": "outdir/sweep_s2_lr_tuning_rescore_float32",
+    "sweep_id": "s2_lr_tuning_rescore_float32",
+    "spec": "/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/outdir/sweep_s2_lr_tuning_rescore_float32/spec.json",
+    "selection_rule": {
+      "metric": "after_training.wikitext_validation.word_perplexity",
+      "direction": "minimize",
+      "group_by": "method",
+      "tie_tolerance": 0.005,
+      "tie_break": {
+        "field": "lr",
+        "value": 0.0001,
+        "fallback_min_field": "lr"
+      }
+    },
+    "expected_runs": 20,
+    "observed_completed_runs": 20,
+    "missing": [],
+    "unplanned": [],
+    "problems": [],
+    "classification": "COMPLETE SWEEP",
+    "recorded_status": "COMPLETED",
+    "validation": {
+      "run_20261207-143003": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-142858": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-142752": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-142931": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-142825": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143530": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143425": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143320": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143458": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143353": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143247": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143142": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143036": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143215": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143109": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143813": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143708": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143603": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143740": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      },
+      "run_20261207-143635": {
+        "passed": true,
+        "require_training": false,
+        "last_line": "Logging validation passed: 1 run(s), 1 sweep(s)."
+      }
+    },
+    "all_validations_passed": true,
+    "undeclared_config_differences": [],
+    "keys_differing_between_candidate_configs": [
+      "adapter.load_state_path",
+      "adapter.rank",
+      "adapter.readout",
+      "adapter.type",
+      "description",
+      "experiment.label"
+    ],
+    "launch": {
+      "stamp": "20261207-102121-gpu-reproduced-papers-1",
+      "machine": "gpu-reproduced-papers-1",
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true,
+      "outcome": null,
+      "exit_code": 0
+    },
+    "code": {
+      "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
+      "dirty": true
+    },
+    "rows": [
+      {
+        "candidate": "cayley_lr1e-4",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr1e-4",
+          "method": "cayley",
+          "lr": 0.0001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.40523369153806
+        ],
+        "mean": 54.40523369153806,
+        "sd": null
+      },
+      {
+        "candidate": "cayley_lr3e-4",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr3e-4",
+          "method": "cayley",
+          "lr": 0.0003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.40337723167032
+        ],
+        "mean": 54.40337723167032,
+        "sd": null
+      },
+      {
+        "candidate": "cayley_lr1e-3",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr1e-3",
+          "method": "cayley",
+          "lr": 0.001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.405325177114975
+        ],
+        "mean": 54.405325177114975,
+        "sd": null
+      },
+      {
+        "candidate": "cayley_lr3e-3",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr3e-3",
+          "method": "cayley",
+          "lr": 0.003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.439380535334074
+        ],
+        "mean": 54.439380535334074,
+        "sd": null
+      },
+      {
+        "candidate": "cayley_lr1e-2",
+        "group": "cayley",
+        "fields": {
+          "name": "cayley_lr1e-2",
+          "method": "cayley",
+          "lr": 0.01
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.42069147475819
+        ],
+        "mean": 54.42069147475819,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr1e-4",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr1e-4",
+          "method": "lora_r1",
+          "lr": 0.0001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.41469798827159
+        ],
+        "mean": 54.41469798827159,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr3e-4",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr3e-4",
+          "method": "lora_r1",
+          "lr": 0.0003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.4769333760415
+        ],
+        "mean": 54.4769333760415,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr1e-3",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr1e-3",
+          "method": "lora_r1",
+          "lr": 0.001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.52448949761175
+        ],
+        "mean": 54.52448949761175,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr3e-3",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr3e-3",
+          "method": "lora_r1",
+          "lr": 0.003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.50648145328871
+        ],
+        "mean": 54.50648145328871,
+        "sd": null
+      },
+      {
+        "candidate": "lora_r1_lr1e-2",
+        "group": "lora_r1",
+        "fields": {
+          "name": "lora_r1_lr1e-2",
+          "method": "lora_r1",
+          "lr": 0.01
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.5662913618276
+        ],
+        "mean": 54.5662913618276,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr1e-4",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr1e-4",
+          "method": "diagonal",
+          "lr": 0.0001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.4044980575096
+        ],
+        "mean": 54.4044980575096,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr3e-4",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr3e-4",
+          "method": "diagonal",
+          "lr": 0.0003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.39473131344423
+        ],
+        "mean": 54.39473131344423,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr1e-3",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr1e-3",
+          "method": "diagonal",
+          "lr": 0.001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.492855115242456
+        ],
+        "mean": 54.492855115242456,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr3e-3",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr3e-3",
+          "method": "diagonal",
+          "lr": 0.003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.40886396846268
+        ],
+        "mean": 54.40886396846268,
+        "sd": null
+      },
+      {
+        "candidate": "diagonal_lr1e-2",
+        "group": "diagonal",
+        "fields": {
+          "name": "diagonal_lr1e-2",
+          "method": "diagonal",
+          "lr": 0.01
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.40469374977555
+        ],
+        "mean": 54.40469374977555,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr1e-4",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr1e-4",
+          "method": "unconstrained",
+          "lr": 0.0001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.42751286100083
+        ],
+        "mean": 54.42751286100083,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr3e-4",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr3e-4",
+          "method": "unconstrained",
+          "lr": 0.0003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.45336225098667
+        ],
+        "mean": 54.45336225098667,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr1e-3",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr1e-3",
+          "method": "unconstrained",
+          "lr": 0.001
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.465544216150256
+        ],
+        "mean": 54.465544216150256,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr3e-3",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr3e-3",
+          "method": "unconstrained",
+          "lr": 0.003
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.468132757521936
+        ],
+        "mean": 54.468132757521936,
+        "sd": null
+      },
+      {
+        "candidate": "unconstrained_lr1e-2",
+        "group": "unconstrained",
+        "fields": {
+          "name": "unconstrained_lr1e-2",
+          "method": "unconstrained",
+          "lr": 0.01
+        },
+        "n": 1,
+        "expected": 1,
+        "values": [
+          54.45131934532647
+        ],
+        "mean": 54.45131934532647,
+        "sd": null
+      }
+    ],
+    "groups": {
+      "cayley": {
+        "best_observed": "cayley_lr3e-4",
+        "best_mean": 54.40337723167032,
+        "tied": [
+          "cayley_lr1e-2",
+          "cayley_lr1e-3",
+          "cayley_lr1e-4",
+          "cayley_lr3e-3",
+          "cayley_lr3e-4"
+        ],
+        "selected": [
+          "cayley_lr1e-4"
+        ]
+      },
+      "lora_r1": {
+        "best_observed": "lora_r1_lr1e-4",
+        "best_mean": 54.41469798827159,
+        "tied": [
+          "lora_r1_lr1e-2",
+          "lora_r1_lr1e-3",
+          "lora_r1_lr1e-4",
+          "lora_r1_lr3e-3",
+          "lora_r1_lr3e-4"
+        ],
+        "selected": [
+          "lora_r1_lr1e-4"
+        ]
+      },
+      "diagonal": {
+        "best_observed": "diagonal_lr3e-4",
+        "best_mean": 54.39473131344423,
+        "tied": [
+          "diagonal_lr1e-2",
+          "diagonal_lr1e-3",
+          "diagonal_lr1e-4",
+          "diagonal_lr3e-3",
+          "diagonal_lr3e-4"
+        ],
+        "selected": [
+          "diagonal_lr1e-4"
+        ]
+      },
+      "unconstrained": {
+        "best_observed": "unconstrained_lr1e-4",
+        "best_mean": 54.42751286100083,
+        "tied": [
+          "unconstrained_lr1e-2",
+          "unconstrained_lr1e-3",
+          "unconstrained_lr1e-4",
+          "unconstrained_lr3e-3",
+          "unconstrained_lr3e-4"
+        ],
+        "selected": [
+          "unconstrained_lr1e-4"
+        ]
+      }
+    },
+    "recomputed_selected": [
+      "cayley_lr1e-4",
+      "diagonal_lr1e-4",
+      "lora_r1_lr1e-4",
+      "unconstrained_lr1e-4"
+    ],
+    "recorded_selected": [
+      "cayley_lr1e-4",
+      "diagonal_lr1e-4",
+      "lora_r1_lr1e-4",
+      "unconstrained_lr1e-4"
+    ],
+    "selection_matches_record": true
+  }
+]

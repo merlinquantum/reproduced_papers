@@ -1,0 +1,72 @@
+{
+    "description": "S0c: substitute compressed SmolLM2 matched to BOTH CompactifAI targets (user decision 2026-11-26): truncated SVD of all 210 projections to 94.8M total params (uniform parameter fraction), then healing of the low-rank factors by distillation from the frozen original on the training mix (data.seed 1, a different sample from the adapter runs' seed 0). Pre-registered stopping rule: stop at the first evaluation where WikiText-2 validation word PPL / original validation PPL <= 35.31/24.10; those factors are exported to data/cayley_unitary_adapters_llm/substitute-backbone-smollm2/. Healing hyperparameters are our assumption (CompactifAI's healing recipe is not published). Attempt 3 (user-authorised 2026-11-27): if the full budget ends above the target, the final factors are exported anyway and the gap is documented as a deviation.",
+    "experiment": {
+        "id": "s0c_heal_smollm2",
+        "kind": "heal_backbone",
+        "label": "S0c substitute compressed SmolLM2 (truncated SVD 94.8M + distillation healing)"
+    },
+    "dtype": "float32",
+    "backbone": {
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": null,
+        "torch_dtype": "float32"
+    },
+    "teacher": {
+        "kind": "hf",
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": null,
+        "torch_dtype": "float32"
+    },
+    "adapter": {
+        "type": "none",
+        "sites": []
+    },
+    "compression": {
+        "target_total_params": 94800000,
+        "rank_allocation": "uniform_fraction",
+        "export_dirname": "substitute-backbone-smollm2"
+    },
+    "healing": {
+        "target_ppl_ratio": 1.4651452282157678,
+        "export_when_target_missed": true,
+        "checkpoint_every_steps": 250
+    },
+    "_comment_healing": "target_ppl_ratio = 35.31 / 24.10 (paper compressed / original WikiText PPL). Attempt 3 (user decision 2026-11-27, after attempt 2 plateaued at ratio ~2.79): heal for the full budget and export the factors even if the target is missed; the reached ratio is recorded as a deviation. Factors are checkpointed every 250 steps to backbone_checkpoint/.",
+    "data": {
+        "total_tokens": 100000000,
+        "seq_len": 1024,
+        "validation_sequences": 64,
+        "seed": 1
+    },
+    "_comment_data": "100M tokens is the healing budget cap (the BoolQ-train share, 1%, is the binding source at ~1.4M tokens available). seed 1 draws a different document order from the adapter runs (seed 0); small sources (BoolQ, SQuAD) necessarily overlap.",
+    "training": {
+        "epochs": 1,
+        "micro_batch_size": 2,
+        "grad_accumulation_steps": 16,
+        "lr": 0.0001,
+        "warmup_steps": 100,
+        "weight_decay": 0.0,
+        "max_grad_norm": 1.0,
+        "kd_weight": 1.0,
+        "ce_weight": 1.0,
+        "kd_temperature": 1.0,
+        "eval_every_steps": 25
+    },
+    "_comment_training": "32,768 tokens per optimizer step (2 sequences x 16 accumulation x 1,024), ~3,050 steps for the full cap; WikiText validation checked every 25 steps (~0.8M tokens). Attempt 1 used micro batch 8 x 4 and ran out of L4 memory in the KD loss (run_20261126-220338); the effective batch is unchanged.",
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "validation",
+        "limit": null,
+        "batch_size": 4,
+        "max_length": null,
+        "before_training": true,
+        "emulation_variants": []
+    },
+    "outputs": {
+        "save_adapter": false
+    }
+}

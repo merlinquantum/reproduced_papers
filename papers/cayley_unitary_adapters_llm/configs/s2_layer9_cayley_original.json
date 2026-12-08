@@ -1,0 +1,58 @@
+{
+    "description": "S2 / C4, C14 paper settings (ED Table 2 'Learned Cayley'): 2-qubit sign-constrained CUA on layer 9 up_proj of the compressed SmolLM2, KD from uncompressed SmolLM2, 3 epochs x 2B tokens, seq 1024, effective batch 128, lr 1e-4, 900 warmup. Reference only: needs the full 2B-token corpus, which exceeds the downloaded shards (cache build fails with 'ran out of documents'). Run s2_layer9_cayley_reduced.json instead.",
+    "experiment": {
+        "id": "s2_layer9_cayley_original",
+        "kind": "train_adapter",
+        "label": "S2 learned Cayley 2Q, layer 9 up_proj (paper budget)"
+    },
+    "backbone": {
+        "source": "svd_compressed",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": "cayley_unitary_adapters_llm/substitute-backbone-smollm2",
+        "torch_dtype": "bfloat16"
+    },
+    "teacher": {
+        "kind": "hf",
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "torch_dtype": "bfloat16"
+    },
+    "adapter": {
+        "type": "cayley_bdu",
+        "block_size": 4,
+        "readout": "sign",
+        "fixed_kind": null,
+        "fixed_seed": 0,
+        "rank": null,
+        "sites": [
+            "model.layers.9.mlp.up_proj"
+        ]
+    },
+    "data": {
+        "total_tokens": 2000000000,
+        "seq_len": 1024,
+        "validation_sequences": 64
+    },
+    "training": {
+        "epochs": 3,
+        "micro_batch_size": 16,
+        "grad_accumulation_steps": 8,
+        "lr": 0.0001,
+        "warmup_steps": 900,
+        "eval_every_steps": 500
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": null,
+        "batch_size": 4,
+        "max_length": null,
+        "before_training": true,
+        "emulation_variants": []
+    },
+    "outputs": {
+        "save_adapter": true
+    }
+}

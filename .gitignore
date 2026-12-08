@@ -52,6 +52,13 @@ data/adaptive_boson_sampling/*
 !data/adaptive_boson_sampling/digitized/
 data/adaptive_boson_sampling/digitized/*
 !data/adaptive_boson_sampling/digitized/figure_kernels.npz
+# cayley_unitary_adapters_llm: keep only the download manifests and script (no data, no model weights)
+!data/cayley_unitary_adapters_llm/
+data/cayley_unitary_adapters_llm/*
+!data/cayley_unitary_adapters_llm/sources/
+data/cayley_unitary_adapters_llm/sources/*
+!data/cayley_unitary_adapters_llm/sources/*.tsv
+!data/cayley_unitary_adapters_llm/sources/download_manifest.sh
 models/
 !models/.gitkeep
 !papers/**/models/
