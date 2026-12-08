@@ -27,6 +27,9 @@ from .safe_pickle import load_pickled_npy
 
 PAPER_DATA_DIRNAME = "multiphoton_qml_scaling"
 VOWEL_FILE = Path("vowel_formants") / "vowel_data.npy"
+# SHA-256 of metric_learning/dataset/vowel_data.npy in light156/MultiphoQML at
+# commit 555e9e5, the snapshot the README download step checks out.
+VOWEL_SHA256 = "db60de1bb8ef5996e82cd6d16f53708d8aaf3548058b59ce41837c3da7d8b02a"
 N_CLASSES = 7
 SAMPLES_PER_CLASS = 37
 TRAIN_PER_CLASS = 26  # round(37 * 0.7)
@@ -60,29 +63,24 @@ def paper_data_dir(cfg: dict) -> Path:
     return directory
 
 
-def verify_checksum(path: Path) -> str:
-    """Check ``path`` against the ``SHA256SUMS`` file next to it; return the digest.
+def verify_checksum(path: Path, expected: str) -> str:
+    """Check the SHA-256 digest of ``path`` against ``expected``; return the digest.
 
     Raises
     ------
     ValueError
-        If the file is not listed or its digest differs.
+        If the digest differs.
     """
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    listed = {}
-    for line in (path.parent / "SHA256SUMS").read_text().splitlines():
-        if line.strip():
-            expected, name = line.split(maxsplit=1)
-            listed[name.lstrip("*").lstrip("./")] = expected
-    if listed.get(path.name) != digest:
-        raise ValueError(f"checksum mismatch or missing entry for {path}")
+    if digest != expected:
+        raise ValueError(f"checksum mismatch for {path}: {digest}, expected {expected}")
     return digest
 
 
 def load_vowel_arrays(cfg: dict) -> tuple[np.ndarray, np.ndarray, dict]:
     """Load the raw vowel features and labels and verify the file checksum."""
     path = paper_data_dir(cfg) / VOWEL_FILE
-    digest = verify_checksum(path)
+    digest = verify_checksum(path, VOWEL_SHA256)
     stored = load_pickled_npy(path)
     features = np.asarray(stored["data"], dtype=np.float64)
     labels = np.asarray(stored["labels"], dtype=np.int64)

@@ -316,7 +316,7 @@ which the paper links in its Data and Code Availability statements.
   - It is the Hillenbrand et al. (1995) subset published in the supplement of Romera
     et al., Nature 563, 230 (2018). The supplement is bundled as
     `41586_2018_632_MOESM2_ESM.docx`, and its values are identical.
-  - `SHA256SUMS` is checked on load.
+  - Its SHA-256 is checked on load against `VOWEL_SHA256` in `lib/data.py`.
 - `authors_raw_data/`: the authors' hardware raw data and stored numerics:
   - unitary learning: per-epoch parameters and the target unitary;
   - metric learning: per-step probabilities and weights;
@@ -344,7 +344,6 @@ cp -p $S/metric_learning/dataset/* $D/vowel_formants/
 cp -Rp $S/experimental_raw_data $D/authors_raw_data/
 cp -Rp $S/fig2/qfim_data $S/fig2/dqfim.npy $D/authors_raw_data/fig2/
 cp -p $S/fig4/sim_all_logs.npy $D/authors_raw_data/fig4/
-(cd $D/vowel_formants && shasum -a 256 -c SHA256SUMS)
 ```
 
 **Caveats:**
