@@ -7,7 +7,7 @@ from copy import deepcopy
 
 import pytest
 import torch
-from common import load_runtime_ready_config
+from common import load_runtime_ready_config, requires_mnist
 from lib.model import SlimmableQNN, evaluate_depths, local_loss
 from lib.model_classical import ClassicalSlimmableNet, bloch_features
 from lib.runner import build_model
@@ -127,6 +127,7 @@ def test_build_model_passes_config_without_overrides():
         build_model({**model_cfg, "architecture": "cu"}, torch.float64)
 
 
+@requires_mnist
 def test_classical_config_tiny_run(tmp_path):
     run_dir = run_config(
         "esqfl_classical.json",

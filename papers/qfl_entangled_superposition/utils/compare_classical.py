@@ -1,6 +1,6 @@
 """Phase 5 comparison table: gate model, MerLin adaptation and classical control.
 
-Applies the protocol frozen in LOG.md ("Phase 5 Comparison Plan"): test top-1
+Applies the protocol frozen in configs/sweeps/phase5_comparison_PLAN.md: test top-1
 accuracy per depth, mean and sample std over seeds 0-4, paired t-test by seed,
 tie tolerance 0.01. A difference is called ``supported`` only if
 ``|diff| > 0.01``, ``p < 0.05`` and ``|diff|`` exceeds the larger seed std of
@@ -352,7 +352,7 @@ def main() -> None:
             )
 
     result = {
-        "protocol": "LOG.md Phase 5 Comparison Plan; test top-1 accuracy, mean +- sample std over seeds 0-4, paired t-test, tie tolerance 0.01, supported iff |diff|>0.01 and p<0.05 and |diff| > larger seed std",
+        "protocol": "configs/sweeps/phase5_comparison_PLAN.md; test top-1 accuracy, mean +- sample std over seeds 0-4, paired t-test, tie tolerance 0.01, supported iff |diff|>0.01 and p<0.05 and |diff| > larger seed std",
         "hardware": {
             "machine": platform.machine(),
             "system": f"{platform.system()} {platform.release()}",

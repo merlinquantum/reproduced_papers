@@ -1,5 +1,5 @@
 {
-  "description": "eSQFL with the paper's Table I settings (alpha=0.1, 17 dB). Original-style run; unspecified values are documented assumptions in LOG.md.",
+  "description": "eSQFL with the paper's Table I settings (alpha=0.1, 17 dB). Original-style run; unspecified values are documented assumptions (README, Deviations and assumptions).",
   "seed": 42,
   "dtype": "float32",
   "outdir": "outdir",
@@ -50,7 +50,7 @@
       "avg_snr_db": 17.0,
       "rate_threshold_sinr": 2.0
     },
-    "_comment_channel": "Paper gives no P, d, beta, W or u; rate_threshold_sinr (u') = 2.0 is a channel-only choice (smallest round value in Corollary 1's regime u' >= 1.618; see results/power_allocation_check.json and LOG.md)."
+    "_comment_channel": "Paper gives no P, d, beta, W or u; rate_threshold_sinr (u') = 2.0 is a channel-only choice (smallest round value in Corollary 1's regime u' >= 1.618; see results/power_allocation_check.json)."
   },
   "logging": {"level": "info", "save_config_snapshot": true}
 }

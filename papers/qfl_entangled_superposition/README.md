@@ -8,7 +8,7 @@
 - Authors: Won Joon Yun, Jae Pyoung Kim, Hankyul Baek, Soyi Jung, Jihong Park, Mehdi Bennis, Joongheon Kim (Korea Univ., Ajou Univ., Deakin Univ., Univ. of Oulu).
 - Venue / year: arXiv preprint arXiv:2212.01732v1 [quant-ph], 4 Dec 2022, the only version found. Parts were presented at IEEE INFOCOM 2022. No journal version or DOI could be confirmed.
 - Link: https://arxiv.org/abs/2212.01732
-- Original repository: none found. The paper, Hugging Face paper page and GitHub searches were checked on 2026-12-03 (see `LOG.md`, Available Resources). All code here is an independent implementation.
+- Original repository: none found. The paper, Hugging Face paper page and GitHub searches were checked on 2026-12-03. All code here is an independent implementation.
 - License and attribution: the paper is distributed under arXiv's license; cite it as below. MNIST: LeCun et al. 1998, distributed without a formal license (CC BY-SA 3.0 per torchvision/TFDS metadata). The code in this folder follows the repository license.
 
 ## Original Paper
@@ -47,7 +47,7 @@
 
 **Not reproduced.** Theorem 1 itself (C7): its strong-convexity assumption does not hold for PQC losses, so only the closed-form power allocation is checked. The barren-plateau conjecture (C8): no entropy thresholds are given.
 
-**Deviations and assumptions.** The paper does not specify the items below; each choice is logged in `LOG.md`:
+**Deviations and assumptions.** The paper does not specify the items below, so each is our choice:
 
 | Item | Paper | This reproduction |
 |---|---|---|
@@ -70,7 +70,7 @@
 
 ```text
 papers/qfl_entangled_superposition/
-├── README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md
+├── README.md, INSIGHTS.md
 ├── requirements.txt, cli.json, notebook.ipynb
 ├── configs/
 │   ├── defaults.json                  # eSQFL, Table I settings (alpha 0.1, 17 dB)
@@ -140,7 +140,7 @@ python utils/aggregate_sweep.py outdir/sweep_<id>_<stamp>                       
 python utils/plot_sweeps.py --main <S2 dir> --regularizer <S3 dir> --power <S4 dir> --label "..." --tag ...
 ```
 
-The other plans are in `configs/sweeps/`, run the same way. The commands for each phase's sweeps are listed in the [Fair Baselines](#fair-baselines) and [Photonic Assessment](#photonic-assessment-and-merlin-extension) sections and in `LOG.md`.
+The other plans are in `configs/sweeps/`, run the same way. The commands for each phase's sweeps are listed in the [Fair Baselines](#fair-baselines) and [Photonic Assessment](#photonic-assessment-and-merlin-extension) sections.
 
 **Outputs.** Every run writes `outdir/run_YYYYMMDD-HHMMSS/` with `config_snapshot.json`, `run.log`, `run_status.json`, `metrics.json` (final and per-round test and validation metrics per depth) and `final_parameters.pt`. A sweep writes `outdir/sweep_<id>_<stamp>/` with `plan.json`, `sweep_status.json`, `sweep.log`, `runs/<candidate>_s<seed>/run_*` and `summary.{json,md,csv}`. Curated copies live in `results/sweeps/`.
 
@@ -172,13 +172,17 @@ The runner refuses options that do not exist for the chosen backend.
 - **Dataset:** MNIST, the original dataset; no substitute.
   - Location: `data/qfl_entangled_superposition/mnist/raw/` (the four IDX `.gz` files; the folder is git-ignored).
   - MD5 sums equal torchvision's.
-- **Acquisition:** copied from the repository's existing MNIST copy:
+- **Acquisition:** from the repository root, download the four files from torchvision's MNIST mirror:
 
   ```bash
-  mkdir -p data/qfl_entangled_superposition/mnist/raw && cp -n data/qfl_decentralized_data/mnist/raw/*.gz data/qfl_entangled_superposition/mnist/raw/
+  mkdir -p data/qfl_entangled_superposition/mnist/raw
+  cd data/qfl_entangled_superposition/mnist/raw
+  for f in train-images-idx3-ubyte.gz train-labels-idx1-ubyte.gz \n           t10k-images-idx3-ubyte.gz t10k-labels-idx1-ubyte.gz; do
+    curl -sSfL --retry 3 -o "$f" "https://ossci-datasets.s3.amazonaws.com/mnist/$f"
+  done
   ```
 
-  Alternative: `torchvision.datasets.MNIST(root='data/qfl_entangled_superposition/mnist', download=True)`.
+  The default run, the MNIST tests and the notebook need these files.
 - **Transformations** (in `lib/data.py`, at load time):
   - Keep classes 0–3: 24,754 training and 4,157 test images.
   - Downsample 28×28 → 4×4 by 7×7 block means. This equals OpenCV INTER_AREA, the paper's inter-area interpolation.
@@ -194,7 +198,7 @@ The runner refuses options that do not exist for the chosen backend.
 **Scope: preliminary.**
 - **Measurement:** every reproduced value is the mean over seeds 0–4 of final-round test top-1 accuracy, or another per-depth metric, on the 4,157-image test split.
 - **Paper values:** single runs read from the paper.
-- **Evidence:** sweep plans, run validation and paired tests are in `LOG.md`; summaries are in `results/sweeps/`.
+- **Evidence:** summaries are in `results/sweeps/`; sweep plans are in `configs/sweeps/*_PLAN.md`.
 - **Three gate-model configurations** are reported:
   - **S2:** paper lr 0.01, uniform init.
   - **S2b:** lr 0.2, uniform init. A deviation, but selected on validation in D2.
@@ -280,7 +284,7 @@ Two single-seed probes (`probe_fidelity*.json`) and a coordinator smoke sweep ar
 
 **Paper baselines (reproduced in Phase 3).** Vanilla QFL (fixed-depth rotation + CNOT PQC, single-message uplink), Vanilla SQNN (same slimmable training with rotation + CNOT layers), IPKD and λ = 0 (regulariser controls), the paper's comparison ν plus uniform and 20 random feasible ν (power allocation), and an ideal-channel eSQFL control. All have 36 parameters and identical data, channel draws, rounds and optimiser, so they are fair for the paper's quantum-vs-quantum claims.
 
-**Advantage axes.** The paper only compares quantum designs: eSQFL vs Vanilla QFL (accuracy under channel and non-IID conditions, C1/C2), CU gates vs entanglement-fixed Vanilla SQNN (C3), IPFD vs IPKD (C4/C6) and optimal vs hand-picked power allocation (C5). Its own baselines are fair for these quantum-vs-quantum questions (same 36 parameters, data, channel, rounds, optimiser) and were reproduced above. It has no classical baseline, so the classical control planned in Phase 1 was added: baseline state `MISSING_OR_UNFAIR` -> implemented and run. Plan frozen before any code or run: `LOG.md`, "Phase 5 Comparison Plan" (read-only copy `configs/sweeps/phase5_comparison_PLAN.md`).
+**Advantage axes.** The paper only compares quantum designs: eSQFL vs Vanilla QFL (accuracy under channel and non-IID conditions, C1/C2), CU gates vs entanglement-fixed Vanilla SQNN (C3), IPFD vs IPKD (C4/C6) and optimal vs hand-picked power allocation (C5). Its own baselines are fair for these quantum-vs-quantum questions (same 36 parameters, data, channel, rounds, optimiser) and were reproduced above. It has no classical baseline, so the classical control planned in Phase 1 was added: baseline state `MISSING_OR_UNFAIR` -> implemented and run. Plan frozen before any code or run: `configs/sweeps/phase5_comparison_PLAN.md`.
 
 **Classical control** (`lib/model_classical.py`, `configs/esqfl_classical.json`, backend `classical`, architecture `ring_residual`): 36 trainable weights (3 blocks x 12), the same data access as the quantum model (a fixed encoder that outputs the Bloch vectors of the gate model's encoded qubits, i.e. the complete encoded product state), blocks coupled in the same ring as the CU gates (`b_{q+1} += tanh(w_{l,q} . b_q) b_q`, identity at zero), readout `a tanh(b_{c,z})` as the counterpart of a⟨Z_c⟩, in-place KL distillation (IPFD needs a quantum state), init N(0, 0.1^2). It runs through the same runner, federated loop, superposition-coded channel and metrics. Fidelity and entanglement entropy are written as `null` for it.
 
@@ -331,7 +335,7 @@ Paired by seed against the classical control (rule frozen in the plan: supported
 
 ## Photonic Assessment and MerLin Extension
 
-**Status: `MERLIN_IMPLEMENTATION`, reduced-scope validation. This is an adaptation, not the paper's model.** Full assessment, plan, amendment and results are in `LOG.md` (Phase 4 sections). The evidence sweep `merlin_main_comparison_rerun` was run under the read-only plan `configs/sweeps/merlin_main_comparison_rerun_PLAN.md`, written before launch. An earlier identical sweep could not be shown to follow its plan; it is superseded, and its results were bit-identical to the re-run.
+**Status: `MERLIN_IMPLEMENTATION`, reduced-scope validation. This is an adaptation, not the paper's model.** The evidence sweep `merlin_main_comparison_rerun` was run under the read-only plan `configs/sweeps/merlin_main_comparison_rerun_PLAN.md`, written before launch. An earlier identical sweep could not be shown to follow its plan; it is superseded, and its results were bit-identical to the re-run.
 
 **Mapping.** The 4-qubit slimmable PQC is mapped to a linear-optical interferometer with 3 photons in 6 modes (input |1,0,1,0,1,0⟩), simulated with MerLin in the full Fock space with photon-number-resolving detection (`lib/model_merlin.py`). The 16 pixels enter as phase shifts between fixed beam-splitter columns. Each of the L = 3 trainable blocks has 12 phases (36 in total, as in Table I) and sub-model l is read out after block l. The eSQFL counterpart (`mzi_mesh`) uses MZI blocks that are exactly the identity at zero phases, the role of the paper's controlled gates; the Vanilla SQNN / Vanilla QFL counterpart (`phase_fixed_mixing`) uses trainable phases followed by fixed beam-splitter mixing that cannot be switched off, like the fixed CNOT ring. Class logits are a(1 − 2⟨n_c⟩) for modes c = 0..3, the photonic counterpart of a⟨Z_c⟩. Superposition coding, aggregation, data, splits, seeds and metrics are unchanged. A direct emulation of the qubits (dual-rail with post-selected CZ gates) was rejected as unrealistic. Collision-free (UNBUNCHED) simulation was rejected because it would post-select away about 60% of events.
 

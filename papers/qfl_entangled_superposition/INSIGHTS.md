@@ -1,6 +1,6 @@
 # Insights — eSQFL (arXiv:2212.01732)
 
-Durable lessons from reproducing a slimmable, entanglement-controlled QFL scheme. These notes are meant for future reproductions of federated, slimmable or early-exit QML papers. Evidence: `LOG.md` and `results/sweeps/`.
+Durable lessons from reproducing a slimmable, entanglement-controlled QFL scheme. These notes are meant for future reproductions of federated, slimmable or early-exit QML papers. Evidence: `results/sweeps/`.
 
 ## Scientific findings
 

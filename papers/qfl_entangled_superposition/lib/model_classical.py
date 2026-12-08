@@ -1,6 +1,6 @@
 """Classical slimmable baseline with 36 parameters. Not part of the paper.
 
-Phase 5 fair classical control (LOG.md, "Phase 5 Comparison Plan"). It answers
+Phase 5 fair classical control (plan: ``configs/sweeps/phase5_comparison_PLAN.md``). It answers
 whether the federated, superposition-coded, multi-depth scheme needs the
 quantum model at this capacity.
 

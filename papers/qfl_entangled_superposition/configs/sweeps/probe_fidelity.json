@@ -1,6 +1,6 @@
 {
   "sweep_id": "probe_fidelity",
-  "purpose": "Exploratory single-seed probe (seed 0, alpha 10, 17 dB, lr 0.2 unless noted) of fidelity-to-full-depth causes logged in LOG.md: initialisation, lambda, teacher gradient, observable scale. Not evidence; used only to choose the grid of a declared multi-seed sweep.",
+  "purpose": "Exploratory single-seed probe (seed 0, alpha 10, 17 dB, lr 0.2 unless noted) of fidelity-to-full-depth causes: initialisation, lambda, teacher gradient, observable scale. Not evidence; used only to choose the grid of a declared multi-seed sweep.",
   "seeds": [
     0
   ],

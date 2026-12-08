@@ -8,7 +8,7 @@ from copy import deepcopy
 import merlin as ml
 import pytest
 import torch
-from common import load_runtime_ready_config
+from common import load_runtime_ready_config, requires_mnist
 from lib.model import evaluate_depths, local_loss
 from lib.model_merlin import NUM_PHOTONS, PhotonicSlimmableQNN
 from lib.runner import build_model
@@ -147,6 +147,7 @@ def test_unknown_photonic_architecture_raises():
         PhotonicSlimmableQNN("cu", 3, 2.0)
 
 
+@requires_mnist
 def test_merlin_config_tiny_run(tmp_path):
     run_dir = run_config(
         "esqfl_merlin.json",

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import numpy as np
 import pytest
-from common import load_runtime_ready_config
+from common import load_runtime_ready_config, requires_mnist
 from lib import data
 
 
@@ -32,6 +32,7 @@ def test_dirichlet_partition_is_disjoint_with_fixed_size_and_alpha_controls_skew
     assert skew(0.1) > skew(10.0) + 0.2
 
 
+@requires_mnist
 def test_dataloader_batch_shape_on_real_mnist():
     cfg = load_runtime_ready_config()
     train = data.build_dataloader(cfg, "train")

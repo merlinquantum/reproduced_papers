@@ -4,7 +4,7 @@ import json
 import os
 from pathlib import Path
 
-from common import PROJECT_DIR
+from common import PROJECT_DIR, requires_mnist
 
 from runtime_lib import run_from_project
 
@@ -20,6 +20,7 @@ def run_config(config_name: str, tmp_path: Path, *extra: str) -> Path:
         os.chdir(original_cwd)
 
 
+@requires_mnist
 def test_reduced_esqfl_run_writes_all_artifacts(tmp_path):
     run_dir = run_config("esqfl_reduced.json", tmp_path)
     for name in ("run.log", "run_status.json", "config_snapshot.json", "metrics.json"):
@@ -31,6 +32,7 @@ def test_reduced_esqfl_run_writes_all_artifacts(tmp_path):
     assert len(metrics["final_test"]["accuracy"]) == 3
 
 
+@requires_mnist
 def test_vanilla_qfl_baseline_runs(tmp_path):
     run_dir = run_config(
         "vanilla_qfl_original.json",

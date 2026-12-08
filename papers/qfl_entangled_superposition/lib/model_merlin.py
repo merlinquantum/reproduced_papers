@@ -1,7 +1,7 @@
 """Photonic (MerLin) adaptation of the slimmable QNN. Not the paper's model.
 
 The gate-model eSQNN of the paper is mapped onto a linear-optical interferometer
-(Phase 4 plan in LOG.md): ``n`` = 3 photons in ``m`` = 6 modes, input
+(Phase 4 plan): ``n`` = 3 photons in ``m`` = 6 modes, input
 ``|1,0,1,0,1,0>``, a fixed encoder of beam-splitter columns and data phase
 shifters, then ``L`` trainable blocks. Sub-model ``l`` is the encoder followed
 by blocks ``1..l`` and is read out after block ``l``, as in the gate model.
@@ -19,8 +19,8 @@ Two block types, 12 phases each (36 parameters for ``L = 3``, as Table I):
   cannot be switched off.
 
 The state is kept in the full Fock space (photon-number-resolving detection):
-collision-free post-selection would discard about 60% of events (LOG.md,
-Phase 4 amendment). The class readout is ``V_c = 1 - 2<n_c>`` for modes
+collision-free post-selection would discard about 60% of events (Phase 4
+amendment). The class readout is ``V_c = 1 - 2<n_c>`` for modes
 ``c = 0..3``, the photonic counterpart of ``Z_c = 1 - 2 n_c``.
 
 Trainable phases are declared to MerLin as *input* parameters so that every

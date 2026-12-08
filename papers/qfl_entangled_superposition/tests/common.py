@@ -5,6 +5,8 @@ import sys
 from copy import deepcopy
 from pathlib import Path
 
+import pytest
+
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 REPO_ROOT = PROJECT_DIR.parent.parent
 for _path in (REPO_ROOT, PROJECT_DIR):
@@ -37,10 +39,34 @@ def load_runtime_ready_config() -> dict:
     return resolve_config_dtypes(cfg)
 
 
+def mnist_available() -> bool:
+    """Whether the four MNIST archives are where the default config looks for them."""
+    from lib import data
+
+    try:
+        mnist_dir = data.resolve_mnist_dir(load_runtime_ready_config())
+    except FileNotFoundError:
+        return False
+    return all(
+        (mnist_dir / name).is_file()
+        for pair in data._IDX_FILES.values()
+        for name in pair
+    )
+
+
+# MNIST is downloaded separately (README, Data), so tests that read it skip on a
+# fresh checkout instead of failing.
+requires_mnist = pytest.mark.skipif(
+    not mnist_available(), reason="MNIST not downloaded (see the README, Data)"
+)
+
+
 __all__ = [
     "PROJECT_DIR",
     "REPO_ROOT",
     "build_project_cli_parser",
     "load_project_defaults",
     "load_runtime_ready_config",
+    "mnist_available",
+    "requires_mnist",
 ]
