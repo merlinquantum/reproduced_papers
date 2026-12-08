@@ -723,7 +723,7 @@ md(r"""
 
 **Remaining uncertainty.** The severe-outage cell was not re-run with tuned learning rates. We do not know which thresholds the authors used.
 
-**Claim impact.** C1 is **unresolved** by the predeclared rule: the sign depends on settings the paper does not give. C5 is not supported.
+**Claim impact.** With our row layout, C1 is **unresolved** by the predeclared rule: the sign depends on settings the paper does not give. With torchquantum's column layout the severe-outage, per-group cell is inconclusive and C1 is **unsupported** (§7b). C5 is not supported under both layouts.
 """)
 
 md(r"""
@@ -902,7 +902,7 @@ md(r"""
 - **The mechanics:** the outage model and the Eq. 14 observable (§4).
 
 **2. What did not reproduce**
-- **C2**, SlimQFL best everywhere / +11.7 %: SlimQFL ties Vanilla QFL and trails tuned classical models by 20-25 pp (§7, §8).
+- **C2**, SlimQFL best everywhere / +11.7 %: SlimQFL ties Vanilla QFL and trails tuned classical models by 20-25 pp with our row layout, and the tuned logistic regression by 14-16 pp with torchquantum's column layout (§7, §7b, §8).
 - **C3**, QNN FL beats Classical FL at about equal parameters: contradicted under equal tuning (§8).
 - **C5**, pole-then-angle beats angle-only training: a tie on the ideal channel (§9c).
 - **The absolute accuracy levels** of Figs. 6-7 with our row-layout encoder (§7, §10). With torchquantum's column layout the −40 dB level comes within about 4-6 pp of the paper (§7b).
@@ -921,7 +921,7 @@ md(r"""
 **5. Reproduction verdict.** **Partially reproduced, with the central claims not supported.**
 - The trends and the pole-only mechanism reproduce.
 - The headline robustness and accuracy claims do not survive a documented protocol, controls and a fair baseline.
-- Reproducibility confidence: MEDIUM. Implementation confidence: MEDIUM. Failure classes: F3 (underspecification), F6 (baseline unfairness), F8 (partly resolved divergence).
+- Reproducibility confidence: MEDIUM. Implementation confidence: MEDIUM. Failure classes: F3 (underspecification), F6 (baseline unfairness), F8 (divergence, resolved by the encoder-layout check, §7b).
 
 **6. Photonic verdict.** A 4-photon, 8-mode MerLin adaptation, with trainable readout beam splitters as the pole group, **preserves** every gate-model verdict (§11). It shows no photonic or quantum advantage on any axis tested.
 
