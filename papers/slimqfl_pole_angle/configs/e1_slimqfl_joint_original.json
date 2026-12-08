@@ -1,0 +1,9 @@
+{
+  "description": "E1 (Fig. 6) mini-MNIST; set --noise-db -40/-30/-20. SlimQFL with joint pole+angle updates for 2L passes (added ablation of pole-to-angle ordering).",
+  "federated": {
+    "method": "slimqfl_joint"
+  },
+  "model": {
+    "kind": "qsnn"
+  }
+}

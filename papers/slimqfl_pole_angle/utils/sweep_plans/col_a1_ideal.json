@@ -1,0 +1,67 @@
+{
+  "sweep_id": "col_a1_ideal",
+  "purpose": "Column-layout rerun (2026-12-08): ideal channel, SlimQFL vs Vanilla QFL, Vanilla QFL 2L and SlimQFL joint (C5). Report-only.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/a1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    },
+    {
+      "config": "configs/a1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    },
+    {
+      "config": "configs/a1_vanilla_qfl_2l_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    },
+    {
+      "config": "configs/a1_slimqfl_joint_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    }
+  ]
+}

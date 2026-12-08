@@ -1,0 +1,193 @@
+{
+  "sweep_id": "e1_std_encoding",
+  "purpose": "Plan amendment (after gap diagnosis G1): E1 with the torchquantum MNIST encoding convention (dataset.feature_scaling = mnist_standardise) for all six E1 methods at -40/-30/-20 dB, plus the S2 severe-outage cell (u_whole 9, -20 dB: Vanilla, SlimQFL algorithm2, SlimQFL per_group). Labelled encoding sensitivity; the predeclared primary protocol (unit scaling, u_whole 8, algorithm2) is unchanged. Report-only.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise"
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise"
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_pole_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise"
+      }
+    },
+    {
+      "config": "configs/e1_classical_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise"
+      }
+    },
+    {
+      "config": "configs/e1_classical_slimfl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise"
+      }
+    },
+    {
+      "config": "configs/e1_logistic_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise"
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise",
+        "channel.u_whole": 9.0
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise",
+        "channel.u_whole": 9.0
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "dataset.feature_scaling": "mnist_standardise",
+        "channel.u_whole": 9.0,
+        "federated.aggregation": "per_group"
+      }
+    }
+  ]
+}

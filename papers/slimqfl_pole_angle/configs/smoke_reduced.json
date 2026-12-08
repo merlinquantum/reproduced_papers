@@ -1,0 +1,10 @@
+{
+  "description": "Reduced smoke config (not evidence): 3 devices, 3 rounds, L 2, B 32.",
+  "federated": {
+    "num_devices": 3
+  },
+  "training": {
+    "epochs": 3,
+    "local_iterations": 2
+  }
+}

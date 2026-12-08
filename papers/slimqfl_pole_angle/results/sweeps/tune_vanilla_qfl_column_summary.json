@@ -1,0 +1,163 @@
+{
+  "aggregation": "mean over seeds 0-2",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 12,
+  "metric": "last10_mean_validation_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.003
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.003",
+      "last10_test_mean": 0.6384091091331889,
+      "last10_test_std": 0.03304803647551014,
+      "metric_mean": 0.6226666666666667,
+      "metric_std": 0.02898798601719908,
+      "metric_values": [
+        0.6437,
+        0.6346999999999999,
+        0.5896000000000001
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.6412476946515917,
+      "test_std": 0.03328174345627649,
+      "test_values": [
+        0.6704354101515516,
+        0.6483040654318017,
+        0.6050036083714218
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.01
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.01",
+      "last10_test_mean": 0.6878678534199342,
+      "last10_test_std": 0.014777108672818477,
+      "metric_mean": 0.6878333333333334,
+      "metric_std": 0.00635793467513879,
+      "metric_values": [
+        0.6911999999999999,
+        0.6918,
+        0.6805000000000001
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.6879961510704836,
+      "test_std": 0.014970755720473052,
+      "test_values": [
+        0.6906422901130623,
+        0.671878758720231,
+        0.7014674043781574
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.03
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.03",
+      "last10_test_mean": 0.7139603881003929,
+      "last10_test_std": 0.015400346860496215,
+      "metric_mean": 0.7038333333333333,
+      "metric_std": 0.028850707674740537,
+      "metric_values": [
+        0.7036,
+        0.7327999999999999,
+        0.6750999999999999
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7142169834014914,
+      "test_std": 0.015833036008568047,
+      "test_values": [
+        0.7017079624729372,
+        0.7320182824152033,
+        0.7089247053163339
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.1
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.1",
+      "last10_test_mean": 0.7241841071285382,
+      "last10_test_std": 0.018979932047909903,
+      "metric_mean": 0.7212999999999999,
+      "metric_std": 0.03836287267658663,
+      "metric_values": [
+        0.7298,
+        0.7546999999999999,
+        0.6794
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7241600513190604,
+      "test_std": 0.018683689504126886,
+      "test_values": [
+        0.713014192927592,
+        0.745730093817657,
+        0.7137358672119317
+      ]
+    }
+  ],
+  "selection": {
+    "best_label": "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.1",
+    "best_metric_mean": 0.7212999999999999,
+    "candidate_filter": {},
+    "highest_observed_label": "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.1",
+    "kind": "argbest",
+    "note": "selected by the predeclared rule",
+    "selected_candidate": {
+      "config": "configs/a1_vanilla_qfl_original.json",
+      "model.encoder_layout": "column",
+      "training.lr": 0.1
+    },
+    "selected_label": "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.1",
+    "tied_labels": [
+      "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.1"
+    ]
+  },
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "successful_runs": 12,
+  "sweep_id": "tune_vanilla_qfl_column",
+  "tie_tolerance": 0.005,
+  "verdict": "COMPLETE SWEEP"
+}

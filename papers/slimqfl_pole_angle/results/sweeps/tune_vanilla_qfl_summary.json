@@ -1,0 +1,159 @@
+{
+  "aggregation": "mean over seeds 0-2",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 12,
+  "metric": "last10_mean_validation_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "training.lr": 0.003
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original training.lr=0.003",
+      "last10_test_mean": 0.5699863683746292,
+      "last10_test_std": 0.06947734798727961,
+      "metric_mean": 0.5802666666666667,
+      "metric_std": 0.06359412970812112,
+      "metric_values": [
+        0.6364,
+        0.5112,
+        0.5932000000000001
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.5704434287547109,
+      "test_std": 0.06942105395751169,
+      "test_values": [
+        0.628097185470291,
+        0.49338465239355306,
+        0.5898484484002887
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "training.lr": 0.01
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original training.lr=0.01",
+      "last10_test_mean": 0.5927592013471253,
+      "last10_test_std": 0.041016022853011654,
+      "metric_mean": 0.6085333333333333,
+      "metric_std": 0.027166584866952472,
+      "metric_values": [
+        0.6229,
+        0.5772,
+        0.6255
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.5929757036324271,
+      "test_std": 0.039871007496696434,
+      "test_values": [
+        0.6134231416887178,
+        0.5470291075294683,
+        0.6184748616790955
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "training.lr": 0.03
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original training.lr=0.03",
+      "last10_test_mean": 0.603039050597386,
+      "last10_test_std": 0.02991970577627374,
+      "metric_mean": 0.6211666666666665,
+      "metric_std": 0.022507850482294707,
+      "metric_values": [
+        0.6350999999999999,
+        0.5952,
+        0.6332000000000001
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.6032395156763691,
+      "test_std": 0.02996501682786836,
+      "test_values": [
+        0.6139042578782776,
+        0.569401010343998,
+        0.6264132788068318
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "training.lr": 0.1
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original training.lr=0.1",
+      "last10_test_mean": 0.6112501002325396,
+      "last10_test_std": 0.01227601529112676,
+      "metric_mean": 0.6241333333333333,
+      "metric_std": 0.005002332789142822,
+      "metric_values": [
+        0.6295,
+        0.6195999999999999,
+        0.6233
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.6118996070884452,
+      "test_std": 0.012684355598896968,
+      "test_values": [
+        0.6105364445513591,
+        0.5999518883810441,
+        0.6252104883329324
+      ]
+    }
+  ],
+  "selection": {
+    "best_label": "a1_vanilla_qfl_original training.lr=0.1",
+    "best_metric_mean": 0.6241333333333333,
+    "candidate_filter": {},
+    "highest_observed_label": "a1_vanilla_qfl_original training.lr=0.03",
+    "kind": "argbest",
+    "note": "selected by the predeclared rule",
+    "selected_candidate": {
+      "config": "configs/a1_vanilla_qfl_original.json",
+      "training.lr": 0.03
+    },
+    "selected_label": "a1_vanilla_qfl_original training.lr=0.03",
+    "tied_labels": [
+      "a1_vanilla_qfl_original training.lr=0.03",
+      "a1_vanilla_qfl_original training.lr=0.1"
+    ]
+  },
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "successful_runs": 12,
+  "sweep_id": "tune_vanilla_qfl",
+  "tie_tolerance": 0.005,
+  "verdict": "COMPLETE SWEEP"
+}

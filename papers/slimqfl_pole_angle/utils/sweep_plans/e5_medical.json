@@ -1,0 +1,83 @@
+{
+  "sweep_id": "e5_medical",
+  "purpose": "E5 (Tables 4-6): Medical MNIST AbdomenCT vs HeadCT, SlimQFL, SlimQFL-Pole, Vanilla QFL, Classical FL at -40/-30/-20 dB; sanity check (proxy). Report-only.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e5_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e5_slimqfl_pole_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e5_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e5_classical_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    }
+  ]
+}

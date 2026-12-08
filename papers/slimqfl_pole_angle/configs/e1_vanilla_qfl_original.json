@@ -1,0 +1,9 @@
+{
+  "description": "E1 (Fig. 6) mini-MNIST; set --noise-db -40/-30/-20. Vanilla QFL (paper): same circuit, pole fixed at 0 (Z readout), L angle passes, whole model at u_whole.",
+  "federated": {
+    "method": "vanilla_qfl"
+  },
+  "model": {
+    "kind": "qsnn"
+  }
+}

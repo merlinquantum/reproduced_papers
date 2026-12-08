@@ -1,0 +1,12 @@
+{
+  "description": "A1 ideal channel (every message received), mini-MNIST. Classical FL (paper baseline; our architecture): MLP 16-3-4 ReLU (67 params), one message at u_whole.",
+  "federated": {
+    "method": "classical_fl"
+  },
+  "model": {
+    "kind": "mlp"
+  },
+  "channel": {
+    "kind": "ideal"
+  }
+}

@@ -1,0 +1,37 @@
+2026-12-07T21:03:10Z [INFO] SWEEP_LOADED | sweep=e1_main | status=COMPLETED
+2026-12-07T21:03:10Z [INFO] SWEEP_LOADED | sweep=a1_ideal | status=COMPLETED
+2026-12-07T21:03:13Z [INFO] SWEEP_LOADED | sweep=s1_sensitivity | status=RUNNING
+2026-12-07T21:03:14Z [INFO] SWEEP_LOADED | sweep=fig7_scaling | status=RUNNING
+2026-12-07T21:03:14Z [INFO] SWEEP_LOADED | sweep=e5_medical | status=RUNNING
+2026-12-07T21:05:25Z [INFO] SWEEP_LOADED | sweep=e1_main | status=COMPLETED
+2026-12-07T21:05:26Z [INFO] SWEEP_LOADED | sweep=a1_ideal | status=COMPLETED
+2026-12-07T21:05:26Z [WARNING] SWEEP_NOT_COMPLETE | sweep=s1_sensitivity | status=RUNNING
+2026-12-07T21:05:26Z [WARNING] SWEEP_NOT_COMPLETE | sweep=fig7_scaling | status=RUNNING
+2026-12-07T21:05:27Z [WARNING] SWEEP_NOT_COMPLETE | sweep=e5_medical | status=RUNNING
+2026-12-07T21:05:27Z [INFO] ARTIFACT_WRITTEN | path=papers/slimqfl_pole_angle/results/results_tables.md
+2026-12-07T21:13:34Z [INFO] SWEEP_LOADED | sweep=e1_main | status=COMPLETED
+2026-12-07T21:13:35Z [INFO] SWEEP_LOADED | sweep=a1_ideal | status=COMPLETED
+2026-12-07T21:13:35Z [INFO] SWEEP_LOADED | sweep=s1_sensitivity | status=COMPLETED
+2026-12-07T21:13:36Z [WARNING] SWEEP_NOT_COMPLETE | sweep=fig7_scaling | status=RUNNING
+2026-12-07T21:13:36Z [WARNING] SWEEP_NOT_COMPLETE | sweep=e5_medical | status=RUNNING
+2026-12-07T21:13:36Z [INFO] ARTIFACT_WRITTEN | path=papers/slimqfl_pole_angle/results/results_tables.md
+2026-12-07T22:26:55Z [INFO] SWEEP_LOADED | sweep=e1_main | status=COMPLETED
+2026-12-07T22:26:55Z [INFO] SWEEP_LOADED | sweep=a1_ideal | status=COMPLETED
+2026-12-07T22:26:57Z [INFO] SWEEP_LOADED | sweep=s1_sensitivity | status=COMPLETED
+2026-12-07T22:26:57Z [INFO] SWEEP_LOADED | sweep=fig7_scaling | status=COMPLETED
+2026-12-07T22:26:58Z [WARNING] SWEEP_NOT_COMPLETE | sweep=e5_medical | status=RUNNING
+2026-12-07T22:26:58Z [INFO] ARTIFACT_WRITTEN | path=papers/slimqfl_pole_angle/results/results_tables.md
+2026-12-07T22:27:57Z [INFO] SWEEP_LOADED | sweep=e1_main | status=COMPLETED
+2026-12-07T22:27:57Z [INFO] SWEEP_LOADED | sweep=a1_ideal | status=COMPLETED
+2026-12-07T22:27:57Z [INFO] SWEEP_LOADED | sweep=s1_sensitivity | status=COMPLETED
+2026-12-07T22:27:57Z [INFO] SWEEP_LOADED | sweep=fig7_scaling | status=COMPLETED
+2026-12-07T22:27:58Z [INFO] SWEEP_LOADED | sweep=e5_medical | status=COMPLETED
+2026-12-07T22:27:58Z [INFO] ARTIFACT_WRITTEN | path=papers/slimqfl_pole_angle/results/results_tables.md
+2026-12-07T22:40:59Z [INFO] SWEEP_LOADED | sweep=e1_main | status=COMPLETED
+2026-12-07T22:41:00Z [INFO] SWEEP_LOADED | sweep=a1_ideal | status=COMPLETED
+2026-12-07T22:41:01Z [INFO] SWEEP_LOADED | sweep=s1_sensitivity | status=COMPLETED
+2026-12-07T22:41:02Z [INFO] SWEEP_LOADED | sweep=s2_severe_outage | status=COMPLETED
+2026-12-07T22:41:02Z [INFO] SWEEP_LOADED | sweep=e1_std_encoding | status=COMPLETED
+2026-12-07T22:41:07Z [INFO] SWEEP_LOADED | sweep=fig7_scaling | status=COMPLETED
+2026-12-07T22:41:09Z [INFO] SWEEP_LOADED | sweep=e5_medical | status=COMPLETED
+2026-12-07T22:41:09Z [INFO] ARTIFACT_WRITTEN | path=papers/slimqfl_pole_angle/results/results_tables.md

@@ -1,0 +1,95 @@
+{
+  "sweep_id": "a1_ideal",
+  "purpose": "A1: ideal channel (every message received): SlimQFL, Vanilla QFL (L and 2L angle passes), SlimQFL joint, SlimQFL-Pole, Classical FL, Classical SlimFL, logistic regression. Separates training-scheme effects (C5) from channel effects. Report-only.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/a1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/a1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/a1_vanilla_qfl_2l_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/a1_slimqfl_joint_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/a1_slimqfl_pole_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/a1_classical_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/a1_classical_slimfl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/a1_logistic_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "sweep_id": "s1_sensitivity",
+  "purpose": "Sensitivity (proxy D2, D3): u_whole in {6, 10} at -30/-20 dB for SlimQFL and Vanilla QFL; per-group aggregation (Eq. 18) for SlimQFL at u_whole 8, -30/-20 dB. Report-only.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.u_whole": [
+          6.0,
+          10.0
+        ],
+        "channel.noise_power_db": [
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.u_whole": [
+          6.0,
+          10.0
+        ],
+        "channel.noise_power_db": [
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -30.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "federated.aggregation": "per_group"
+      }
+    }
+  ]
+}

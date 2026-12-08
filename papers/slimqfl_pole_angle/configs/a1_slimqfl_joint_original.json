@@ -1,0 +1,12 @@
+{
+  "description": "A1 ideal channel (every message received), mini-MNIST. SlimQFL with joint pole+angle updates for 2L passes (added ablation of pole-to-angle ordering).",
+  "federated": {
+    "method": "slimqfl_joint"
+  },
+  "model": {
+    "kind": "qsnn"
+  },
+  "channel": {
+    "kind": "ideal"
+  }
+}

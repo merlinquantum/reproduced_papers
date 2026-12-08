@@ -1,0 +1,158 @@
+{
+  "aggregation": "mean over seeds 0-2",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 12,
+  "metric": "last10_mean_validation_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/a1_classical_fl_classical.json",
+        "training.lr": 0.003
+      },
+      "expected_runs": 3,
+      "label": "a1_classical_fl_classical training.lr=0.003",
+      "last10_test_mean": 0.3686232058375431,
+      "last10_test_std": 0.09844244591613494,
+      "metric_mean": 0.3639333333333334,
+      "metric_std": 0.09324834225514866,
+      "metric_values": [
+        0.36739999999999995,
+        0.269,
+        0.45540000000000014
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.3695774196135033,
+      "test_std": 0.0988229322852724,
+      "test_values": [
+        0.36516718787587205,
+        0.2730334375751744,
+        0.4705316333894636
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_classical_fl_classical.json",
+        "training.lr": 0.01
+      },
+      "expected_runs": 3,
+      "label": "a1_classical_fl_classical training.lr=0.01",
+      "last10_test_mean": 0.5161013551439338,
+      "last10_test_std": 0.2177971811820539,
+      "metric_mean": 0.5219,
+      "metric_std": 0.22157258404414565,
+      "metric_values": [
+        0.6148,
+        0.269,
+        0.6819
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.5172800898083554,
+      "test_std": 0.21907240606844025,
+      "test_values": [
+        0.5823911474621121,
+        0.2730334375751744,
+        0.6964156843877797
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_classical_fl_classical.json",
+        "training.lr": 0.03
+      },
+      "expected_runs": 3,
+      "label": "a1_classical_fl_classical training.lr=0.03",
+      "last10_test_mean": 0.7047871060861198,
+      "last10_test_std": 0.1981193868102882,
+      "metric_mean": 0.7108333333333333,
+      "metric_std": 0.1872454360814525,
+      "metric_values": [
+        0.7807000000000001,
+        0.49870000000000003,
+        0.8530999999999999
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7077219148424344,
+      "test_std": 0.1959932960342403,
+      "test_values": [
+        0.7693047871060861,
+        0.4883329324031754,
+        0.8655280250180418
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_classical_fl_classical.json",
+        "training.lr": 0.1
+      },
+      "expected_runs": 3,
+      "label": "a1_classical_fl_classical training.lr=0.1",
+      "last10_test_mean": 0.7623847325795846,
+      "last10_test_std": 0.1952147426798038,
+      "metric_mean": 0.7619333333333334,
+      "metric_std": 0.1928696537388226,
+      "metric_values": [
+        0.8683,
+        0.5393,
+        0.8782
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7626493464838425,
+      "test_std": 0.19453377506147274,
+      "test_values": [
+        0.8688958383449603,
+        0.5381284580226124,
+        0.8809237430839548
+      ]
+    }
+  ],
+  "selection": {
+    "best_label": "a1_classical_fl_classical training.lr=0.1",
+    "best_metric_mean": 0.7619333333333334,
+    "candidate_filter": {},
+    "highest_observed_label": "a1_classical_fl_classical training.lr=0.1",
+    "kind": "argbest",
+    "note": "selected by the predeclared rule",
+    "selected_candidate": {
+      "config": "configs/a1_classical_fl_classical.json",
+      "training.lr": 0.1
+    },
+    "selected_label": "a1_classical_fl_classical training.lr=0.1",
+    "tied_labels": [
+      "a1_classical_fl_classical training.lr=0.1"
+    ]
+  },
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "successful_runs": 12,
+  "sweep_id": "tune_classical_fl",
+  "tie_tolerance": 0.005,
+  "verdict": "COMPLETE SWEEP"
+}

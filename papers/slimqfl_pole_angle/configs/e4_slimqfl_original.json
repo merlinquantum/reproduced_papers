@@ -1,0 +1,9 @@
+{
+  "description": "E4 (Fig. 7) SlimQFL at sigma^2 = -20 dB (only value stated in Fig. 7), B in {4,8,16,32} via --batch-size.",
+  "federated": {
+    "method": "slimqfl"
+  },
+  "channel": {
+    "noise_power_db": -20.0
+  }
+}
