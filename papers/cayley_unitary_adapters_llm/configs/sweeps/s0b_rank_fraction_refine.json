@@ -1,6 +1,6 @@
 {
     "sweep_id": "s0b_rank_fraction_refine",
-    "description": "S0b refinement (pre-registered rule, LOG.md 'S0b plan'): the coarse grid's best (rho 0.95) is ratio 5.0e4, far beyond 5%; the target ratio 1.4651 lies between rho 0.95 and rho 1.0 (exact reconstruction, ratio 1 by test). rho in 0.01 steps strictly between them.",
+    "description": "S0b refinement (pre-registered rule): the coarse grid's best (rho 0.95) is ratio 5.0e4, far beyond 5%; the target ratio 1.4651 lies between rho 0.95 and rho 1.0 (exact reconstruction, ratio 1 by test). rho in 0.01 steps strictly between them.",
     "selection": {
         "metric": "degradation.abs_log_ratio_error",
         "direction": "minimize",

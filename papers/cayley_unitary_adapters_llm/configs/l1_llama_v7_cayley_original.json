@@ -1,5 +1,5 @@
 {
-    "description": "L1 / C1 paper settings (ED Table 5 row 2): Llama-3.1-8B-Instruct, 2-qubit sign-constrained CUA on layer-7 v_proj (1,024 blocks, 6,144 params, float64), self-distillation teacher (LOG.md R10), 1 epoch x 2B tokens, seq 4096, effective batch 128, lr 1e-4, 500 warmup. Reference only: needs the full corpus and weeks of L4 time. Run l1_llama_v7_cayley_reduced.json instead.",
+    "description": "L1 / C1 paper settings (ED Table 5 row 2): Llama-3.1-8B-Instruct, 2-qubit sign-constrained CUA on layer-7 v_proj (1,024 blocks, 6,144 params, float64), self-distillation teacher, 1 epoch x 2B tokens, seq 4096, effective batch 128, lr 1e-4, 500 warmup. Reference only: needs the full corpus and weeks of L4 time. Run l1_llama_v7_cayley_reduced.json instead.",
     "experiment": {
         "id": "l1_llama_v7_cayley_original",
         "kind": "train_adapter",

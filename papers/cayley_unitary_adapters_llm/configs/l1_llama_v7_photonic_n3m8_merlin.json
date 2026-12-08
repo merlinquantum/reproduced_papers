@@ -72,7 +72,7 @@
         "emulation_variants": [],
         "_comment_max_length": "lm-eval window 4,096 reproduces the paper's base Llama WikiText PPL 8.877 (outdir/run_20261201-164337: 8.87797); full-document windows do not fit on the L4.",
         "curve_every_steps": 50,
-        "_comment_curve_every_steps": "Learning curve: WikiText-2 validation word PPL every 50 optimizer steps (about 2 min each); never used to stop or select (LOG.md, 2026-12-02).",
+        "_comment_curve_every_steps": "Learning curve: WikiText-2 validation word PPL every 50 optimizer steps (about 2 min each); never used to stop or select.",
         "photonic_variants": [
             {
                 "name": "shots_8192",
@@ -87,7 +87,7 @@
                 "seed": 0
             }
         ],
-        "_comment_photonic_variants": "Photonic rows (simulated): ideal chip + 8,192 PNR shots; and phase imprecision 0.01 rad (resampled per forward pass) + 8,192 shots. Ideal amplitude-encoded state preparation is assumed (LOG.md Phase 4 plan)."
+        "_comment_photonic_variants": "Photonic rows (simulated): ideal chip + 8,192 PNR shots; and phase imprecision 0.01 rad (resampled per forward pass) + 8,192 shots. Ideal amplitude-encoded state preparation is assumed."
     },
     "outputs": {
         "save_adapter": true

@@ -12,7 +12,7 @@ replaces the block family:
 
 * a block of ``d = C(m + n - 1, n)`` activations is amplitude-encoded into
   ``n`` photons in ``m`` modes, one amplitude per Fock basis state (ideal state
-  preparation is assumed, see LOG.md "Phase 4 Adaptation Plan");
+  preparation is assumed);
 * a trainable ``m``-mode MZI mesh (``CircuitBuilder.add_entangling_layer``,
   ``m (m - 1)`` phases) acts on it; multi-photon interference turns these
   phases into a unitary on the ``d``-dim Fock space;
@@ -256,7 +256,7 @@ class PhotonicBlockDiagonal(nn.Module):
             if shots > 0:
                 # PNR photon counting = a multinomial over the Fock outcomes.
                 # The exact binomial-chain sampler replaces QuantumLayer(shots=)
-                # (same statistics, about 6,000x faster; LOG.md Phase 4 amendment).
+                # (same statistics, about 6,000x faster).
                 counts = sample_shot_histogram(
                     probabilities.clamp_min(0.0),
                     shots,

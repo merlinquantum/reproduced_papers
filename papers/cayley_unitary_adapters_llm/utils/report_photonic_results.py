@@ -34,7 +34,7 @@ SCOPE_LABEL = (
     "Phase 4 MerLin adaptation · simulated (no QPU) · ideal amplitude-encoded state preparation · "
     "reduced budget (10M tokens) · 1 training seed · lr 2.5e-3 (diagnostic)"
 )
-# Pre-registered in LOG.md "Phase 4 Adaptation Plan".
+# Pre-registered in the Phase 4 adaptation plan.
 PRESERVE_GAIN = 0.005
 COMPARABLE_POINTS = 0.003
 SCALING_TIE_POINTS = 0.002
@@ -245,7 +245,7 @@ def render_markdown(report: dict) -> str:
             cells.append(f"{value:.2f}" if isinstance(value, float) else str(value))
         lines.append(f"| {key} | " + " | ".join(cells) + " |")
     readings = report["readings"]
-    lines += ["", "## Pre-registered readings (LOG.md Phase 4 Adaptation Plan)", ""]
+    lines += ["", "## Pre-registered readings (Phase 4 adaptation plan)", ""]
     lines.append(
         f"- Reference gain (Cayley 2Q, same protocol): {100 * readings['reference_gain']:.2f}%."
     )

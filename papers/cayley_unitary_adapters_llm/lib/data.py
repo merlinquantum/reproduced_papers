@@ -3,7 +3,7 @@
 The paper trains on a 2B-token web/instruction mix (Methods, "Training
 procedure"). We rebuild the same 10-source mix from one pinned shard per
 source under ``data/cayley_unitary_adapters_llm/training_mix/`` (reduced
-scope, LOG.md Data Acquisition Log) at the paper's weights:
+scope) at the paper's weights:
 
 38% FineWeb-Edu, 22% Wikipedia-en, 20% DCLM-Edu, 7% smoltalk, 4% FineMath,
 3% UltraChat-200K, 2% Cosmopedia v2, 2% Infi(MM)-WebMath, 1% SQuAD,
@@ -20,7 +20,7 @@ in-training loss monitoring; WikiText and the benchmarks are evaluated
 through lm-eval (``lib/evaluation.py``).
 
 Text rendering of structured sources is not specified by the paper
-(LOG.md R9) and is inferred here: chat data as ``User:``/``Assistant:``
+and is inferred here: chat data as ``User:``/``Assistant:``
 turns (SmolLM2-135M has no chat template), SQuAD as context + question +
 answer, BoolQ as passage + question + yes/no.
 """

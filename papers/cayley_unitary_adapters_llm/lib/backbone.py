@@ -3,7 +3,7 @@
 Site names follow the Hugging Face Llama module tree:
 ``model.layers.{i}.self_attn.{q,k,v,o}_proj`` and
 ``model.layers.{i}.mlp.{gate,up,down}_proj`` with 0-based layer indices
-(LOG.md R8: "7th attention layer" is taken as ``model.layers.7`` by default).
+("7th attention layer" is taken as ``model.layers.7`` by default).
 """
 
 from __future__ import annotations
@@ -207,7 +207,7 @@ class Teacher:
     ``kind="hf"`` loads a separate frozen model (uncompressed SmolLM2-135M for
     the compressed-backbone study). ``kind="self_without_adapters"`` reuses the
     student's frozen weights with adapters bypassed (Llama: the "original
-    model" is the unmodified backbone, LOG.md R10), which avoids a second copy
+    model" is the unmodified backbone), which avoids a second copy
     of the 8B weights. ``kind="none"`` disables distillation.
     """
 

@@ -119,7 +119,7 @@ def _initial_status(cfg: dict, run_dir: Path, config_path: Path) -> dict:
                 f"benchmarks: wikitext {require(eval_cfg, 'wikitext_split')} and others",
             ],
             "preprocessing": "backbone tokenizer, EOS-separated documents, packed to data.seq_len",
-            "subset": "reduced-scope mix (data.total_tokens), see LOG.md Data Acquisition Log",
+            "subset": "reduced-scope mix (data.total_tokens), see README Data section",
         },
         "selection": {
             "name": "wikitext word_perplexity",
@@ -324,7 +324,7 @@ def _train_adapter_experiment(cfg: dict, run_dir: Path, metrics: dict) -> None:
         learning_curve: list[dict] = []
 
         def record_learning_curve(step: int) -> bool:
-            # Learning-curve check (LOG.md "S2 learning-curve plan"): WikiText-2
+            # Learning-curve check: WikiText-2
             # validation word PPL during training, never used to stop or select.
             if step % int(curve_every_steps) != 0:
                 return False
@@ -412,7 +412,7 @@ def _train_adapter_experiment(cfg: dict, run_dir: Path, metrics: dict) -> None:
     photonic_variants = require(eval_cfg, "photonic_variants")
     if photonic_variants:
         # Phase 4 MerLin adaptation: interferometer noise and finite-shot photon
-        # counting, evaluation only (LOG.md "Phase 4 Adaptation Plan").
+        # counting, evaluation only.
         from .photonic_adapter_merlin import (
             PhotonicEvaluation,
             set_photonic_evaluation,
@@ -451,7 +451,7 @@ def _record_degradation(metrics: dict, compression_cfg: dict) -> None:
     """Store compressed / original WikiText word PPL and its distance to target.
 
     The substitute backbone is tuned to the paper's degradation ratio
-    (35.31 / 24.10, LOG.md "S0 result"); ``target_ppl_ratio`` is optional so
+    (35.31 / 24.10); ``target_ppl_ratio`` is optional so
     the parameter-matched S0 config keeps working without it.
     """
     try:
@@ -540,7 +540,7 @@ def _heal_backbone_experiment(cfg: dict, run_dir: Path, metrics: dict) -> None:
     parameters and the paper's WikiText degradation (35.31 / 24.10). All
     low-rank factors are trained against the frozen original model (teacher)
     on the training mix; embeddings and norms stay frozen. Pre-registered
-    stopping rule (LOG.md "S0c plan"): at every held-out evaluation the
+    stopping rule: at every held-out evaluation the
     WikiText-2 *validation* word PPL is measured, and healing stops at the
     first evaluation whose ratio to the original's validation PPL is
     <= ``healing.target_ppl_ratio``. The factors at that step are saved and
@@ -548,7 +548,7 @@ def _heal_backbone_experiment(cfg: dict, run_dir: Path, metrics: dict) -> None:
 
     ``healing.export_when_target_missed`` decides what happens when the full
     budget ends above the target: True exports the factors at the end of the
-    budget anyway (user decision 2026-11-27, LOG.md "S0c result"), False
+    budget anyway (user decision 2026-11-27), False
     keeps them only in the run directory. Every
     ``healing.checkpoint_every_steps`` optimizer steps (checked at the
     held-out evaluations) the current factors are written to

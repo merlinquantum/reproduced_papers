@@ -1,6 +1,6 @@
 {
     "sweep_id": "s2_lr_tuning",
-    "description": "S2 learning-rate tuning (fair-baseline tuning protocol, amended 2026-11-30): 4 single-layer adapters on layer 9 up_proj of the healed substitute backbone x 5 learning rates, seed 0, 20M tokens each, WikiText-2 validation split. Selection per method. Plan: LOG.md 'S2 plan'.",
+    "description": "S2 learning-rate tuning (fair-baseline tuning protocol, amended 2026-11-30): 4 single-layer adapters on layer 9 up_proj of the healed substitute backbone x 5 learning rates, seed 0, 20M tokens each, WikiText-2 validation split. Selection per method.",
     "selection": {
         "metric": "after_training.wikitext_validation.word_perplexity",
         "direction": "minimize",

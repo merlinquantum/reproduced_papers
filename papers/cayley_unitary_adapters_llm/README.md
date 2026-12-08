@@ -5,11 +5,7 @@ Verdict in one line: random-map controls reproduced; the Llama adapter gain is r
 of its size with a matched optimizer allowance) but a classical LoRA of similar size gains more; the SmolLM2 results
 are not reproduced on our substitute backbone. Single training seed throughout: `preliminary`.
 
-**Workflow records kept outside the repository.** The reproduction log (`LOG.md`: plans, pre-registered decision
-rules, run ledger, audits), `FEEDBACK.md`, `CONFLUENCE.md` and `VISITED_URLS.md` are local working files and are not
-tracked, by repository convention (`.gitignore`). References to `LOG.md` in this README, the code comments, the configs,
-the notebook and `results/` point to that local log. The evidence behind every reported number is in this README,
-`results/` and `notebook.ipynb`.
+The evidence behind every reported number is in this README, `results/` and `notebook.ipynb`.
 
 ## Reference and Attribution
 
@@ -38,7 +34,7 @@ executed on an IBM Heron r2 QPU by amplitude encoding. Claimed results: Llama
 CompactifAI-compressed SmolLM2-135M, perplexity improves monotonically with
 block size, and a hardware-noise phase transition appears between 2 and 3
 qubits. The authors state that the 2-qubit circuits are classically simulable; their case for quantum hardware is a
-parameter-scaling argument for larger blocks. `LOG.md` (Claim Inventory C1-C14) lists every claim.
+parameter-scaling argument for larger blocks. The claims are numbered C1-C14 below.
 
 ## Reproduction Scope, Claims, and Deviations
 
@@ -57,7 +53,7 @@ Added beyond the paper:
   SmolLM2 adapter families. The paper compares only with the unadapted model.
 - **A MerLin photonic adaptation** (an adaptation, not the paper's method).
 
-Main deviations (full list in `LOG.md`, R1-R19 and A1-A11):
+Main deviations:
 - **Substitute SmolLM2 backbone.** 2.57x degradation vs the paper's 1.47x.
 - **Reduced token budgets.** At most 100M tokens on SmolLM2; 10M on Llama, with an 8x smaller batch.
 - **Diagnostic learning rate on Llama.** lr 2.5e-3 matches the paper's optimizer movement allowance (gap diagnosis
@@ -71,7 +67,7 @@ Main deviations (full list in `LOG.md`, R1-R19 and A1-A11):
 
 ```text
 papers/cayley_unitary_adapters_llm/
-|-- README.md, INSIGHTS.md, ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md
+|-- README.md, INSIGHTS.md
 |-- requirements.txt, cli.json, notebook.ipynb
 |-- configs/            defaults.json, s0*/s2*/l1* experiment configs, *_merlin.json, sweeps/*.json
 |-- lib/                adapters.py (CUA, controls, LoRA, diagonal, unconstrained, QPU emulation),
@@ -100,6 +96,8 @@ python implementation.py --paper cayley_unitary_adapters_llm --help
 
 # Smoke run (~1.5 min on CPU): original SmolLM2-135M, one 2-qubit adapter,
 # 60K training tokens, WikiText limited to 2 documents. Not a result.
+# Needs the first data download (4.55 GB, see Data); without it the run stops
+# with a message pointing there.
 python implementation.py --paper cayley_unitary_adapters_llm --config configs/defaults.json
 
 # From inside papers/cayley_unitary_adapters_llm
@@ -143,7 +141,7 @@ python report_photonic_results.py --reference-run ../outdir/run_20261203-131612 
 python utils/report_comparison.py --llama cayley_2q=outdir/run_20261203-131612 \
   --llama lora_r1=outdir/run_20261207-101354 --llama diagonal=outdir/run_20261207-143905 \
   --llama photonic_n2m8=outdir/run_20261204-103510 --llama photonic_n3m8=outdir/run_20261204-195012 \
-  --dropped "unconstrained=GPU budget, LOG.md amendment 2026-12-07" \
+  --dropped "unconstrained=GPU budget, amendment 2026-12-07" \
   --rescore-sweep-dir outdir/sweep_s2_lr_tuning_rescore_float32 --results-dir results
 ```
 
@@ -186,8 +184,8 @@ they stop at the cache build because only ~130M tokens were downloaded.
 Data and model weights go under `data/cayley_unitary_adapters_llm/` (resolved
 via `runtime_lib.data_paths.paper_data_dir`). Every file is pinned to a Hugging
 Face revision and checked by size and hash; the tracked manifests
-`data/cayley_unitary_adapters_llm/sources/acquisition_manifest{,_llama}.tsv` (and the local `LOG.md`, Data Acquisition Log)
-has the full list with revisions and licences.
+`data/cayley_unitary_adapters_llm/sources/acquisition_manifest{,_llama}.tsv`
+have the full list with revisions and licences.
 
 | Path under `data/cayley_unitary_adapters_llm/` | Source | Status |
 |---|---|---|
@@ -195,10 +193,15 @@ has the full list with revisions and licences.
 | `wikitext-2-raw-v1/` | `EleutherAI/wikitext_document_level` (the copy lm-eval's `wikitext` task loads) | downloaded, original |
 | `eval_benchmarks/{lambada_openai,boolq,hellaswag,mmlu,triviaqa_rc_nocontext,gsm8k}/` | lm-eval dataset repos; BoolQ from `google/boolq` instead of lm-eval's `aps/super_glue` copy | downloaded, full evaluation splits |
 | `training_mix/<source>/` | One pinned shard from each of the paper's 10 training sources (FineWeb-Edu, Wikipedia-en 20231101, DCLM-Edu, smoltalk, FineMath-3+, UltraChat-200K, Cosmopedia v2, InfiWebMath-3+, SQuAD, BoolQ-train) | downloaded, **reduced scope** (4.5 GB; enough for ~130M training tokens at the paper's mix weights without reusing any document, vs. 2B tokens in the paper) |
-| `../cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct/` (separate folder, see LOG.md) | `NousResearch/Meta-Llama-3.1-8B-Instruct` @ `d10aef79`, an ungated copy the user authorised in place of gated `meta-llama/Llama-3.1-8B-Instruct` (Llama 3.1 Community License) | downloaded (16.06 GB), **third-party copy**: weights are hash-identical to the official repo; `tokenizer_config.json` differs |
+| `../cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct/` (separate folder) | `NousResearch/Meta-Llama-3.1-8B-Instruct` @ `d10aef79`, an ungated copy the user authorised in place of gated `meta-llama/Llama-3.1-8B-Instruct` (Llama 3.1 Community License) | downloaded (16.06 GB), **third-party copy**: weights are hash-identical to the official repo; `tokenizer_config.json` differs |
 | `substitute-backbone-smollm2/` (built by the S0 run) | Our own compression of `smollm2-135m/` to ~94.8M params, replacing the private CompactifAI "SuperFly" model | **substitute-backbone**, built by `configs/s0_compress_smollm2_original.json` |
 
-Re-download or resume (from the repository root):
+Download, or resume an interrupted download, from the repository root. The first
+manifest (4.55 GB: training mix 4.25 GB, SmolLM2-135M 272 MB, evaluation
+benchmarks 21 MB, WikiText-2 7.5 MB) is all that `configs/defaults.json`, the
+tests and the notebook need; the Llama manifest is only for the `l1_llama_*`
+configs. The script needs `curl` and `shasum` (or `git`) and checks every file's
+size and hash.
 
 ```bash
 bash data/cayley_unitary_adapters_llm/sources/download_manifest.sh \
@@ -307,7 +310,7 @@ Classical adapters were trained on the same site with the identical protocol:
 - 151 steps; lr 2.5e-3 for every system (the same AdamW movement allowance; no method tuned); seed 0;
 - all on the same NVIDIA L4.
 
-The plan was frozen before any baseline ran (`LOG.md` "Phase 5 Comparison Plan"). The unconstrained 4x4 baseline was
+The plan was frozen before any baseline ran. The unconstrained 4x4 baseline was
 dropped for GPU budget by a dated amendment, before any result was seen.
 
 | system | role | params | WikiText-2 test change | tokens/s | run time | run |
@@ -335,7 +338,7 @@ With the pre-registered 0.2-point tie band (single seed, so no statistical claim
 | C4 (gain specific to learned Cayley; random maps degrade) | random-map degradation reproduced; structure-specific gain unresolved (no trained adapter improves the substitute) |
 | C7 (2Q noise benign) | partially supported (Llama, simulation only) |
 | C14 (864-param adapter lowers SmolLM2 PPL) | not reproduced (substitute backbone) |
-| C2, C3, C5, C6, C8-C12 | unresolved: experiments not run (see `LOG.md` "Claim outcomes after Phase 3") |
+| C2, C3, C5, C6, C8-C12 | unresolved: experiments not run |
 
 No quantum or photonic advantage is claimed: every adapter compared here is classically simulable, and the comparison
 is about adaptation quality per parameter.

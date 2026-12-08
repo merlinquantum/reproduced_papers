@@ -5,8 +5,7 @@ Cayley Unitary Adapter (CUA, paper eqs. 1, 2 and 5)
 A block-diagonal orthogonal matrix ``Q = ⊕_i Q_i`` acts on the input of a
 frozen projection ``W``. Each ``b x b`` block is the Cayley transform of a
 real skew-symmetric matrix ``K_i`` with ``b(b-1)/2`` free parameters (the
-upper triangle; the paper writes ``n(n-1)/2`` with ``n`` the block size, see
-LOG.md X5)::
+upper triangle; the paper writes ``n(n-1)/2`` with ``n`` the block size)::
 
     Q_i = (I - K_i / 2) (I + K_i / 2)^{-1}
 
@@ -29,7 +28,7 @@ from ``shots`` multinomial samples of ``|(Q x_n)_k|^2 / ||x_n||^2``, optionally
 after a global depolarising channel of strength ``lambda`` and independent
 per-qubit readout flips. Emulation is evaluation-only (non-differentiable).
 
-Classical baselines planned in LOG.md "Fair Baseline Plan": LoRA, diagonal
+Classical baselines planned for the fair comparison: LoRA, diagonal
 input scale, the unconstrained block-diagonal adapter and fixed (untrained)
 controls from Extended Data Table 2.
 """
@@ -88,7 +87,7 @@ def block_layout(dim: int, block_size: int | str) -> tuple[int, int]:
     -------
     tuple of int
         Block size and number of blocks. When ``b`` does not divide ``dim``
-        the input is zero-padded to ``n_blocks * b`` (LOG.md R5).
+        the input is zero-padded to ``n_blocks * b``.
     """
     if block_size == "full":
         return dim, 1
@@ -571,7 +570,7 @@ def build_adapted_linear(
         )
         init_skew_std = float(adapter_cfg["init_skew_std"])
         if init_skew_std > 0:
-            # Known-answer diagnostic only (LOG.md, 2026-12-03): start from a
+            # Known-answer diagnostic only: start from a
             # random rotation so training has a reachable target (K = 0).
             generator = torch.Generator().manual_seed(
                 int(adapter_cfg["fixed_seed"]) + 1000 * site_index

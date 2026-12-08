@@ -1,6 +1,6 @@
 {
     "sweep_id": "s2_lr_tuning_rescore_float32",
-    "description": "Phase 5 float32 re-scoring of the 20 S2 Sweep A adapters (LOG.md 'Phase 5 Comparison Plan'): each candidate re-runs its Sweep A command with --epochs 0 --adapter-state <its saved adapter_state.safetensors>; the run scores the untrained substitute backbone, loads the saved adapter and scores it, both on WikiText-2 validation with float32 log-likelihood sums. No training. Rule as in Sweep A (reported per method; a gain needs a change below -0.5%).",
+    "description": "Phase 5 float32 re-scoring of the 20 S2 Sweep A adapters: each candidate re-runs its Sweep A command with --epochs 0 --adapter-state <its saved adapter_state.safetensors>; the run scores the untrained substitute backbone, loads the saved adapter and scores it, both on WikiText-2 validation with float32 log-likelihood sums. No training. Rule as in Sweep A (reported per method; a gain needs a change below -0.5%).",
     "selection": {
         "metric": "after_training.wikitext_validation.word_perplexity",
         "direction": "minimize",

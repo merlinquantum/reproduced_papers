@@ -1,6 +1,6 @@
 """Phase 5 comparison table (Llama adapters + SmolLM2 float32 re-scoring), from run artifacts only.
 
-Applies the frozen rule of LOG.md "Phase 5 Comparison Plan": per run, the relative
+Applies the frozen Phase 5 comparison rule: per run, the relative
 change of WikiText-2 word PPL after training vs the same run's untrained value;
 single seed per system (no aggregation); two systems are separated only when
 their gains differ by more than 0.2 percentage points. Paper-reported values are

@@ -1,5 +1,5 @@
 {
-    "description": "S2 learning-curve check (user decision 2026-12-01, LOG.md 'S2 learning-curve plan'): the S2 Cayley 2Q adapter on layer 9 up_proj with the student and teacher in float32 (removes the bfloat16 rounding floor seen in Sweep A), 100M training tokens (763 steps, 5x Sweep A), lr 3e-3, WikiText-2 validation word PPL recorded every 50 steps. Diagnostic only: decides whether a larger budget separates methods; never used for lr selection.",
+    "description": "S2 learning-curve check (user decision 2026-12-01): the S2 Cayley 2Q adapter on layer 9 up_proj with the student and teacher in float32 (removes the bfloat16 rounding floor seen in Sweep A), 100M training tokens (763 steps, 5x Sweep A), lr 3e-3, WikiText-2 validation word PPL recorded every 50 steps. Diagnostic only: decides whether a larger budget separates methods; never used for lr selection.",
     "experiment": {
         "id": "s2_curve_cayley_fp32",
         "kind": "train_adapter",

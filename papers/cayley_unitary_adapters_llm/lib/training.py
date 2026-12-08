@@ -7,12 +7,12 @@ Loss (Methods, "Training procedure")::
 ``L_CE`` is next-token cross-entropy on every position. ``L_KD`` is the KL
 divergence ``KL(softmax(t/T) || softmax(s/T))`` between teacher and student
 logits, multiplied by ``T**2`` (standard Hinton scaling; the paper does not
-state the scaling, LOG.md Phase 2 assumptions) and averaged over positions
+state the scaling) and averaged over positions
 whose *target* token is not EOS. The paper's collator keeps EOS in the CE loss
 and masks it in the distillation loss; with packed sequences there is no
 padding, so this mask is the only one applied.
 
-Optimiser (not stated in the paper, LOG.md R2): AdamW on adapter parameters
+Optimiser (not stated in the paper): AdamW on adapter parameters
 only, linear warmup then linear decay to zero.
 
 Memory (Llama-3.1-8B on a 23 GB L4): ``training.loss_chunk_positions`` computes

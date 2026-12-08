@@ -1,5 +1,5 @@
 {
-    "description": "S0b: substitute compressed SmolLM2 matched to the paper's degradation instead of its parameter count (user decision 2026-11-26, LOG.md 'S0 result'). Truncated SVD of all 210 projections keeping a uniform share rho of each full rank, no healing, bf16; full WikiText-2 test word PPL of original and compressed model. rho is chosen by the sweep configs/sweeps/s0b_rank_fraction.json (closest compressed/original PPL ratio to 35.31/24.10 = 1.4651). Export is off here; the selected run's backbone/ is copied to data/cayley_unitary_adapters_llm/substitute-backbone-smollm2/.",
+    "description": "S0b: substitute compressed SmolLM2 matched to the paper's degradation instead of its parameter count (user decision 2026-11-26). Truncated SVD of all 210 projections keeping a uniform share rho of each full rank, no healing, bf16; full WikiText-2 test word PPL of original and compressed model. rho is chosen by the sweep configs/sweeps/s0b_rank_fraction.json (closest compressed/original PPL ratio to 35.31/24.10 = 1.4651). Export is off here; the selected run's backbone/ is copied to data/cayley_unitary_adapters_llm/substitute-backbone-smollm2/.",
     "experiment": {
         "id": "s0b_compress_smollm2_degradation",
         "kind": "compress_backbone",

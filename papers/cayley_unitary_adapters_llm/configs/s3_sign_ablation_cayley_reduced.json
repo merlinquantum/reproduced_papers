@@ -1,5 +1,5 @@
 {
-    "description": "S3 / C5 reduced budget: 2-qubit CUA on 9 v_proj layers (layers 4-12, choice recorded as LOG.md R6) of the compressed SmolLM2, trained with the sign readout and evaluated exactly and with QPU-emulated magnitudes at 1,024-16,384 shots. Variants: --readout abs (non-negative output) and --readout linear.",
+    "description": "S3 / C5 reduced budget: 2-qubit CUA on 9 v_proj layers (layers 4-12) of the compressed SmolLM2, trained with the sign readout and evaluated exactly and with QPU-emulated magnitudes at 1,024-16,384 shots. Variants: --readout abs (non-negative output) and --readout linear.",
     "experiment": {
         "id": "s3_sign_ablation",
         "kind": "train_adapter",

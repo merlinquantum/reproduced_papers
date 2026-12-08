@@ -2,7 +2,7 @@
 
 The paper compresses SmolLM2-135M to 94.8M parameters with CompactifAI
 (matrix-product-operator truncation of the 210 projections; private method and
-checkpoint, LOG.md R1). This module builds an open stand-in: every projection
+checkpoint). This module builds an open stand-in: every projection
 ``W (out x in)`` is replaced by its rank-``r`` truncated SVD ``W ≈ U_r S_r V_r^T``
 stored as two linear maps (a two-core MPO). No healing / retraining is applied
 ("compressed baseline" is evaluated directly).
@@ -12,7 +12,7 @@ Two rank allocations exist:
 * ``uniform_fraction``: ranks keep the same share of every projection's dense
   parameter count so that the total matches ``target_total_params`` (the
   paper's 94.8M). At that size the no-healing SVD destroys the model (S0, word
-  PPL 1.6e9), see LOG.md "S0 result".
+  PPL 1.6e9).
 * ``uniform_rank_fraction``: every projection keeps ``round(rho * min(out, in))``
   singular values. Used to match the paper's *degradation* (compressed /
   original WikiText PPL = 35.31 / 24.10) instead of its parameter count (user

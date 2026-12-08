@@ -70,7 +70,7 @@ def render_markdown(report: dict) -> str:
         "",
         "**Unreliable.** These runs scored WikiText with lm-eval's default bfloat16 log-likelihood "
         "sums, which round each window total to bfloat16 steps (up to 128 nats); the changes below are "
-        "smaller than that rounding (LOG.md, 2026-12-02). Run C1 below (float32) answers the same question.",
+        "smaller than that rounding. Run C1 below (float32) answers the same question.",
         "",
         "| method | lr | before | after | change | held-out CE first -> last |",
         "|---|---:|---:|---:|---:|---|",
