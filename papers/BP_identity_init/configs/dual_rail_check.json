@@ -1,0 +1,85 @@
+{
+  "description": "Dual-rail photonic compilation of the paper's circuit (rotations as linear optics on rail pairs, heralded Knill CZ, input sqrt(H)^n|0>, observable Z0 Z1), simulated with MerLin and compared with the qubit simulator: distribution, expectation, gradient and herald success probability, 10 random circuits per case; plus the resource count of the paper-scale circuits.",
+  "experiment": {
+    "name": "dual_rail_check"
+  },
+  "trials": 10,
+  "dual_rail": {
+    "cases": [
+      {
+        "name": "2_qubits_identity_block_L1",
+        "num_qubits": 2,
+        "num_blocks": 1,
+        "block_depth": 1,
+        "structure": "mirrored",
+        "init": "identity_block"
+      },
+      {
+        "name": "2_qubits_random_2_layers",
+        "num_qubits": 2,
+        "num_blocks": 1,
+        "block_depth": 1,
+        "structure": "plain",
+        "init": "random"
+      },
+      {
+        "name": "2_qubits_identity_block_L2",
+        "num_qubits": 2,
+        "num_blocks": 1,
+        "block_depth": 2,
+        "structure": "mirrored",
+        "init": "identity_block"
+      },
+      {
+        "name": "2_qubits_two_identity_blocks_L1",
+        "num_qubits": 2,
+        "num_blocks": 2,
+        "block_depth": 1,
+        "structure": "mirrored",
+        "init": "identity_block"
+      }
+    ],
+    "resource_table": [
+      {
+        "name": "fig1_2_qubits_120_layers",
+        "num_qubits": 2,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_4_qubits_120_layers",
+        "num_qubits": 4,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_6_qubits_120_layers",
+        "num_qubits": 6,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_8_qubits_120_layers",
+        "num_qubits": 8,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_10_qubits_120_layers",
+        "num_qubits": 10,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_12_qubits_120_layers",
+        "num_qubits": 12,
+        "num_layers": 120
+      },
+      {
+        "name": "fig4_vqe_7_qubits_132_layers_plus_7_input_layers",
+        "num_qubits": 7,
+        "num_layers": 139
+      },
+      {
+        "name": "fig2_qnn_10_qubits_132_layers",
+        "num_qubits": 10,
+        "num_layers": 132
+      }
+    ]
+  }
+}

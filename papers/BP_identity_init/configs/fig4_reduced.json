@@ -1,0 +1,48 @@
+{
+  "description": "Reduced E4 smoke run: 4-qubit Heisenberg VQE, M=2, L=3, 16 trials, 20 Adam iterations, 1 repetition. Not a paper setting.",
+  "experiment": {
+    "name": "training"
+  },
+  "circuit": {
+    "num_qubits": 4,
+    "num_blocks": 2,
+    "block_depth": 3,
+    "angle_scale": 0.5,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "zeros",
+      "structure": "mirrored",
+      "init": "zeros"
+    },
+    {
+      "name": "random",
+      "structure": "mirrored",
+      "init": "random"
+    }
+  ],
+  "input_state": {
+    "kind": "random_layers",
+    "num_layers": 3
+  },
+  "observable": {
+    "kind": "heisenberg_ring",
+    "coupling_j": 1.0,
+    "field_h": 1.0
+  },
+  "trials": 16,
+  "repetitions": 1,
+  "training": {
+    "objective": "energy",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 20,
+    "eval_every": 10
+  }
+}

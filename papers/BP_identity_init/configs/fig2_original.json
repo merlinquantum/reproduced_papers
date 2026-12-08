@@ -1,0 +1,53 @@
+{
+  "description": "E5 / Fig. 2: 10-qubit MNIST even/odd QNN, M=2, L=33, ZZ readout, 700 images at 32x32, Adam lr 0.001, one random example per update, 600 iterations, 200 trials, 3 repetitions; identity blocks vs all-zero (paper) and random (added arm). Training accuracy on the 700 images every 50 iterations.",
+  "experiment": {
+    "name": "training"
+  },
+  "circuit": {
+    "num_qubits": 10,
+    "num_blocks": 2,
+    "block_depth": 33,
+    "angle_scale": 0.5,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "zeros",
+      "structure": "mirrored",
+      "init": "zeros"
+    },
+    {
+      "name": "random",
+      "structure": "mirrored",
+      "init": "random"
+    }
+  ],
+  "observable": {
+    "kind": "zz",
+    "qubits": [
+      0,
+      1
+    ]
+  },
+  "data": {
+    "dataset": "mnist",
+    "num_images": 700,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "training": {
+    "objective": "binary_cross_entropy",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 600,
+    "eval_every": 50,
+    "eval_input_chunk": 10
+  }
+}

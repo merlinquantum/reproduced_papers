@@ -1,0 +1,27 @@
+{
+  "description": "Classical context for E5 (not in the paper): logistic regression on the same 700 unit-norm 1024-pixel vectors, Adam lr 0.001, one random example per update, 600 iterations, 200 trials, 3 repetitions, same data order as fig2_original; plus a full-batch converged fit.",
+  "experiment": {
+    "name": "classical_baseline"
+  },
+  "circuit": {
+    "num_qubits": 10
+  },
+  "data": {
+    "dataset": "mnist",
+    "num_images": 700,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "training": {
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 600,
+    "eval_every": 50
+  },
+  "classical": {
+    "converged_steps": 2000,
+    "converged_lr": 0.01
+  }
+}

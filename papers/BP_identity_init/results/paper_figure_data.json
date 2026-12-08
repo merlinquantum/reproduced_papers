@@ -1,0 +1,53 @@
+{
+  "description": "Data of Grant et al. (2019), Figs. 1, 2 and 4, read from the vector figures. Source: SVG assets of the ar5iv rendering of arXiv:1903.05076 (https://ar5iv.labs.arxiv.org/html/1903.05076/assets/<name>.svg), accessed 2026-12-02. Coordinates are SVG units copied from the path data; each axis is given by two tick positions and their values, and utils/summarize_results.py converts coordinates to values. Fig. 3 is drawn with markers and was not extracted; Fig. 4(b) at iteration 0 shows the same quantity as Fig. 3(a).",
+  "fig1a": {
+    "asset": "sqrtH_init.svg",
+    "y_axis": {"scale": "log10", "ticks": [[122.75, 0.001], [303.58, 0.1]]},
+    "qubit_counts": [2, 4, 6, 8, 10, 12],
+    "identity_block_y": [244.73, 242.3, 243.62, 245.25, 244.88, 244.94],
+    "random_y": [319.25, 266.49, 217.32, 164.02, 110.55, 58.59]
+  },
+  "fig1b": {
+    "asset": "MNIST_init.svg",
+    "y_axis": {"scale": "log10", "ticks": [[125.33, 0.001], [307.84, 0.1]]},
+    "qubit_counts": [2, 4, 6, 8, 10, 12],
+    "identity_block_y": [292.12, 264.96, 211.6, 193.27, 190.79, 186.78],
+    "random_y": [319.25, 274.54, 216.36, 162.35, 109.9, 58.59]
+  },
+  "fig2a": {
+    "asset": "mnist_acc_iter2.svg",
+    "y_axis": {"scale": "linear", "ticks": [[57.56, 0.5], [325.28, 0.85]]},
+    "iterations": [0, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500, 550, 600, 650],
+    "identity_block_y": [58.71, 139.83, 241.93, 270.34, 283.92, 292.24, 298.74, 303.26, 306.05, 308.71, 310.37, 312.32, 312.98, 314.44],
+    "zeros_y": [81.6, 126.97, 158.45, 167.33, 175.03, 178.25, 181.22, 184.2, 188.23, 189.43, 191.83, 194.93, 195.94, 198.81]
+  },
+  "fig2b": {
+    "asset": "qubs1to3_training.svg",
+    "note": "361 curves with 14 points (every 50 iterations). Only the minimum, median and maximum over the curves were extracted, at iterations 0 and 600. The dashed plateau line was not found in the path data; its level, about 7e-4, is a visual estimate from the PDF.",
+    "y_axis": {"scale": "linear", "ticks": [[58.59, 0.0], [308.78, 0.008]]},
+    "num_curves": 361,
+    "iteration_0_min_median_max_y": [58.59, 101.37, 319.25],
+    "iteration_600_min_median_max_y": [71.35, 90.84, 127.59],
+    "plateau_level_visual_estimate": 0.0007
+  },
+  "fig4a": {
+    "asset": "vqe_accs_train2.svg",
+    "y_axis": {"scale": "linear", "ticks": [[66.6, -12.0], [330.59, 2.0]]},
+    "iterations": [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 290],
+    "identity_block_y": [289.69, 163.13, 111.62, 87.94, 75.99, 69.27, 65.24, 62.75, 61.2, 60.22, 59.79],
+    "zeros_y": [293.15, 151.33, 116.21, 101.06, 92.15, 86.02, 81.63, 78.42, 75.94, 74.05, 73.03],
+    "ground_energy_y": 58.66
+  },
+  "fig4b": {
+    "asset": "vqe_grads_train.svg",
+    "note": "910 curves with 30 points (every 10 iterations). Only the minimum, median and maximum over the curves at iteration 0 were extracted; all curves end between 0.0000 and 0.0005 at iteration 290.",
+    "y_axis": {"scale": "linear", "ticks": [[58.58, 0.0], [315.49, 0.5]]},
+    "num_curves": 910,
+    "iteration_0_min_median_max_y": [103.3, 155.47, 319.25],
+    "iteration_290_min_median_max_y": [58.59, 58.63, 58.85]
+  },
+  "fig3b_visual_estimate": {
+    "note": "Random-initialization panel of Fig. 3; range read by eye from the PDF in Phase 01, not extracted.",
+    "variance_range": [0.05, 0.15]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "description": "E4 / Fig. 4: 7-qubit Heisenberg VQE (J=h=1), M=2, L=33, input B|0> (7 fixed layers), Adam lr 0.001, 300 iterations, 200 trials, 3 repetitions; identity blocks vs all-zero (paper) and random (added arm, same mirrored structure).",
+  "experiment": {
+    "name": "training"
+  },
+  "circuit": {
+    "num_qubits": 7,
+    "num_blocks": 2,
+    "block_depth": 33,
+    "angle_scale": 0.5,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "zeros",
+      "structure": "mirrored",
+      "init": "zeros"
+    },
+    {
+      "name": "random",
+      "structure": "mirrored",
+      "init": "random"
+    }
+  ],
+  "input_state": {
+    "kind": "random_layers",
+    "num_layers": 7
+  },
+  "observable": {
+    "kind": "heisenberg_ring",
+    "coupling_j": 1.0,
+    "field_h": 1.0
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "training": {
+    "objective": "energy",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 300,
+    "eval_every": 10
+  }
+}

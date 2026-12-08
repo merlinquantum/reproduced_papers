@@ -1,0 +1,70 @@
+{
+  "description": "Reduced E3 smoke run: 4-qubit Heisenberg ring, M=2, L=4 (16 layers), 3 fixed input layers, 30 trials, 1 repetition. Not a paper setting.",
+  "experiment": {
+    "name": "gradient_variance"
+  },
+  "circuit": {
+    "num_qubits": [
+      4
+    ],
+    "num_blocks": 2,
+    "block_depth": 4,
+    "angle_scale": 0.5,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "input_state": {
+    "kind": "random_layers",
+    "num_layers": 3
+  },
+  "observable": {
+    "kind": "heisenberg_ring",
+    "coupling_j": 1.0,
+    "field_h": 1.0
+  },
+  "trials": 30,
+  "repetitions": 1,
+  "reported_parameters": [
+    {
+      "name": "block1_first_layer",
+      "layer": 0,
+      "qubit": 0
+    },
+    {
+      "name": "block1_centre",
+      "layer": 4,
+      "qubit": 0
+    },
+    {
+      "name": "block1_last_layer",
+      "layer": 7,
+      "qubit": 0
+    },
+    {
+      "name": "block2_first_layer",
+      "layer": 8,
+      "qubit": 0
+    },
+    {
+      "name": "block2_centre",
+      "layer": 12,
+      "qubit": 0
+    },
+    {
+      "name": "block2_last_layer",
+      "layer": 15,
+      "qubit": 0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "description": "MerLin photonic adaptation of Fig. 2 (not the paper's qubit experiment): even/odd MNIST classifier on 8 modes and 4 photons, 8x8 images amplitude-encoded on the 70 collision-free states, M = 2 mirrored blocks of 8 + 8 columns, UNBUNCHED readout, Adam lr 0.001, one example per update, 600 updates, 200 trials, 3 repetitions; identity blocks vs zeros vs random.",
+  "experiment": {
+    "name": "merlin_training"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "zeros",
+      "structure": "mirrored",
+      "init": "zeros"
+    },
+    {
+      "name": "random",
+      "structure": "mirrored",
+      "init": "random"
+    }
+  ],
+  "data": {
+    "dataset": "mnist",
+    "num_images": 700,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "photonic": {
+    "input": "mnist_amplitude",
+    "num_modes": 8,
+    "num_blocks": 2,
+    "block_depth": 8,
+    "computation_space": "unbunched",
+    "preparation_theta": null,
+    "trial_chunk": 200
+  },
+  "training": {
+    "objective": "binary_cross_entropy",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 600,
+    "eval_every": 50,
+    "eval_input_chunk": 100
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "description": "E1 sensitivity variant for ambiguities A2 / A3: input RY(pi/4)^n|0> and rotations exp(-i theta V) (the first reading tried). Kept to document why the sqrt(H) / half-angle reading was adopted.",
+  "experiment": {
+    "name": "gradient_variance"
+  },
+  "circuit": {
+    "num_qubits": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "num_blocks": 1,
+    "block_depth": 60,
+    "angle_scale": 1.0,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "input_state": {
+    "kind": "product_ry",
+    "ry_angle": 0.7853981633974483
+  },
+  "observable": {
+    "kind": "zz",
+    "qubits": [
+      0,
+      1
+    ]
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "reported_parameters": [
+    {
+      "name": "first_layer",
+      "layer": 0,
+      "qubit": 0
+    },
+    {
+      "name": "block_centre_before",
+      "layer": 59,
+      "qubit": 0
+    },
+    {
+      "name": "block_centre_after",
+      "layer": 60,
+      "qubit": 0
+    },
+    {
+      "name": "last_layer",
+      "layer": 119,
+      "qubit": 0
+    }
+  ]
+}
