@@ -33,7 +33,12 @@ def test_train_and_evaluate_writes_contract_artifacts(tmp_path, config_name):
     )
     cfg["logging"] = {"level": "info"}
     run_dir = tmp_path / "run"
-    paper_runner.train_and_evaluate(cfg, run_dir)
+    try:
+        paper_runner.train_and_evaluate(cfg, run_dir)
+    except FileNotFoundError:
+        if config_name.startswith("metric_learning"):
+            pytest.skip("vowel dataset not available")
+        raise
 
     status = json.loads((run_dir / "run_status.json").read_text())
     assert status["status"] == "COMPLETED"
