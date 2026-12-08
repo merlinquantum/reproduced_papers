@@ -1,0 +1,29 @@
+{
+  "name": "polynomial_fitting",
+  "description": "E4: restricted Fig. 3 circuit fit to lambda (L = 1), cos(lambda) (L = 2) and the quartic (L = 4) on the 201-point grid, 10000 epochs (Sec. 5.1, Fig. 5a); the paper reports plots only.",
+  "candidates": [
+    {
+      "label": "lambda_L1",
+      "config": "configs/polynomial_lambda_original.json",
+      "args": []
+    },
+    {
+      "label": "cos_L2",
+      "config": "configs/polynomial_cos_original.json",
+      "args": []
+    },
+    {
+      "label": "quartic_L4",
+      "config": "configs/polynomial_quartic_original.json",
+      "args": []
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": "none; descriptive sweep, no candidate is selected"
+}

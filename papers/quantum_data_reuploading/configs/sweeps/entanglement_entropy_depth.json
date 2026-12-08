@@ -1,0 +1,52 @@
+{
+  "name": "entanglement_entropy_depth",
+  "description": "E2: Renyi-2 entanglement-entropy classification of two-qubit Haar states, test accuracy versus layers L = 1..4 (Sec. 5.3, Figs. 6b, 8).",
+  "candidates": [
+    {
+      "label": "L1",
+      "config": "configs/entanglement_entropy_original.json",
+      "args": [
+        "--layers",
+        "1"
+      ]
+    },
+    {
+      "label": "L2",
+      "config": "configs/entanglement_entropy_original.json",
+      "args": [
+        "--layers",
+        "2"
+      ]
+    },
+    {
+      "label": "L3",
+      "config": "configs/entanglement_entropy_original.json",
+      "args": [
+        "--layers",
+        "3"
+      ]
+    },
+    {
+      "label": "L4",
+      "config": "configs/entanglement_entropy_original.json",
+      "args": [
+        "--layers",
+        "4"
+      ]
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "paper_test_accuracy": {
+    "L1": 0.49,
+    "L2": 0.84,
+    "L3": 0.92,
+    "L4": 0.93
+  },
+  "selection": "none; descriptive sweep, no candidate is selected"
+}

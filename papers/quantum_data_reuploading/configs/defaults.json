@@ -1,0 +1,36 @@
+{
+  "description": "Lightweight default: purity classification with L = 2 layers for 100 epochs (reduced; the paper trains 1000 epochs, see purity_original.json)",
+  "seed": 0,
+  "dtype": "float32",
+  "outdir": "outdir",
+  "device": "cpu",
+  "dataset": {
+    "task": "purity",
+    "train_size": 1000,
+    "val_size": 500,
+    "test_size": 500,
+    "batch_size": null
+  },
+  "model": {
+    "name": "full_reupload",
+    "layers": 2,
+    "initial_state": "zero"
+  },
+  "training": {
+    "epochs": 100,
+    "optimizer": "adam",
+    "loss": "mse",
+    "lr": 0.01,
+    "weight_decay": 0.0
+  },
+  "evaluation": {
+    "output_threshold": 0.5
+  },
+  "experiment": {
+    "repetition": 0,
+    "sweep_id": null
+  },
+  "logging": {
+    "level": "info"
+  }
+}

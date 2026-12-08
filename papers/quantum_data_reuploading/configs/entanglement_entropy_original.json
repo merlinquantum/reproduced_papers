@@ -1,0 +1,13 @@
+{
+  "description": "Paper setting for Sec. 5.3 entanglement-entropy classification (Figs. 6b, 8): two-qubit Haar states, label 1 when the Renyi-2 entropy in bits is at least 0.3, 1000 train / 500 test, 1000 epochs. L = 4 is the deepest paper depth; sweep L = 1..4 with --layers.",
+  "dataset": {
+    "task": "entanglement_entropy",
+    "entropy_threshold": 0.3
+  },
+  "model": {
+    "layers": 4
+  },
+  "training": {
+    "epochs": 1000
+  }
+}

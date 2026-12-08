@@ -1,0 +1,13 @@
+{
+  "description": "Phase 5 CLASSICAL control for the bloch_upper_middle_lower task: one-hidden-layer tanh network on the exact generalized-Bloch features, parameter count matched to the gate model at the same --layers (which sets only the parameter budget). Same data, loss, optimizer (lr 0.01), epochs and threshold as bloch_upper_middle_lower_original.json. Not the paper's method and no quantum-input claim.",
+  "dataset": {
+    "task": "bloch_upper_middle_lower"
+  },
+  "model": {
+    "name": "classical_mlp",
+    "layers": 3
+  },
+  "training": {
+    "epochs": 1000
+  }
+}
