@@ -7,8 +7,7 @@ paper's reported value. Everything is read from ``summary.json`` and the per-run
 sweep is rejected. The script writes ``results/comparison_summary.md`` and
 ``results/comparison_summary.json`` and prints the Markdown.
 
-The protocol (metric, aggregation, tie rule) is the one frozen in ``LOG.md`` (Phase 5
-Comparison Plan): primary metric ``best_validation`` test accuracy, also the final-epoch
+The protocol (metric, aggregation, tie rule) was frozen before the controls ran: primary metric ``best_validation`` test accuracy, also the final-epoch
 value; mean and sample standard deviation over seeds; two systems are *tied* when their
 mean difference is smaller than the larger of their standard deviations.
 

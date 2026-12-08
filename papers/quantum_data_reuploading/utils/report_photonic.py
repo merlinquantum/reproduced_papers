@@ -2,8 +2,7 @@
 
 Everything is read from structured artifacts: the ``summary.json``, ``sweep_status.json``
 and per-run ``metrics.json`` files of a MerLin sweep and of the gate-model sweep with the
-same seeds. The script applies the tolerance pre-declared in ``LOG.md`` (Phase 4
-Adaptation Plan): a cell preserves the learning behavior if the photonic mean final-epoch
+same seeds. The script applies the tolerance declared before the photonic runs: a cell preserves the learning behavior if the photonic mean final-epoch
 test accuracy lies within ``--tolerance`` of the gate-model mean. It writes
 ``results/merlin_adaptation_summary.md``.
 

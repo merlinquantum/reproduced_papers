@@ -4,7 +4,7 @@ This is an *adaptation* of the paper's model (arXiv:2509.18530), not part of its
 reproduction. It keeps the sequential structure (a signal register that meets one
 fresh copy of the input per layer, only the signal read out) and the paper's
 polynomial structure, and drops the gate-level details that linear optics cannot
-realize deterministically (see ``LOG.md``, Phase 4 Adaptation Plan).
+realize deterministically (see the README, MerLin adaptation).
 
 Mapping
 -------

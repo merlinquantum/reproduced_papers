@@ -1,6 +1,6 @@
 # Re-uploading quantum data: a universal function approximator for quantum inputs — Reproduction
 
-Reproduction of the numerical experiments and checkable constructions of arXiv:2509.18530, with an independent classical control and a reduced-scope MerLin (photonic) adaptation. Everything here was run in exact simulation on CPU. `LOG.md` is the authoritative record of what was run, with commands, run directories and amendments; `INSIGHTS.md` keeps the reusable lessons.
+Reproduction of the numerical experiments and checkable constructions of arXiv:2509.18530, with an independent classical control and a reduced-scope MerLin (photonic) adaptation. Everything here was run in exact simulation on CPU. `INSIGHTS.md` keeps the reusable lessons.
 
 ## Reference and Attribution
 
@@ -48,7 +48,7 @@ Reproduction of the numerical experiments and checkable constructions of arXiv:2
 
 ```text
 papers/quantum_data_reuploading/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
+|-- README.md, INSIGHTS.md
 |-- requirements.txt, cli.json, implementation.py
 |-- notebook.ipynb   # guided walkthrough: claim, checks, live run, results, controls, photonic, verdict
 |-- configs/
@@ -137,7 +137,7 @@ Configs are JSON overlays merged over `configs/defaults.json`; missing required 
 
 ## Data
 
-There are no datasets to download. Every input is generated on the fly from the run seed, as in the authors' code: single-qubit states with Bloch vectors uniform in the unit ball (purity, purity regression) or on the unit sphere (Bloch rules), Haar-random two-qubit pure states (entanglement entropy), and a 201-point grid in `lambda` for polynomial fitting. Splits (1000 train, 500 validation, 500 test) come from independent seeded generators. The generator specification is in `LOG.md` (Data Acquisition Log) and the code in `lib/data.py`; labels use the purity threshold `(1 + 2^(-2/3)) / 2`, an entropy threshold of 0.3 bits, and the two `r_z` rules of Sec. 5.4. The authors' reference code is cached under `data/quantum_data_reuploading/sources/` (git-ignored) together with the paper PDF; the fetch commands are recorded in `LOG.md`. Data status: original (the paper's data is itself synthetic). The shared data root is not used.
+There are no datasets to download. Every input is generated on the fly from the run seed, as in the authors' code: single-qubit states with Bloch vectors uniform in the unit ball (purity, purity regression) or on the unit sphere (Bloch rules), Haar-random two-qubit pure states (entanglement entropy), and a 201-point grid in `lambda` for polynomial fitting. Splits (1000 train, 500 validation, 500 test) come from independent seeded generators. The generator is in `lib/data.py`; labels use the purity threshold `(1 + 2^(-2/3)) / 2`, an entropy threshold of 0.3 bits, and the two `r_z` rules of Sec. 5.4. The authors' reference code is cached under `data/quantum_data_reuploading/sources/` (git-ignored) together with the paper PDF; it is not needed to run anything here. Data status: original (the paper's data is itself synthetic). The shared data root is not used.
 
 ## Results Obtained and Comparison with the Paper
 
@@ -198,7 +198,7 @@ The complete per-candidate tables (all three selection rules, parameter counts, 
 
 ## Fair Baselines
 
-**What the paper claims comparatively.** Only an internal comparison: accuracy rises with L, and the L = 2 model cannot compute purity although a global two-copy circuit can. It makes no classical-advantage claim; the trainability remark (Sec. 6) is speculative and untested here. The paper's own baseline (fewer copies, down to the single-copy model) is fair for that claim and is the reproduction above. Two controls were added under a protocol frozen before they ran (`LOG.md`, Phase 5 Comparison Plan).
+**What the paper claims comparatively.** Only an internal comparison: accuracy rises with L, and the L = 2 model cannot compute purity although a global two-copy circuit can. It makes no classical-advantage claim; the trainability remark (Sec. 6) is speculative and untested here. The paper's own baseline (fewer copies, down to the single-copy model) is fair for that claim and is the reproduction above. Two controls were added under a protocol frozen before they ran (see `utils/compare_systems.py`).
 
 **Classical control.** One hidden layer of `tanh` on the exact generalized-Bloch features `lambda_alpha = tr(rho W_alpha)` of each state, with a trainable-parameter count matched to the gate model at the same L, the same data, loss, optimizer (lr 0.01), epochs, threshold and seeds. No model of any kind is tuned. It is an oracle-feature context, not an advantage test: it sees the exact state description that a quantum-input model does not get as classical numbers.
 
@@ -262,7 +262,7 @@ All MerLin runs: computation space `FOCK` with dual-rail outcomes selected from 
 - The classical control is untuned and unregularized and is an oracle-feature context; parameter matching is approximate and is only one possible capacity match. No tomography-plus-post-processing baseline.
 - The MerLin adaptation covers only pure single-qubit inputs, is not trace-preserving, and optimizes more slowly than the gate model; rule (b) at L = 3 is unresolved.
 - Theorem 2 (universality) and the appendix proofs were not re-derived; the Eq. (26), Eq. (27) and Observation 1 checks are numerical evidence on sampled instances.
-- The code is uncommitted, so `run_status.json` records the parent commit with `dirty: true`; `LOG.md` records code fingerprints instead.
+- The stored runs were made from uncommitted code, so their `run_status.json` records the parent commit with `dirty: true`.
 
 ## Tests
 
