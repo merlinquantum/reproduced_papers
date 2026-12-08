@@ -4,7 +4,7 @@ One layer applies RY(alpha_j) then RZ(beta_j) on every qubit, then CNOT from
 qubit j to qubit (j + 1) mod n. The paper gives the gate set and layer count
 but not the full QNN decomposition; 4 layers on 4 qubits give the 32
 parameters of Table 1 (STL), which is how the QNN ansatz is inferred here
-(LOG.md, Reproducibility Assessment).
+(README, Reproduction Scope).
 """
 
 from __future__ import annotations
@@ -121,7 +121,7 @@ def apply_context_controlled(
 ) -> np.ndarray:
     """Context-preserving ansatz: RY rotations on the prediction qubit only.
 
-    Not in the paper (LOG.md, E11). One RY(theta_S) on the prediction qubit per
+    Not in the paper (extension E11, configs/e11_*.json). One RY(theta_S) on the prediction qubit per
     subset ``S`` of context qubits with ``|S| <= order``, controlled on all
     qubits of ``S``. The context register is never rotated, so
     ``U |c>|0> = |c> (cos(a_c/2)|0> + sin(a_c/2)|1>)`` with

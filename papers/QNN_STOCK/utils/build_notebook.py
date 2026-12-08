@@ -36,7 +36,7 @@ for Stock Price Prediction*, Scientific Reports 16:34413 (2026),
 This notebook explains the paper's method, reproduces its core mechanics live
 on a CPU, and then places the stored multi-seed results (1900 runs) next to
 classical reference models. It is the entry point to the reproduction; the
-full record is in `README.md` and `LOG.md`.
+full record is in `README.md` and `results/`.
 
 **What runs live (about 9.5 minutes on a laptop CPU):** the paper's QSTL circuit
 with its own hyperparameters on two assets and three seeds, a
@@ -717,7 +717,7 @@ md(r"""
 The paper evaluates its quantum models on their own and does not include a
 classical reference, so the references below were planned before the runs
 (Phase 1) and the decision rule was frozen before the comparison table was
-generated (`LOG.md`, "Phase 5 Comparison Plan").
+generated (`results/phase5/summary.md`).
 
 **What is and is not matched** (paper circuit vs baselines):
 
@@ -778,7 +778,7 @@ reproduction workflow; they describe this setting, not the paper as a whole.
 
 **Remaining uncertainty.** C4's rule output was `SUPPORTED` because both arms
 sit near chance on the primary cells; it is reported as not confirmed on the
-gradient evidence in §9 (a dated amendment in `LOG.md`). The C5 panel above
+gradient evidence in §9 (README, Limitations). The C5 panel above
 is the shared learning-rate grid at the selected lr, explained in §9.3. The
 QMTL multi-task control is pooled shrinkage (B4) only.
 """)
@@ -1108,7 +1108,7 @@ is claimed.
 * B4 (pooled shrinkage) is the only multi-task classical control.
 * C5 control on raw data and the paper circuit only; C9 not run; MerLin results simulated only (no QPU, loss or shot noise).
 * The Phase 5 "parity" reading and the C4 and photonic outcomes were settled
-  after the comparison table was generated (dated amendments in `LOG.md`).
+  after the comparison table was generated (README, Limitations).
 """)
 
 nb = nbf.v4.new_notebook()

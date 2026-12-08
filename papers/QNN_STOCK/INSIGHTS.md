@@ -2,7 +2,7 @@
 
 Durable lessons from this reproduction, for future reproductions of
 superposition-trained, SWAP-test or "contextual" quantum models. Evidence and
-run records are in `LOG.md`; results in `README.md`.
+results are in `README.md` and `results/`.
 
 ## Scientific findings
 

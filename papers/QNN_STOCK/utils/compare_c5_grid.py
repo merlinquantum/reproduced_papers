@@ -1,8 +1,8 @@
 """Summarize the C5 shared learning-rate sweep (MSE vs SWAP-test fidelity loss).
 
 Reads only completed runs' ``metrics.json`` from a ``phase5_c5_lr_grid`` sweep
-directory and applies the decision rule frozen in ``LOG.md`` (Amendment
-2026-11-26T04:20:00Z): per loss and asset, pick the learning rate with the
+directory and applies the decision rule frozen at
+2026-11-26T04:20:00Z: per loss and asset, pick the learning rate with the
 lowest seed-mean train-target ``kl_joint``; compare the two picks paired by
 seed with a 95 % t interval.
 

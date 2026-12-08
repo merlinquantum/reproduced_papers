@@ -121,8 +121,8 @@ def dataset_dir(cfg: dict[str, Any]) -> Path:
     path = root / PAPER_DATA_DIRNAME / source_dir
     if not path.is_dir():
         raise FileNotFoundError(
-            f"Data directory not found: {path}. Run find-and-download-data for "
-            "papers/QNN_STOCK or pass --data-root."
+            f"Data directory not found: {path}. See the Data section of "
+            "papers/QNN_STOCK/README.md or pass --data-root."
         )
     return path
 

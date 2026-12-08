@@ -1,4 +1,4 @@
-"""Classical baselines B0-B4 (LOG.md, Fair Baseline Plan).
+"""Classical baselines B0-B4 (README, Fair Baselines).
 
 Every baseline returns a conditional table ``q(next | context)`` of shape
 ``(levels**T, levels)``. Trainable models fit the context counts with

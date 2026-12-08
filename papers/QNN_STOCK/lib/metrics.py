@@ -1,7 +1,7 @@
 """Distribution and sequence metrics.
 
 The paper's Table 1 reports a "KL divergence" without its direction, support
-or split (LOG.md, F5). Every candidate definition is computed so E9 can decide
+or split. Every candidate definition is computed so E9 can decide
 which one reproduces the paper's magnitudes.
 """
 

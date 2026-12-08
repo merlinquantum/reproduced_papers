@@ -100,7 +100,7 @@ def _paper_order(joint) -> tuple[np.ndarray, list[str]]:
 
     The paper's Fig. 11 labels the 3-qubit contexts 0000-0111, so the leading
     bit of Fig. 13's labels is read as the prediction qubit followed by the
-    three context bits (LOG.md, Reproducibility Assessment, inferred).
+    three context bits (inferred; README, Limitations).
     """
 
     joint = np.asarray(joint)

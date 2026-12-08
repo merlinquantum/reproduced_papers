@@ -54,7 +54,7 @@ def test_inference_equals_joint_readout_and_hellinger_fidelity():
         inference, normalize_rows(task.output_joint(circuit)), atol=1e-12
     )
     # With the context kept, the QBGU overlap is the context-weighted sum of
-    # sqrt(p(o|c)) times the signed model amplitude (LOG.md, Comparison Protocol).
+    # sqrt(p(o|c)) times the signed model amplitude.
     context = joint.sum(axis=1)
     conditional = joint / context[:, None]
     output = circuit(task.input_state).reshape(8, 2).real

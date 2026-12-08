@@ -1,4 +1,4 @@
-"""Phase 5 comparison of QNN_STOCK (LOG.md, "Phase 5 Comparison Plan").
+"""Phase 5 comparison of QNN_STOCK (decision rule in ``results/phase5/summary.md``).
 
 Reads each sweep's ``sweep_status.json``, every run's ``run_status.json`` and
 ``metrics.json`` (full precision, through ``summarize_sweep.load_rows``),
@@ -309,7 +309,7 @@ PAIRS = [
         "e11_qstl_cc1_ma5:QSTL",
     ),
     # C5: MSE against fidelity on the shared learning-rate grid (sweep C5,
-    # LOG.md amendment 2026-11-26T04:20:00Z), each loss at the lr selected on
+    # rule frozen 2026-11-26T04:20:00Z), each loss at the lr selected on
     # the training metric; main() checks that the rule selects C5_SELECTED_LR.
     _pair(
         "C5",
