@@ -80,7 +80,7 @@ The server averages each group over the devices it received.
 |---|---|---|
 | Rate thresholds | not stated | u_whole = 8, u_pole = 0.8 (proportional to payload). Varied: u_whole 6, 9, 9.5 and 10. |
 | Aggregation rule | Algorithm 2 and Eq. 18 disagree | Algorithm 2 as written. Varied: per-group averaging as in Eq. 18. |
-| Encoder | "angle encoding" | torchquantum's `4x4_ryzxy` encoder with angle π·pixel. Varied: standardised pixels. |
+| Encoder | "angle encoding" | `4x4_ryzxy` gate sequence (RY, RZ, RX, RY) with angle π·pixel, **row-wise**: qubit q gets image row q. torchquantum's own layout gives wire q image column q, so ours is its transpose (see Limitations). Varied: standardised pixels. |
 | Circuit depth | 36 angle parameters, gates drawn | 3 layers of RX/RY/RZ on each qubit plus a CNOT ring |
 | Observable weight w = 1.6 | role not stated | logits = w·⟨O_k⟩ |
 | Initialisation | not stated | angles U(−π, π), poles 0, shared by all devices |
@@ -468,9 +468,12 @@ These settings apply to every `merlin_e1` run.
   - They are digitised by eye (±3 pp).
   - The paper shows one curve per method, with no error bars.
   - Fig. 7's panels disagree with each other and with Fig. 6(c).
-- **About 10 pp of the accuracy gap is unexplained.**
+- **About 10 pp of the accuracy gap is unexplained, and the encoder layout is a candidate cause.**
   - Our best QSNN reaches about 65-70 %, centralised or federated; the paper reports about 75 %.
   - Train and test accuracy are equal, so the model underfits.
+  - Our encoder gives qubit q image **row** q. torchquantum's `4x4_ryzxy`, the library the authors used, gives wire q image **column** q. We described ours as torchquantum's until 2026-12-08; every stored result uses the row-wise layout.
+  - The independent reproduction `papers/slim_qfl` uses the column layout. At nominally the same untuned setting (SGD 0.01, −40 dB) it reports SlimQFL 0.691 ± 0.053 against our 0.603 ± 0.014. It also differs in aggregation (per-group with keep-previous), so the layout is a candidate, not an established cause. A predeclared column-layout run would settle it.
+- **Our tuning grid was SGD only.** `papers/slim_qfl` also tuned over Adam: SlimQFL rose to 0.733 ± 0.023 at −40 dB, and a 68-parameter linear softmax to 0.891 ± 0.003. The quantum-vs-classical conclusion is the same, with a 16 pp gap there against our 25 pp.
 - **The MLP baseline is fragile.** Seed 1 loses its ReLU units: it collapses to 27 % at lr 0.01 and stays weak (58 %) when tuned. The logistic regression is stable.
 - **The classical tuning stopped at the grid edge (0.3).** The classical models may be slightly under-tuned, which can only understate them.
 - **Parameter budgets differ:** 40 for the QSNN vs 67-68 for the classical models. No classical model below 68 parameters uses all 16 inputs linearly.

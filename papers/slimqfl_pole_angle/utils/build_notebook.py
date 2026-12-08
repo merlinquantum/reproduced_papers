@@ -186,7 +186,7 @@ plt.show()
 md(r"""
 ## 3. The model in equations
 
-**Encoder.** Each 4×4 image is encoded row by row: qubit q receives the pixels x of image row q as the rotations RY(πx), RZ(πx), RX(πx), RY(πx). This is torchquantum's `4x4_ryzxy` encoder, the library the authors used.
+**Encoder.** Each 4×4 image is encoded row by row: qubit q receives the pixels x of image row q as the rotations RY(πx), RZ(πx), RX(πx), RY(πx). This is the gate sequence of torchquantum's `4x4_ryzxy` encoder (the library the authors used), but torchquantum gives wire q image *column* q, so ours is its transpose. That difference is a candidate cause of the accuracy gap in §7 (README, Limitations).
 
 **PQC (angle group, 36 parameters).** 3 layers of [RX, RY, RZ on every qubit, then CNOTs 0→1→2→3→0].
 

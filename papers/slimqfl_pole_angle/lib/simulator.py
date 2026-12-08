@@ -115,13 +115,17 @@ def cnot_ring_permutation(num_qubits: int) -> torch.Tensor:
 
 
 def encode_features(features: torch.Tensor, num_qubits: int, cdtype) -> torch.Tensor:
-    """Angle-encode 4 pixels per qubit (torchquantum ``4x4_ryzxy`` layout).
+    """Angle-encode 4 pixels per qubit (row-wise variant of ``4x4_ryzxy``).
 
     Pixel ``p`` of row ``q`` (features[..., 4 q + p]) is applied to qubit ``q``
     as RY, RZ, RX, RY for p = 0, 1, 2, 3, with rotation angle ``pi * pixel``.
-    For 16 features this is the encoder of torchquantum's 4-qubit MNIST example,
-    the library the paper used; the scale ``pi`` maps pixels in [0, 1] to
-    [0, pi] (declared choice, LOG.md Reproducibility Assessment).
+    The gate sequence is torchquantum's ``4x4_ryzxy``, but torchquantum assigns
+    pixel ``4 r + k`` to wire ``k`` (wire k gets image column k, gate r per
+    row), so this encoder equals torchquantum's applied to the transposed
+    image. The layout was mislabelled as torchquantum's until 2026-12-08 and
+    every stored result uses this row-wise layout (LOG.md, "Cross-reproduction
+    findings"). The scale ``pi`` maps pixels in [0, 1] to [0, pi] (declared
+    choice, LOG.md Reproducibility Assessment).
 
     Parameters
     ----------
