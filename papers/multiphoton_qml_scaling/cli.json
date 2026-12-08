@@ -1,0 +1,25 @@
+{
+  "description": "Multi-photon QML scaling reproduction (Wang et al., arXiv:2511.21951). Pick an experiment with --config configs/<name>.json; flags below override its settings.",
+  "arguments": [
+    {"flags": ["--experiment"], "help": "Experiment to run", "type": "str", "choices": ["capacity", "unitary_learning", "metric_learning", "recompute_hardware"], "default": null, "apply": {"kind": "config_path", "path": "experiment"}},
+    {"flags": ["--n-photons"], "help": "Photon number n (unitary learning task and metric-learning model)", "type": "int", "default": null, "apply": {"kind": "custom_callable", "callable": "lib.cli_overrides.set_photon_number"}},
+    {"flags": ["--n-states"], "help": "Unitary learning: number of training states L", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "task.n_states"}},
+    {"flags": ["--training-inputs"], "help": "Unitary learning: 'hardware' or 'rolled' training Fock states", "type": "str", "choices": ["hardware", "rolled"], "default": null, "apply": {"kind": "config_path", "path": "task.training_inputs"}},
+    {"flags": ["--unitary-loss"], "help": "Unitary learning loss", "type": "str", "choices": ["infidelity", "hamming"], "default": null, "apply": {"kind": "config_path", "path": "task.loss"}},
+    {"flags": ["--target-seed"], "help": "Unitary learning: seed of the Haar target", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "task.target_seed"}},
+    {"flags": ["--init-seed"], "help": "Unitary learning: seed of the initial parameters and SPSA perturbations", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "task.init_seed"}},
+    {"flags": ["--input-state"], "help": "Metric learning input: leading_ones, hardware_n1 or hardware_n2", "type": "str", "choices": ["leading_ones", "hardware_n1", "hardware_n2"], "default": null, "apply": {"kind": "config_path", "path": "model.input_state"}},
+    {"flags": ["--bunching"], "help": "Metric learning: keep bunched output patterns (true/false)", "type": "bool", "default": null, "apply": {"kind": "config_path", "path": "model.bunching"}},
+    {"flags": ["--hidden-width"], "help": "Classical baseline hidden width", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "model.hidden_width"}},
+    {"flags": ["--indistinguishability"], "help": "MerLin model only: photon indistinguishability of the Perceval noise model (FOCK space + n-photon coincidence post-selection)", "type": "float", "default": null, "apply": {"kind": "config_path", "path": "model.indistinguishability"}},
+    {"flags": ["--threshold"], "help": "Metric learning similarity threshold t", "type": "float", "default": null, "apply": {"kind": "config_path", "path": "training.threshold"}},
+    {"flags": ["--split"], "help": "Vowel split: authors, random_balanced, or authors_validation (LR tuning: 21 train / 5 validation per class inside the authors' train set)", "type": "str", "choices": ["authors", "random_balanced", "authors_validation"], "default": null, "apply": {"kind": "config_path", "path": "dataset.split"}},
+    {"flags": ["--split-seed"], "help": "Seed of the random_balanced split", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "dataset.split_seed"}},
+    {"flags": ["--scaling"], "help": "Feature scaling: global_minmax or train_minmax", "type": "str", "choices": ["global_minmax", "train_minmax"], "default": null, "apply": {"kind": "config_path", "path": "dataset.scaling"}},
+    {"flags": ["--optimizer"], "help": "Optimizer: adam or spsa", "type": "str", "choices": ["adam", "spsa"], "default": null, "apply": {"kind": "config_path", "path": "training.optimizer"}},
+    {"flags": ["--epochs"], "help": "Metric learning: maximum training epochs (minibatch steps)", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "training.epochs"}},
+    {"flags": ["--iterations"], "help": "Unitary learning: optimizer iterations", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "training.iterations"}},
+    {"flags": ["--lr"], "help": "Adam learning rate", "type": "float", "default": null, "apply": {"kind": "config_path", "path": "training.lr"}},
+    {"flags": ["--spsa-seed"], "help": "Metric learning: seed of the SPSA perturbations", "type": "int", "default": null, "apply": {"kind": "config_path", "path": "training.spsa_seed"}}
+  ]
+}

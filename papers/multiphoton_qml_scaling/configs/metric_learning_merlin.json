@@ -1,0 +1,7 @@
+{
+  "description": "Phase 04 MerLin adaptation (not the original reproduction): the BQNN_simulation metric-learning model as a merlin.QuantumLayer, UNBUNCHED space (threshold detectors, collision-free outcomes), Fig. 4b protocol with the stored-log settings (patience 30, 500-epoch cap, read at epoch 300), n via --n-photons, seeds via --seed.",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "merlin", "n_photons": 2, "input_state": "leading_ones", "indistinguishability": null},
+  "training": {"optimizer": "adam", "epochs": 500, "threshold": 0.9, "lr": 0.1, "plateau_factor": 0.1, "plateau_patience": 30, "min_lr": 0.0005}
+}

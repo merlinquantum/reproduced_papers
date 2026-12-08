@@ -1,0 +1,11 @@
+{
+  "description": "E3: paper Fig. 2d and Eq. 7. Maximal DQFIM rank R_L vs training-set size L = 1..11 for m = 10 and n = 1..9 (u(m) generator basis, 3 Haar draws per point); critical size L_c vs Eq. 7.",
+  "experiment": "capacity",
+  "capacity": {
+    "mode": "rank_vs_data",
+    "n_modes_list": [10],
+    "n_photons_list": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "max_data": 11,
+    "maximal_seeds": 3
+  }
+}

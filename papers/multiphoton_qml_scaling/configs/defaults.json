@@ -1,0 +1,87 @@
+{
+  "description": "Lightweight default: paper Fig. 2c capacity check at m = 6 (QFIM rank vs parameters for n = 1..5, L = 1) with 2 circuits per point. Other experiments are selected by the named configs; every section below holds the paper settings so overlays only change what differs.",
+  "experiment": "capacity",
+  "seed": 0,
+  "dtype": "float64",
+  "device": "cpu",
+  "outdir": "outdir",
+  "logging": {"level": "info"},
+
+  "capacity": {
+    "mode": "rank_vs_params",
+    "threshold": 1e-10,
+    "n_modes": 6,
+    "cases": [
+      {"n_photons": 1, "n_data": 1},
+      {"n_photons": 2, "n_data": 1},
+      {"n_photons": 3, "n_data": 1},
+      {"n_photons": 4, "n_data": 1},
+      {"n_photons": 5, "n_data": 1}
+    ],
+    "mzi_counts": [1, 2, 3, 4, 5, 6, 8, 10, 12, 14, 16, 18, 20, 25],
+    "circuits_per_point": 2,
+    "n_modes_list": [10],
+    "n_photons_list": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "max_data": 11,
+    "maximal_seeds": 3
+  },
+
+  "task": {
+    "n_modes": 5,
+    "n_photons": 2,
+    "n_states": 2,
+    "training_inputs": "hardware",
+    "loss": "infidelity",
+    "target_seed": 0,
+    "init_seed": 0,
+    "success_threshold": 0.01,
+    "second_round": {"enabled": false, "match_tolerance": 0.05, "lr": 0.1, "iterations": 500}
+  },
+
+  "dataset": {
+    "name": "vowel_formants",
+    "split": "authors",
+    "split_seed": null,
+    "scaling": "global_minmax"
+  },
+
+  "model": {
+    "kind": "quantum",
+    "ansatz": "simulation",
+    "n_photons": 2,
+    "input_state": "leading_ones",
+    "bunching": false,
+    "freeze_circuit": false,
+    "embedding_dimension": "match_quantum",
+    "hidden_width": 2,
+    "indistinguishability": null
+  },
+
+  "training": {
+    "optimizer": "spsa",
+    "iterations": 1500,
+    "epochs": 300,
+    "threshold": 0.9,
+    "lr": 0.1,
+    "plateau_factor": 0.1,
+    "plateau_patience": 20,
+    "min_lr": 0.0005,
+    "spsa_a": 3.0,
+    "spsa_c": 0.4,
+    "spsa_alpha": 0.602,
+    "spsa_gamma": 0.101,
+    "spsa_seed": 0
+  },
+
+  "recompute": {
+    "unitary_runs": ["L=2_n=2", "L=3_n=1", "L=4_n=1"],
+    "unitary_second_round": {"L=2_n=2": 1385, "L=4_n=1": 1486},
+    "metric_runs": [
+      {"name": "n=1_0.9", "threshold": 0.9},
+      {"name": "n=2_0.9", "threshold": 0.9},
+      {"name": "n=2_0.95", "threshold": 0.95}
+    ],
+    "gram_steps": [0, 90, 180],
+    "simulation_horizon": 300
+  }
+}
