@@ -980,7 +980,7 @@ Hardware-aware settings:
 | Measurement / post-selection | `partial(detected modes)` with branch $p$; or `probs` plus 3 (qubit) or 7 (qutrit) tomography settings |
 | Simulator / QPU | CPU simulator, exact probabilities, no shots, no QPU |
 | Seeds | Runner seed 42; $U_0$ fits 0-4 |
-| Version | MerLin 0.5.0.dev0 (development checkout), Perceval 1.2.4 |
+| Version | MerLin 0.5.0.dev0 (development checkout), Perceval 1.2.4; also passes with PyPI 0.4.2 and Perceval 1.3.1 |
 
 **Observation.**
 
@@ -1075,11 +1075,10 @@ md(r"""
 - **Moons is nearly a lookup task.** Every outcome appears in training, so any
   kernel of enough rank can memorise it. Only the 1D task tests generalisation
   to unseen outcomes.
-- **MerLin version.** The work used a development checkout (0.5.0.dev0); PyPI
-  0.4.2 is untested.
+- **MerLin version.** The work used a development checkout (0.5.0.dev0); the
+  test suite and runs also pass with the pinned PyPI release 0.4.2.
 
-Full evidence, run ledger and audits are in `LOG.md`, `README.md` and
-`results/`.
+The run ledger and curated evidence are in `README.md` and `results/`.
 """)
 
 code(r"""

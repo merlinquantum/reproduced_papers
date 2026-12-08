@@ -8,7 +8,7 @@ Usage::
         --noisy outdir/<noisy kernel run> ... \
         --out results/merlin_comparison.json
 
-Pass criteria are fixed by the Phase 4 adaptation plan in ``LOG.md``.
+Pass criteria were fixed before the MerLin runs:
 
 - **Kernels.** Every kernel array shared by the two ``kernels.npz`` files agrees
   to ``KERNEL_TOLERANCE``.

@@ -1,7 +1,7 @@
 # Insights — Adaptive Boson Sampling kernels (Hoch et al. 2025)
 
 Durable observations for future reproductions of photonic kernel and
-post-selection papers. Evidence for each item is in `LOG.md` and `results/`.
+post-selection papers. Evidence for each item is in `README.md` and `results/`.
 
 ## Implementation pitfalls
 

@@ -1,7 +1,6 @@
 """Synthetic datasets of Hoch et al. (2025), regenerated as `substitute-data`.
 
-The authors' data are available only on request. The generators follow the
-"Synthetic Data Specification" in LOG.md:
+The authors' data are available only on request. The generators are:
 
 - ``nonlinear_1d`` (S1): 15 points x = 0..14, one per post-selected outcome; labels
   read from Fig. 5a, +1 for {0-3, 11-14} and -1 for {4-10}.

@@ -1,11 +1,10 @@
 # Quantum Machine Learning with Adaptive Boson Sampling via Post-Selection - Reproduction
 
-Status (2026-11-06): experiments run (Phase 03), MerLin adaptation done
-(Phase 04, `MERLIN_IMPLEMENTATION`), fair classical comparison done (Phase 05: no
-accuracy advantage for ABS kernels), documentation (Phase 06), and notebook
-walkthrough (Phase 07, `notebook.ipynb`).
-Every result is simulation or `substitute-data` (V4: regenerated datasets,
-unpublished U_0 replaced); see Results below.
+Every result is simulation or `substitute-data` (regenerated datasets,
+unpublished U_0 replaced); see Results below. In this README and in the config
+descriptions, "Phase 3" is the reproduction with the numpy simulator
+(`lib/fock.py`), "Phase 4" the MerLin adaptation (`lib/abs_merlin.py`) and
+"Phase 5" the fair classical baselines.
 
 ## Reference and Attribution
 
@@ -21,7 +20,9 @@ unpublished U_0 replaced); see Results below.
   corresponding authors on request.
 - License and attribution notes: cite the paper (see Citation and License). No
   original code is reused. The article is CC BY-NC-ND 4.0. The digitised kernels
-  under `results/digitized_kernels/` are values read from its figures.
+  under `results/digitized_kernels/` and
+  `data/adaptive_boson_sampling/digitized/figure_kernels.npz` are values read
+  from its figures.
 
 ## Original Paper
 
@@ -75,8 +76,8 @@ predictions.
 | SI Note 6, imperfect-source model (E9) | MerLin adaptation (Phase 04): Perceval source noise (indistinguishability 0.83, g2 0.02) and simulated tomography; no losses | MerLin adaptation, substitute-data for B2/B3 |
 | Classical baselines (not in the paper) | Linear, RBF, poly and kNN on the raw features; Gaussian kernels over the outcome index and the cluster centroid; random rank-d kernels (d = 2, 3) | added |
 
-Implementation decisions that fill gaps in the paper (details and evidence in
-`LOG.md`):
+Implementation decisions that fill gaps in the paper (the circuit conventions
+are checked in `tests/test_circuits.py`):
 
 - **Crossings.** Every crossing in Figs. 3-4 is an MZI,
   `B . diag(e^{i theta}, 1) . B` with 50:50 splitters `B`, and theta is its
@@ -96,7 +97,7 @@ Implementation decisions that fill gaps in the paper (details and evidence in
 
 ```text
 papers/adaptive_boson_sampling/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
+|-- README.md, INSIGHTS.md
 |-- cli.json, requirements.txt, notebook.ipynb (walkthrough, about 2 min on CPU)
 |-- configs/        defaults, smoke and one JSON per experiment (see Configuration)
 |-- lib/
@@ -217,8 +218,9 @@ experimental data (kernels, tomographic states, the fixed unitaries U_0) are
 "available from the corresponding author upon request".
 
 - **Author data:** not obtained.
-- **Data used instead:** synthetic regeneration at run time, specified in
-  `LOG.md` ("Synthetic Data Specification"). No files are needed under `data/`.
+- **Data used instead:** synthetic regeneration at run time (`lib/data.py`,
+  generators S1 and S2). The configs that use the paper's own kernels also read
+  the digitised archive described in the next bullet, which is committed.
   - The 15-point 1D set, with labels read from Fig. 5a.
   - `make_moons(n_samples=200, noise=0.1)` with data seeds 0-2, plus K-means
     (15 clusters, seeds 0-2); noise 0.15 and 0.2 in the sweep. The
@@ -231,13 +233,16 @@ experimental data (kernels, tomographic states, the fixed unitaries U_0) are
   Fig. 3e and Fig. 4 PNGs and maps each cell to a value through the panel's
   colorbar. The output goes to
   `data/adaptive_boson_sampling/digitized/figure_kernels.npz` (used by runs) and
-  `results/digitized_kernels/*.csv` plus `manifest.json` (committed). The diagonal
-  is recovered within 0.01 of 1.
+  `results/digitized_kernels/*.csv` plus `manifest.json`; all are committed, so
+  the digitiser only needs rerunning to change the calibration. The diagonal is
+  recovered within 0.01 of 1.
 - **Public paper materials:** the arXiv PDF and HTML, the Nature published
   full-text XML (Europe PMC PMC11751292), the Supplementary Information, the
-  peer-review file and Figures 2-5 are cached in
-  `data/adaptive_boson_sampling/sources/`. Re-acquisition commands are in
-  `LOG.md`.
+  peer-review file and Figures 2-5 were read for this reproduction and are not
+  committed. To rerun the digitiser, download
+  https://arxiv.org/html/2502.20305v1/Figure3.png and `.../Figure4.png` into
+  `data/adaptive_boson_sampling/sources/figures/` (SHA-256 `11f9f52a…0aa8` and
+  `e25e2d52…9be0`; the script checks their pixel sizes).
 
 **Limitation.** Without the author data, the moons sample, its seeds and the
 cluster assignment are our own, so the reported accuracies cannot be matched
@@ -380,7 +385,7 @@ x+y, x-y, or the angle about the cloud centre.
   (candidate, model) rows.
 - **Selection.** None, by plan. No rule is a winner and no ties are declared.
 - **Full table.** `results/moons_assignment_sweep.csv` (every candidate and
-  model); plan, ledger and rendered table in `LOG.md`.
+  model); the sweep's runs are listed in `results/run_ledger.tsv`.
 
 The table below shows a subset of the candidates.
 
@@ -450,8 +455,7 @@ Experimental digitised kernels, mean ± std over 9 variants:
 The paper reports no classical baseline and claims no advantage over classical
 kernels. We ran the baselines planned in Phase 01 on exactly the data,
 cluster-to-outcome assignment, 100 partitions and SVM (C = 50) of each ABS
-result. The protocol was frozen in `LOG.md` ("Phase 5 Comparison Plan") before
-the runs.
+result. The protocol below was fixed on 2026-11-05, before the baseline runs.
 
 - **Information-matched control:** a Gaussian kernel on the outcome index. It
   sees the same 15-outcome representation as the ABS kernel.
@@ -582,9 +586,8 @@ What the noisy model shows:
 
 ![Alternative kernels, MerLin exact and noisy](results/alternative_kernels_1d_merlin.png)
 
-- **Evidence.** Full commands, runs and the per-run table are in `LOG.md`
-  ("Phase 4 Adaptation Record"); the comparison is in
-  `results/merlin_comparison.json`.
+- **Evidence.** The runs are listed in `results/run_ledger.tsv`; the comparison
+  is in `results/merlin_comparison.json`.
 
 ## Hardware-Aware Settings
 
@@ -608,7 +611,8 @@ which selects the adaptive mesh (index encoding, as in the paper).
 - **Computation space.** FOCK, not UNBUNCHED, because B3 post-selects bunched
   outcomes and MerLin source noise requires FOCK.
 - **Version.** MerLin 0.5.0.dev0 (a local development checkout) with Perceval
-  1.2.4; PyPI 0.4.2 is untested.
+  1.2.4. The test suite and runs also pass with the pinned PyPI release 0.4.2
+  and Perceval 1.3.1.
 
 ## Limitations
 

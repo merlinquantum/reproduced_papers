@@ -7,8 +7,8 @@ Usage::
 
 The manifest lists, for every comparison condition, the ABS runs (Phase 3
 reproduction), the MerLin runs (Phase 4 adaptation) and the classical baseline
-runs, plus the paper-reported values. The protocol is frozen in ``LOG.md``
-("Phase 5 Comparison Plan").
+runs, plus the paper-reported values. The protocol (README, "Fair Baselines") was
+fixed on 2026-11-05T14:45:11Z, before the baseline runs.
 
 - Each model is aggregated as the mean over instances (U_0 or random seeds) for
   every (dataset variant, partition), then the mean over partitions per variant.
@@ -338,7 +338,7 @@ def main() -> None:
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text())
     report = {
-        "protocol": "LOG.md, Phase 5 Comparison Plan (2026-11-05T14:45:11Z)",
+        "protocol": "README, Fair Baselines (fixed 2026-11-05T14:45:11Z)",
         "tie_tolerance": TIE_TOLERANCE,
         "conditions": [compare_condition(c) for c in manifest["conditions"]],
         "alternatives": compare_alternatives(manifest["alternatives"]),

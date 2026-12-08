@@ -8,7 +8,7 @@ Conventions (0-indexed modes; the paper numbers modes 1..m):
   theta" is this internal phase; rectangles are external phase shifters.
   This convention was selected because it reproduces the platform-A theory kernel
   printed in Fig. 3b (0.298 / 0.966 / 0.331) to 1e-3, while single-BS conventions
-  do not (see ``tests/test_circuits.py`` and LOG.md).
+  do not (see ``tests/test_circuits.py``).
 - An adaptive circuit is emulated in post-selection: the whole mesh is programmed
   with the angles that outcome ``p`` would trigger, and only events with outcome
   ``p`` on the detected modes are kept (paper, "Experimental apparatus").

@@ -4,7 +4,7 @@ Usage (from the repository root or the paper folder)::
 
     python papers/adaptive_boson_sampling/utils/run_moons_assignment_sweep.py
 
-The plan is recorded in ``LOG.md`` ("Sweep Plan: moons_assignment_rules"). Each
+The plan is summarised in the README ("Moons + K-means"). Each
 candidate is one ``rank_rule`` x ``noise`` pair, run once through the shared
 runtime with the 9 moons dataset variants as in-run repetitions. The coordinator
 alone writes ``outdir/sweep_moons_assignment_rules/{sweep.log,
