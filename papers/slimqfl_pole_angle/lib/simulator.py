@@ -128,9 +128,9 @@ def encode_features(
     pixel ``4 r + k`` to wire ``k`` (wire k gets image column k, gate r per
     row), so this encoder equals torchquantum's applied to the transposed
     image. The layout was mislabelled as torchquantum's until 2026-12-08 and
-    every stored result uses this row-wise layout (LOG.md, "Cross-reproduction
-    findings"). The scale ``pi`` maps pixels in [0, 1] to [0, pi] (declared
-    choice, LOG.md Reproducibility Assessment).
+    every stored result uses this row-wise layout (cross-reproduction
+    findings, README). The scale ``pi`` maps pixels in [0, 1] to [0, pi] (declared
+    choice).
 
     Parameters
     ----------

@@ -11,8 +11,8 @@ sweep metrics) and the digitised paper values in ``report_results.py``, and
 writes one row per paper item with the delta (ours minus paper, percentage
 points). Agreement labels follow a fixed rule: metric agreement "yes" when
 |delta| <= 3 pp (the digitisation uncertainty), else "no". Trend and claim
-columns quote the verdicts recorded in LOG.md ("Phase 3 Results and Claim
-Verdicts", "Phase 5 Results and Claim Outcomes").
+columns quote the claim verdicts of Phases 3 and 5
+(README, Results).
 """
 
 from __future__ import annotations

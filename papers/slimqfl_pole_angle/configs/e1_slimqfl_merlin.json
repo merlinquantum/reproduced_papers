@@ -1,5 +1,5 @@
 {
-  "description": "Phase 4 MerLin ADAPTATION (not the paper's model), E1 mini-MNIST; set --noise-db -40/-30/-20. SlimQFL on the photonic QSNN: 8 modes, 4 photons, FOCK space, PNR detection, 36 processing phases + 4 readout beam splitters (LOG.md Phase 4 Adaptation Plan).",
+  "description": "Phase 4 MerLin ADAPTATION (not the paper's model), E1 mini-MNIST; set --noise-db -40/-30/-20. SlimQFL on the photonic QSNN: 8 modes, 4 photons, FOCK space, PNR detection, 36 processing phases + 4 readout beam splitters (Phase 4 adaptation plan).",
   "federated": {
     "method": "slimqfl"
   },

@@ -6,7 +6,7 @@ Usage (repository root)::
         --sweeps-dir papers/slimqfl_pole_angle/outdir/sweeps \
         --out papers/slimqfl_pole_angle/results
 
-Criteria (LOG.md "Phase 4 Adaptation Plan"): (a) every predeclared paired
+Criteria (Phase 4 adaptation plan): (a) every predeclared paired
 comparison has the same verdict class in both models ("tie" = 95 % CI contains
 0 and |difference| < 0.03; "positive"/"negative" = CI excludes 0; otherwise
 "inconclusive"); (b) |MerLin - gate| <= 0.05 for the SlimQFL and Vanilla QFL
@@ -35,7 +35,13 @@ sys.path[:0] = [
 
 from lib.analysis import paired_comparison  # noqa: E402
 from lib.experiment_logging import write_json  # noqa: E402
-from report_results import NOISE_LEVELS, collect, find, fmt_pair, metric_by_seed  # noqa: E402
+from report_results import (  # noqa: E402
+    NOISE_LEVELS,
+    collect,
+    find,
+    fmt_pair,
+    metric_by_seed,
+)
 
 TIE_GAP = 0.03
 LEVEL_TOLERANCE = 0.05

@@ -1,4 +1,4 @@
-"""Phase 5 fair comparison: tuned baselines vs the paper-lr results (LOG.md "Phase 5 Comparison Plan").
+"""Phase 5 fair comparison: tuned baselines vs the paper-lr results (Phase 5 comparison plan, frozen before the runs).
 
 Usage (repository root)::
 

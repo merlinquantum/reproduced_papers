@@ -9,7 +9,7 @@ u_pole <= R < u_whole (Eqs. 20-21).
 The thresholds are not stated in the paper. We use payload-proportional
 thresholds (a fixed time slot: required rate proportional to the payload):
 ``u_small = small_payload_fraction * u_whole`` with fraction 4/40 = 0.1 (pole vs
-whole QSNN), see LOG.md Reproducibility Assessment and proxy decision D2.
+whole QSNN), a declared assumption (proxy decision D2).
 """
 
 from __future__ import annotations

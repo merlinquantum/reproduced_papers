@@ -1,4 +1,4 @@
-"""Gap diagnostics (not evidence for the claims; recorded in LOG.md "Gap Diagnosis").
+"""Gap diagnostics (not evidence for the claims).
 
 Usage (repository root)::
 

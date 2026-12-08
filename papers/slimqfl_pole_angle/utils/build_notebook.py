@@ -110,7 +110,7 @@ SlimQFL gives each device a 4-qubit quantum neural network (QSNN) with two param
 
 On a weak channel, a device can still upload the tiny pole group (4 numbers), so the server receives *something* from more devices.
 
-**Claims tested here** (the paper's wording is paraphrased; the inventory is in `LOG.md`):
+**Claims tested here** (the paper's wording is paraphrased):
 
 | ID | Claim | Paper evidence |
 |---|---|---|
@@ -124,7 +124,7 @@ On a weak channel, a device can still upload the tiny pole group (4 numbers), so
 
 **Falsifiable research question.** Under a documented protocol, does SlimQFL beat Vanilla QFL at −20 dB while tying it at −40 dB? And does that advantage come from the quantum model rather than from the two-message transmission scheme?
 
-**These rules were written before any result** (`LOG.md`, Phase 1). Evidence that would weaken or refute the claims:
+**These rules were written before any result** (Phase 1). Evidence that would weaken or refute the claims:
 - **W1 (C1, C2).** SlimQFL − Vanilla QFL at −20 dB is not > 0 in at least 4 of 5 seeds with paired t-test p < 0.05. A "tie" is a 95 % CI containing 0 and |gap| < 3 pp.
 - **W2 (C1, C2).** The sign of the gap depends on the unstated threshold or aggregation rule. This makes C1 *unresolved*.
 - **W3 (C1 mechanism).** A **classical** slimmable model sent with the same two thresholds gains a comparable robustness margin. The effect is then not quantum-specific.
@@ -478,7 +478,7 @@ md(r"""
 - SlimQFL − Vanilla QFL is a tie at every noise level (−20 dB: +0.3 pp [−2.3, +2.9]).
 - SlimQFL-Pole is flat at 33.6 %, between chance (25 %) and the full models.
 
-**Inference.** Under the primary protocol, W1 holds: **C1 and C2 are not reproduced**. C4 holds qualitatively. The QSNN level gap (~15 pp) is a separate issue. Gap diagnosis (`LOG.md`, G1) found train ≈ test accuracy, i.e. underfitting: a centralised ceiling of about 61 %, or about 69 % with standardised pixels.
+**Inference.** Under the primary protocol, W1 holds: **C1 and C2 are not reproduced**. C4 holds qualitatively. The QSNN level gap (~15 pp) is a separate issue. Gap diagnosis (G1) found train ≈ test accuracy, i.e. underfitting: a centralised ceiling of about 61 %, or about 69 % with standardised pixels.
 
 **Remaining uncertainty.** The thresholds and aggregation rule are unstated, and W2 asks whether the sign depends on them. Section 9 answers this.
 
@@ -490,7 +490,7 @@ md(r"""
 
 Our encoder gives qubit q image **row** q. torchquantum's `4x4_ryzxy`, the library the authors used, gives wire q image **column** q (verified in its source and by `tests/test_simulator.py`). Every result above uses the row layout.
 
-The predeclared sweep `e1_column_layout` reruns SlimQFL and Vanilla QFL at −40 dB with the column layout, seeds 0-4, paired with the row-layout runs. The decision rule was fixed before launch (`LOG.md`): the layout "explains" the level gap to the independent reproduction `papers/slim_qfl` if the paired gain is at least 75 % of that gap (0.088 / 0.087) and its CI excludes 0.
+The predeclared sweep `e1_column_layout` reruns SlimQFL and Vanilla QFL at −40 dB with the column layout, seeds 0-4, paired with the row-layout runs. The decision rule was fixed before launch: the layout "explains" the level gap to the independent reproduction `papers/slim_qfl` if the paired gain is at least 75 % of that gap (0.088 / 0.087) and its CI excludes 0.
 """)
 
 code(r"""
@@ -518,7 +518,7 @@ md(r"""
 
 #### Do the claim verdicts change under the column layout?
 
-A second predeclared check (`LOG.md`, "Column-layout verdict check") reran, with the column layout, the channel sweep at −30/−20 dB, SlimQFL-Pole, the per-group and severe-outage cells, the ideal-channel controls, a fresh learning-rate tuning on the validation split, and the tuned comparison: 132 runs in 7 sweeps. The classical models never touch the encoder, so their stored runs are reused. The **same rules** as §§7-9 were applied by `utils/compare_column_layout.py`, which writes `results/column_layout_verdicts.{json,md}`. Its row-layout column reproduces every verdict above, which checks the script.
+A second predeclared check ("Column-layout verdict check") reran, with the column layout, the channel sweep at −30/−20 dB, SlimQFL-Pole, the per-group and severe-outage cells, the ideal-channel controls, a fresh learning-rate tuning on the validation split, and the tuned comparison: 132 runs in 7 sweeps. The classical models never touch the encoder, so their stored runs are reused. The **same rules** as §§7-9 were applied by `utils/compare_column_layout.py`, which writes `results/column_layout_verdicts.{json,md}`. Its row-layout column reproduces every verdict above, which checks the script.
 """)
 
 code(r"""
@@ -561,7 +561,7 @@ The paper's **Classical FL** has "56 parameters" but no stated architecture. Lik
 - ideal channel, seeds 0-2;
 - the lr is chosen on the **validation split** (never the test set), by the mean of rounds 191-200, with tie tolerance 0.005.
 
-The selected lr values were then rerun on E1 at −40 and −20 dB with seeds 0-4 (sweep `p5_tuned_e1`). The protocol was frozen in `LOG.md` before any of these runs.
+The selected lr values were then rerun on E1 at −40 and −20 dB with seeds 0-4 (sweep `p5_tuned_e1`). The protocol was frozen before any of these runs.
 
 **Fairness, dimension by dimension.** "Matched" is used only where a dimension really is matched.
 
@@ -771,7 +771,7 @@ md(r"""
 
 **Inference.**
 - The trends are robust to our inferred settings; the levels are not.
-- The 4×4 Medical MNIST task is separable by mean brightness alone (99.95 % with one threshold, `LOG.md` G4), so it cannot discriminate between methods.
+- The 4×4 Medical MNIST task is separable by mean brightness alone (99.95 % with one threshold, diagnosis G4), so it cannot discriminate between methods.
 
 **Uncertainty.**
 - Five seeds give wide CIs for the MLP (one collapsing seed).

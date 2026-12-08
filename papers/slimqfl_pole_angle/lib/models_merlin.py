@@ -1,6 +1,6 @@
 """Photonic (MerLin) adaptation of the QSNN. Not the paper's model.
 
-Mapping M2 of the Phase 4 plan (LOG.md): ``m`` = 8 modes, ``n`` = 4 photons,
+Mapping M2 of the Phase 4 plan: ``m`` = 8 modes, ``n`` = 4 photons,
 input ``|1,0,1,0,1,0,1,0>``. Mode pair ``q = (2q, 2q+1)`` carries one photon and
 plays the role of qubit ``q`` (image row ``q``, class ``q``).
 

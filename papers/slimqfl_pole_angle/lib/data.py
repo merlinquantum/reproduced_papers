@@ -37,7 +37,7 @@ def paper_data_dir(cfg: dict) -> Path:
     root = Path(cfg["data_root"]) / PAPER_DATA_DIRNAME
     if not root.is_dir():
         raise FileNotFoundError(
-            f"Data directory {root} not found (see LOG.md Data Acquisition Log)"
+            f"Data directory {root} not found; see the README's Data section for the download commands"
         )
     return root
 
@@ -152,7 +152,7 @@ def scale_features(features: np.ndarray, dataset_cfg: dict) -> np.ndarray:
     [0, 1] (rotation angles in [0, pi], primary protocol). ``"mnist_standardise"``
     maps a pixel x to ``(x - 0.1307) / 0.3081 / pi`` so that the rotation angle is
     the standardised pixel value, as in torchquantum's MNIST example (gap
-    diagnosis G1, LOG.md). The paper states neither.
+    diagnosis G1). The paper states neither.
 
     Raises
     ------

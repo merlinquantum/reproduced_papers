@@ -1,5 +1,5 @@
 {
-  "description": "SlimQFL default: E1 poor channel (sigma^2 = -20 dB) on mini-MNIST with the Table 2 bold settings (N 10, L 10, B 32, E 200, SGD lr 0.01 decay 0.001, w 1.6, 64 samples/device). Unstated choices (thresholds, encoder, init, aggregation rule) are documented in LOG.md 'Reproducibility Assessment'.",
+  "description": "SlimQFL default: E1 poor channel (sigma^2 = -20 dB) on mini-MNIST with the Table 2 bold settings (N 10, L 10, B 32, E 200, SGD lr 0.01 decay 0.001, w 1.6, 64 samples/device). Unstated choices (thresholds, encoder, init, aggregation rule) are documented in the README.",
   "seed": 0,
   "dtype": "float32",
   "outdir": "outdir",

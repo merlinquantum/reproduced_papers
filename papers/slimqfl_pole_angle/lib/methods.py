@@ -10,7 +10,7 @@ Groups absent from ``messages`` are neither trained nor sent and keep their
 global initial value.
 
 Paper methods (Sec. 5.1): ``slimqfl``, ``vanilla_qfl``, ``slimqfl_pole``,
-``classical_fl``. Added controls (LOG.md Fair Baseline Plan): ``classical_slimfl``
+``classical_fl``. Added controls (fair baseline plan): ``classical_slimfl``
 (MLP head sent like the pole), ``vanilla_qfl_2l`` (same SGD-step count as
 SlimQFL), ``slimqfl_joint`` (pole and angle updated together), and
 ``logistic_fl`` (logistic regression through the one-message pipeline).

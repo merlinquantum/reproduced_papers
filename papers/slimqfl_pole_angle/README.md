@@ -96,13 +96,13 @@ The server averages each group over the devices it received.
 - the MerLin adaptation (Phase 4), which is not the paper's model;
 - learning-rate tuning on a validation split (Phase 5).
 
-**Workflow note.** The user asked for the reproduction to run unattended, with a separate proxy agent answering the planning questions. Those answers are recorded in `LOG.md` ("Proxy Planning Decisions") as proxy decisions, not user decisions.
+**Workflow note.** The user asked for the reproduction to run unattended, with a separate proxy agent answering the planning questions. Those answers are proxy decisions, not user decisions.
 
 ## Project Layout
 
 ```text
 papers/slimqfl_pole_angle/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
+|-- README.md, INSIGHTS.md
 |-- cli.json                      # paper-specific CLI flags (authoritative)
 |-- configs/                      # defaults.json, e1_/a1_/e2-e5_<method>_{original|classical|merlin}.json, smoke_reduced.json
 |-- lib/
@@ -224,10 +224,20 @@ Global flags such as `--config`, `--seed`, `--outdir` and `--dtype` come from th
 
 ## Data
 
-All data lives under the git-ignored `data/slimqfl_pole_angle/`. Provenance and checksums are in `LOG.md` ("Data Acquisition Log").
+All data lives under the git-ignored `data/slimqfl_pole_angle/`. The default run, the tests that read MNIST and the notebook need MNIST; Medical MNIST is needed only for the e5 configs.
 
 **MNIST**, in `data/slimqfl_pole_angle/mnist/raw/`:
-- Standard torchvision `.gz` files; the MD5s match torchvision's. They were copied from another reproduction's data folder in this repository.
+- Standard torchvision `.gz` files; the MD5s match torchvision's. Download them from the repository root:
+
+  ```bash
+  mkdir -p data/slimqfl_pole_angle/mnist/raw
+  cd data/slimqfl_pole_angle/mnist/raw
+  for f in train-images-idx3-ubyte.gz train-labels-idx1-ubyte.gz \
+           t10k-images-idx3-ubyte.gz t10k-labels-idx1-ubyte.gz; do
+    curl -sSfL --retry 3 -o "$f" "https://ossci-datasets.s3.amazonaws.com/mnist/$f"
+  done
+  ```
+
 - **mini-MNIST:**
   - classes 0-3, 28×28 → 4×4 by exact 7×7 block mean, values in [0, 1];
   - each device draws 64 images without replacement, fixed per seed;
@@ -379,7 +389,7 @@ The tuning sweeps are the only sweeps with a selection rule: validation, maximis
 - ideal channel, seeds 0-2;
 - selection on the validation split, then rerun at −40 and −20 dB with seeds 0-4.
 
-The parameter budgets are 40 (QSNN) vs 67-68 (classical). The protocol was frozen in `LOG.md` before any Phase 5 run.
+The parameter budgets are 40 (QSNN) vs 67-68 (classical). The protocol was frozen before any Phase 5 run.
 
 **Selected learning rates.**
 - QSNNs: lr 0.03. It tied with 0.1, and the tie rule picks the smaller lr.
@@ -420,7 +430,7 @@ Times are on a shared 10-core CPU with 1 thread per run, and include simulator o
 
 Everything else is unchanged: channel, thresholds, aggregation, data, seeds and schedule.
 
-**Rejected mappings** (details in `LOG.md`, "Phase 4 Photonic Assessment"):
+**Rejected mappings**:
 - **M1, dual-rail qubits with post-selected CNOTs.** It keeps the gates literally, but:
   - each linear-optics CNOT succeeds with probability ≤ 1/9, and a forward pass needs 12;
   - MerLin has no native controlled gate;
@@ -480,7 +490,7 @@ These settings apply to every `merlin_e1` run.
 - **Our primary encoder is transposed relative to torchquantum's, and that explains the accuracy-level gap.**
   - Our encoder gives qubit q image **row** q. torchquantum's `4x4_ryzxy`, the library the authors used, gives wire q image **column** q. We described ours as torchquantum's until 2026-12-08. Every result in this README except the check below uses the row layout.
   - Predeclared check `e1_column_layout` (2026-12-08; −40 dB, lr 0.01, seeds 0-4, paired): with the column layout, SlimQFL rises from 60.3 % to **71.3 ± 0.8 %** (+10.9 pp [+8.5, +13.4], 5/5 seeds) and Vanilla QFL from 59.7 % to **69.5 ± 1.4 %** (+9.8 pp [+7.2, +12.4], 5/5). This matches the independent reproduction `papers/slim_qfl` (69.1 / 68.4 %, column layout) and comes within about 4-6 pp of the paper's ~75 %. Summary: [`results/sweeps/e1_column_layout_summary.md`](results/sweeps/e1_column_layout_summary.md).
-  - Verdict check (2026-12-08, predeclared in LOG.md): the channel sweep, severe-outage cell, ideal-channel controls and the tuned comparison were rerun with the column layout (132 runs, 7 sweeps), and the same rules were applied with `python utils/compare_column_layout.py --sweeps-dir outdir/sweeps --out results`. Result: [`results/column_layout_verdicts.md`](results/column_layout_verdicts.md). C2-C5 unchanged; C1 moves from unresolved to unsupported. Tuned (validation-selected lr: SlimQFL 0.03, Vanilla QFL 0.1), Vanilla QFL reaches 73.1 % and SlimQFL 71.9 % at −40 dB; the tuned logistic regression stays 14-16 pp ahead in every seed.
+  - Verdict check (2026-12-08, predeclared): the channel sweep, severe-outage cell, ideal-channel controls and the tuned comparison were rerun with the column layout (132 runs, 7 sweeps), and the same rules were applied with `python utils/compare_column_layout.py --sweeps-dir outdir/sweeps --out results`. Result: [`results/column_layout_verdicts.md`](results/column_layout_verdicts.md). C2-C5 unchanged; C1 moves from unresolved to unsupported. Tuned (validation-selected lr: SlimQFL 0.03, Vanilla QFL 0.1), Vanilla QFL reaches 73.1 % and SlimQFL 71.9 % at −40 dB; the tuned logistic regression stays 14-16 pp ahead in every seed.
   - The MerLin runs, Fig. 7 sweeps and Medical MNIST still use the row layout only.
 - **Our tuning grid was SGD only.** `papers/slim_qfl` also tuned over Adam: SlimQFL rose to 0.733 ± 0.023 at −40 dB, and a 68-parameter linear softmax to 0.891 ± 0.003. The quantum-vs-classical conclusion is the same, with a 16 pp gap there against our 25 pp.
 - **The MLP baseline is fragile.** Seed 1 loses its ReLU units: it collapses to 27 % at lr 0.01 and stays weak (58 %) when tuned. The logistic regression is stable.

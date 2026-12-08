@@ -32,7 +32,7 @@ from lib.experiment_logging import configure_logging, write_json  # noqa: E402
 logger = logging.getLogger("report")
 METRIC = "last10_mean_test_accuracy"
 NOISE_LEVELS = (-40.0, -30.0, -20.0)
-# Paper values digitised from Fig. 6 at epoch 200 (LOG.md Paper Analysis Notes, +-3 points).
+# Paper values digitised from Fig. 6 at epoch 200 (+-3 points).
 PAPER_FIG6 = {
     "slimqfl": {-40.0: 0.75, -30.0: 0.65, -20.0: 0.52},
     "vanilla_qfl": {-40.0: 0.75, -30.0: 0.55, -20.0: 0.42},
