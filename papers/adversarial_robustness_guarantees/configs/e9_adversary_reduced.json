@@ -1,0 +1,39 @@
+{
+  "description": "E9 reduced: n=6, depths {2, 6, 12}, 4 circuits, 4000 train / 1000 test. For profiling and quick trend checks, not a paper setting.",
+  "n_qubits": 6,
+  "data": {
+    "kind": "haar_product",
+    "train_size": 4000,
+    "test_size": 1000,
+    "batch_size": 32
+  },
+  "experiment": {
+    "name": "E9_product_adversary_random_circuits",
+    "circuit_family": "haar_brickwork",
+    "depths": [
+      2,
+      6,
+      12
+    ],
+    "n_circuits": 4
+  },
+  "adversary": {
+    "learning_rate": 0.05,
+    "_comment_learning_rate": "Not stated in the paper; 0.05 selected by the predeclared Phase 03 grid {1e-3, 1e-2, 5e-2} (sweep e9_lr_grid, n=8).",
+    "batch_size": 32,
+    "epochs": 1,
+    "init": "identity",
+    "log_every": 25,
+    "eval_chunk": 250,
+    "parametrisation": "u3",
+    "max_rotation": null,
+    "batch_order": "shared",
+    "_comment_budget": "parametrisation u3 (Eq. 106) | rotation_vector (exp(-i r.sigma/2), needed for max_rotation, a per-qubit Bloch-angle budget; null = unbounded). batch_order shared (one shuffle for all adversaries, used by every run before the Phase 03 budget test; makes identity-initialised adversaries identical) | per_adversary. See lib/adversary.py."
+  },
+  "selection": {
+    "name": "universal_attack_success_fraction",
+    "direction": "maximize",
+    "split": "test",
+    "checkpoint": "final adversary after the configured epochs (no selection)"
+  }
+}

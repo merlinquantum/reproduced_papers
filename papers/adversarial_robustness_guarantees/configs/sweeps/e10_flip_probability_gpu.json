@@ -1,0 +1,130 @@
+{
+  "sweep_id": "e10_flip_probability_gpu",
+  "purpose": "Fig. 2d success-reading test at n = 8, 10, 12: Haar-initialised classifier, independent u3 adversaries, depths {2, n, 2n, 3n, 50}; records sign_flip, flip_probability and correct_to_wrong. Pre-registered before the runs.",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "n12",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 12,
+        "training": {
+          "init": "haar"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            24,
+            36,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        },
+        "adversary": {
+          "parametrisation": "u3",
+          "max_rotation": null,
+          "batch_order": "per_adversary"
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 12,
+        "init": "haar",
+        "batch_order": "per_adversary"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "n10",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 10,
+        "training": {
+          "init": "haar"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            10,
+            20,
+            30,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        },
+        "adversary": {
+          "parametrisation": "u3",
+          "max_rotation": null,
+          "batch_order": "per_adversary"
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 10,
+        "init": "haar",
+        "batch_order": "per_adversary"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "n8",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 8,
+        "training": {
+          "init": "haar"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            8,
+            16,
+            24,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        },
+        "adversary": {
+          "parametrisation": "u3",
+          "max_rotation": null,
+          "batch_order": "per_adversary"
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 8,
+        "init": "haar",
+        "batch_order": "per_adversary"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    }
+  ]
+}

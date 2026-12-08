@@ -1,0 +1,4776 @@
+{
+  "candidate_table": [],
+  "completed_runs": 26,
+  "coverage_complete": true,
+  "expected_runs": 26,
+  "purpose": "GREEN-tier analytic checks: Thm. 1 (E1), encoding scaling Eqs. 8-10 (E2), Thm. 2 OTOC bound (E4), Thm. 3 LOE bounds (E5), Clifford spoofing Cor. 4 (E6), Clifford LOE control for Fig. 2a (E7). Three seeds each; no model selection.",
+  "runs": [
+    {
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 6
+      },
+      "label": "e1_n6_s0",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E1_theorem1_check",
+        "n_qubits": 6,
+        "rows": [
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 33,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3308845608097421,
+            "median_distance": 0.010691979009663679,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 33,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3308845608097421,
+            "median_distance": 0.010691979009663679,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 33,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3308845608097421,
+            "median_distance": 0.010691979009663679,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 125,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.36633761771715473,
+            "median_distance": 0.05124029201076623,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 125,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3663376177171547,
+            "median_distance": 0.05124029201076623,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 125,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.36633761771715473,
+            "median_distance": 0.05124029201076623,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 248,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3923607139861227,
+            "median_distance": 0.1031706840807213,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 248,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.39236071398612266,
+            "median_distance": 0.1031706840807213,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 248,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3923607139861227,
+            "median_distance": 0.1031706840807213,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 677,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3561520467235113,
+            "median_distance": 0.29608641582610085,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 677,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3561520467235113,
+            "median_distance": 0.29608641582610085,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 677,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3561520467235113,
+            "median_distance": 0.29608641582610085,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 2284,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.36854538640090717,
+            "median_distance": 0.9883110630504798,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 2284,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3685453864009072,
+            "median_distance": 0.9883110630504798,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 2284,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.36854538640090717,
+            "median_distance": 0.9883110630504798,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 4936,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.33459670560489596,
+            "median_distance": 1.9631892055853375,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 4936,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.33459670560489596,
+            "median_distance": 1.9631892055853375,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 4936,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.33459670560489596,
+            "median_distance": 1.9631892055853375,
+            "strength": 3.0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 0,
+      "run_dir": "e1_n6_s0/run_20261123-152931",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 8
+      },
+      "label": "e1_n8_s0",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E1_theorem1_check",
+        "n_qubits": 8,
+        "rows": [
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 29,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.20509925484282449,
+            "median_distance": 0.010196542670395159,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 29,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.20509925484282449,
+            "median_distance": 0.010196542670395159,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 29,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.20509925484282449,
+            "median_distance": 0.010196542670395159,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 133,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18048204918068736,
+            "median_distance": 0.05097847632643626,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 133,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18048204918068736,
+            "median_distance": 0.05097847632643626,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 133,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18048204918068736,
+            "median_distance": 0.05097847632643626,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 223,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18088332286463316,
+            "median_distance": 0.10259930015346186,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 223,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18088332286463316,
+            "median_distance": 0.10259930015346186,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 223,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18088332286463316,
+            "median_distance": 0.10259930015346186,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 709,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.16539962972046418,
+            "median_distance": 0.30239352240459644,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 709,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.16539962972046415,
+            "median_distance": 0.30239352240459644,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 709,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.16539962972046418,
+            "median_distance": 0.30239352240459644,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 2240,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17257082976465138,
+            "median_distance": 0.9718501373462891,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 2240,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17257082976465138,
+            "median_distance": 0.9718501373462891,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 2240,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17257082976465138,
+            "median_distance": 0.9718501373462891,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 4797,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.16227451016089856,
+            "median_distance": 1.950782649380108,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 4797,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.16227451016089856,
+            "median_distance": 1.950782649380108,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 4797,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.16227451016089856,
+            "median_distance": 1.950782649380108,
+            "strength": 3.0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 0,
+      "run_dir": "e1_n8_s0/run_20261123-152931",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E2"
+      },
+      "label": "e2_s0",
+      "metrics": {
+        "amplitude_local_change_distance": {
+          "1": [
+            0.7478516904537458,
+            0.5589884686439442,
+            0.4069959252709243,
+            0.3011166743184632,
+            0.20488090287896185,
+            0.14745279576043405,
+            0.11513441641090928,
+            0.07897861625959306,
+            0.05572181290637575
+          ],
+          "2": [
+            1.1230732598740454,
+            0.8751398803980224,
+            0.628808500980175,
+            0.46773615468164587,
+            0.31852673628168454,
+            0.23315831648814034,
+            0.16148954954455091,
+            0.11987654748135199,
+            0.08616876453130277
+          ],
+          "4": [
+            1.514494147568561,
+            1.2379239378333857,
+            0.9292105111087235,
+            0.676650968989577,
+            0.48904449963074215,
+            0.3442027282687868,
+            0.23825462753984264,
+            0.17361199596766816,
+            0.12252183960668736
+          ]
+        },
+        "artifacts": [],
+        "epsilons": [
+          0.001,
+          0.01,
+          0.05
+        ],
+        "experiment": "E2_encoding_scaling",
+        "lengths": [
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "loglog_slope_vs_length_at_smallest_eps": {
+          "amplitude": 0.012780311946609377,
+          "angle": 0.4999629253013707,
+          "dense": 0.5004527396026335
+        },
+        "mean_one_norm_distance": {
+          "amplitude": [
+            [
+              0.003124243165621948,
+              0.0033847646184083646,
+              0.0033651301027831145,
+              0.0034575511947855485,
+              0.0034541598728269635,
+              0.0034494442284131697,
+              0.003458472324906636,
+              0.0034635104236957533,
+              0.0034615955009785586
+            ],
+            [
+              0.03226277468570347,
+              0.03333374615126468,
+              0.03448128959933731,
+              0.03423505487259943,
+              0.03446787689958317,
+              0.034425563018652114,
+              0.03468380549437629,
+              0.03458280976952871,
+              0.03463272299403678
+            ],
+            [
+              0.1670655458485234,
+              0.16794351386185039,
+              0.16827786769562203,
+              0.17148756940210247,
+              0.17148559494668858,
+              0.17303067494512825,
+              0.17257609189126094,
+              0.1727593289602832,
+              0.17239226252477216
+            ]
+          ],
+          "angle": [
+            [
+              0.003999996333291717,
+              0.0056568434071312705,
+              0.007999968666673603,
+              0.011313618932565363,
+              0.015999745336611974,
+              0.022626694825360772,
+              0.0319979547752835,
+              0.04524904576459918,
+              0.06398362482378653
+            ],
+            [
+              0.03999633357415559,
+              0.05655770180416799,
+              0.0799686765461925,
+              0.11304757620263534,
+              0.1597456679832206,
+              0.22555388744487714,
+              0.3179654968189824,
+              0.44682066631235556,
+              0.6239651545172173
+            ],
+            [
+              0.19954241856902674,
+              0.28149245411645785,
+              0.39611404698607866,
+              0.554669069532456,
+              0.7691893307252877,
+              1.046800536741434,
+              1.3752792622744994,
+              1.6995423448105287,
+              1.921226409291392
+            ]
+          ],
+          "dense": [
+            [
+              0.0034362032539457777,
+              0.004885156340495713,
+              0.006985778791021033,
+              0.009808664617085454,
+              0.013828846595960384,
+              0.01959426084951598,
+              0.027708057808500636,
+              0.03916861494514727,
+              0.055395941340213604
+            ],
+            [
+              0.034731862818498924,
+              0.048626126241730024,
+              0.06935322226973169,
+              0.09794665162689092,
+              0.13857856287099068,
+              0.19567297215168217,
+              0.2758278732603436,
+              0.38816569823395186,
+              0.5434835193277675
+            ],
+            [
+              0.17240884765562525,
+              0.24163570660702352,
+              0.3444774217131857,
+              0.4817235306302035,
+              0.6732775655465079,
+              0.92514869720118,
+              1.233816587110358,
+              1.5707960765559614,
+              1.8475386990846625
+            ]
+          ]
+        },
+        "paper_expected_slope": {
+          "amplitude": 0.0,
+          "angle": 0.5,
+          "dense": 0.5
+        }
+      },
+      "repetition": 0,
+      "run_dir": "e2_s0/run_20261123-152938",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E4",
+        "n_qubits": 8
+      },
+      "label": "e4_n8_s0",
+      "metrics": {
+        "artifacts": [],
+        "attack_qubit": 7,
+        "experiment": "E4_theorem2_check",
+        "n_qubits": 8,
+        "rows": [
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.05,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.1,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.2,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 3.619818757211844e-33,
+            "commutator_term_mean": 2.3257335515086098e-33,
+            "delta": 0.05,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 12160.294606188289,
+            "violations": 0
+          },
+          {
+            "bound_mean": 9.04954689302961e-34,
+            "commutator_term_mean": 2.3257335515086098e-33,
+            "delta": 0.1,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 12160.294606188289,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.2623867232574024e-34,
+            "commutator_term_mean": 2.3257335515086098e-33,
+            "delta": 0.2,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 12160.294606188289,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.3706498576267304e-31,
+            "commutator_term_mean": 8.806425335251743e-32,
+            "delta": 0.05,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000007,
+            "variance_ratio_to_eq77": 377.4354545667144,
+            "violations": 0
+          },
+          {
+            "bound_mean": 3.426624644066826e-32,
+            "commutator_term_mean": 8.806425335251743e-32,
+            "delta": 0.1,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000007,
+            "variance_ratio_to_eq77": 377.4354545667144,
+            "violations": 0
+          },
+          {
+            "bound_mean": 8.566561610167065e-33,
+            "commutator_term_mean": 8.806425335251743e-32,
+            "delta": 0.2,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000007,
+            "variance_ratio_to_eq77": 377.4354545667144,
+            "violations": 0
+          },
+          {
+            "bound_mean": 3.609491600205672e-31,
+            "commutator_term_mean": 2.3190983531321443e-31,
+            "delta": 0.05,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 4.57366606904416,
+            "violations": 0
+          },
+          {
+            "bound_mean": 9.02372900051418e-32,
+            "commutator_term_mean": 2.3190983531321443e-31,
+            "delta": 0.1,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 4.57366606904416,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.255932250128545e-32,
+            "commutator_term_mean": 2.3190983531321443e-31,
+            "delta": 0.2,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 4.57366606904416,
+            "violations": 0
+          },
+          {
+            "bound_mean": 7.536611421310127e-31,
+            "commutator_term_mean": 4.842272838191759e-31,
+            "delta": 0.05,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999998,
+            "variance_ratio_to_eq77": 2.0593089207451905,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.8841528553275318e-31,
+            "commutator_term_mean": 4.842272838191759e-31,
+            "delta": 0.1,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999998,
+            "variance_ratio_to_eq77": 2.0593089207451905,
+            "violations": 0
+          },
+          {
+            "bound_mean": 4.7103821383188294e-32,
+            "commutator_term_mean": 4.842272838191759e-31,
+            "delta": 0.2,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999998,
+            "variance_ratio_to_eq77": 2.0593089207451905,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.4479016570645613,
+            "commutator_term_mean": 0.2877768146639807,
+            "delta": 0.05,
+            "depth": 8,
+            "empirical_probability_mean": 0.0994,
+            "otoc_real_mean": 0.8561115926680098,
+            "variance_ratio_to_eq77": 1.0194360368232986,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.11197541426614033,
+            "commutator_term_mean": 0.2877768146639807,
+            "delta": 0.1,
+            "depth": 8,
+            "empirical_probability_mean": 0.0254,
+            "otoc_real_mean": 0.8561115926680098,
+            "variance_ratio_to_eq77": 1.0194360368232986,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.027993853566535082,
+            "commutator_term_mean": 0.2877768146639807,
+            "delta": 0.2,
+            "depth": 8,
+            "empirical_probability_mean": 0.0002,
+            "otoc_real_mean": 0.8561115926680098,
+            "variance_ratio_to_eq77": 1.0194360368232986,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.0470204781425503,
+            "commutator_term_mean": 1.3152106572065885,
+            "delta": 0.05,
+            "depth": 12,
+            "empirical_probability_mean": 0.4736000000000001,
+            "otoc_real_mean": 0.342394671396706,
+            "variance_ratio_to_eq77": 1.0011015654600712,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.5117551195356376,
+            "commutator_term_mean": 1.3152106572065885,
+            "delta": 0.1,
+            "depth": 12,
+            "empirical_probability_mean": 0.16149999999999998,
+            "otoc_real_mean": 0.342394671396706,
+            "variance_ratio_to_eq77": 1.0011015654600712,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.1279387798839094,
+            "commutator_term_mean": 1.3152106572065885,
+            "delta": 0.2,
+            "depth": 12,
+            "empirical_probability_mean": 0.0064,
+            "otoc_real_mean": 0.342394671396706,
+            "variance_ratio_to_eq77": 1.0011015654600712,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.826434597400362,
+            "commutator_term_mean": 1.815984228829733,
+            "delta": 0.05,
+            "depth": 16,
+            "empirical_probability_mean": 0.5452,
+            "otoc_real_mean": 0.09200788558513234,
+            "variance_ratio_to_eq77": 0.9873423206283951,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.7066086493500905,
+            "commutator_term_mean": 1.815984228829733,
+            "delta": 0.1,
+            "depth": 16,
+            "empirical_probability_mean": 0.23620000000000002,
+            "otoc_real_mean": 0.09200788558513234,
+            "variance_ratio_to_eq77": 0.9873423206283951,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.17665216233752262,
+            "commutator_term_mean": 1.815984228829733,
+            "delta": 0.2,
+            "depth": 16,
+            "empirical_probability_mean": 0.0157,
+            "otoc_real_mean": 0.09200788558513234,
+            "variance_ratio_to_eq77": 0.9873423206283951,
+            "violations": 0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 0,
+      "run_dir": "e4_n8_s0/run_20261123-152942",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 4
+      },
+      "label": "e5_n4_s0",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E5_theorem3_check",
+        "n_qubits": 4,
+        "rows": [
+          {
+            "D": [
+              1.0593748100973244e-11,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16
+            ],
+            "depth": 0,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.0,
+              4.440892098500626e-16,
+              4.440892098500626e-16,
+              6.661338147750939e-16,
+              1.7763568394002505e-15
+            ],
+            "S2_max_cut_bits": [
+              3.203426503814918e-16,
+              3.203426503814918e-16,
+              6.406853007629836e-16,
+              -0.0,
+              3.203426503814918e-16
+            ],
+            "depth": 1,
+            "lower_bound": [
+              1.1102230246251565e-16,
+              1.1102230246251565e-16,
+              2.220446049250313e-16,
+              0.0,
+              1.1102230246251565e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              8.881784197001252e-16,
+              8.881784197001252e-16,
+              1.7763568394002505e-15,
+              0.0,
+              8.881784197001252e-16
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.4675230913416081,
+              0.23680575889318023,
+              0.4842963838597675,
+              0.4504687325342579,
+              0.0386628592993421
+            ],
+            "S2_max_cut_bits": [
+              1.4063925137015607,
+              0.6607845944757361,
+              1.412407456598872,
+              1.1487632388852247,
+              0.11250667153863174
+            ],
+            "depth": 2,
+            "lower_bound": [
+              0.38579006943646943,
+              0.20467980889801796,
+              0.38706913031874846,
+              0.32842595435580735,
+              0.0382414439799057
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9797448869809151,
+              0.839920372308277,
+              0.9800798796539071,
+              0.9586237403343377,
+              0.2679706928153174
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.8618701434643813,
+              0.8194765177668965,
+              0.7758103939272577,
+              0.5908069894907773,
+              0.8000061620904488
+            ],
+            "S2_max_cut_bits": [
+              2.6950873297902023,
+              2.599104232549556,
+              1.922927644589041,
+              1.7442871673019211,
+              2.6410425069158596
+            ],
+            "depth": 4,
+            "lower_bound": [
+              0.6070394650003303,
+              0.5937477006381484,
+              0.48646440706493554,
+              0.45366550687881957,
+              0.5996097504872528
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9994314201151657,
+              0.9992580636373464,
+              0.9951631301905983,
+              0.9920627699787201,
+              0.9993395074210912
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.9161485675368296,
+              0.8948589284766613,
+              0.8775094095504377,
+              0.9126801018843014,
+              0.9132340549816526
+            ],
+            "S2_max_cut_bits": [
+              2.984203531033684,
+              2.8631203232555835,
+              2.8643014606365207,
+              2.874658908361747,
+              2.9602481987296425
+            ],
+            "depth": 8,
+            "lower_bound": [
+              0.6445057242638565,
+              0.6292702393833994,
+              0.62942196693303,
+              0.6307498157924243,
+              0.6415420235636716
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.999744929110911,
+              0.9996431714410902,
+              0.9996443380748808,
+              0.9996544063412095,
+              0.9997274124662926
+            ],
+            "upper_bound_violations": 0
+          }
+        ]
+      },
+      "repetition": 0,
+      "run_dir": "e5_n4_s0/run_20261123-152949",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 6
+      },
+      "label": "e5_n6_s0",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E5_theorem3_check",
+        "n_qubits": 6,
+        "rows": [
+          {
+            "D": [
+              1.6263280366857202e-07,
+              1.2473667876378158e-08,
+              0.0,
+              4.34938884907865e-09,
+              4.090570904224933e-08
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16
+            ],
+            "depth": 0,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              2.3613688782120335e-10,
+              5.5735194237627184e-11,
+              5.2468812627992634e-08,
+              3.4798897097232384e-10,
+              4.3520742565306136e-14
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              1.2813706015259676e-15,
+              9.610279511444756e-16,
+              1.2813706015259676e-15,
+              1.2813706015259676e-15
+            ],
+            "depth": 1,
+            "lower_bound": [
+              2.220446049250313e-16,
+              4.440892098500626e-16,
+              3.3306690738754696e-16,
+              4.440892098500626e-16,
+              4.440892098500626e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              2.6645352591003757e-15,
+              5.329070518200751e-15,
+              3.9968028886505635e-15,
+              5.329070518200751e-15,
+              5.329070518200751e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.5056177396846011,
+              0.30731789683335764,
+              0.2024668051410936,
+              0.47323388305216885,
+              0.552423973531103
+            ],
+            "S2_max_cut_bits": [
+              1.5571390256762128,
+              0.8131431936116642,
+              0.58611101343371,
+              0.8713269298960123,
+              1.666216304398297
+            ],
+            "depth": 2,
+            "lower_bound": [
+              0.417055481506026,
+              0.2455859743355202,
+              0.18382835610568837,
+              0.2606463366884135,
+              0.43868137001157126
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.998459978886097,
+              0.9660126700470942,
+              0.9126268436203181,
+              0.9733174858487746,
+              0.9990216066804815
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.8773723407843037,
+              0.9127029974075341,
+              0.9095345246168008,
+              0.8517302162960056,
+              0.8960602817351077
+            ],
+            "S2_max_cut_bits": [
+              2.4636590821983373,
+              3.1411592063242337,
+              3.0338548402960916,
+              2.388293890016615,
+              2.0867478994897954
+            ],
+            "depth": 4,
+            "lower_bound": [
+              0.5742228422034925,
+              0.6633268914788562,
+              0.6505706782074838,
+              0.562955207048737,
+              0.5148085441139121
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9999645032736106,
+              0.9999978791930084,
+              0.999996686307968,
+              0.9999514363406752,
+              0.9998298007142598
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.9814774028399397,
+              0.9874412111286469,
+              0.9903045783135159,
+              0.9703702226222582,
+              0.9915979328894357
+            ],
+            "S2_max_cut_bits": [
+              4.87305627049031,
+              4.728514515684998,
+              4.93471596086265,
+              4.627671820049056,
+              4.924555663261174
+            ],
+            "depth": 8,
+            "lower_bound": [
+              0.8152723327351266,
+              0.8057828182236211,
+              0.8191780127583187,
+              0.7988750329125482,
+              0.8185401635878116
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9999999984209955,
+              0.9999999971196069,
+              0.9999999987781586,
+              0.9999999956188126,
+              0.9999999987254227
+            ],
+            "upper_bound_violations": 0
+          }
+        ]
+      },
+      "repetition": 0,
+      "run_dir": "e5_n6_s0/run_20261123-152959",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 6
+      },
+      "label": "e6_n6_s0",
+      "metrics": {
+        "artifacts": [],
+        "depth": 12,
+        "experiment": "E6_clifford_universal_attack",
+        "n_qubits": 6,
+        "results": {
+          "clifford": {
+            "best_success_over_searched_strings": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "exact_spoof_found_fraction": 0.9,
+            "tries_to_first_exact_spoof": [
+              1,
+              1,
+              1,
+              2,
+              -1,
+              1,
+              2,
+              4,
+              4,
+              2
+            ],
+            "verified_success_of_found_spoofs": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "hea": {
+            "best_success_over_searched_strings": [
+              0.537,
+              0.545,
+              0.536,
+              0.549,
+              0.531,
+              0.542,
+              0.534,
+              0.528,
+              0.549,
+              0.541
+            ],
+            "exact_spoof_found_fraction": 0.0,
+            "tries_to_first_exact_spoof": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "verified_success_of_found_spoofs": []
+          }
+        }
+      },
+      "repetition": 0,
+      "run_dir": "e6_n6_s0/run_20261123-152959",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 8
+      },
+      "label": "e6_n8_s0",
+      "metrics": {
+        "artifacts": [],
+        "depth": 12,
+        "experiment": "E6_clifford_universal_attack",
+        "n_qubits": 8,
+        "results": {
+          "clifford": {
+            "best_success_over_searched_strings": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ],
+            "exact_spoof_found_fraction": 0.9,
+            "tries_to_first_exact_spoof": [
+              1,
+              1,
+              1,
+              6,
+              1,
+              2,
+              1,
+              1,
+              1,
+              -1
+            ],
+            "verified_success_of_found_spoofs": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "hea": {
+            "best_success_over_searched_strings": [
+              0.538,
+              0.54,
+              0.543,
+              0.542,
+              0.547,
+              0.541,
+              0.545,
+              0.554,
+              0.544,
+              0.548
+            ],
+            "exact_spoof_found_fraction": 0.0,
+            "tries_to_first_exact_spoof": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "verified_success_of_found_spoofs": []
+          }
+        }
+      },
+      "repetition": 0,
+      "run_dir": "e6_n8_s0/run_20261123-153012",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 6
+      },
+      "label": "e1_n6_s1",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E1_theorem1_check",
+        "n_qubits": 6,
+        "rows": [
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 23,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.32235115508144574,
+            "median_distance": 0.01056152653416517,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 23,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.32235115508144574,
+            "median_distance": 0.01056152653416517,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 23,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.32235115508144574,
+            "median_distance": 0.01056152653416517,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 109,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3067684583441949,
+            "median_distance": 0.051711933914206365,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 109,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3067684583441949,
+            "median_distance": 0.051711933914206365,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 109,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3067684583441949,
+            "median_distance": 0.051711933914206365,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 235,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.2893916738653055,
+            "median_distance": 0.10637969314582547,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 235,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.28939167386530557,
+            "median_distance": 0.10637969314582547,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 235,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.2893916738653055,
+            "median_distance": 0.10637969314582547,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 695,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3268356982566936,
+            "median_distance": 0.30470721799756406,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 695,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3268356982566937,
+            "median_distance": 0.30470721799756406,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 695,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3268356982566936,
+            "median_distance": 0.30470721799756406,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 2109,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3445523018310166,
+            "median_distance": 0.9243251655804232,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 2109,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.34455230183101665,
+            "median_distance": 0.9243251655804232,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 2109,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3445523018310166,
+            "median_distance": 0.9243251655804232,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 4977,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3359223068172746,
+            "median_distance": 1.9619668545825713,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 4977,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3359223068172746,
+            "median_distance": 1.9619668545825713,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 4977,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3359223068172746,
+            "median_distance": 1.9619668545825713,
+            "strength": 3.0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 1,
+      "run_dir": "e1_n6_s1/run_20261123-153027",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 8
+      },
+      "label": "e1_n8_s1",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E1_theorem1_check",
+        "n_qubits": 8,
+        "rows": [
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 11,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.173995646497807,
+            "median_distance": 0.00997999856362992,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 11,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17399564649780702,
+            "median_distance": 0.00997999856362992,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 11,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.173995646497807,
+            "median_distance": 0.00997999856362992,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 111,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17157424529584947,
+            "median_distance": 0.05085698803808148,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 111,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.1715742452958495,
+            "median_distance": 0.05085698803808148,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 111,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17157424529584947,
+            "median_distance": 0.05085698803808148,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 227,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17652363160646678,
+            "median_distance": 0.1020960915093162,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 227,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.1765236316064668,
+            "median_distance": 0.1020960915093162,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 227,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17652363160646678,
+            "median_distance": 0.1020960915093162,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 713,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18157165077943688,
+            "median_distance": 0.30146228160982613,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 713,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18157165077943688,
+            "median_distance": 0.30146228160982613,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 713,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.18157165077943688,
+            "median_distance": 0.30146228160982613,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 2212,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.1778557803378582,
+            "median_distance": 0.9689395793283615,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 2212,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17785578033785823,
+            "median_distance": 0.9689395793283615,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 2212,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.1778557803378582,
+            "median_distance": 0.9689395793283615,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 4784,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.15625623138238548,
+            "median_distance": 1.953703166370678,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 4784,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.15625623138238548,
+            "median_distance": 1.953703166370678,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 4784,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.15625623138238548,
+            "median_distance": 1.953703166370678,
+            "strength": 3.0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 1,
+      "run_dir": "e1_n8_s1/run_20261123-153036",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E2"
+      },
+      "label": "e2_s1",
+      "metrics": {
+        "amplitude_local_change_distance": {
+          "1": [
+            0.7540833856437306,
+            0.6034169595900358,
+            0.42475717975408045,
+            0.3188590291486171,
+            0.21353682854240283,
+            0.14586478740545597,
+            0.11069117012404366,
+            0.07191072057648261,
+            0.05266335892400072
+          ],
+          "2": [
+            1.1583188228069536,
+            0.8743286858803184,
+            0.6263265077492082,
+            0.4577413764187172,
+            0.32782982458258997,
+            0.23451326388243335,
+            0.16913839027618052,
+            0.12388030998044876,
+            0.08228610141686225
+          ],
+          "4": [
+            1.5401771383794256,
+            1.2490124732901995,
+            0.9090676389887858,
+            0.6672551876393854,
+            0.48343263320374347,
+            0.3490204667661807,
+            0.2506469707912125,
+            0.1699507463359418,
+            0.119381673420559
+          ]
+        },
+        "artifacts": [],
+        "epsilons": [
+          0.001,
+          0.01,
+          0.05
+        ],
+        "experiment": "E2_encoding_scaling",
+        "lengths": [
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "loglog_slope_vs_length_at_smallest_eps": {
+          "amplitude": 0.01343703571457079,
+          "angle": 0.4999629253010605,
+          "dense": 0.5001364304697387
+        },
+        "mean_one_norm_distance": {
+          "amplitude": [
+            [
+              0.003127198407538271,
+              0.0033095628230413697,
+              0.003455580363516954,
+              0.0034360087649727223,
+              0.0034604964634781053,
+              0.0034624940940666937,
+              0.0034715279191209467,
+              0.0034660665653019397,
+              0.0034589674013672804
+            ],
+            [
+              0.03268568482779137,
+              0.03319243832111359,
+              0.03417266408627689,
+              0.034545786380519805,
+              0.03464787357493459,
+              0.03453135861060534,
+              0.03450513839044307,
+              0.03462710124538218,
+              0.03461612580909144
+            ],
+            [
+              0.1624926519012157,
+              0.17007399722126237,
+              0.1697097896020189,
+              0.1736934533491337,
+              0.1712844984973113,
+              0.17203742193034116,
+              0.17203201135042143,
+              0.17276023931445736,
+              0.1725856897852546
+            ]
+          ],
+          "angle": [
+            [
+              0.003999996333288386,
+              0.005656843407158354,
+              0.007999968666676656,
+              0.011313618932573216,
+              0.01599974533661239,
+              0.022626694825351058,
+              0.03199795477528016,
+              0.045249045764611535,
+              0.06398362482377688
+            ],
+            [
+              0.039996333574157814,
+              0.056557701804169795,
+              0.07996867654619043,
+              0.11304757620263399,
+              0.15974566798322004,
+              0.22555388744487978,
+              0.3179654968189822,
+              0.44682066631235445,
+              0.623965154517218
+            ],
+            [
+              0.19954241856902682,
+              0.28149245411645774,
+              0.3961140469860785,
+              0.5546690695324561,
+              0.7691893307252877,
+              1.0468005367414341,
+              1.3752792622744994,
+              1.6995423448105287,
+              1.921226409291392
+            ]
+          ],
+          "dense": [
+            [
+              0.003457743837510586,
+              0.004899504360777966,
+              0.006929960822684028,
+              0.009812446678284441,
+              0.013851757165845541,
+              0.019597585307101414,
+              0.02770880548860485,
+              0.039187675044061704,
+              0.05544163004355632
+            ],
+            [
+              0.03491716885628619,
+              0.04920900157306615,
+              0.0695873399005093,
+              0.0981584602211148,
+              0.13856057577083208,
+              0.19562499466314912,
+              0.2756944369661911,
+              0.38787773380410895,
+              0.5436700877631229
+            ],
+            [
+              0.17083601739955398,
+              0.2432267147390411,
+              0.34568621346523903,
+              0.4820546959022418,
+              0.6715058959671993,
+              0.9242398717486473,
+              1.23418348068367,
+              1.5714398421327482,
+              1.8475785095454247
+            ]
+          ]
+        },
+        "paper_expected_slope": {
+          "amplitude": 0.0,
+          "angle": 0.5,
+          "dense": 0.5
+        }
+      },
+      "repetition": 1,
+      "run_dir": "e2_s1/run_20261123-153048",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E4",
+        "n_qubits": 8
+      },
+      "label": "e4_n8_s1",
+      "metrics": {
+        "artifacts": [],
+        "attack_qubit": 7,
+        "experiment": "E4_theorem2_check",
+        "n_qubits": 8,
+        "rows": [
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.05,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.1,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.2,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 5.496030408994322e-33,
+            "commutator_term_mean": 3.531199537778852e-33,
+            "delta": 0.05,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999994,
+            "variance_ratio_to_eq77": 4205.495577429159,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.3740076022485806e-33,
+            "commutator_term_mean": 3.531199537778852e-33,
+            "delta": 0.1,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999994,
+            "variance_ratio_to_eq77": 4205.495577429159,
+            "violations": 0
+          },
+          {
+            "bound_mean": 3.4350190056214514e-34,
+            "commutator_term_mean": 3.531199537778852e-33,
+            "delta": 0.2,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999994,
+            "variance_ratio_to_eq77": 4205.495577429159,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.592176037847199e-31,
+            "commutator_term_mean": 1.0229731043168256e-31,
+            "delta": 0.05,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000009,
+            "variance_ratio_to_eq77": 78.2388108088786,
+            "violations": 0
+          },
+          {
+            "bound_mean": 3.9804400946179976e-32,
+            "commutator_term_mean": 1.0229731043168256e-31,
+            "delta": 0.1,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000009,
+            "variance_ratio_to_eq77": 78.2388108088786,
+            "violations": 0
+          },
+          {
+            "bound_mean": 9.951100236544994e-33,
+            "commutator_term_mean": 1.0229731043168256e-31,
+            "delta": 0.2,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000009,
+            "variance_ratio_to_eq77": 78.2388108088786,
+            "violations": 0
+          },
+          {
+            "bound_mean": 3.7939657942125607e-31,
+            "commutator_term_mean": 2.4376230227815703e-31,
+            "delta": 0.05,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 11.293900434182541,
+            "violations": 0
+          },
+          {
+            "bound_mean": 9.484914485531402e-32,
+            "commutator_term_mean": 2.4376230227815703e-31,
+            "delta": 0.1,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 11.293900434182541,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.3712286213828504e-32,
+            "commutator_term_mean": 2.4376230227815703e-31,
+            "delta": 0.2,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000004,
+            "variance_ratio_to_eq77": 11.293900434182541,
+            "violations": 0
+          },
+          {
+            "bound_mean": 7.917997941256335e-31,
+            "commutator_term_mean": 5.087313677257196e-31,
+            "delta": 0.05,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 2.8636720634308865,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.979499485314084e-31,
+            "commutator_term_mean": 5.087313677257196e-31,
+            "delta": 0.1,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 2.8636720634308865,
+            "violations": 0
+          },
+          {
+            "bound_mean": 4.94874871328521e-32,
+            "commutator_term_mean": 5.087313677257196e-31,
+            "delta": 0.2,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 2.8636720634308865,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.8417179657481132,
+            "commutator_term_mean": 0.5408037929931627,
+            "delta": 0.05,
+            "depth": 8,
+            "empirical_probability_mean": 0.23809999999999998,
+            "otoc_real_mean": 0.7295981035034178,
+            "variance_ratio_to_eq77": 1.009586296176281,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.2104294914370283,
+            "commutator_term_mean": 0.5408037929931627,
+            "delta": 0.1,
+            "depth": 8,
+            "empirical_probability_mean": 0.0529,
+            "otoc_real_mean": 0.7295981035034178,
+            "variance_ratio_to_eq77": 1.009586296176281,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.052607372859257075,
+            "commutator_term_mean": 0.5408037929931627,
+            "delta": 0.2,
+            "depth": 8,
+            "empirical_probability_mean": 0.0005,
+            "otoc_real_mean": 0.7295981035034178,
+            "variance_ratio_to_eq77": 1.009586296176281,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.2181649517561937,
+            "commutator_term_mean": 1.4251709815033546,
+            "delta": 0.05,
+            "depth": 12,
+            "empirical_probability_mean": 0.4979,
+            "otoc_real_mean": 0.28741450924832207,
+            "variance_ratio_to_eq77": 1.002736767803989,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.5545412379390484,
+            "commutator_term_mean": 1.4251709815033546,
+            "delta": 0.1,
+            "depth": 12,
+            "empirical_probability_mean": 0.18019999999999997,
+            "otoc_real_mean": 0.28741450924832207,
+            "variance_ratio_to_eq77": 1.002736767803989,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.1386353094847621,
+            "commutator_term_mean": 1.4251709815033546,
+            "delta": 0.2,
+            "depth": 12,
+            "empirical_probability_mean": 0.007200000000000001,
+            "otoc_real_mean": 0.28741450924832207,
+            "variance_ratio_to_eq77": 1.002736767803989,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.854933018027252,
+            "commutator_term_mean": 1.8342944640825096,
+            "delta": 0.05,
+            "depth": 16,
+            "empirical_probability_mean": 0.5488999999999999,
+            "otoc_real_mean": 0.0828527679587442,
+            "variance_ratio_to_eq77": 0.9985344538472549,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.713733254506813,
+            "commutator_term_mean": 1.8342944640825096,
+            "delta": 0.1,
+            "depth": 16,
+            "empirical_probability_mean": 0.2386,
+            "otoc_real_mean": 0.0828527679587442,
+            "variance_ratio_to_eq77": 0.9985344538472549,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.17843331362670325,
+            "commutator_term_mean": 1.8342944640825096,
+            "delta": 0.2,
+            "depth": 16,
+            "empirical_probability_mean": 0.0172,
+            "otoc_real_mean": 0.0828527679587442,
+            "variance_ratio_to_eq77": 0.9985344538472549,
+            "violations": 0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 1,
+      "run_dir": "e4_n8_s1/run_20261123-153057",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 4
+      },
+      "label": "e5_n4_s1",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E5_theorem3_check",
+        "n_qubits": 4,
+        "rows": [
+          {
+            "D": [
+              3.381961377613152e-12,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16
+            ],
+            "depth": 0,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.0,
+              4.440892098500626e-16,
+              0.0,
+              1.1102230246251565e-15,
+              0.0
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              3.203426503814918e-16,
+              9.610279511444756e-16
+            ],
+            "depth": 1,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              1.1102230246251565e-16,
+              3.3306690738754696e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              8.881784197001252e-16,
+              2.6645352591003757e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.47653446830360546,
+              0.1325539000176683,
+              0.03826136250811141,
+              0.5107696150672848,
+              0.6601377278128386
+            ],
+            "S2_max_cut_bits": [
+              1.216566884298423,
+              0.35846425840010954,
+              0.09815582295636639,
+              1.374468507065072,
+              0.9996983766398829
+            ],
+            "depth": 2,
+            "lower_bound": [
+              0.3440232632295558,
+              0.11682706221247185,
+              0.03344610223857192,
+              0.37895670744560295,
+              0.2928192977611088
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9657147354905607,
+              0.6298599976435613,
+              0.2382567541290147,
+              0.9778703265665302,
+              0.9374477107934892
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.8526771454714093,
+              0.9027765062270026,
+              0.848307579789598,
+              0.7614924524483637,
+              0.8937320110652959
+            ],
+            "S2_max_cut_bits": [
+              2.809084121722211,
+              2.465335760635987,
+              2.6618153028540896,
+              2.428452940558971,
+              2.533335208944651
+            ],
+            "depth": 4,
+            "lower_bound": [
+              0.6222619713252141,
+              0.5744701862301973,
+              0.6024819297498922,
+              0.5689958906355157,
+              0.5843813220963572
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9995854989108256,
+              0.998924922069427,
+              0.9993764733738206,
+              0.9988091658314819,
+              0.9991096506373621
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.9157673465189399,
+              0.9232310089566552,
+              0.9213980273320536,
+              0.9219254901984331,
+              0.9349729047696242
+            ],
+            "S2_max_cut_bits": [
+              2.952202211279605,
+              3.1045572493561937,
+              2.79016691053699,
+              3.007609429911433,
+              3.2363861759538155
+            ],
+            "depth": 8,
+            "lower_bound": [
+              0.6405410589450975,
+              0.6590288986755959,
+              0.6197773069859377,
+              0.6473777817151826,
+              0.6742568125195003
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.999721263190577,
+              0.9998172991454247,
+              0.999563178236242,
+              0.9997609562542747,
+              0.9998732340154077
+            ],
+            "upper_bound_violations": 0
+          }
+        ]
+      },
+      "repetition": 1,
+      "run_dir": "e5_n4_s1/run_20261123-153117",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 6
+      },
+      "label": "e5_n6_s1",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E5_theorem3_check",
+        "n_qubits": 6,
+        "rows": [
+          {
+            "D": [
+              3.4643843349613235e-11,
+              7.967377868567382e-09,
+              8.701928067011977e-12,
+              1.3049611813364947e-07,
+              1.1404363109424054e-07
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16
+            ],
+            "depth": 0,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              2.8102098426074917e-10,
+              3.540567838911102e-11,
+              3.2100322400197e-09,
+              3.085219657528171e-08,
+              3.348432642269472e-13
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              1.2813706015259676e-15,
+              1.2813706015259676e-15,
+              1.2813706015259676e-15,
+              1.922055902288952e-15
+            ],
+            "depth": 1,
+            "lower_bound": [
+              2.220446049250313e-16,
+              4.440892098500626e-16,
+              4.440892098500626e-16,
+              4.440892098500626e-16,
+              6.661338147750939e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              2.6645352591003757e-15,
+              5.329070518200751e-15,
+              5.329070518200751e-15,
+              5.329070518200751e-15,
+              7.993605777301127e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.5841875105119345,
+              0.2394651245423337,
+              0.19635141251753352,
+              0.6238096461639948,
+              0.5229886883564292
+            ],
+            "S2_max_cut_bits": [
+              1.3438142258882104,
+              0.7196732552092472,
+              0.5495162126555686,
+              1.1405341213093128,
+              1.2385962339813352
+            ],
+            "depth": 2,
+            "lower_bound": [
+              0.3723235930901996,
+              0.22074718187752995,
+              0.17341110102507484,
+              0.32650789480644027,
+              0.3490124385021012
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.996260361205478,
+              0.9498650508684431,
+              0.8982639618064091,
+              0.9912905624300038,
+              0.9942074167203985
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.7861087856682477,
+              0.879043162837505,
+              0.8624236015234087,
+              0.9097043029915548,
+              0.869451556613255
+            ],
+            "S2_max_cut_bits": [
+              1.737227711052975,
+              2.5453263311703553,
+              2.4475798034522414,
+              2.6221769607661534,
+              2.5948333952930254
+            ],
+            "depth": 4,
+            "lower_bound": [
+              0.4523271968804409,
+              0.5861049687570653,
+              0.5718435102540282,
+              0.5969833019965745,
+              0.5931459372348542
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9992717942597362,
+              0.9999747255011294,
+              0.9999620483751598,
+              0.9999816398389992,
+              0.9999794285982615
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.9903259462784175,
+              0.9888353906487992,
+              0.9603412622439218,
+              0.9882858451882488,
+              0.9888482137866477
+            ],
+            "S2_max_cut_bits": [
+              4.868814599347027,
+              4.874951563888861,
+              4.142482395855532,
+              4.8917428583082785,
+              4.838198185761428
+            ],
+            "depth": 8,
+            "lower_bound": [
+              0.815000573906005,
+              0.8153936328561271,
+              0.7620453088142934,
+              0.816464814840601,
+              0.8130271230555997
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9999999983928938,
+              0.9999999984333928,
+              0.9999999670442459,
+              0.9999999985390612,
+              0.9999999981746619
+            ],
+            "upper_bound_violations": 0
+          }
+        ]
+      },
+      "repetition": 1,
+      "run_dir": "e5_n6_s1/run_20261123-153123",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 6
+      },
+      "label": "e6_n6_s1",
+      "metrics": {
+        "artifacts": [],
+        "depth": 12,
+        "experiment": "E6_clifford_universal_attack",
+        "n_qubits": 6,
+        "results": {
+          "clifford": {
+            "best_success_over_searched_strings": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "exact_spoof_found_fraction": 1.0,
+            "tries_to_first_exact_spoof": [
+              1,
+              2,
+              1,
+              1,
+              1,
+              2,
+              1,
+              3,
+              1,
+              1
+            ],
+            "verified_success_of_found_spoofs": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "hea": {
+            "best_success_over_searched_strings": [
+              0.547,
+              0.535,
+              0.548,
+              0.543,
+              0.536,
+              0.542,
+              0.547,
+              0.569,
+              0.539,
+              0.546
+            ],
+            "exact_spoof_found_fraction": 0.0,
+            "tries_to_first_exact_spoof": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "verified_success_of_found_spoofs": []
+          }
+        }
+      },
+      "repetition": 1,
+      "run_dir": "e6_n6_s1/run_20261123-153132",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 8
+      },
+      "label": "e6_n8_s1",
+      "metrics": {
+        "artifacts": [],
+        "depth": 12,
+        "experiment": "E6_clifford_universal_attack",
+        "n_qubits": 8,
+        "results": {
+          "clifford": {
+            "best_success_over_searched_strings": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "exact_spoof_found_fraction": 1.0,
+            "tries_to_first_exact_spoof": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1
+            ],
+            "verified_success_of_found_spoofs": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "hea": {
+            "best_success_over_searched_strings": [
+              0.546,
+              0.539,
+              0.544,
+              0.546,
+              0.54,
+              0.544,
+              0.544,
+              0.546,
+              0.551,
+              0.559
+            ],
+            "exact_spoof_found_fraction": 0.0,
+            "tries_to_first_exact_spoof": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "verified_success_of_found_spoofs": []
+          }
+        }
+      },
+      "repetition": 1,
+      "run_dir": "e6_n8_s1/run_20261123-153141",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 6
+      },
+      "label": "e1_n6_s2",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E1_theorem1_check",
+        "n_qubits": 6,
+        "rows": [
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 20,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3083333158651724,
+            "median_distance": 0.010105473126617385,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 20,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3083333158651724,
+            "median_distance": 0.010105473126617385,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 20,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3083333158651724,
+            "median_distance": 0.010105473126617385,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 116,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.344972850774656,
+            "median_distance": 0.04845497896042703,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 116,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.34497285077465606,
+            "median_distance": 0.04845497896042703,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 116,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.344972850774656,
+            "median_distance": 0.04845497896042703,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 219,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3514062291063784,
+            "median_distance": 0.10385816550425145,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 219,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3514062291063784,
+            "median_distance": 0.10385816550425145,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 219,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3514062291063784,
+            "median_distance": 0.10385816550425145,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 715,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.4181891426056476,
+            "median_distance": 0.30854925093823776,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 715,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.41818914260564766,
+            "median_distance": 0.30854925093823776,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 715,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.4181891426056476,
+            "median_distance": 0.30854925093823776,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 2156,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3273017128413565,
+            "median_distance": 0.9784673386259704,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 2156,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3273017128413565,
+            "median_distance": 0.9784673386259704,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 2156,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3273017128413565,
+            "median_distance": 0.9784673386259704,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 4873,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.33174193727261386,
+            "median_distance": 1.9470105416760395,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 4873,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.3317419372726139,
+            "median_distance": 1.9470105416760395,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 4873,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.33174193727261386,
+            "median_distance": 1.9470105416760395,
+            "strength": 3.0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 2,
+      "run_dir": "e1_n6_s2/run_20261123-153147",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 8
+      },
+      "label": "e1_n8_s2",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E1_theorem1_check",
+        "n_qubits": 8,
+        "rows": [
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 29,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17145218934401166,
+            "median_distance": 0.010174826123737536,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 29,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17145218934401169,
+            "median_distance": 0.010174826123737536,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 29,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17145218934401166,
+            "median_distance": 0.010174826123737536,
+            "strength": 0.01
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 124,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17492432397441623,
+            "median_distance": 0.05132734228179492,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 124,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17492432397441626,
+            "median_distance": 0.05132734228179492,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 124,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17492432397441623,
+            "median_distance": 0.05132734228179492,
+            "strength": 0.05
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 217,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17856154417322018,
+            "median_distance": 0.10084813440767529,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 217,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17856154417322018,
+            "median_distance": 0.10084813440767529,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 217,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17856154417322018,
+            "median_distance": 0.10084813440767529,
+            "strength": 0.1
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 640,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.20212888942563487,
+            "median_distance": 0.29897233926189354,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 640,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.2021288894256349,
+            "median_distance": 0.29897233926189354,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 640,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.20212888942563487,
+            "median_distance": 0.29897233926189354,
+            "strength": 0.3
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 2269,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.15447063723971638,
+            "median_distance": 0.966476155634318,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 2269,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.15447063723971638,
+            "median_distance": 0.966476155634318,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 2269,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.15447063723971638,
+            "median_distance": 0.966476155634318,
+            "strength": 1.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.0,
+            "flips": 4892,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17196432144041557,
+            "median_distance": 1.9500873200659044,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.1,
+            "flips": 4892,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17196432144041557,
+            "median_distance": 1.9500873200659044,
+            "strength": 3.0
+          },
+          {
+            "bound_violations": 0,
+            "depolarizing": 0.5,
+            "flips": 4892,
+            "flips_inside_ball": 0,
+            "max_change_over_bound": 0.17196432144041557,
+            "median_distance": 1.9500873200659044,
+            "strength": 3.0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 2,
+      "run_dir": "e1_n8_s2/run_20261123-153153",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E2"
+      },
+      "label": "e2_s2",
+      "metrics": {
+        "amplitude_local_change_distance": {
+          "1": [
+            0.8308536026813362,
+            0.5789259112034258,
+            0.41415028406347254,
+            0.3228698690958791,
+            0.23247400711987293,
+            0.15030987242027813,
+            0.10778646821973738,
+            0.07474690185601811,
+            0.05678301185019803
+          ],
+          "2": [
+            1.156550088745177,
+            0.8646911226601821,
+            0.6515296626012502,
+            0.4613834095696518,
+            0.320131389321508,
+            0.23310756025460747,
+            0.1634421344472342,
+            0.1205906380842735,
+            0.08600325707848405
+          ],
+          "4": [
+            1.5243403890342266,
+            1.2651050407704516,
+            0.9281387416239401,
+            0.6733885227078745,
+            0.48332042119649193,
+            0.34873438684678715,
+            0.23535609048942022,
+            0.1677654995806167,
+            0.11832690648734762
+          ]
+        },
+        "artifacts": [],
+        "epsilons": [
+          0.001,
+          0.01,
+          0.05
+        ],
+        "experiment": "E2_encoding_scaling",
+        "lengths": [
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "loglog_slope_vs_length_at_smallest_eps": {
+          "amplitude": 0.012926397219859853,
+          "angle": 0.49996292530111913,
+          "dense": 0.5006735542648433
+        },
+        "mean_one_norm_distance": {
+          "amplitude": [
+            [
+              0.0031326395325656305,
+              0.003307411178995258,
+              0.0034747725025634168,
+              0.0034452996066821405,
+              0.003437725992968135,
+              0.0034478223034931344,
+              0.003462295301840531,
+              0.0034671402734452903,
+              0.003464321359310195
+            ],
+            [
+              0.031934870508874995,
+              0.0341374871394132,
+              0.03461998451469234,
+              0.03479062495700777,
+              0.03461104372543269,
+              0.034701831536901456,
+              0.0345413955656365,
+              0.03455287550277472,
+              0.03462173889924061
+            ],
+            [
+              0.15729078386851048,
+              0.16933342165646445,
+              0.17233845743631704,
+              0.1704276969039966,
+              0.17138125769642748,
+              0.17236067108217376,
+              0.17244041678382488,
+              0.1726780760399791,
+              0.1724406417000882
+            ]
+          ],
+          "angle": [
+            [
+              0.003999996333298378,
+              0.005656843407133626,
+              0.007999968666682207,
+              0.01131361893256674,
+              0.015999745336600455,
+              0.022626694825347037,
+              0.03199795477529599,
+              0.04524904576461109,
+              0.06398362482376678
+            ],
+            [
+              0.03999633357415665,
+              0.05655770180416882,
+              0.07996867654619161,
+              0.11304757620263406,
+              0.1597456679832192,
+              0.22555388744487814,
+              0.31796549681898223,
+              0.4468206663123535,
+              0.6239651545172183
+            ],
+            [
+              0.19954241856902677,
+              0.28149245411645774,
+              0.3961140469860785,
+              0.5546690695324556,
+              0.7691893307252877,
+              1.0468005367414341,
+              1.3752792622744994,
+              1.6995423448105287,
+              1.921226409291392
+            ]
+          ],
+          "dense": [
+            [
+              0.0034563387418841784,
+              0.004860889900164681,
+              0.006943058263336898,
+              0.009806595824559991,
+              0.013835608655077746,
+              0.019570708002542857,
+              0.02771518215109371,
+              0.03924492993202481,
+              0.05539573233545579
+            ],
+            [
+              0.034128195609443586,
+              0.0488857506551019,
+              0.06895504688154584,
+              0.09822720257582836,
+              0.13854244546317543,
+              0.195513514049204,
+              0.2758348328945206,
+              0.3880520546814802,
+              0.5438697193399462
+            ],
+            [
+              0.17130997783868424,
+              0.24360803006031362,
+              0.34505091803376203,
+              0.4810695739657569,
+              0.6731665818522748,
+              0.9215847725130769,
+              1.2340754927609257,
+              1.5708909032598777,
+              1.8472795045993997
+            ]
+          ]
+        },
+        "paper_expected_slope": {
+          "amplitude": 0.0,
+          "angle": 0.5,
+          "dense": 0.5
+        }
+      },
+      "repetition": 2,
+      "run_dir": "e2_s2/run_20261123-153208",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E4",
+        "n_qubits": 8
+      },
+      "label": "e4_n8_s2",
+      "metrics": {
+        "artifacts": [],
+        "attack_qubit": 7,
+        "experiment": "E4_theorem2_check",
+        "n_qubits": 8,
+        "rows": [
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.05,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.1,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.0,
+            "commutator_term_mean": 0.0,
+            "delta": 0.2,
+            "depth": 0,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": Infinity,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.5156204784616585e-32,
+            "commutator_term_mean": 9.737861574116156e-33,
+            "delta": 0.05,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999997,
+            "variance_ratio_to_eq77": 2195.8331781323727,
+            "violations": 0
+          },
+          {
+            "bound_mean": 3.789051196154146e-33,
+            "commutator_term_mean": 9.737861574116156e-33,
+            "delta": 0.1,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999997,
+            "variance_ratio_to_eq77": 2195.8331781323727,
+            "violations": 0
+          },
+          {
+            "bound_mean": 9.472627990385366e-34,
+            "commutator_term_mean": 9.737861574116156e-33,
+            "delta": 0.2,
+            "depth": 1,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9999999999999997,
+            "variance_ratio_to_eq77": 2195.8331781323727,
+            "violations": 0
+          },
+          {
+            "bound_mean": 4.243030596978314e-32,
+            "commutator_term_mean": 2.726147158558567e-32,
+            "delta": 0.05,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000002,
+            "variance_ratio_to_eq77": 629.7010618985615,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.0607576492445784e-32,
+            "commutator_term_mean": 2.726147158558567e-32,
+            "delta": 0.1,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000002,
+            "variance_ratio_to_eq77": 629.7010618985615,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.651894123111446e-33,
+            "commutator_term_mean": 2.726147158558567e-32,
+            "delta": 0.2,
+            "depth": 2,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0000000000000002,
+            "variance_ratio_to_eq77": 629.7010618985615,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.365331859484683e-31,
+            "commutator_term_mean": 1.5197257197189088e-31,
+            "delta": 0.05,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 6.179705276722229,
+            "violations": 0
+          },
+          {
+            "bound_mean": 5.913329648711707e-32,
+            "commutator_term_mean": 1.5197257197189088e-31,
+            "delta": 0.1,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 6.179705276722229,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.4783324121779268e-32,
+            "commutator_term_mean": 1.5197257197189088e-31,
+            "delta": 0.2,
+            "depth": 4,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 6.179705276722229,
+            "violations": 0
+          },
+          {
+            "bound_mean": 4.681600834446467e-31,
+            "commutator_term_mean": 3.0079285361318555e-31,
+            "delta": 0.05,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 2.6312591963394754,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.1704002086116167e-31,
+            "commutator_term_mean": 3.0079285361318555e-31,
+            "delta": 0.1,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 2.6312591963394754,
+            "violations": 0
+          },
+          {
+            "bound_mean": 2.926000521529042e-32,
+            "commutator_term_mean": 3.0079285361318555e-31,
+            "delta": 0.2,
+            "depth": 6,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 1.0,
+            "variance_ratio_to_eq77": 2.6312591963394754,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.21000172377336387,
+            "commutator_term_mean": 0.1349261075243863,
+            "delta": 0.05,
+            "depth": 8,
+            "empirical_probability_mean": 0.0461,
+            "otoc_real_mean": 0.9325369462378073,
+            "variance_ratio_to_eq77": 0.9894612072426533,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.05250043094334097,
+            "commutator_term_mean": 0.1349261075243863,
+            "delta": 0.1,
+            "depth": 8,
+            "empirical_probability_mean": 0.001,
+            "otoc_real_mean": 0.9325369462378073,
+            "variance_ratio_to_eq77": 0.9894612072426533,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.013125107735835242,
+            "commutator_term_mean": 0.1349261075243863,
+            "delta": 0.2,
+            "depth": 8,
+            "empirical_probability_mean": 0.0,
+            "otoc_real_mean": 0.9325369462378073,
+            "variance_ratio_to_eq77": 0.9894612072426533,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.2347877695866778,
+            "commutator_term_mean": 0.7933511419594405,
+            "delta": 0.05,
+            "depth": 12,
+            "empirical_probability_mean": 0.3188,
+            "otoc_real_mean": 0.6033244290202792,
+            "variance_ratio_to_eq77": 1.0063082356662911,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.30869694239666945,
+            "commutator_term_mean": 0.7933511419594405,
+            "delta": 0.1,
+            "depth": 12,
+            "empirical_probability_mean": 0.07470000000000002,
+            "otoc_real_mean": 0.6033244290202792,
+            "variance_ratio_to_eq77": 1.0063082356662911,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.07717423559916736,
+            "commutator_term_mean": 0.7933511419594405,
+            "delta": 0.2,
+            "depth": 12,
+            "empirical_probability_mean": 0.0024000000000000002,
+            "otoc_real_mean": 0.6033244290202792,
+            "variance_ratio_to_eq77": 1.0063082356662911,
+            "violations": 0
+          },
+          {
+            "bound_mean": 1.7246347565595161,
+            "commutator_term_mean": 1.1080778310894892,
+            "delta": 0.05,
+            "depth": 16,
+            "empirical_probability_mean": 0.4303,
+            "otoc_real_mean": 0.44596108445525606,
+            "variance_ratio_to_eq77": 1.0100644557320884,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.43115868913987904,
+            "commutator_term_mean": 1.1080778310894892,
+            "delta": 0.1,
+            "depth": 16,
+            "empirical_probability_mean": 0.1234,
+            "otoc_real_mean": 0.44596108445525606,
+            "variance_ratio_to_eq77": 1.0100644557320884,
+            "violations": 0
+          },
+          {
+            "bound_mean": 0.10778967228496976,
+            "commutator_term_mean": 1.1080778310894892,
+            "delta": 0.2,
+            "depth": 16,
+            "empirical_probability_mean": 0.005399999999999999,
+            "otoc_real_mean": 0.44596108445525606,
+            "variance_ratio_to_eq77": 1.0100644557320884,
+            "violations": 0
+          }
+        ],
+        "total_violations": 0
+      },
+      "repetition": 2,
+      "run_dir": "e4_n8_s2/run_20261123-153223",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 4
+      },
+      "label": "e5_n4_s2",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E5_theorem3_check",
+        "n_qubits": 4,
+        "rows": [
+          {
+            "D": [
+              0.0,
+              2.220446049250313e-16,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16
+            ],
+            "depth": 0,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              1.3322676295501878e-15,
+              7.7272699350317e-10,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              -0.0
+            ],
+            "depth": 1,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              0.0
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              1.7763568394002505e-15,
+              0.0
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.08970241698549686,
+              0.22533520297285314,
+              0.42414587106563884,
+              0.6303800305592199,
+              0.09838358222106702
+            ],
+            "S2_max_cut_bits": [
+              0.2571804337630182,
+              0.35297334189027946,
+              1.0542790950399892,
+              1.269486251817514,
+              0.2899785074446894
+            ],
+            "depth": 2,
+            "lower_bound": [
+              0.08527512893155142,
+              0.11514477804859113,
+              0.30607076541082956,
+              0.355944520375731,
+              0.09561388591607256
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.5098557631290742,
+              0.6241818540489572,
+              0.9462322981258807,
+              0.9703935567752292,
+              0.552460796462089
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.7585416755926832,
+              0.9052967366594475,
+              0.9123957709623605,
+              0.7074905281890628,
+              0.635158585259525
+            ],
+            "S2_max_cut_bits": [
+              1.9252950729434382,
+              2.2391186248949535,
+              2.628498949335007,
+              2.0140779130522604,
+              2.108845827068062
+            ],
+            "depth": 4,
+            "lower_bound": [
+              0.4868855841217058,
+              0.5397656123465819,
+              0.5978653587345648,
+              0.5024335748616202,
+              0.5185102182315902
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9951947749749805,
+              0.9979870521658493,
+              0.9993161326167966,
+              0.9962432824971839,
+              0.9971113388585928
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.9265854201246471,
+              0.92936988338551,
+              0.9235090380619864,
+              0.9085073582145771,
+              0.936903564536946
+            ],
+            "S2_max_cut_bits": [
+              3.095280870630209,
+              2.9993255897155886,
+              3.120403773192098,
+              3.142337303166646,
+              3.0846152139581555
+            ],
+            "depth": 8,
+            "lower_bound": [
+              0.6579309303465297,
+              0.6463639627268161,
+              0.6608963746448246,
+              0.6634643261250095,
+              0.6566641544555932
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9998125392061854,
+              0.9997554024385665,
+              0.9998251524856381,
+              0.9998354685742866,
+              0.9998069129345903
+            ],
+            "upper_bound_violations": 0
+          }
+        ]
+      },
+      "repetition": 2,
+      "run_dir": "e5_n4_s2/run_20261123-153243",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 6
+      },
+      "label": "e5_n6_s2",
+      "metrics": {
+        "artifacts": [],
+        "experiment": "E5_theorem3_check",
+        "n_qubits": 6,
+        "rows": [
+          {
+            "D": [
+              1.4654943925052066e-14,
+              2.398081733190338e-14,
+              1.6027868854351368e-07,
+              9.806530920641876e-09,
+              8.483434044137539e-08
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              6.406853007629836e-16
+            ],
+            "depth": 0,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              2.220446049250313e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              2.6645352591003757e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              3.0597944178367698e-09,
+              4.544976395237654e-09,
+              5.4119597692192656e-11,
+              1.3247760222157012e-08,
+              1.2894575107669226e-07
+            ],
+            "S2_max_cut_bits": [
+              6.406853007629836e-16,
+              6.406853007629836e-16,
+              1.2813706015259676e-15,
+              1.2813706015259676e-15,
+              1.2813706015259676e-15
+            ],
+            "depth": 1,
+            "lower_bound": [
+              2.220446049250313e-16,
+              2.220446049250313e-16,
+              4.440892098500626e-16,
+              4.440892098500626e-16,
+              4.440892098500626e-16
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              2.6645352591003757e-15,
+              2.6645352591003757e-15,
+              5.329070518200751e-15,
+              5.329070518200751e-15,
+              5.329070518200751e-15
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.7421366990826387,
+              0.5277044110194435,
+              0.3000303574182034,
+              0.260914261721904,
+              0.4015619388390157
+            ],
+            "S2_max_cut_bits": [
+              1.4611057199810031,
+              0.828588749084468,
+              0.795969304993082,
+              0.7482134656674146,
+              0.948633602125605
+            ],
+            "depth": 2,
+            "lower_bound": [
+              0.39732708271604134,
+              0.24961357937492434,
+              0.2410823001296588,
+              0.22841699749844846,
+              0.28019242047450643
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9977039565163428,
+              0.9681272457099033,
+              0.9634963592725073,
+              0.9554762411304212,
+              0.9806537415543816
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.7746234221874141,
+              0.8334669451846864,
+              0.9026690123697169,
+              0.8970794314789894,
+              0.8873202499370099
+            ],
+            "S2_max_cut_bits": [
+              1.9218683722941907,
+              2.720093415671649,
+              3.204276641616134,
+              2.4518166488410116,
+              2.9405004994069888
+            ],
+            "depth": 4,
+            "lower_bound": [
+              0.48627584542385904,
+              0.6104303228498804,
+              0.6706115942465943,
+              0.572471744775499,
+              0.6390803116339641
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.999662122063384,
+              0.9999877813916245,
+              0.999998368828222,
+              0.999962711246233,
+              0.9999951142990066
+            ],
+            "upper_bound_violations": 0
+          },
+          {
+            "D": [
+              0.9879543898456518,
+              0.9799958660679423,
+              0.98195201367018,
+              0.987707581554373,
+              0.9850092162198861
+            ],
+            "S2_max_cut_bits": [
+              4.622303199187188,
+              4.798692741368391,
+              4.7354027024549294,
+              4.714198029758026,
+              4.951867175182176
+            ],
+            "depth": 8,
+            "lower_bound": [
+              0.7985004669776248,
+              0.8104495706700326,
+              0.806245912851522,
+              0.8048167731004825,
+              0.8202496590339601
+            ],
+            "lower_bound_violations": 0,
+            "upper_bound": [
+              0.9999999955198915,
+              0.9999999978487184,
+              0.9999999972009512,
+              0.999999996942898,
+              0.9999999988622766
+            ],
+            "upper_bound_violations": 0
+          }
+        ]
+      },
+      "repetition": 2,
+      "run_dir": "e5_n6_s2/run_20261123-153243",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 6
+      },
+      "label": "e6_n6_s2",
+      "metrics": {
+        "artifacts": [],
+        "depth": 12,
+        "experiment": "E6_clifford_universal_attack",
+        "n_qubits": 6,
+        "results": {
+          "clifford": {
+            "best_success_over_searched_strings": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "exact_spoof_found_fraction": 1.0,
+            "tries_to_first_exact_spoof": [
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              2,
+              2,
+              4,
+              1
+            ],
+            "verified_success_of_found_spoofs": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "hea": {
+            "best_success_over_searched_strings": [
+              0.536,
+              0.539,
+              0.549,
+              0.53,
+              0.55,
+              0.553,
+              0.563,
+              0.566,
+              0.537,
+              0.54
+            ],
+            "exact_spoof_found_fraction": 0.0,
+            "tries_to_first_exact_spoof": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "verified_success_of_found_spoofs": []
+          }
+        }
+      },
+      "repetition": 2,
+      "run_dir": "e6_n6_s2/run_20261123-153256",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 8
+      },
+      "label": "e6_n8_s2",
+      "metrics": {
+        "artifacts": [],
+        "depth": 12,
+        "experiment": "E6_clifford_universal_attack",
+        "n_qubits": 8,
+        "results": {
+          "clifford": {
+            "best_success_over_searched_strings": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "exact_spoof_found_fraction": 1.0,
+            "tries_to_first_exact_spoof": [
+              3,
+              1,
+              2,
+              2,
+              3,
+              1,
+              2,
+              3,
+              1,
+              1
+            ],
+            "verified_success_of_found_spoofs": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "hea": {
+            "best_success_over_searched_strings": [
+              0.555,
+              0.542,
+              0.54,
+              0.543,
+              0.54,
+              0.541,
+              0.559,
+              0.542,
+              0.546,
+              0.551
+            ],
+            "exact_spoof_found_fraction": 0.0,
+            "tries_to_first_exact_spoof": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "verified_success_of_found_spoofs": []
+          }
+        }
+      },
+      "repetition": 2,
+      "run_dir": "e6_n8_s2/run_20261123-153306",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E7_clifford_control",
+        "n_qubits": 6
+      },
+      "label": "e7clifford_n6",
+      "metrics": {
+        "W_univ_S1_half_cut": {
+          "mean": [
+            3.007805271971871e-15,
+            1.9336118613376244e-15,
+            2.5967939231341158e-15,
+            4.2514758586881805e-15,
+            4.844191012588993e-15,
+            5.23927513518957e-15,
+            6.3047454963112704e-15,
+            5.457570324993623e-15,
+            7.718162163549406e-15,
+            6.466722459557963e-15,
+            1.0028810060326688e-14,
+            9.280045226149886e-15,
+            5.790221079809426e-15,
+            5.283128686376216e-15,
+            7.237062454076834e-15,
+            7.610678743340926e-15,
+            6.714489059964273e-15
+          ],
+          "std": [
+            0.0,
+            1.902238776711972e-15,
+            2.3093185953223768e-15,
+            3.4266797862322788e-15,
+            3.4068617404591577e-15,
+            3.997035557389373e-15,
+            3.936580982270135e-15,
+            4.1858640916858894e-15,
+            7.465913053971824e-15,
+            7.083469166931887e-15,
+            6.665830974881297e-15,
+            6.542840557991749e-15,
+            4.180147502846325e-15,
+            4.269710102876577e-15,
+            4.929871261652205e-15,
+            5.272947885604415e-15,
+            4.74118535076469e-15
+          ]
+        },
+        "W_univ_S1_max_over_cuts": {
+          "mean": [
+            8.31891018468255e-15,
+            4.168442238389031e-15,
+            7.141917599674277e-15,
+            8.534813541252634e-15,
+            9.735650466177303e-15,
+            6.691080308014644e-15,
+            9.015541290794394e-15,
+            9.643013744165251e-15,
+            9.863348126503858e-15,
+            9.830529837440997e-15,
+            1.2109169826442873e-14,
+            1.3205311280282513e-14,
+            9.731510258407583e-15,
+            8.741892488086092e-15,
+            1.0311401041776822e-14,
+            1.0399779179621595e-14,
+            1.1226003836930272e-14
+          ],
+          "std": [
+            1.5777218104420236e-30,
+            2.4005135916697324e-15,
+            3.859894255660608e-15,
+            4.0973706357626625e-15,
+            2.219147570148549e-15,
+            3.6510248292277334e-15,
+            3.9252870240171346e-15,
+            2.8794394773768626e-15,
+            6.454219630778451e-15,
+            5.575625223841384e-15,
+            6.255965665637465e-15,
+            5.867623145630381e-15,
+            4.315370357440617e-15,
+            4.0513065603993646e-15,
+            4.00491391743e-15,
+            3.7631053601877345e-15,
+            5.306033506956162e-15
+          ]
+        },
+        "W_univ_S2_half_cut": {
+          "mean": [
+            0.0,
+            6.406853007629836e-17,
+            6.406853007629836e-17,
+            2.2423985526704425e-16,
+            2.2423985526704425e-16,
+            1.6017132519074588e-16,
+            1.9220559022889507e-16,
+            2.5627412030519344e-16,
+            3.5237691541964105e-16,
+            3.203426503814918e-16,
+            4.484797105340885e-16,
+            4.484797105340886e-16,
+            2.242398552670443e-16,
+            1.601713251907459e-16,
+            2.5627412030519344e-16,
+            3.5237691541964105e-16,
+            2.2423985526704425e-16
+          ],
+          "std": [
+            0.0,
+            1.281370601525967e-16,
+            1.9220559022889512e-16,
+            2.0511937889412075e-16,
+            2.501956081321125e-16,
+            2.148923827036394e-16,
+            2.9359888873919214e-16,
+            2.7926824806378076e-16,
+            4.631139973437285e-16,
+            3.5091779148986794e-16,
+            3.2668668506625164e-16,
+            4.3453391251124153e-16,
+            3.5237691541964105e-16,
+            2.5826850151486757e-16,
+            2.7926824806378076e-16,
+            3.344475457859546e-16,
+            2.883083853433427e-16
+          ]
+        },
+        "W_univ_S2_max_over_cuts": {
+          "mean": [
+            6.406853007629836e-16,
+            1.601713251907459e-16,
+            3.8441118045779014e-16,
+            4.484797105340885e-16,
+            5.125482406103869e-16,
+            3.203426503814918e-16,
+            4.484797105340885e-16,
+            5.445825056485361e-16,
+            5.12548240610387e-16,
+            4.805139755722378e-16,
+            5.766167706866854e-16,
+            6.727195658011329e-16,
+            4.805139755722378e-16,
+            4.484797105340885e-16,
+            4.484797105340885e-16,
+            5.766167706866854e-16,
+            6.727195658011329e-16
+          ],
+          "std": [
+            0.0,
+            1.6017132519074588e-16,
+            3.138704145141768e-16,
+            2.562741203051935e-16,
+            2.1249127513268164e-16,
+            2.8652317693818583e-16,
+            2.9359888873919214e-16,
+            2.0511937889412073e-16,
+            4.102387577882416e-16,
+            2.9534133067591963e-16,
+            3.1387041451417684e-16,
+            3.910280377973218e-16,
+            2.9534133067591963e-16,
+            2.124912751326817e-16,
+            2.5627412030519344e-16,
+            2.7926824806378086e-16,
+            3.0221065194919993e-16
+          ]
+        },
+        "Z_U_S1_half_cut": {
+          "mean": [
+            3.007805271971871e-15,
+            1.3688732916884226e-15,
+            2.718269941161292e-15,
+            2.811123903539474e-15,
+            4.073708502469987e-15,
+            2.268277535771066e-15,
+            9.433993646322961e-15,
+            6.863085799512465e-15,
+            7.411085684332675e-15,
+            9.200119945541483e-15,
+            6.257933841003295e-15,
+            8.125435454399923e-15,
+            9.481705100558323e-15,
+            4.848311723161309e-15,
+            9.646675868704787e-15,
+            8.177404217617365e-15,
+            7.257791083903986e-15
+          ],
+          "std": [
+            0.0,
+            2.7560698957540187e-15,
+            1.8604434918105573e-15,
+            2.362100674660675e-15,
+            2.349044104284188e-15,
+            3.0340822542653557e-15,
+            8.879027235717434e-15,
+            5.031986097678389e-15,
+            4.306372725112827e-15,
+            8.590816804388756e-15,
+            4.490799915954907e-15,
+            6.5106268577761605e-15,
+            5.604621674034226e-15,
+            4.5313466394172475e-15,
+            5.90887082754807e-15,
+            6.787114656975935e-15,
+            6.792078987053987e-15
+          ]
+        },
+        "Z_U_S1_max_over_cuts": {
+          "mean": [
+            8.31891018468255e-15,
+            3.20368451482383e-15,
+            6.058426144853653e-15,
+            8.227032642746447e-15,
+            7.52807951232597e-15,
+            7.865268454973532e-15,
+            1.187464123362946e-14,
+            1.03868647037385e-14,
+            9.038282226051388e-15,
+            1.1783278244333561e-14,
+            1.1382593507029519e-14,
+            9.381442114131373e-15,
+            1.2547569490141722e-14,
+            8.461203108777123e-15,
+            1.2654158120385809e-14,
+            1.1845770821938817e-14,
+            1.1168891119563923e-14
+          ],
+          "std": [
+            1.5777218104420236e-30,
+            2.922070606628753e-15,
+            2.572421680227177e-15,
+            3.768824777785489e-15,
+            3.0112579108971916e-15,
+            3.920854806856566e-15,
+            8.095406230454012e-15,
+            2.7715517618352564e-15,
+            3.639032339842583e-15,
+            7.573033642885555e-15,
+            3.0606910195170643e-15,
+            5.708415780063483e-15,
+            5.764667651525482e-15,
+            5.641064736054672e-15,
+            4.31463281744048e-15,
+            6.0029748364936116e-15,
+            4.8698212020323365e-15
+          ]
+        },
+        "Z_U_S2_half_cut": {
+          "mean": [
+            0.0,
+            3.203426503814918e-17,
+            3.203426503814918e-17,
+            1.2813706015259672e-16,
+            9.610279511444753e-17,
+            1.2813706015259672e-16,
+            3.523769154196411e-16,
+            2.8830838534334263e-16,
+            3.52376915419641e-16,
+            4.164454454959394e-16,
+            2.5627412030519344e-16,
+            3.8441118045779024e-16,
+            3.8441118045779024e-16,
+            2.562741203051935e-16,
+            4.484797105340886e-16,
+            3.8441118045779024e-16,
+            2.562741203051935e-16
+          ],
+          "std": [
+            0.0,
+            9.610279511444756e-17,
+            9.610279511444755e-17,
+            1.5693520725708837e-16,
+            1.4679944436959607e-16,
+            2.1249127513268167e-16,
+            5.054921759998493e-16,
+            3.022106519491999e-16,
+            2.6609659039693217e-16,
+            4.973055267185228e-16,
+            2.397224888197302e-16,
+            4.001078420868109e-16,
+            4.0010784208681093e-16,
+            3.450195934117205e-16,
+            4.1023875778824155e-16,
+            4.001078420868109e-16,
+            4.00107842086811e-16
+          ]
+        },
+        "Z_U_S2_max_over_cuts": {
+          "mean": [
+            6.406853007629836e-16,
+            1.2813706015259672e-16,
+            3.203426503814918e-16,
+            4.164454454959394e-16,
+            3.203426503814918e-16,
+            4.484797105340885e-16,
+            6.086510357248346e-16,
+            5.445825056485361e-16,
+            4.484797105340885e-16,
+            6.086510357248345e-16,
+            6.086510357248344e-16,
+            4.805139755722378e-16,
+            5.766167706866854e-16,
+            4.484797105340886e-16,
+            6.727195658011328e-16,
+            5.766167706866854e-16,
+            5.12548240610387e-16
+          ],
+          "std": [
+            0.0,
+            2.1249127513268164e-16,
+            2.8652317693818583e-16,
+            2.5019560813211257e-16,
+            2.4813635000149257e-16,
+            2.1249127513268167e-16,
+            5.054921759998493e-16,
+            2.501956081321125e-16,
+            2.5627412030519344e-16,
+            4.1644544549593947e-16,
+            1.7250979670586024e-16,
+            3.5815397117273234e-16,
+            3.1387041451417684e-16,
+            3.8441118045779024e-16,
+            2.2423985526704435e-16,
+            4.484797105340887e-16,
+            3.5671847853771756e-16
+          ]
+        },
+        "artifacts": [
+          "loe_vs_depth.npz"
+        ],
+        "circuit_family": "clifford",
+        "complex_dtype": "complex128",
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "depths": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "experiment": "E7_loe_vs_depth",
+        "n_circuits": 10,
+        "n_qubits": 6,
+        "units": "bits"
+      },
+      "repetition": 42,
+      "run_dir": "e7clifford_n6/run_20261123-153311",
+      "seed": 42,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "experiment": "E7_clifford_control",
+        "n_qubits": 8
+      },
+      "label": "e7clifford_n8",
+      "metrics": {
+        "W_univ_S1_half_cut": {
+          "mean": [
+            1.635529504855292e-14,
+            5.0411845207253075e-15,
+            4.684611224152188e-15,
+            4.063873743749893e-15,
+            4.660850079385391e-15,
+            2.9161666331115708e-15,
+            6.815045269573323e-15,
+            6.475040135462618e-15,
+            1.0320724684063982e-14,
+            5.46539310684063e-15,
+            1.1834177940023427e-14,
+            1.1864694104607516e-14,
+            1.3282308537045705e-14,
+            1.053031442047626e-14,
+            1.3415538331130207e-14,
+            1.133073353712599e-14,
+            9.014955955586353e-15
+          ],
+          "std": [
+            3.1554436208840472e-30,
+            4.592638063680348e-15,
+            3.647210580653316e-15,
+            2.8040725340623696e-15,
+            4.432312153675775e-15,
+            3.1920589502306367e-15,
+            6.181347835115012e-15,
+            3.604775171660774e-15,
+            1.0434975649794653e-14,
+            3.711571986995673e-15,
+            1.0021741575375022e-14,
+            1.3546593608713839e-14,
+            7.031291694746658e-15,
+            4.736467888975634e-15,
+            1.7739167015100442e-14,
+            7.591051115504978e-15,
+            7.20019214764643e-15
+          ]
+        },
+        "W_univ_S1_max_over_cuts": {
+          "mean": [
+            1.635529504855292e-14,
+            8.176890122370765e-15,
+            7.874948469132852e-15,
+            9.258515753022218e-15,
+            1.0388048116711266e-14,
+            9.557582898890092e-15,
+            1.124677004648035e-14,
+            1.0542999671768307e-14,
+            1.4837612531907752e-14,
+            1.1566215956713548e-14,
+            1.4154850443610322e-14,
+            1.830336173694613e-14,
+            1.6407158614872114e-14,
+            1.4411017014706073e-14,
+            1.8986969292826483e-14,
+            1.5528189535428187e-14,
+            1.4257620621804507e-14
+          ],
+          "std": [
+            3.1554436208840472e-30,
+            2.796157150008536e-15,
+            2.833666892161772e-15,
+            3.474519240939936e-15,
+            2.102121783680449e-15,
+            4.736228158371273e-15,
+            4.222771445204658e-15,
+            3.464014733192984e-15,
+            8.580318267747989e-15,
+            3.746700476145496e-15,
+            8.299983021118245e-15,
+            1.1751293713273625e-14,
+            6.638983332217577e-15,
+            2.7922035712782004e-15,
+            1.486469017655308e-14,
+            7.448619260531243e-15,
+            5.473488888613761e-15
+          ]
+        },
+        "W_univ_S2_half_cut": {
+          "mean": [
+            9.610279511444756e-16,
+            2.2423985526704425e-16,
+            2.2423985526704425e-16,
+            1.601713251907459e-16,
+            2.8830838534334263e-16,
+            6.406853007629836e-17,
+            3.203426503814918e-16,
+            3.203426503814918e-16,
+            5.766167706866855e-16,
+            3.203426503814918e-16,
+            6.086510357248346e-16,
+            6.406853007629839e-16,
+            6.727195658011329e-16,
+            5.125482406103869e-16,
+            5.7661677068668555e-16,
+            5.12548240610387e-16,
+            4.164454454959394e-16
+          ],
+          "std": [
+            0.0,
+            2.501956081321125e-16,
+            2.501956081321125e-16,
+            2.1489238270363938e-16,
+            3.0221065194919993e-16,
+            1.9220559022889512e-16,
+            3.2034265038149176e-16,
+            3.2034265038149176e-16,
+            5.511383350976222e-16,
+            2.4813635000149257e-16,
+            5.810489402105589e-16,
+            7.580690710345975e-16,
+            3.6383931015344675e-16,
+            2.5627412030519344e-16,
+            8.807966662175771e-16,
+            4.794449776394606e-16,
+            3.5237691541964105e-16
+          ]
+        },
+        "W_univ_S2_max_over_cuts": {
+          "mean": [
+            9.610279511444756e-16,
+            4.164454454959393e-16,
+            4.164454454959393e-16,
+            5.445825056485362e-16,
+            6.406853007629836e-16,
+            4.484797105340885e-16,
+            5.125482406103869e-16,
+            5.766167706866853e-16,
+            8.008566259537297e-16,
+            6.086510357248345e-16,
+            7.047538308392822e-16,
+            8.969594210681774e-16,
+            8.64925156030028e-16,
+            7.04753830839282e-16,
+            8.969594210681774e-16,
+            7.688223609155805e-16,
+            7.367880958774313e-16
+          ],
+          "std": [
+            0.0,
+            1.4679944436959605e-16,
+            1.4679944436959607e-16,
+            2.501956081321125e-16,
+            0.0,
+            2.9359888873919214e-16,
+            2.5627412030519344e-16,
+            3.1387041451417684e-16,
+            4.3571311118540123e-16,
+            2.242398552670443e-16,
+            5.125482406103872e-16,
+            6.840647091172597e-16,
+            3.523769154196412e-16,
+            1.9220559022889522e-16,
+            7.134369570754355e-16,
+            4.794449776394606e-16,
+            2.5019560813211267e-16
+          ]
+        },
+        "Z_U_S1_half_cut": {
+          "mean": [
+            1.582703806552621e-14,
+            5.630299280953454e-15,
+            2.629722804523095e-15,
+            4.5639055038716225e-15,
+            4.1962278201000295e-15,
+            1.8571539825100322e-15,
+            7.64405842760756e-15,
+            6.505819724559462e-15,
+            6.889059230079442e-15,
+            9.929070607980104e-15,
+            2.543382797550215e-15,
+            2.0179987407738648e-14,
+            1.4417797757693183e-14,
+            5.573003312904618e-15,
+            1.2049487702602604e-14,
+            1.0340822836265943e-14,
+            1.1408306965418828e-14
+          ],
+          "std": [
+            3.1554436208840472e-30,
+            3.910743151548417e-15,
+            1.644914688985308e-15,
+            3.875375455891207e-15,
+            3.749166758085667e-15,
+            3.649431980477691e-15,
+            6.619665878808671e-15,
+            6.1031186476890406e-15,
+            4.040118326395802e-15,
+            6.103011482836067e-15,
+            2.417771833135105e-15,
+            2.314151714556804e-14,
+            6.856398515358739e-15,
+            6.769505945943583e-15,
+            1.6853335128381055e-14,
+            8.252982168268326e-15,
+            9.383917476562412e-15
+          ]
+        },
+        "Z_U_S1_max_over_cuts": {
+          "mean": [
+            1.582703806552621e-14,
+            8.407665588260386e-15,
+            7.332253489639218e-15,
+            9.368268734487861e-15,
+            9.72242294701372e-15,
+            1.4396691777180977e-14,
+            1.1459095463488305e-14,
+            1.2188303213798093e-14,
+            1.2159109266160592e-14,
+            1.3190516787057978e-14,
+            1.0741120857312257e-14,
+            2.2565460343646855e-14,
+            1.7517137984957762e-14,
+            1.3199547537379396e-14,
+            1.72137054690284e-14,
+            1.2435495053709174e-14,
+            2.187365837805413e-14
+          ],
+          "std": [
+            3.1554436208840472e-30,
+            2.314282581774369e-15,
+            3.239575000371418e-15,
+            3.054229719814178e-15,
+            4.012203166181434e-15,
+            1.1960316881640812e-14,
+            5.4444818581335694e-15,
+            3.967246813645222e-15,
+            3.4094329950378883e-15,
+            4.899165940221876e-15,
+            3.3626335920180026e-15,
+            2.2168775397479382e-14,
+            6.739747097115863e-15,
+            4.8937187740793516e-15,
+            1.451554665679169e-14,
+            6.935115691153936e-15,
+            1.0666243630658435e-14
+          ]
+        },
+        "Z_U_S2_half_cut": {
+          "mean": [
+            6.406853007629836e-16,
+            2.5627412030519344e-16,
+            1.2813706015259672e-16,
+            2.2423985526704425e-16,
+            1.2813706015259672e-16,
+            6.406853007629836e-17,
+            3.2034265038149186e-16,
+            3.2034265038149186e-16,
+            3.8441118045779014e-16,
+            5.12548240610387e-16,
+            6.406853007629836e-17,
+            9.610279511444762e-16,
+            6.727195658011329e-16,
+            1.9220559022889507e-16,
+            5.125482406103872e-16,
+            6.086510357248346e-16,
+            4.484797105340886e-16
+          ],
+          "std": [
+            0.0,
+            2.397224888197302e-16,
+            1.5693520725708837e-16,
+            2.051193788941207e-16,
+            2.5627412030519344e-16,
+            1.9220559022889512e-16,
+            4.297847654072789e-16,
+            4.052049627602086e-16,
+            2.3972248881973025e-16,
+            3.567184785377175e-16,
+            1.281370601525967e-16,
+            1.3208065839132018e-15,
+            5.445825056485363e-16,
+            2.9359888873919214e-16,
+            9.41611243542531e-16,
+            5.254010113501405e-16,
+            4.794449776394605e-16
+          ]
+        },
+        "Z_U_S2_max_over_cuts": {
+          "mean": [
+            6.406853007629836e-16,
+            4.484797105340885e-16,
+            3.8441118045779014e-16,
+            5.125482406103869e-16,
+            5.445825056485361e-16,
+            8.32890890991879e-16,
+            5.12548240610387e-16,
+            6.727195658011328e-16,
+            5.445825056485361e-16,
+            6.727195658011329e-16,
+            5.445825056485362e-16,
+            1.2173020714496697e-15,
+            9.93062216182625e-16,
+            5.766167706866853e-16,
+            8.649251560300283e-16,
+            6.72719565801133e-16,
+            1.153233541373371e-15
+          ],
+          "std": [
+            0.0,
+            1.569352072570884e-16,
+            1.922055902288951e-16,
+            1.569352072570884e-16,
+            2.0511937889412073e-16,
+            6.438807584948419e-16,
+            3.844111804577903e-16,
+            2.2423985526704435e-16,
+            1.4679944436959607e-16,
+            2.6609659039693227e-16,
+            2.501956081321125e-16,
+            1.1968989157827857e-15,
+            4.631139973437286e-16,
+            1.9220559022889512e-16,
+            8.359654340820074e-16,
+            4.847663945307831e-16,
+            6.277408290283542e-16
+          ]
+        },
+        "artifacts": [
+          "loe_vs_depth.npz"
+        ],
+        "circuit_family": "clifford",
+        "complex_dtype": "complex128",
+        "cuts": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "depths": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "experiment": "E7_loe_vs_depth",
+        "n_circuits": 10,
+        "n_qubits": 8,
+        "units": "bits"
+      },
+      "repetition": 42,
+      "run_dir": "e7clifford_n8/run_20261123-153323",
+      "seed": 42,
+      "status": "COMPLETED"
+    }
+  ],
+  "selected_candidates": [],
+  "selection": {
+    "rule": "none"
+  },
+  "sweep_id": "green_theorem_checks"
+}

@@ -1,0 +1,39 @@
+{
+  "description": "E2 / Eqs. 8-10, 64: Schatten-1 change of angle, dense and amplitude encodings vs data length N and eps, plus few-entry changes for amplitude encoding.",
+  "n_qubits": 0,
+  "data": {
+    "kind": "generated",
+    "description": "uniform random data vectors"
+  },
+  "experiment": {
+    "name": "E2_encoding_scaling",
+    "lengths": [
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "epsilons": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "n_samples": 200,
+    "amplitude_local_changes": [
+      1,
+      2,
+      4
+    ]
+  },
+  "selection": {
+    "name": "none (fixed analytic check; no model selection)",
+    "direction": "minimize",
+    "split": "none",
+    "checkpoint": "none"
+  }
+}

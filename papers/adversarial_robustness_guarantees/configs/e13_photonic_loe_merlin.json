@@ -1,0 +1,13 @@
+{
+  "description": "E13 (Phase 04 adaptation, analogue of E7 / Fig. 2a): half-cut Renyi LOE of the photonic universal attack W_univ = U^dag SWAP_01 U on the n-photon sector, random passive meshes of depth 1-24 (20 per depth), plus a Haar-unitary-on-sector reference. Exact permanents; n_qubits = photons <= 4.",
+  "n_qubits": 3,
+  "data": {
+    "kind": "generated",
+    "description": "Random passive dual-rail meshes (Haar U(2) blocks)"
+  },
+  "experiment": {
+    "name": "E13_photonic_loe",
+    "depths": [1, 2, 3, 4, 6, 8, 12, 16, 24],
+    "n_meshes": 20
+  }
+}

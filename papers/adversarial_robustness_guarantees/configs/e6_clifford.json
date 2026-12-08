@@ -1,0 +1,24 @@
+{
+  "description": "E6 / Cor. 4: search {I,Y}^n for an exact universal spoof on random Clifford circuits; HEA circuits as the non-Clifford contrast.",
+  "n_qubits": 6,
+  "data": {
+    "kind": "generated",
+    "description": "Haar-random input states"
+  },
+  "experiment": {
+    "name": "E6_clifford_universal_attack",
+    "families": [
+      "clifford",
+      "hea"
+    ],
+    "depth": 12,
+    "n_circuits": 10,
+    "n_states": 1000
+  },
+  "selection": {
+    "name": "none (fixed analytic check; no model selection)",
+    "direction": "minimize",
+    "split": "none",
+    "checkpoint": "none"
+  }
+}

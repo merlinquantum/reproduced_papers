@@ -1,0 +1,73 @@
+{
+  "description": "E14 MerLin arm (adaptation, not the paper's model): passive dual-rail mesh classifier, 6 photons in 12 modes, same features, splits, training and matched attack suite.",
+  "n_qubits": 6,
+  "data": {
+    "kind": "mnist_pca",
+    "digits": [
+      0,
+      1
+    ],
+    "angle_max": 3.141592653589793,
+    "feature_scaling": "per_component_minmax",
+    "feature_placement": "pc1_on_measured",
+    "_comment_feature_mapping": "Same preprocessing and splits as E10 (PC1 on the measured qubit / pair 0).",
+    "validation_fraction": 0.1,
+    "batch_size": 32
+  },
+  "training": {
+    "epochs": 5,
+    "learning_rate": 0.01,
+    "batch_size": 64,
+    "min_validation_accuracy": 0.9,
+    "max_attempts": 3,
+    "_comment": "Same Eq. 6 training for every family (Phase 5 comparison plan): re-initialise when validation accuracy < 0.90, at most 3 attempts."
+  },
+  "experiment": {
+    "name": "E14_matched_input_attack",
+    "model_family": "photonic",
+    "depths": [
+      1,
+      2,
+      4,
+      8,
+      15,
+      30,
+      50
+    ],
+    "classifier_seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "attack": {
+    "budget": 3.141592653589793,
+    "_comment_budget": "Universal shift w in [-pi, pi]^n applied to the features (x -> x + w): one period of the angle encoding, the classical counterpart planned in Phase 1.",
+    "n_adversaries_per_objective": 3,
+    "learning_rate": 0.05,
+    "batch_size": 32,
+    "epochs": 1,
+    "log_every": 100,
+    "grid_points": 33,
+    "grid_validation_inputs": 500,
+    "n_random_shifts": 20,
+    "targeted_inputs": 500,
+    "targeted_steps": 20,
+    "targeted_epsilons": [
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "subset_seed": 1234,
+    "eval_rows": 4096
+  },
+  "selection": {
+    "name": "s_univ (test sign-flip success of the strongest matched universal attack)",
+    "direction": "minimize",
+    "split": "strongest attack chosen on validation, reported on test",
+    "checkpoint": "final classifier epoch; final adversary after one epoch",
+    "_comment_direction": "Lower s_univ means a more robust classifier."
+  }
+}

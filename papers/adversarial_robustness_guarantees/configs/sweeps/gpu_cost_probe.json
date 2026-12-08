@@ -1,0 +1,114 @@
+{
+  "sweep_id": "gpu_cost_probe",
+  "purpose": "Cost probe on gpu-reproduced-papers-2 (NVIDIA L4) at n = 12 with the same reduced settings profiled on the CPU; timings only, not results.",
+  "workers": 1,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "e7_n12",
+      "config": "configs/e7_loe_original.json",
+      "overrides": {
+        "n_qubits": 12,
+        "experiment": {
+          "max_layers": 2,
+          "n_circuits": 1,
+          "circuit_chunk": 1
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E7",
+        "cpu_reference": "295 s"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e8_n12",
+      "config": "configs/e8_approx_attack_original.json",
+      "overrides": {
+        "n_qubits": 12,
+        "experiment": {
+          "depth": 24,
+          "attacks_per_distance": 1
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E8",
+        "cpu_reference": "21.6 min per attack (shared CPU)"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e9_n12",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 12,
+        "data": {
+          "train_size": 640,
+          "test_size": 640
+        },
+        "experiment": {
+          "depths": [
+            34
+          ]
+        },
+        "adversary": {
+          "log_every": 10
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E9",
+        "cpu_reference": "8.6 s/step"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e10_n12",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 12,
+        "training": {
+          "epochs": 1
+        },
+        "experiment": {
+          "depths": [
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "n_haar_states": 200
+        },
+        "adversary": {
+          "log_every": 50
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E10",
+        "cpu_reference": "12.4 min per classifier epoch"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    }
+  ]
+}

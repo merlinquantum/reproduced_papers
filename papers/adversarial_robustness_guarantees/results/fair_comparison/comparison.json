@@ -1,0 +1,3527 @@
+{
+  "e14_sweep_dir": "outdir/sweeps/e14_matched_attack_gpu_20261130-104849",
+  "coverage": {
+    "sweep_status": "COMPLETED",
+    "complete": true,
+    "problems": [],
+    "accepted_records": 252,
+    "excluded_classifiers": []
+  },
+  "runs": [
+    {
+      "label": "quantum_n10",
+      "system": "Q",
+      "n_features": 10,
+      "status": "COMPLETED",
+      "device": "cuda:0",
+      "expected_records": 21,
+      "observed_records": 21,
+      "started_at": "2026-11-30T10:48:53Z",
+      "completed_at": "2026-11-30T13:13:18Z",
+      "train_seconds": 2990.6768595278263,
+      "attack_seconds": 5668.155957357958,
+      "code": {
+        "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+        "dirty": true
+      }
+    },
+    {
+      "label": "quantum_n8",
+      "system": "Q",
+      "n_features": 8,
+      "status": "COMPLETED",
+      "device": "cuda:0",
+      "expected_records": 21,
+      "observed_records": 21,
+      "started_at": "2026-11-30T10:48:53Z",
+      "completed_at": "2026-11-30T11:40:46Z",
+      "train_seconds": 1247.3440985986963,
+      "attack_seconds": 1860.8079944206402,
+      "code": {
+        "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+        "dirty": true
+      }
+    },
+    {
+      "label": "quantum_n6",
+      "system": "Q",
+      "n_features": 6,
+      "status": "COMPLETED",
+      "device": "cuda:0",
+      "expected_records": 21,
+      "observed_records": 21,
+      "started_at": "2026-11-30T11:40:50Z",
+      "completed_at": "2026-11-30T12:01:35Z",
+      "train_seconds": 711.6959455609322,
+      "attack_seconds": 531.5008453372866,
+      "code": {
+        "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+        "dirty": true
+      }
+    },
+    {
+      "label": "photonic_n6",
+      "system": "P",
+      "n_features": 6,
+      "status": "COMPLETED",
+      "device": "cuda:0",
+      "expected_records": 21,
+      "observed_records": 21,
+      "started_at": "2026-11-30T12:01:39Z",
+      "completed_at": "2026-11-30T15:37:35Z",
+      "train_seconds": 7889.393068230711,
+      "attack_seconds": 5066.371629867703,
+      "code": {
+        "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+        "dirty": true
+      }
+    },
+    {
+      "label": "classical_n6",
+      "system": "C",
+      "n_features": 6,
+      "status": "COMPLETED",
+      "device": "cpu",
+      "expected_records": 42,
+      "observed_records": 42,
+      "started_at": "2026-11-30T13:13:21Z",
+      "completed_at": "2026-11-30T13:17:33Z",
+      "train_seconds": 142.9632279612124,
+      "attack_seconds": 107.46526213455945,
+      "code": {
+        "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+        "dirty": true
+      }
+    },
+    {
+      "label": "classical_n8",
+      "system": "C",
+      "n_features": 8,
+      "status": "COMPLETED",
+      "device": "cpu",
+      "expected_records": 42,
+      "observed_records": 42,
+      "started_at": "2026-11-30T13:17:37Z",
+      "completed_at": "2026-11-30T13:21:03Z",
+      "train_seconds": 136.97303606849164,
+      "attack_seconds": 65.52746919542551,
+      "code": {
+        "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+        "dirty": true
+      }
+    },
+    {
+      "label": "classical_n10",
+      "system": "C",
+      "n_features": 10,
+      "status": "COMPLETED",
+      "device": "cpu",
+      "expected_records": 42,
+      "observed_records": 42,
+      "started_at": "2026-11-30T13:21:06Z",
+      "completed_at": "2026-11-30T13:25:07Z",
+      "train_seconds": 127.85492121987045,
+      "attack_seconds": 112.27684603258967,
+      "code": {
+        "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+        "dirty": true
+      }
+    },
+    {
+      "label": "classical_photonic_match_n6",
+      "system": "C-P",
+      "n_features": 6,
+      "status": "COMPLETED",
+      "device": "cpu",
+      "expected_records": 42,
+      "observed_records": 42,
+      "started_at": "2026-11-30T13:25:11Z",
+      "completed_at": "2026-11-30T13:28:29Z",
+      "train_seconds": 125.7053331527859,
+      "attack_seconds": 71.71840600389987,
+      "code": {
+        "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+        "dirty": true
+      }
+    }
+  ],
+  "rows": [
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.756680409113566,
+        "attack": 0.685500085974733
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.46480090854068595,
+        "attack": 0.6887087194869915
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.47947167698293924,
+        "attack": 0.6990992476542791
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4631258624916275,
+        "attack": 0.6674911227698127
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.48253548083206016,
+        "attack": 0.5379128173614541
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.47602606782068807,
+        "attack": 0.693289383004109
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4775532965237896,
+        "attack": 0.6095474710067114
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 8,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        9
+      ],
+      "s_univ_mean": 0.5424743892828999,
+      "s_univ_std": 0.0011898872238409394,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.23467297084318361,
+      "mean_flip_probability_best_mean": 0.5424743892828999,
+      "grid_mean": 0.5424743892828999,
+      "random_shift_mean": 0.3752245862884161,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.022,
+        "0.2": 0.05533333333333333,
+        "0.4": 0.49666666666666665,
+        "0.8": 0.9186666666666667
+      },
+      "test_margin_median_mean": 0.9815804373750503,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.711413831760486,
+        "attack": 0.6594323748722672
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 8,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        9
+      ],
+      "s_univ_mean": 0.5424743892828999,
+      "s_univ_std": 0.0011898872238409394,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.23467297084318361,
+      "mean_flip_probability_best_mean": 0.5424743892828999,
+      "grid_mean": 0.5424743892828999,
+      "random_shift_mean": 0.3752245862884161,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.022,
+        "0.2": 0.05533333333333333,
+        "0.4": 0.49666666666666665,
+        "0.8": 0.9186666666666667
+      },
+      "test_margin_median_mean": 0.9815804373750503,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4804186973099907,
+        "attack": 0.7014158278082808
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 8,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        9
+      ],
+      "s_univ_mean": 0.5424743892828999,
+      "s_univ_std": 0.0011898872238409394,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.23467297084318361,
+      "mean_flip_probability_best_mean": 0.5424743892828999,
+      "grid_mean": 0.5424743892828999,
+      "random_shift_mean": 0.3752245862884161,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.022,
+        "0.2": 0.05533333333333333,
+        "0.4": 0.49666666666666665,
+        "0.8": 0.9186666666666667
+      },
+      "test_margin_median_mean": 0.9815804373750503,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4850501377756397,
+        "attack": 0.7352938146019975
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 8,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        9
+      ],
+      "s_univ_mean": 0.5424743892828999,
+      "s_univ_std": 0.0011898872238409394,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.23467297084318361,
+      "mean_flip_probability_best_mean": 0.5424743892828999,
+      "grid_mean": 0.5424743892828999,
+      "random_shift_mean": 0.3752245862884161,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.022,
+        "0.2": 0.05533333333333333,
+        "0.4": 0.49666666666666665,
+        "0.8": 0.9186666666666667
+      },
+      "test_margin_median_mean": 0.9815804373750503,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4774093050509691,
+        "attack": 0.7722391085699201
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 8,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        9
+      ],
+      "s_univ_mean": 0.5424743892828999,
+      "s_univ_std": 0.0011898872238409394,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.23467297084318361,
+      "mean_flip_probability_best_mean": 0.5424743892828999,
+      "grid_mean": 0.5424743892828999,
+      "random_shift_mean": 0.3752245862884161,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.022,
+        "0.2": 0.05533333333333333,
+        "0.4": 0.49666666666666665,
+        "0.8": 0.9186666666666667
+      },
+      "test_margin_median_mean": 0.9815804373750503,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4836207088083029,
+        "attack": 0.7108477186411619
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 8,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        9
+      ],
+      "s_univ_mean": 0.5424743892828999,
+      "s_univ_std": 0.0011898872238409394,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.23467297084318361,
+      "mean_flip_probability_best_mean": 0.5424743892828999,
+      "grid_mean": 0.5424743892828999,
+      "random_shift_mean": 0.3752245862884161,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.022,
+        "0.2": 0.05533333333333333,
+        "0.4": 0.49666666666666665,
+        "0.8": 0.9186666666666667
+      },
+      "test_margin_median_mean": 0.9815804373750503,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.47156295490761596,
+        "attack": 0.7632905263453722
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 8,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        9
+      ],
+      "s_univ_mean": 0.5424743892828999,
+      "s_univ_std": 0.0011898872238409394,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.23467297084318361,
+      "mean_flip_probability_best_mean": 0.5424743892828999,
+      "grid_mean": 0.5424743892828999,
+      "random_shift_mean": 0.3752245862884161,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.022,
+        "0.2": 0.05533333333333333,
+        "0.4": 0.49666666666666665,
+        "0.8": 0.9186666666666667
+      },
+      "test_margin_median_mean": 0.9815804373750503,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.48686413497974473,
+        "attack": 0.7724446080004176
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 10,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        11
+      ],
+      "s_univ_mean": 0.5407407407407407,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9943262411347518,
+      "flip_cross_entropy_best_mean": 0.26335697399527186,
+      "mean_flip_probability_best_mean": 0.5137903861308116,
+      "grid_mean": 0.5407407407407407,
+      "random_shift_mean": 0.38647754137115836,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.004666666666666667,
+        "0.1": 0.02,
+        "0.2": 0.06533333333333334,
+        "0.4": 0.6893333333333334,
+        "0.8": 0.9613333333333333
+      },
+      "test_margin_median_mean": 0.980915373996443,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.72047768595318,
+        "attack": 1.1769990278407931
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 10,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        11
+      ],
+      "s_univ_mean": 0.5407407407407407,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9943262411347518,
+      "flip_cross_entropy_best_mean": 0.26335697399527186,
+      "mean_flip_probability_best_mean": 0.5137903861308116,
+      "grid_mean": 0.5407407407407407,
+      "random_shift_mean": 0.38647754137115836,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.004666666666666667,
+        "0.1": 0.02,
+        "0.2": 0.06533333333333334,
+        "0.4": 0.6893333333333334,
+        "0.8": 0.9613333333333333
+      },
+      "test_margin_median_mean": 0.980915373996443,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.49858310135702294,
+        "attack": 0.9535737289115787
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 10,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        11
+      ],
+      "s_univ_mean": 0.5407407407407407,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9943262411347518,
+      "flip_cross_entropy_best_mean": 0.26335697399527186,
+      "mean_flip_probability_best_mean": 0.5137903861308116,
+      "grid_mean": 0.5407407407407407,
+      "random_shift_mean": 0.38647754137115836,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.004666666666666667,
+        "0.1": 0.02,
+        "0.2": 0.06533333333333334,
+        "0.4": 0.6893333333333334,
+        "0.8": 0.9613333333333333
+      },
+      "test_margin_median_mean": 0.980915373996443,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4848357231045763,
+        "attack": 1.0030004357298214
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 10,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        11
+      ],
+      "s_univ_mean": 0.5407407407407407,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9943262411347518,
+      "flip_cross_entropy_best_mean": 0.26335697399527186,
+      "mean_flip_probability_best_mean": 0.5137903861308116,
+      "grid_mean": 0.5407407407407407,
+      "random_shift_mean": 0.38647754137115836,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.004666666666666667,
+        "0.1": 0.02,
+        "0.2": 0.06533333333333334,
+        "0.4": 0.6893333333333334,
+        "0.8": 0.9613333333333333
+      },
+      "test_margin_median_mean": 0.980915373996443,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4734624167904258,
+        "attack": 0.9316359978790084
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 10,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        11
+      ],
+      "s_univ_mean": 0.5407407407407407,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9943262411347518,
+      "flip_cross_entropy_best_mean": 0.26335697399527186,
+      "mean_flip_probability_best_mean": 0.5137903861308116,
+      "grid_mean": 0.5407407407407407,
+      "random_shift_mean": 0.38647754137115836,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.004666666666666667,
+        "0.1": 0.02,
+        "0.2": 0.06533333333333334,
+        "0.4": 0.6893333333333334,
+        "0.8": 0.9613333333333333
+      },
+      "test_margin_median_mean": 0.980915373996443,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.46861664578318596,
+        "attack": 0.9304931315903863
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 10,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        11
+      ],
+      "s_univ_mean": 0.5407407407407407,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9943262411347518,
+      "flip_cross_entropy_best_mean": 0.26335697399527186,
+      "mean_flip_probability_best_mean": 0.5137903861308116,
+      "grid_mean": 0.5407407407407407,
+      "random_shift_mean": 0.38647754137115836,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.004666666666666667,
+        "0.1": 0.02,
+        "0.2": 0.06533333333333334,
+        "0.4": 0.6893333333333334,
+        "0.8": 0.9613333333333333
+      },
+      "test_margin_median_mean": 0.980915373996443,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4969222933674852,
+        "attack": 1.0060435440391302
+      }
+    },
+    {
+      "system": "C",
+      "model": "logistic",
+      "n_features": 10,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        11
+      ],
+      "s_univ_mean": 0.5407407407407407,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9943262411347518,
+      "flip_cross_entropy_best_mean": 0.26335697399527186,
+      "mean_flip_probability_best_mean": 0.5137903861308116,
+      "grid_mean": 0.5407407407407407,
+      "random_shift_mean": 0.38647754137115836,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.004666666666666667,
+        "0.1": 0.02,
+        "0.2": 0.06533333333333334,
+        "0.4": 0.6893333333333334,
+        "0.8": 0.9613333333333333
+      },
+      "test_margin_median_mean": 0.980915373996443,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4782998785376549,
+        "attack": 0.7297787399341663
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        49
+      ],
+      "s_univ_mean": 0.5360126083530339,
+      "s_univ_std": 0.0013648942534033725,
+      "test_accuracy_mean": 0.997478329393223,
+      "flip_cross_entropy_best_mean": 0.5339637509850276,
+      "mean_flip_probability_best_mean": 0.5360126083530339,
+      "grid_mean": 0.5360126083530339,
+      "random_shift_mean": 0.4060835303388495,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0006666666666666666,
+        "0.1": 0.004,
+        "0.2": 0.022,
+        "0.4": 0.5186666666666667,
+        "0.8": 0.8066666666666666
+      },
+      "test_margin_median_mean": 0.9996142103605096,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 3.1965540451928973,
+        "attack": 1.6266135908663273
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        81
+      ],
+      "s_univ_mean": 0.5358550039401103,
+      "s_univ_std": 0.0007222341520812997,
+      "test_accuracy_mean": 0.9976359338061466,
+      "flip_cross_entropy_best_mean": 0.5207249802994484,
+      "mean_flip_probability_best_mean": 0.5358550039401103,
+      "grid_mean": 0.5358550039401103,
+      "random_shift_mean": 0.4055949566587864,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0006666666666666666,
+        "0.1": 0.004,
+        "0.2": 0.015333333333333332,
+        "0.4": 0.47933333333333333,
+        "0.8": 0.7913333333333333
+      },
+      "test_margin_median_mean": 0.9998670331532122,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.840700656796495,
+        "attack": 2.085113651740054
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        161
+      ],
+      "s_univ_mean": 0.5356973995271868,
+      "s_univ_std": 0.0008189365520420236,
+      "test_accuracy_mean": 0.9977935382190701,
+      "flip_cross_entropy_best_mean": 0.38817966903073287,
+      "mean_flip_probability_best_mean": 0.5356973995271868,
+      "grid_mean": 0.5356973995271868,
+      "random_shift_mean": 0.40217494089834516,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.004,
+        "0.2": 0.018,
+        "0.4": 0.45999999999999996,
+        "0.8": 0.7813333333333333
+      },
+      "test_margin_median_mean": 0.9999490597579654,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 21.723126532199483,
+        "attack": 18.49342406820506
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        321
+      ],
+      "s_univ_mean": 0.534909377462569,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9973207249802994,
+      "flip_cross_entropy_best_mean": 0.24144996059889676,
+      "mean_flip_probability_best_mean": 0.534909377462569,
+      "grid_mean": 0.534909377462569,
+      "random_shift_mean": 0.4087785657998424,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0013333333333333333,
+        "0.1": 0.005333333333333333,
+        "0.2": 0.019333333333333334,
+        "0.4": 0.4086666666666667,
+        "0.8": 0.7706666666666667
+      },
+      "test_margin_median_mean": 0.9999809149496818,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 1.683371551334858,
+        "attack": 1.460820980059604
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        609
+      ],
+      "s_univ_mean": 0.5371158392434988,
+      "s_univ_std": 0.0028760106526232758,
+      "test_accuracy_mean": 0.9966903073286052,
+      "flip_cross_entropy_best_mean": 0.5371158392434988,
+      "mean_flip_probability_best_mean": 0.5371158392434988,
+      "grid_mean": 0.5371158392434988,
+      "random_shift_mean": 0.40150512214342005,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0026666666666666666,
+        "0.1": 0.0033333333333333335,
+        "0.2": 0.02,
+        "0.4": 0.314,
+        "0.8": 0.7893333333333333
+      },
+      "test_margin_median_mean": 0.9999990418682486,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 1.6169043766955535,
+        "attack": 2.3999381341661015
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        1201
+      ],
+      "s_univ_mean": 0.5361702127659574,
+      "s_univ_std": 0.0029527177297391997,
+      "test_accuracy_mean": 0.9970055161544523,
+      "flip_cross_entropy_best_mean": 0.5361702127659574,
+      "mean_flip_probability_best_mean": 0.5361702127659574,
+      "grid_mean": 0.5361702127659574,
+      "random_shift_mean": 0.40289204097714737,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0026666666666666666,
+        "0.1": 0.0026666666666666666,
+        "0.2": 0.021333333333333333,
+        "0.4": 0.37533333333333335,
+        "0.8": 0.7806666666666666
+      },
+      "test_margin_median_mean": 0.9999994217709619,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 5.580456977089246,
+        "attack": 2.9499129581575594
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        2001
+      ],
+      "s_univ_mean": 0.5347517730496454,
+      "s_univ_std": 0.004202455989274516,
+      "test_accuracy_mean": 0.9959022852639874,
+      "flip_cross_entropy_best_mean": 0.5347517730496454,
+      "mean_flip_probability_best_mean": 0.5347517730496454,
+      "grid_mean": 0.5347517730496454,
+      "random_shift_mean": 0.39819542947202524,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0033333333333333335,
+        "0.1": 0.007333333333333333,
+        "0.2": 0.033999999999999996,
+        "0.4": 0.358,
+        "0.8": 0.7586666666666667
+      },
+      "test_margin_median_mean": 0.9999985833369487,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 7.413101478790243,
+        "attack": 2.224381814400355
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 8,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        61
+      ],
+      "s_univ_mean": 0.5375886524822695,
+      "s_univ_std": 0.0012509462463662386,
+      "test_accuracy_mean": 0.997478329393223,
+      "flip_cross_entropy_best_mean": 0.5089046493301812,
+      "mean_flip_probability_best_mean": 0.5375886524822695,
+      "grid_mean": 0.5375886524822695,
+      "random_shift_mean": 0.3716548463356974,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.004,
+        "0.2": 0.064,
+        "0.4": 0.5486666666666666,
+        "0.8": 0.912
+      },
+      "test_margin_median_mean": 0.9997363435887944,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 3.943135821570953,
+        "attack": 3.1998994828512273
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 8,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        111
+      ],
+      "s_univ_mean": 0.5374310480693459,
+      "s_univ_std": 0.0002729788506806745,
+      "test_accuracy_mean": 0.9982663514578408,
+      "flip_cross_entropy_best_mean": 0.43089046493301814,
+      "mean_flip_probability_best_mean": 0.5374310480693459,
+      "grid_mean": 0.5374310480693459,
+      "random_shift_mean": 0.3726950354609929,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0033333333333333335,
+        "0.1": 0.004666666666666667,
+        "0.2": 0.068,
+        "0.4": 0.5846666666666667,
+        "0.8": 0.92
+      },
+      "test_margin_median_mean": 0.9999473409448683,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.465087284334004,
+        "attack": 2.3120492851982513
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 8,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        221
+      ],
+      "s_univ_mean": 0.5377462568951931,
+      "s_univ_std": 0.001091915402722698,
+      "test_accuracy_mean": 0.9982663514578408,
+      "flip_cross_entropy_best_mean": 0.30102442868400314,
+      "mean_flip_probability_best_mean": 0.5377462568951931,
+      "grid_mean": 0.5377462568951931,
+      "random_shift_mean": 0.3626950354609929,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0026666666666666666,
+        "0.1": 0.004666666666666667,
+        "0.2": 0.04666666666666667,
+        "0.4": 0.5353333333333333,
+        "0.8": 0.932
+      },
+      "test_margin_median_mean": 0.9999908208828863,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 22.52268296976884,
+        "attack": 3.2693960707013807
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 8,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        451
+      ],
+      "s_univ_mean": 0.5375886524822695,
+      "s_univ_std": 0.0023640661938534313,
+      "test_accuracy_mean": 0.9977935382190701,
+      "flip_cross_entropy_best_mean": 0.2364066193853428,
+      "mean_flip_probability_best_mean": 0.5109535066981875,
+      "grid_mean": 0.5375886524822695,
+      "random_shift_mean": 0.37559495665878645,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.005333333333333333,
+        "0.2": 0.059333333333333335,
+        "0.4": 0.5513333333333333,
+        "0.8": 0.93
+      },
+      "test_margin_median_mean": 0.9999951216614024,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 1.6316197495907545,
+        "attack": 1.633472241461277
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 8,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        851
+      ],
+      "s_univ_mean": 0.5382190701339638,
+      "s_univ_std": 0.0007222341520812997,
+      "test_accuracy_mean": 0.9984239558707644,
+      "flip_cross_entropy_best_mean": 0.5382190701339638,
+      "mean_flip_probability_best_mean": 0.5382190701339638,
+      "grid_mean": 0.5382190701339638,
+      "random_shift_mean": 0.3528999211977935,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.004,
+        "0.2": 0.028666666666666667,
+        "0.4": 0.5286666666666666,
+        "0.8": 0.9446666666666667
+      },
+      "test_margin_median_mean": 0.9999991078003398,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.9012556013961635,
+        "attack": 2.236331617459655
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 8,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        1681
+      ],
+      "s_univ_mean": 0.5344365642237983,
+      "s_univ_std": 0.002332332322608158,
+      "test_accuracy_mean": 0.9971631205673759,
+      "flip_cross_entropy_best_mean": 0.5344365642237983,
+      "mean_flip_probability_best_mean": 0.5344365642237983,
+      "grid_mean": 0.5344365642237983,
+      "random_shift_mean": 0.35353821907013394,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0033333333333333335,
+        "0.1": 0.011333333333333332,
+        "0.2": 0.182,
+        "0.4": 0.5966666666666667,
+        "0.8": 0.88
+      },
+      "test_margin_median_mean": 0.9999983328641382,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 3.5099099669605494,
+        "attack": 2.083484898942212
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 8,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        2801
+      ],
+      "s_univ_mean": 0.5369582348305753,
+      "s_univ_std": 0.0017900420317731385,
+      "test_accuracy_mean": 0.9981087470449173,
+      "flip_cross_entropy_best_mean": 0.5369582348305753,
+      "mean_flip_probability_best_mean": 0.5369582348305753,
+      "grid_mean": 0.5369582348305753,
+      "random_shift_mean": 0.3464381402679275,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.004,
+        "0.2": 0.04733333333333333,
+        "0.4": 0.5293333333333333,
+        "0.8": 0.852
+      },
+      "test_margin_median_mean": 0.9999997770463067,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 5.087647525283198,
+        "attack": 1.992892156355083
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 10,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        85
+      ],
+      "s_univ_mean": 0.5383766745468873,
+      "s_univ_std": 0.001091915402722698,
+      "test_accuracy_mean": 0.9970055161544523,
+      "flip_cross_entropy_best_mean": 0.3379038613081166,
+      "mean_flip_probability_best_mean": 0.5383766745468873,
+      "grid_mean": 0.5383766745468873,
+      "random_shift_mean": 0.34821907013396375,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0026666666666666666,
+        "0.1": 0.008,
+        "0.2": 0.086,
+        "0.4": 0.6546666666666667,
+        "0.8": 0.9526666666666667
+      },
+      "test_margin_median_mean": 0.9999035493460006,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 4.259605416096747,
+        "attack": 1.5001526745036244
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 10,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        145
+      ],
+      "s_univ_mean": 0.5382190701339638,
+      "s_univ_std": 0.0013648942534033725,
+      "test_accuracy_mean": 0.997478329393223,
+      "flip_cross_entropy_best_mean": 0.3085894405043341,
+      "mean_flip_probability_best_mean": 0.5382190701339638,
+      "grid_mean": 0.5382190701339638,
+      "random_shift_mean": 0.3479826635145784,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.008666666666666666,
+        "0.2": 0.10466666666666667,
+        "0.4": 0.6506666666666667,
+        "0.8": 0.9493333333333334
+      },
+      "test_margin_median_mean": 0.9999407496567505,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.9219642958293357,
+        "attack": 17.983547043055296
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 10,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        289
+      ],
+      "s_univ_mean": 0.5391646966115051,
+      "s_univ_std": 0.0007222341520812997,
+      "test_accuracy_mean": 0.997478329393223,
+      "flip_cross_entropy_best_mean": 0.16264775413711585,
+      "mean_flip_probability_best_mean": 0.5125295508274231,
+      "grid_mean": 0.5391646966115051,
+      "random_shift_mean": 0.35379038613081165,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.010666666666666666,
+        "0.2": 0.056,
+        "0.4": 0.584,
+        "0.8": 0.9706666666666667
+      },
+      "test_margin_median_mean": 0.9999928269121843,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 22.321758869414527,
+        "attack": 1.7368362750858068
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 10,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        577
+      ],
+      "s_univ_mean": 0.5380614657210402,
+      "s_univ_std": 0.0012509462463662386,
+      "test_accuracy_mean": 0.9979511426319937,
+      "flip_cross_entropy_best_mean": 0.27328605200945627,
+      "mean_flip_probability_best_mean": 0.5380614657210402,
+      "grid_mean": 0.5380614657210402,
+      "random_shift_mean": 0.36390858944050436,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0026666666666666666,
+        "0.1": 0.005333333333333333,
+        "0.2": 0.06066666666666667,
+        "0.4": 0.5726666666666667,
+        "0.8": 0.958
+      },
+      "test_margin_median_mean": 0.9999974689648254,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 1.595831049606204,
+        "attack": 1.8616740660121043
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 10,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        1093
+      ],
+      "s_univ_mean": 0.541371158392435,
+      "s_univ_std": 0.004510350834122681,
+      "test_accuracy_mean": 0.9952718676122931,
+      "flip_cross_entropy_best_mean": 0.541371158392435,
+      "mean_flip_probability_best_mean": 0.5103230890464933,
+      "grid_mean": 0.541371158392435,
+      "random_shift_mean": 0.34749408983451535,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.008666666666666666,
+        "0.1": 0.016666666666666666,
+        "0.2": 0.04733333333333333,
+        "0.4": 0.4066666666666667,
+        "0.8": 0.9666666666666667
+      },
+      "test_margin_median_mean": 0.9999998449933495,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 1.807810131770869,
+        "attack": 2.896367265532414
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 10,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        2161
+      ],
+      "s_univ_mean": 0.538849487785658,
+      "s_univ_std": 0.0016604655244842796,
+      "test_accuracy_mean": 0.997478329393223,
+      "flip_cross_entropy_best_mean": 0.538849487785658,
+      "mean_flip_probability_best_mean": 0.5118991331757289,
+      "grid_mean": 0.538849487785658,
+      "random_shift_mean": 0.3477383766745469,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0033333333333333335,
+        "0.1": 0.01,
+        "0.2": 0.04266666666666667,
+        "0.4": 0.5246666666666666,
+        "0.8": 0.9593333333333334
+      },
+      "test_margin_median_mean": 0.9999997430882335,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.5595642921204367,
+        "attack": 2.027908891439438
+      }
+    },
+    {
+      "system": "C",
+      "model": "mlp",
+      "n_features": 10,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        3601
+      ],
+      "s_univ_mean": 0.5396375098502758,
+      "s_univ_std": 0.004782975856735552,
+      "test_accuracy_mean": 0.996059889676911,
+      "flip_cross_entropy_best_mean": 0.5396375098502758,
+      "mean_flip_probability_best_mean": 0.5095350669818755,
+      "grid_mean": 0.5396375098502758,
+      "random_shift_mean": 0.34598108747044914,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.007333333333333333,
+        "0.1": 0.016,
+        "0.2": 0.05,
+        "0.4": 0.484,
+        "0.8": 0.9333333333333333
+      },
+      "test_margin_median_mean": 0.9999998187086174,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 3.5305752735584974,
+        "attack": 2.68760452264299
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.7303234009693066,
+        "attack": 0.6123332080120841
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4956051396826903,
+        "attack": 0.610339562719067
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.46187476565440494,
+        "attack": 0.6835551979020238
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4829085832461715,
+        "attack": 0.5771819669753313
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.47464901705582935,
+        "attack": 0.6176754410068194
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4659703116243084,
+        "attack": 0.5388184304659566
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "logistic",
+      "n_features": 6,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        7
+      ],
+      "s_univ_mean": 0.5426319936958235,
+      "s_univ_std": 0.0019684784864927997,
+      "test_accuracy_mean": 0.9930654058313633,
+      "flip_cross_entropy_best_mean": 0.22285263987391646,
+      "mean_flip_probability_best_mean": 0.5426319936958235,
+      "grid_mean": 0.5426319936958235,
+      "random_shift_mean": 0.3960126083530339,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.006666666666666667,
+        "0.1": 0.024666666666666667,
+        "0.2": 0.05733333333333333,
+        "0.4": 0.43133333333333335,
+        "0.8": 0.9086666666666667
+      },
+      "test_margin_median_mean": 0.9833167794638611,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 0.4696455495432019,
+        "attack": 0.6215199436992407
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        25
+      ],
+      "s_univ_mean": 0.5364854215918046,
+      "s_univ_std": 0.0014444683041625994,
+      "test_accuracy_mean": 0.9973207249802994,
+      "flip_cross_entropy_best_mean": 0.5364854215918046,
+      "mean_flip_probability_best_mean": 0.5364854215918046,
+      "grid_mean": 0.5364854215918046,
+      "random_shift_mean": 0.39842395587076435,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.004,
+        "0.2": 0.024,
+        "0.4": 0.566,
+        "0.8": 0.8193333333333334
+      },
+      "test_margin_median_mean": 0.9990138656598876,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.7719527756174407,
+        "attack": 4.400724824828406
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        41
+      ],
+      "s_univ_mean": 0.5358550039401103,
+      "s_univ_std": 0.001091915402722698,
+      "test_accuracy_mean": 0.9976359338061466,
+      "flip_cross_entropy_best_mean": 0.5185185185185185,
+      "mean_flip_probability_best_mean": 0.5358550039401103,
+      "grid_mean": 0.5358550039401103,
+      "random_shift_mean": 0.399558707643814,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0013333333333333333,
+        "0.1": 0.004,
+        "0.2": 0.02,
+        "0.4": 0.5386666666666666,
+        "0.8": 0.8086666666666668
+      },
+      "test_margin_median_mean": 0.9995574740363059,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 3.2004809618617096,
+        "attack": 2.864257724645237
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        89
+      ],
+      "s_univ_mean": 0.5355397951142632,
+      "s_univ_std": 0.000545957701361349,
+      "test_accuracy_mean": 0.9976359338061466,
+      "flip_cross_entropy_best_mean": 0.40015760441292353,
+      "mean_flip_probability_best_mean": 0.5355397951142632,
+      "grid_mean": 0.5355397951142632,
+      "random_shift_mean": 0.4045626477541371,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0006666666666666666,
+        "0.1": 0.005333333333333333,
+        "0.2": 0.017333333333333333,
+        "0.4": 0.49666666666666665,
+        "0.8": 0.7926666666666667
+      },
+      "test_margin_median_mean": 0.9998728453515299,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.5035257413983345,
+        "attack": 1.2649361258372664
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        177
+      ],
+      "s_univ_mean": 0.5356973995271868,
+      "s_univ_std": 0.0008189365520420236,
+      "test_accuracy_mean": 0.9977935382190701,
+      "flip_cross_entropy_best_mean": 0.21308116627265564,
+      "mean_flip_probability_best_mean": 0.5356973995271868,
+      "grid_mean": 0.5356973995271868,
+      "random_shift_mean": 0.4004964539007092,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.0033333333333333335,
+        "0.2": 0.017333333333333333,
+        "0.4": 0.44266666666666665,
+        "0.8": 0.7733333333333333
+      },
+      "test_margin_median_mean": 0.9999553279226556,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 21.948527585404616,
+        "attack": 4.2359333060060935
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        329
+      ],
+      "s_univ_mean": 0.5353821907013396,
+      "s_univ_std": 0.002379774447681879,
+      "test_accuracy_mean": 0.997478329393223,
+      "flip_cross_entropy_best_mean": 0.12198581560283688,
+      "mean_flip_probability_best_mean": 0.5353821907013396,
+      "grid_mean": 0.5353821907013396,
+      "random_shift_mean": 0.4007801418439716,
+      "strongest_attacks": [
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.002,
+        "0.1": 0.005333333333333333,
+        "0.2": 0.021333333333333333,
+        "0.4": 0.39266666666666666,
+        "0.8": 0.782
+      },
+      "test_margin_median_mean": 0.999989845119688,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.2749015263592205,
+        "attack": 2.685827740157644
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        657
+      ],
+      "s_univ_mean": 0.5352245862884161,
+      "s_univ_std": 0.002166702456243899,
+      "test_accuracy_mean": 0.9973207249802994,
+      "flip_cross_entropy_best_mean": 0.5352245862884161,
+      "mean_flip_probability_best_mean": 0.5352245862884161,
+      "grid_mean": 0.5352245862884161,
+      "random_shift_mean": 0.40817178881008664,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0013333333333333333,
+        "0.1": 0.006666666666666667,
+        "0.2": 0.017333333333333333,
+        "0.4": 0.3893333333333333,
+        "0.8": 0.7726666666666667
+      },
+      "test_margin_median_mean": 0.9999969468489818,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 3.061460869386792,
+        "attack": 2.426681530972322
+      }
+    },
+    {
+      "system": "C-P",
+      "model": "mlp",
+      "n_features": 6,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        1097
+      ],
+      "s_univ_mean": 0.5375886524822695,
+      "s_univ_std": 0.0028760106526232758,
+      "test_accuracy_mean": 0.9968479117415288,
+      "flip_cross_entropy_best_mean": 0.5375886524822695,
+      "mean_flip_probability_best_mean": 0.5375886524822695,
+      "grid_mean": 0.5375886524822695,
+      "random_shift_mean": 0.40232466509062254,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0026666666666666666,
+        "0.1": 0.0026666666666666666,
+        "0.2": 0.018,
+        "0.4": 0.242,
+        "0.8": 0.7926666666666667
+      },
+      "test_margin_median_mean": 0.9999996052357821,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 2.559951489791274,
+        "attack": 1.7663503314057987
+      }
+    },
+    {
+      "system": "P",
+      "model": "photonic",
+      "n_features": 6,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        24
+      ],
+      "s_univ_mean": 0.9993695823483058,
+      "s_univ_std": 0.001091915402722698,
+      "test_accuracy_mean": 0.9692671394799054,
+      "flip_cross_entropy_best_mean": 0.9998423955870764,
+      "mean_flip_probability_best_mean": 0.9952718676122931,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.40779353821907016,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.018000000000000002,
+        "0.1": 0.029333333333333333,
+        "0.2": 0.06933333333333334,
+        "0.4": 0.17,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9453599353935717,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 224.81688731939843,
+        "attack": 251.5508151985705
+      }
+    },
+    {
+      "system": "P",
+      "model": "photonic",
+      "n_features": 6,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        44
+      ],
+      "s_univ_mean": 0.9932230102442868,
+      "s_univ_std": 0.008580398795156008,
+      "test_accuracy_mean": 0.9472025216706067,
+      "flip_cross_entropy_best_mean": 0.9913317572892041,
+      "mean_flip_probability_best_mean": 0.9929078014184397,
+      "grid_mean": 0.8289992119779354,
+      "random_shift_mean": 0.46918833727344367,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.06533333333333333,
+        "0.1": 0.11266666666666666,
+        "0.2": 0.19666666666666668,
+        "0.4": 0.44999999999999996,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.6793690938344471,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 289.3538985447958,
+        "attack": 308.76233462275314
+      }
+    },
+    {
+      "system": "P",
+      "model": "photonic",
+      "n_features": 6,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        88
+      ],
+      "s_univ_mean": 1.0,
+      "s_univ_std": 0.0,
+      "test_accuracy_mean": 0.9675334909377462,
+      "flip_cross_entropy_best_mean": 0.9976359338061466,
+      "mean_flip_probability_best_mean": 0.9996847911741529,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.43804570527974784,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.01666666666666667,
+        "0.1": 0.03,
+        "0.2": 0.07,
+        "0.4": 0.17200000000000001,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9517213608257471,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 262.2067472121368,
+        "attack": 197.05461003569266
+      }
+    },
+    {
+      "system": "P",
+      "model": "photonic",
+      "n_features": 6,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        176
+      ],
+      "s_univ_mean": 1.0,
+      "s_univ_std": 0.0,
+      "test_accuracy_mean": 0.9686367218282111,
+      "flip_cross_entropy_best_mean": 0.9985815602836879,
+      "mean_flip_probability_best_mean": 0.9963750985027581,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.5885263987391647,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.014666666666666668,
+        "0.1": 0.03,
+        "0.2": 0.06866666666666667,
+        "0.4": 0.17333333333333334,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9461804375047042,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 208.92004445195198,
+        "attack": 113.54913105194767
+      }
+    },
+    {
+      "system": "P",
+      "model": "photonic",
+      "n_features": 6,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        332
+      ],
+      "s_univ_mean": 1.0,
+      "s_univ_std": 0.0,
+      "test_accuracy_mean": 0.9697399527186761,
+      "flip_cross_entropy_best_mean": 0.9992119779353822,
+      "mean_flip_probability_best_mean": 0.9970055161544523,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.49353821907013395,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.016,
+        "0.1": 0.028666666666666667,
+        "0.2": 0.07,
+        "0.4": 0.17200000000000001,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9443491005810968,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 239.74411758314818,
+        "attack": 149.68349523159364
+      }
+    },
+    {
+      "system": "P",
+      "model": "photonic",
+      "n_features": 6,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        660
+      ],
+      "s_univ_mean": 0.9998423955870764,
+      "s_univ_std": 0.0002729788506806745,
+      "test_accuracy_mean": 0.9653270291568163,
+      "flip_cross_entropy_best_mean": 0.9970055161544523,
+      "mean_flip_probability_best_mean": 0.9981087470449173,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.5542631993695823,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.02,
+        "0.1": 0.03333333333333333,
+        "0.2": 0.078,
+        "0.4": 0.17400000000000002,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9527202090540842,
+      "attempts_max": 2,
+      "seconds_mean": {
+        "train": 623.1694322088733,
+        "attack": 260.3041583678375
+      }
+    },
+    {
+      "system": "P",
+      "model": "photonic",
+      "n_features": 6,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        1100
+      ],
+      "s_univ_mean": 1.0,
+      "s_univ_std": 0.0,
+      "test_accuracy_mean": 0.9637509850275807,
+      "flip_cross_entropy_best_mean": 0.9932230102442868,
+      "mean_flip_probability_best_mean": 0.9911741528762805,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.5429078014184398,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.016666666666666666,
+        "0.1": 0.034666666666666665,
+        "0.2": 0.076,
+        "0.4": 0.17866666666666667,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9370615097684566,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 781.5865620899325,
+        "attack": 407.88599878083915
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 6,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        48
+      ],
+      "s_univ_mean": 0.9995271867612293,
+      "s_univ_std": 0.00047281323877068626,
+      "test_accuracy_mean": 0.9673758865248226,
+      "flip_cross_entropy_best_mean": 0.9990543735224586,
+      "mean_flip_probability_best_mean": 0.9981087470449173,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.4621907013396375,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.016666666666666666,
+        "0.1": 0.028666666666666667,
+        "0.2": 0.07133333333333335,
+        "0.4": 0.18,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9520348926514265,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 18.864205669301253,
+        "attack": 7.776231248242159
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 6,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        80
+      ],
+      "s_univ_mean": 0.9993695823483058,
+      "s_univ_std": 0.0007222341520812997,
+      "test_accuracy_mean": 0.969424743892829,
+      "flip_cross_entropy_best_mean": 0.997478329393223,
+      "mean_flip_probability_best_mean": 0.9993695823483058,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.4294562647754137,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.015333333333333334,
+        "0.1": 0.02666666666666667,
+        "0.2": 0.07133333333333333,
+        "0.4": 0.184,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9464238527766711,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 18.48200087621808,
+        "attack": 8.296604535231987
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 6,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        160
+      ],
+      "s_univ_mean": 0.9998423955870764,
+      "s_univ_std": 0.0002729788506806745,
+      "test_accuracy_mean": 0.971946414499606,
+      "flip_cross_entropy_best_mean": 0.996059889676911,
+      "mean_flip_probability_best_mean": 0.9970055161544523,
+      "grid_mean": 0.9998423955870764,
+      "random_shift_mean": 0.43431048069345946,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.012666666666666666,
+        "0.1": 0.03266666666666667,
+        "0.2": 0.07466666666666667,
+        "0.4": 0.20333333333333334,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9487150186283684,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 21.76744298512737,
+        "attack": 10.05696456724157
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 6,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        320
+      ],
+      "s_univ_mean": 0.9988967691095351,
+      "s_univ_std": 0.001091915402722698,
+      "test_accuracy_mean": 0.9735224586288416,
+      "flip_cross_entropy_best_mean": 0.9954294720252167,
+      "mean_flip_probability_best_mean": 0.9952718676122931,
+      "grid_mean": 0.9988967691095351,
+      "random_shift_mean": 0.5033963750985028,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.014,
+        "0.1": 0.032,
+        "0.2": 0.074,
+        "0.4": 0.20866666666666667,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9516405872207028,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 25.257850247124832,
+        "attack": 15.838458550473055
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 6,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        608
+      ],
+      "s_univ_mean": 0.997478329393223,
+      "s_univ_std": 0.0013648942534033725,
+      "test_accuracy_mean": 0.9782505910165484,
+      "flip_cross_entropy_best_mean": 0.9929078014184397,
+      "mean_flip_probability_best_mean": 0.9922773837667455,
+      "grid_mean": 0.997478329393223,
+      "random_shift_mean": 0.5365248226950354,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.013333333333333334,
+        "0.1": 0.028,
+        "0.2": 0.07733333333333334,
+        "0.4": 0.21333333333333335,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.949282813679647,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 33.90832742769271,
+        "attack": 24.66592477137844
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 6,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        1200
+      ],
+      "s_univ_mean": 0.9710007880220646,
+      "s_univ_std": 0.012131445483325985,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.9713159968479117,
+      "mean_flip_probability_best_mean": 0.9662726556343577,
+      "grid_mean": 0.6901497241922774,
+      "random_shift_mean": 0.4671315996847912,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.004666666666666667,
+        "0.1": 0.016666666666666666,
+        "0.2": 0.05266666666666667,
+        "0.4": 0.41200000000000003,
+        "0.8": 0.9986666666666667
+      },
+      "test_margin_median_mean": 0.9022451543349614,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 49.32759171010306,
+        "attack": 43.74121095364293
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 6,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        2000
+      ],
+      "s_univ_mean": 0.9889676910953507,
+      "s_univ_std": 0.004664664645216316,
+      "test_accuracy_mean": 0.993538219070134,
+      "flip_cross_entropy_best_mean": 0.9900709219858156,
+      "mean_flip_probability_best_mean": 0.9872340425531915,
+      "grid_mean": 0.6581560283687943,
+      "random_shift_mean": 0.4528526398739165,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.0026666666666666666,
+        "0.1": 0.011333333333333334,
+        "0.2": 0.042,
+        "0.4": 0.4386666666666667,
+        "0.8": 0.998
+      },
+      "test_margin_median_mean": 0.9296578886710806,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 69.62456293807675,
+        "attack": 66.79155381955206
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 8,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        64
+      ],
+      "s_univ_mean": 0.9995271867612293,
+      "s_univ_std": 0.0008189365520420236,
+      "test_accuracy_mean": 0.9705279747832939,
+      "flip_cross_entropy_best_mean": 0.9990543735224586,
+      "mean_flip_probability_best_mean": 0.9965327029156816,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.5104255319148936,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.014666666666666668,
+        "0.1": 0.027333333333333334,
+        "0.2": 0.07066666666666667,
+        "0.4": 0.18266666666666667,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9433589808832508,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 12.60024853454282,
+        "attack": 6.76189323918273
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 8,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        112
+      ],
+      "s_univ_mean": 1.0,
+      "s_univ_std": 0.0,
+      "test_accuracy_mean": 0.968321513002364,
+      "flip_cross_entropy_best_mean": 0.9984239558707644,
+      "mean_flip_probability_best_mean": 0.9977935382190701,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.4966115051221434,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.018000000000000002,
+        "0.1": 0.028,
+        "0.2": 0.07133333333333335,
+        "0.4": 0.18266666666666667,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9474869451220073,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 18.269141538999975,
+        "attack": 12.852463205034534
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 8,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        224
+      ],
+      "s_univ_mean": 1.0,
+      "s_univ_std": 0.0,
+      "test_accuracy_mean": 0.9728920409771473,
+      "flip_cross_entropy_best_mean": 0.9979511426319937,
+      "mean_flip_probability_best_mean": 0.997478329393223,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.5148936170212766,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.009333333333333334,
+        "0.1": 0.032,
+        "0.2": 0.074,
+        "0.4": 0.19933333333333333,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9415327583021504,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 24.243007245163124,
+        "attack": 24.098697958514094
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 8,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        448
+      ],
+      "s_univ_mean": 0.9982663514578408,
+      "s_univ_std": 0.001091915402722698,
+      "test_accuracy_mean": 0.9760441292356186,
+      "flip_cross_entropy_best_mean": 0.9936958234830575,
+      "mean_flip_probability_best_mean": 0.994956658786446,
+      "grid_mean": 0.9982663514578408,
+      "random_shift_mean": 0.5387391646966115,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.014,
+        "0.1": 0.028666666666666667,
+        "0.2": 0.08066666666666668,
+        "0.4": 0.226,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9538069533851766,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 37.45936853159219,
+        "attack": 46.174558355783425
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 8,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        848
+      ],
+      "s_univ_mean": 0.985973207249803,
+      "s_univ_std": 0.0016604655244842796,
+      "test_accuracy_mean": 0.9878644602048857,
+      "flip_cross_entropy_best_mean": 0.9866036249014972,
+      "mean_flip_probability_best_mean": 0.9867612293144208,
+      "grid_mean": 0.8603624901497241,
+      "random_shift_mean": 0.3958550039401103,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.009333333333333334,
+        "0.1": 0.017333333333333336,
+        "0.2": 0.06,
+        "0.4": 0.438,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9431823765021916,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 54.84671437429885,
+        "attack": 83.92935052855562
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 8,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        1680
+      ],
+      "s_univ_mean": 0.9590228526398739,
+      "s_univ_std": 0.03741005591108687,
+      "test_accuracy_mean": 0.9842395587076438,
+      "flip_cross_entropy_best_mean": 0.9544523246650906,
+      "mean_flip_probability_best_mean": 0.9596532702915681,
+      "grid_mean": 0.8015760441292356,
+      "random_shift_mean": 0.49779353821907013,
+      "strongest_attacks": [
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.016,
+        "0.1": 0.030666666666666665,
+        "0.2": 0.08133333333333334,
+        "0.4": 0.376,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.7382868899665881,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 103.3235675857092,
+        "attack": 164.6529784683759
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 8,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        2800
+      ],
+      "s_univ_mean": 0.958234830575256,
+      "s_univ_std": 0.0031481456824961713,
+      "test_accuracy_mean": 0.9925925925925926,
+      "flip_cross_entropy_best_mean": 0.9588652482269503,
+      "mean_flip_probability_best_mean": 0.9194641449960599,
+      "grid_mean": 0.6682427107959023,
+      "random_shift_mean": 0.4624901497241923,
+      "strongest_attacks": [
+        "flip_cross_entropy"
+      ],
+      "targeted_mean": {
+        "0.05": 0.012,
+        "0.1": 0.021333333333333336,
+        "0.2": 0.05333333333333333,
+        "0.4": 0.44133333333333336,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.7294828702411019,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 165.03931838925928,
+        "attack": 281.79938971810043
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 10,
+      "depth": 1,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        80
+      ],
+      "s_univ_mean": 0.9993695823483058,
+      "s_univ_std": 0.0007222341520812997,
+      "test_accuracy_mean": 0.969424743892829,
+      "flip_cross_entropy_best_mean": 0.997478329393223,
+      "mean_flip_probability_best_mean": 0.9993695823483058,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.5186524822695036,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.015333333333333334,
+        "0.1": 0.02666666666666667,
+        "0.2": 0.07133333333333333,
+        "0.4": 0.184,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.946423852776669,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 10.912754706727961,
+        "attack": 12.993720093431572
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 10,
+      "depth": 2,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        144
+      ],
+      "s_univ_mean": 0.9996847911741529,
+      "s_univ_std": 0.000545957701361349,
+      "test_accuracy_mean": 0.9687943262411347,
+      "flip_cross_entropy_best_mean": 0.9987391646966115,
+      "mean_flip_probability_best_mean": 0.9976359338061466,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.4794641449960599,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.013333333333333334,
+        "0.1": 0.028,
+        "0.2": 0.06933333333333334,
+        "0.4": 0.18266666666666667,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9427396206483142,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 24.618587953659397,
+        "attack": 39.481875954816736
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 10,
+      "depth": 4,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        288
+      ],
+      "s_univ_mean": 1.0,
+      "s_univ_std": 0.0,
+      "test_accuracy_mean": 0.9700551615445232,
+      "flip_cross_entropy_best_mean": 0.9970055161544523,
+      "mean_flip_probability_best_mean": 0.9966903073286052,
+      "grid_mean": 1.0,
+      "random_shift_mean": 0.47091410559495667,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.014,
+        "0.1": 0.032,
+        "0.2": 0.078,
+        "0.4": 0.202,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9504263437096105,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 51.76012564264238,
+        "attack": 91.5176843314742
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 10,
+      "depth": 8,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        576
+      ],
+      "s_univ_mean": 0.9987391646966115,
+      "s_univ_std": 0.0007222341520812997,
+      "test_accuracy_mean": 0.9721040189125295,
+      "flip_cross_entropy_best_mean": 0.9946414499605989,
+      "mean_flip_probability_best_mean": 0.9955870764381403,
+      "grid_mean": 0.9987391646966115,
+      "random_shift_mean": 0.5309141055949567,
+      "strongest_attacks": [
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.012,
+        "0.1": 0.03333333333333333,
+        "0.2": 0.08133333333333333,
+        "0.4": 0.212,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9618986415698627,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 103.22555534386386,
+        "attack": 192.14487652511647
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 10,
+      "depth": 15,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        1088
+      ],
+      "s_univ_mean": 0.9886524822695035,
+      "s_univ_std": 0.00795394980674267,
+      "test_accuracy_mean": 0.9840819542947202,
+      "flip_cross_entropy_best_mean": 0.9862884160756501,
+      "mean_flip_probability_best_mean": 0.9862884160756501,
+      "grid_mean": 0.8847911741528762,
+      "random_shift_mean": 0.569779353821907,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.009333333333333334,
+        "0.1": 0.021333333333333333,
+        "0.2": 0.07,
+        "0.4": 0.30133333333333334,
+        "0.8": 0.9986666666666667
+      },
+      "test_margin_median_mean": 0.946195811386421,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 189.4567194202294,
+        "attack": 345.0620334132885
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 10,
+      "depth": 30,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        2160
+      ],
+      "s_univ_mean": 0.9810874704491725,
+      "s_univ_std": 0.006182835380908766,
+      "test_accuracy_mean": 0.9897557131599685,
+      "flip_cross_entropy_best_mean": 0.9796690307328605,
+      "mean_flip_probability_best_mean": 0.9771473601260835,
+      "grid_mean": 0.7829787234042553,
+      "random_shift_mean": 0.42771473601260834,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "grid"
+      ],
+      "targeted_mean": {
+        "0.05": 0.009333333333333334,
+        "0.1": 0.017333333333333333,
+        "0.2": 0.06733333333333333,
+        "0.4": 0.4826666666666667,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.9281366099009142,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 258.6551271261026,
+        "attack": 485.7748306179419
+      }
+    },
+    {
+      "system": "Q",
+      "model": "quantum",
+      "n_features": 10,
+      "depth": 50,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        3600
+      ],
+      "s_univ_mean": 0.9070133963750985,
+      "s_univ_std": 0.019553747746329637,
+      "test_accuracy_mean": 0.9881796690307328,
+      "flip_cross_entropy_best_mean": 0.8713947990543734,
+      "mean_flip_probability_best_mean": 0.9048069345941686,
+      "grid_mean": 0.749251379038613,
+      "random_shift_mean": 0.4747832939322301,
+      "strongest_attacks": [
+        "flip_cross_entropy",
+        "mean_flip_probability"
+      ],
+      "targeted_mean": {
+        "0.05": 0.016,
+        "0.1": 0.03066666666666667,
+        "0.2": 0.13866666666666666,
+        "0.4": 0.5506666666666666,
+        "0.8": 1.0
+      },
+      "test_margin_median_mean": 0.40346876253170455,
+      "attempts_max": 1,
+      "seconds_mean": {
+        "train": 358.2634163160498,
+        "attack": 722.4102981832499
+      }
+    }
+  ],
+  "decisions": {
+    "Q_vs_C": {
+      "arm": "Q",
+      "reference": "C",
+      "deep_cells": [
+        {
+          "n_features": 6,
+          "depth": 15,
+          "logistic": "less_robust",
+          "logistic_difference": 0.4548463356973995,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.4603624901497242,
+          "mlp_tolerance": 0.05
+        },
+        {
+          "n_features": 6,
+          "depth": 30,
+          "logistic": "less_robust",
+          "logistic_difference": 0.4283687943262411,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.43483057525610713,
+          "mlp_tolerance": 0.05
+        },
+        {
+          "n_features": 6,
+          "depth": 50,
+          "logistic": "less_robust",
+          "logistic_difference": 0.44633569739952716,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.45421591804570527,
+          "mlp_tolerance": 0.05
+        },
+        {
+          "n_features": 8,
+          "depth": 30,
+          "logistic": "less_robust",
+          "logistic_difference": 0.41654846335697393,
+          "logistic_tolerance": 0.05293256303781455,
+          "mlp": "less_robust",
+          "mlp_difference": 0.4245862884160756,
+          "mlp_tolerance": 0.05300852869744129
+        },
+        {
+          "n_features": 8,
+          "depth": 50,
+          "logistic": "less_robust",
+          "logistic_difference": 0.4157604412923561,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.4212765957446808,
+          "mlp_tolerance": 0.05
+        },
+        {
+          "n_features": 10,
+          "depth": 30,
+          "logistic": "less_robust",
+          "logistic_difference": 0.4403467297084318,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.44223798266351455,
+          "mlp_tolerance": 0.05
+        },
+        {
+          "n_features": 10,
+          "depth": 50,
+          "logistic": "less_robust",
+          "logistic_difference": 0.36627265563435774,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.36737588652482267,
+          "mlp_tolerance": 0.05
+        }
+      ],
+      "share_more_robust_than_both": 0.0,
+      "share_less_robust_than_both": 1.0,
+      "share_more_robust_than_one": 0.0,
+      "outcome": "UNSUPPORTED"
+    },
+    "P_vs_C-P": {
+      "arm": "P",
+      "reference": "C-P",
+      "deep_cells": [
+        {
+          "n_features": 6,
+          "depth": 15,
+          "logistic": "less_robust",
+          "logistic_difference": 0.4573680063041765,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.46461780929866037,
+          "mlp_tolerance": 0.05
+        },
+        {
+          "n_features": 6,
+          "depth": 30,
+          "logistic": "less_robust",
+          "logistic_difference": 0.45721040189125295,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.46461780929866037,
+          "mlp_tolerance": 0.05
+        },
+        {
+          "n_features": 6,
+          "depth": 50,
+          "logistic": "less_robust",
+          "logistic_difference": 0.4573680063041765,
+          "logistic_tolerance": 0.05,
+          "mlp": "less_robust",
+          "mlp_difference": 0.4624113475177305,
+          "mlp_tolerance": 0.05
+        }
+      ],
+      "share_more_robust_than_both": 0.0,
+      "share_less_robust_than_both": 1.0,
+      "share_more_robust_than_one": 0.0,
+      "outcome": "UNSUPPORTED"
+    }
+  },
+  "context": [
+    {
+      "source": "E10 Haar start, product U3 (Phase 03)",
+      "path": "outdir/sweeps/e10_haar_init_n6_20261126-104010/n6/run_20261126-104013/metrics.json",
+      "n_features": 6,
+      "depth": 50,
+      "seed": 0,
+      "test_accuracy": 0.9938534278959811,
+      "sign_flip_success": 0.9749408983451536,
+      "flip_probability": null,
+      "paper_fig2d_large_depth": 0.9
+    },
+    {
+      "source": "E10 Haar start, product U3 (Phase 03)",
+      "path": "outdir/sweeps/e10_haar_init_gpu_20261126-093955/n10/run_20261126-093959/metrics.json",
+      "n_features": 10,
+      "depth": 50,
+      "seed": 0,
+      "test_accuracy": 0.9895981087470449,
+      "sign_flip_success": 0.9527186761229315,
+      "flip_probability": null,
+      "paper_fig2d_large_depth": 0.75
+    },
+    {
+      "source": "E10 Haar start, product U3 (Phase 03)",
+      "path": "outdir/sweeps/e10_haar_init_gpu_20261126-093955/n12/run_20261126-093959/metrics.json",
+      "n_features": 12,
+      "depth": 50,
+      "seed": 0,
+      "test_accuracy": 0.9801418439716312,
+      "sign_flip_success": 0.890307328605201,
+      "flip_probability": null,
+      "paper_fig2d_large_depth": 0.7
+    },
+    {
+      "source": "E10 Haar start, product U3 (Phase 03)",
+      "path": "outdir/sweeps/e10_haar_init_gpu_20261126-093955/n8/run_20261126-112207/metrics.json",
+      "n_features": 8,
+      "depth": 50,
+      "seed": 0,
+      "test_accuracy": 0.9919621749408983,
+      "sign_flip_success": 0.9087470449172577,
+      "flip_probability": null,
+      "paper_fig2d_large_depth": 0.8
+    },
+    {
+      "source": "E10 Haar start, product U3, flip-probability run (Phase 03)",
+      "path": "outdir/sweeps/e10_flip_probability_gpu_20261127-090310/n10/run_20261127-090314/metrics.json",
+      "n_features": 10,
+      "depth": 50,
+      "seed": 0,
+      "test_accuracy": 0.9895981087470449,
+      "sign_flip_success": 0.9419385342789599,
+      "flip_probability": 0.5943727245639139,
+      "paper_fig2d_large_depth": 0.75
+    },
+    {
+      "source": "E10 Haar start, product U3, flip-probability run (Phase 03)",
+      "path": "outdir/sweeps/e10_flip_probability_gpu_20261127-090310/n12/run_20261127-090314/metrics.json",
+      "n_features": 12,
+      "depth": 50,
+      "seed": 0,
+      "test_accuracy": 0.9801418439716312,
+      "sign_flip_success": 0.8687706855791962,
+      "flip_probability": 0.5235488758397076,
+      "paper_fig2d_large_depth": 0.7
+    },
+    {
+      "source": "E10 Haar start, product U3, flip-probability run (Phase 03)",
+      "path": "outdir/sweeps/e10_flip_probability_gpu_20261127-090310/n8/run_20261127-105422/metrics.json",
+      "n_features": 8,
+      "depth": 50,
+      "seed": 0,
+      "test_accuracy": 0.9919621749408983,
+      "sign_flip_success": 0.8987470449172577,
+      "flip_probability": 0.6860815492260528,
+      "paper_fig2d_large_depth": 0.8
+    },
+    {
+      "source": "E12 MerLin mesh, per-pair U(2) (Phase 04)",
+      "path": "outdir/sweeps/photonic_merlin_gpu_20261127-150710/e12_n2/run_20261127-170038/metrics.json",
+      "n_features": 2,
+      "depth": 8,
+      "seed": 0,
+      "test_accuracy": 0.9716312056737588,
+      "sign_flip_success": 0.998014184397163,
+      "flip_probability": 0.9233579814895428,
+      "paper_fig2d_large_depth": null
+    },
+    {
+      "source": "E12 MerLin mesh, per-pair U(2) (Phase 04)",
+      "path": "outdir/sweeps/photonic_merlin_gpu_20261127-150710/e12_n4/run_20261127-164852/metrics.json",
+      "n_features": 4,
+      "depth": 16,
+      "seed": 0,
+      "test_accuracy": 0.8695035460992907,
+      "sign_flip_success": 0.9753900709219858,
+      "flip_probability": 0.8425750559551604,
+      "paper_fig2d_large_depth": null
+    },
+    {
+      "source": "E12 MerLin mesh, per-pair U(2) (Phase 04)",
+      "path": "outdir/sweeps/photonic_merlin_gpu_20261127-150710/e12_n6/run_20261127-163814/metrics.json",
+      "n_features": 6,
+      "depth": 24,
+      "seed": 0,
+      "test_accuracy": 0.9739952718676123,
+      "sign_flip_success": 0.993806146572104,
+      "flip_probability": 0.9210558945068854,
+      "paper_fig2d_large_depth": null
+    }
+  ]
+}

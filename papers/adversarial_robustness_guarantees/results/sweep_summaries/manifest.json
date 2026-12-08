@@ -1,0 +1,317 @@
+{
+  "green_theorem_checks": {
+    "source": "outdir/sweeps/green_theorem_checks_20261123-152927",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 26,
+    "completed_runs": 26,
+    "code": {
+      "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+      "dirty": true
+    },
+    "started_at": "2026-11-23T14:29:27Z",
+    "completed_at": "2026-11-23T14:34:01Z",
+    "devices": [
+      "cpu"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      0,
+      1,
+      2,
+      42
+    ],
+    "summary_sha256": "ccc321309d21902139d6f7b5cb033086aeee9788a1f39e0eada664dc6d04bed9"
+  },
+  "e6_spoof_failure_rate": {
+    "source": "outdir/sweeps/e6_spoof_failure_rate_20261123-153513",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 3,
+    "completed_runs": 3,
+    "code": {
+      "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+      "dirty": true
+    },
+    "started_at": "2026-11-23T14:35:13Z",
+    "completed_at": "2026-11-23T14:37:15Z",
+    "devices": [
+      "cpu"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      7
+    ],
+    "summary_sha256": "c80d8b181306acdae73ff064b271ab7df21e9ee884ae36566b82605e001c141e"
+  },
+  "e7_loe_hea_gpu": {
+    "source": "outdir/sweeps/e7_loe_hea_gpu_20261123-173511",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 4,
+    "completed_runs": 4,
+    "code": {
+      "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+      "dirty": true
+    },
+    "started_at": "2026-11-23T17:35:11Z",
+    "completed_at": "2026-11-23T18:10:04Z",
+    "devices": [
+      "cuda:0"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "bff84d28fc3e3f6efbe52f6d3dc00a56d27b09f3614782d2f9b5fa5260c7baa0"
+  },
+  "e8_approx_attack": {
+    "source": "outdir/sweeps/e8_approx_attack_20261123-181029",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 4,
+    "completed_runs": 4,
+    "code": {
+      "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+      "dirty": true
+    },
+    "started_at": "2026-11-23T18:10:29Z",
+    "completed_at": "2026-11-23T21:35:43Z",
+    "devices": [
+      "cuda:0"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "dd9792bcaf5053527916a36d01ef28495c3a595f2b530daf10bb34e9b6212255"
+  },
+  "e9_lr_grid": {
+    "source": "outdir/sweeps/e9_lr_grid_20261123-153813",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 6,
+    "completed_runs": 6,
+    "code": {
+      "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+      "dirty": true
+    },
+    "started_at": "2026-11-23T14:38:13Z",
+    "completed_at": "2026-11-23T15:09:21Z",
+    "devices": [
+      "cpu"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      100,
+      101
+    ],
+    "summary_sha256": "be672d73a89258e25fe07b855201b7cd40b83be29adb839a0fc90e048c12f4cc"
+  },
+  "e9_adversary_gpu": {
+    "source": "outdir/sweeps/e9_adversary_gpu_20261123-213616",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 4,
+    "completed_runs": 4,
+    "code": {
+      "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+      "dirty": true
+    },
+    "started_at": "2026-11-23T21:36:16Z",
+    "completed_at": "2026-11-25T03:32:33Z",
+    "devices": [
+      "cuda:0"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "cafeebfa0e9316b53bb0b2cf620959174799a000512a0152828ff4fb49192156"
+  },
+  "e10_mnist_gpu": {
+    "source": "outdir/sweeps/e10_mnist_gpu_20261125-033252",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 8,
+    "completed_runs": 8,
+    "code": {
+      "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+      "dirty": true
+    },
+    "started_at": "2026-11-25T03:32:52Z",
+    "completed_at": "2026-11-26T03:08:38Z",
+    "devices": [
+      "cpu",
+      "cuda:0"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "4c67869d9ead15916fc9810815eba7391231b47d8b73f24728b6615841b1fe8a"
+  },
+  "e10_haar_init_n6": {
+    "source": "outdir/sweeps/e10_haar_init_n6_20261126-104010",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 1,
+    "completed_runs": 1,
+    "code": {
+      "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+      "dirty": true
+    },
+    "started_at": "2026-11-26T09:40:10Z",
+    "completed_at": "2026-11-26T09:41:22Z",
+    "devices": [
+      "cpu"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "33bf5f02f3d672537634533a5f7736402648bcfc507e4ddc7148c8ac55c1eebd"
+  },
+  "e10_haar_init_gpu": {
+    "source": "outdir/sweeps/e10_haar_init_gpu_20261126-093955",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 3,
+    "completed_runs": 3,
+    "code": {
+      "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+      "dirty": true
+    },
+    "started_at": "2026-11-26T09:39:55Z",
+    "completed_at": "2026-11-26T14:35:00Z",
+    "devices": [
+      "cuda:0"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "8d40e7e31f72d8af9668f75310e17173a65ec397f74d5e8130d4db9834b6dada"
+  },
+  "e10_feature_mapping_n6": {
+    "source": "outdir/sweeps/e10_feature_mapping_n6_20261126-143452",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 4,
+    "completed_runs": 4,
+    "code": {
+      "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+      "dirty": true
+    },
+    "started_at": "2026-11-26T13:34:52Z",
+    "completed_at": "2026-11-26T13:37:32Z",
+    "devices": [
+      "cpu"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "03e47efdb430ca70135e3e505fc47bf68c09cc110a49a327e02a9d30e919d7c8"
+  },
+  "e10_adversary_budget_n6": {
+    "source": "outdir/sweeps/e10_adversary_budget_n6_20261127-093901",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 6,
+    "completed_runs": 6,
+    "code": {
+      "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+      "dirty": true
+    },
+    "started_at": "2026-11-27T08:39:01Z",
+    "completed_at": "2026-11-27T08:43:23Z",
+    "devices": [
+      "cpu"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "ae1d7fb88e643e21d25db81fcdaefdf14a8b215889ee1c3c750f45c13514eab8"
+  },
+  "e10_flip_probability_gpu": {
+    "source": "outdir/sweeps/e10_flip_probability_gpu_20261127-090310",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 3,
+    "completed_runs": 3,
+    "code": {
+      "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+      "dirty": true
+    },
+    "started_at": "2026-11-27T09:03:10Z",
+    "completed_at": "2026-11-27T14:28:47Z",
+    "devices": [
+      "cuda:0"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "928639151dffd1eee08c8d2752de42666ef0f5486d361113fc8493cf1ba2e6be"
+  },
+  "photonic_merlin_gpu": {
+    "source": "outdir/sweeps/photonic_merlin_gpu_20261127-150710",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 11,
+    "completed_runs": 11,
+    "code": {
+      "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+      "dirty": true
+    },
+    "started_at": "2026-11-27T15:07:10Z",
+    "completed_at": "2026-11-27T17:42:05Z",
+    "devices": [
+      "cpu",
+      "cuda:0"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "8af9e2acf2934e9c70907ef3f55949f5657452d922b62aacf2a87bbef928a0bf"
+  },
+  "e14_matched_attack_gpu": {
+    "source": "outdir/sweeps/e14_matched_attack_gpu_20261130-104849",
+    "sweep_status": "COMPLETED",
+    "expected_runs": 8,
+    "completed_runs": 8,
+    "code": {
+      "commit": "f5b2e2f87c9e8050a598e1cb5e3f8a053ddd0ff4",
+      "dirty": true
+    },
+    "started_at": "2026-11-30T10:48:49Z",
+    "completed_at": "2026-11-30T15:37:36Z",
+    "devices": [
+      "cpu",
+      "cuda:0"
+    ],
+    "dtypes": [
+      "float64"
+    ],
+    "run_seeds": [
+      42
+    ],
+    "summary_sha256": "8239e41cb7f5d6992e6a7407434f0168665425160a1c4205dabdddf0f538e9d1"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "sweep_id": "e14_matched_attack_smoke",
+  "purpose": "Phase 05 smoke (not evidence): reduced E14 for each family through the sweep coordinator.",
+  "workers": 1,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "smoke_quantum",
+      "config": "configs/e14_matched_attack_reduced.json",
+      "overrides": {
+        "experiment": {
+          "model_family": "quantum"
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "quantum",
+        "scope": "smoke"
+      }
+    },
+    {
+      "label": "smoke_classical",
+      "config": "configs/e14_matched_attack_reduced.json",
+      "overrides": {
+        "experiment": {
+          "model_family": "classical"
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "classical",
+        "scope": "smoke"
+      }
+    },
+    {
+      "label": "smoke_photonic",
+      "config": "configs/e14_matched_attack_reduced.json",
+      "overrides": {
+        "experiment": {
+          "model_family": "photonic"
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E14",
+        "family": "photonic",
+        "scope": "smoke"
+      }
+    }
+  ]
+}

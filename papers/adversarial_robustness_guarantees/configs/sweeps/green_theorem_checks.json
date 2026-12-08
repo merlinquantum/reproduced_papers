@@ -1,0 +1,333 @@
+{
+  "sweep_id": "green_theorem_checks",
+  "purpose": "GREEN-tier analytic checks: Thm. 1 (E1), encoding scaling Eqs. 8-10 (E2), Thm. 2 OTOC bound (E4), Thm. 3 LOE bounds (E5), Clifford spoofing Cor. 4 (E6), Clifford LOE control for Fig. 2a (E7). Three seeds each; no model selection.",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "e1_n6_s0",
+      "config": "configs/e1_theorem1.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 0,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e1_n8_s0",
+      "config": "configs/e1_theorem1.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 0,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e2_s0",
+      "config": "configs/e2_encodings.json",
+      "overrides": {},
+      "seed": 0,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E2"
+      }
+    },
+    {
+      "label": "e4_n8_s0",
+      "config": "configs/e4_theorem2.json",
+      "overrides": {},
+      "seed": 0,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E4",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e5_n4_s0",
+      "config": "configs/e5_theorem3.json",
+      "overrides": {
+        "n_qubits": 4
+      },
+      "seed": 0,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 4
+      }
+    },
+    {
+      "label": "e5_n6_s0",
+      "config": "configs/e5_theorem3.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 0,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e6_n6_s0",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 0,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e6_n8_s0",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 0,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e1_n6_s1",
+      "config": "configs/e1_theorem1.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 1,
+      "repetition": 1,
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e1_n8_s1",
+      "config": "configs/e1_theorem1.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 1,
+      "repetition": 1,
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e2_s1",
+      "config": "configs/e2_encodings.json",
+      "overrides": {},
+      "seed": 1,
+      "repetition": 1,
+      "candidate": {
+        "experiment": "E2"
+      }
+    },
+    {
+      "label": "e4_n8_s1",
+      "config": "configs/e4_theorem2.json",
+      "overrides": {},
+      "seed": 1,
+      "repetition": 1,
+      "candidate": {
+        "experiment": "E4",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e5_n4_s1",
+      "config": "configs/e5_theorem3.json",
+      "overrides": {
+        "n_qubits": 4
+      },
+      "seed": 1,
+      "repetition": 1,
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 4
+      }
+    },
+    {
+      "label": "e5_n6_s1",
+      "config": "configs/e5_theorem3.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 1,
+      "repetition": 1,
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e6_n6_s1",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 1,
+      "repetition": 1,
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e6_n8_s1",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 1,
+      "repetition": 1,
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e1_n6_s2",
+      "config": "configs/e1_theorem1.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 2,
+      "repetition": 2,
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e1_n8_s2",
+      "config": "configs/e1_theorem1.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 2,
+      "repetition": 2,
+      "candidate": {
+        "experiment": "E1",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e2_s2",
+      "config": "configs/e2_encodings.json",
+      "overrides": {},
+      "seed": 2,
+      "repetition": 2,
+      "candidate": {
+        "experiment": "E2"
+      }
+    },
+    {
+      "label": "e4_n8_s2",
+      "config": "configs/e4_theorem2.json",
+      "overrides": {},
+      "seed": 2,
+      "repetition": 2,
+      "candidate": {
+        "experiment": "E4",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e5_n4_s2",
+      "config": "configs/e5_theorem3.json",
+      "overrides": {
+        "n_qubits": 4
+      },
+      "seed": 2,
+      "repetition": 2,
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 4
+      }
+    },
+    {
+      "label": "e5_n6_s2",
+      "config": "configs/e5_theorem3.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 2,
+      "repetition": 2,
+      "candidate": {
+        "experiment": "E5",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e6_n6_s2",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 2,
+      "repetition": 2,
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e6_n8_s2",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 2,
+      "repetition": 2,
+      "candidate": {
+        "experiment": "E6",
+        "n_qubits": 8
+      }
+    },
+    {
+      "label": "e7clifford_n6",
+      "config": "configs/e7_loe_clifford.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 42,
+      "candidate": {
+        "experiment": "E7_clifford_control",
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "e7clifford_n8",
+      "config": "configs/e7_loe_clifford.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 42,
+      "candidate": {
+        "experiment": "E7_clifford_control",
+        "n_qubits": 8
+      }
+    }
+  ]
+}
