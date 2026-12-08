@@ -1,6 +1,6 @@
 {
   "sweep_id": "p4r_m1_bas_dual_rail",
-  "purpose": "Phase 4 REDO (plan dated before these runs, see LOG.md 'Phase 4 Adaptation Plan (redo)'): Phase 4 adaptation of E2: MerLin dual-rail photonic Born machine (1 interferometer, 306 parameters) on 3x3 BAS; same optimizers, N, steps and seeds as S1.",
+  "purpose": "Phase 4 REDO (plan dated before these runs): Phase 4 adaptation of E2: MerLin dual-rail photonic Born machine (1 interferometer, 306 parameters) on 3x3 BAS; same optimizers, N, steps and seeds as S1.",
   "workers": 4,
   "seeds": [
     0,

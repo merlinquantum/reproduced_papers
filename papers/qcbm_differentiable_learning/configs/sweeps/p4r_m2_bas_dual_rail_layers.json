@@ -1,6 +1,6 @@
 {
   "sweep_id": "p4r_m2_bas_dual_rail_layers",
-  "purpose": "Phase 4 REDO (plan dated before these runs, see LOG.md 'Phase 4 Adaptation Plan (redo)'): Phase 4 adaptation of E4: number of stacked interferometers 2 and 3 (1 is in m1 lbfgsb_exact), L-BFGS-B exact, 3x3 BAS.",
+  "purpose": "Phase 4 REDO (plan dated before these runs): Phase 4 adaptation of E4: number of stacked interferometers 2 and 3 (1 is in m1 lbfgsb_exact), L-BFGS-B exact, 3x3 BAS.",
   "workers": 4,
   "seeds": [
     0,

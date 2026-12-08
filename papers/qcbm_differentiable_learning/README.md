@@ -4,8 +4,8 @@
 > The gradient estimator and gradient-statistics claims reproduce. The paper's headline
 > Bars-and-Stripes numbers reproduce only as a minority outcome over random initializations.
 > The claimed advantages (Adam over CMA-ES under noise, Chow-Liu layout, circuit
-> expressivity) are **not supported** against fair baselines. Evidence trail: [`LOG.md`](LOG.md);
-> lessons: [`INSIGHTS.md`](INSIGHTS.md).
+> expressivity) are **not supported** against fair baselines. Lessons:
+> [`INSIGHTS.md`](INSIGHTS.md).
 
 ## Reference and Attribution
 
@@ -30,7 +30,7 @@ gradient statistics at depth 100.
 
 ## Reproduction Scope, Claims, and Deviations
 
-Claims C1 to C10 and experiments E1 to E9 are tracked in `LOG.md`.
+Claims are numbered C1 to C10 and experiments E1 to E9, as in `notebook.ipynb` and the config names.
 
 | ID | What | Config | Status |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Updates and deviations from the paper:
   optimizers are scale invariant, sweep S0 confirms a loss ratio of 4.03 at equal valid rate).
 - Hyperparameters the paper does not give are assumptions: Adam betas, parameter initialization
   (uniform in [0, 2 pi)), CMA-ES initial step and population, the Gaussian-mixture Adam learning
-  rate, seeds (0 to 4). They are listed in `LOG.md`.
+  rate, seeds (0 to 4). They are set in `configs/defaults.json` and the named configs.
 - The paper and the reference code disagree on kernel bandwidths and on the Gaussian target; the
   paper text is followed.
 - Added beyond the paper: classical baselines, a tuned matched-budget optimizer comparison, the
@@ -175,7 +175,7 @@ tolerance but within seed spread, so the selection is a numerical leader only).
 
 ## Fair Baselines
 
-Plan, matching and tuning are frozen in `LOG.md` (Phase 5 Comparison Plan). Parameter counts are
+Plan, matching and tuning were frozen before the comparison runs. Parameter counts are
 matched within 5%: RBM with 27 hidden units (279 parameters for 9 visible units, 307 for 10) against
 the qubit circuit (279 and 310), 30 hidden (309) and 34 hidden (384) against the MerLin circuit
 (306 and 380). RBMs are trained by exact maximum likelihood (Adam, 2000 steps), tuned on disjoint
@@ -220,7 +220,7 @@ statistics, CMA-ES under noise. Rejected mappings: outcome labelling of an unbun
 
 All differences are within seed noise. Stacking 1, 2, 3 interferometers (L-BFGS-B exact) gives 0.780,
 0.856, 0.908 with 306, 612, 918 parameters (not parameter matched). Mixture validation MMD: 6.1e-4
-(MerLin) against 6.7e-4 (qubit). Phase 4 was run twice: the plan of the first attempt carried a heading time later than its first run, so the adaptation was redone under a plan written before any run (`LOG.md`, "Phase 4 Adaptation Plan (redo)"; sweeps `p4r_*`). The redo reproduced all 215 final metrics of the first attempt exactly (the simulation is deterministic); the first attempt's sweeps stay as superseded evidence. Plan, results, limitations and confidence: `LOG.md`; tables:
+(MerLin) against 6.7e-4 (qubit). Phase 4 was run twice: the plan of the first attempt carried a heading time later than its first run, so the adaptation was redone under a plan written before any run (sweeps `p4r_*`). The redo reproduced all 215 final metrics of the first attempt exactly (the simulation is deterministic); the first attempt's sweeps stay as superseded evidence. Tables:
 `results/photonic/photonic_comparison.md`; figure `results/photonic/fig8_photonic_vs_qubit.png`.
 
 ## Hardware-Aware Settings
@@ -246,7 +246,7 @@ All differences are within seed noise. Stacking 1, 2, 3 interferometers (L-BFGS-
   objective.
 - The paper reports curves rather than tables, and its values are single runs, so only a few numbers
   in its text can be compared; the typical case differs from them (local minima, unstated
-  initialization), see the gap diagnosis in `LOG.md`.
+  initialization).
 - Seed counts are small (5, 10 or 30), so the Mann-Whitney p-value cannot go below 0.008 at n = 5.
 - Tuned Adam and CMA-ES selected the edge of their grids; C4 tuning used one seed.
 - The RBM comparison is a capability comparison, not optimizer matched.

@@ -54,7 +54,7 @@ def gaussian_mixture_distribution(num_qubits: int) -> np.ndarray:
     ``pi(x) ~ exp(-((x - mu1) / nu)^2 / 2) + exp(-((x - mu2) / nu)^2 / 2)`` with
     ``x_max = 2**n``, ``nu = x_max / 8``, ``mu1 = 2/7 x_max`` and ``mu2 = 5/7 x_max``.
     The paper writes ``x = 1 .. x_max``; we use ``0 .. x_max - 1`` so that the
-    integer equals the basis-state index (recorded in LOG.md, negligible effect).
+    integer equals the basis-state index (negligible effect).
     """
     x_max = 2**num_qubits
     x = np.arange(x_max, dtype=np.float64)
@@ -134,8 +134,7 @@ def build_target(dataset_cfg: dict) -> Target:
         distribution = bars_and_stripes_distribution(rows, cols)
         valid_mask = bars_and_stripes_valid_mask(rows, cols)
         valid_indices = np.flatnonzero(valid_mask)
-        # The full dataset is the training set; no held-out split exists (limitation
-        # recorded in LOG.md), so validation and test reuse the same patterns.
+        # The full dataset is the training set; no held-out split exists, so validation and test reuse the same patterns.
         splits = {
             "train": valid_indices,
             "validation": valid_indices,
