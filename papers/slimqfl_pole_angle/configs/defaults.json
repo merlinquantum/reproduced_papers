@@ -29,6 +29,8 @@
     "_comment_num_layers": "3 layers x 4 qubits x (RX, RY, RZ) = 36 angle parameters; + 4 pole = 40 (Table 2). Inferred depth.",
     "observable_scale_w": 1.6,
     "_comment_observable_scale_w": "Table 2 'observable hyperparameter' w; logits = w * <M_theta_k> (role inferred).",
+    "encoder_layout": "row",
+    "_comment_encoder_layout": "row = qubit q gets image row q (primary; every stored result). column = torchquantum's own 4x4_ryzxy (wire q gets image column q); sensitivity sweep e1_column_layout, 2026-12-08.",
     "pole_init": 0.0,
     "_comment_pole_init": "0 = Pauli-Z readout, so SlimQFL starts identical to Vanilla QFL. Angles: U(-pi, pi), seeded, shared by all devices.",
     "hidden": 3,

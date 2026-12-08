@@ -114,7 +114,12 @@ def cnot_ring_permutation(num_qubits: int) -> torch.Tensor:
     return perm
 
 
-def encode_features(features: torch.Tensor, num_qubits: int, cdtype) -> torch.Tensor:
+ENCODER_LAYOUTS = ("row", "column")
+
+
+def encode_features(
+    features: torch.Tensor, num_qubits: int, cdtype, layout: str
+) -> torch.Tensor:
     """Angle-encode 4 pixels per qubit (row-wise variant of ``4x4_ryzxy``).
 
     Pixel ``p`` of row ``q`` (features[..., 4 q + p]) is applied to qubit ``q``
@@ -135,15 +140,36 @@ def encode_features(features: torch.Tensor, num_qubits: int, cdtype) -> torch.Te
         Number of qubits.
     cdtype : torch.dtype
         Complex dtype of the state.
+    layout : str
+        ``"row"`` (qubit q gets image row q; every result before 2026-12-08)
+        or ``"column"`` (torchquantum's own ``4x4_ryzxy``: wire q gets pixels
+        q, q + 4, q + 8, q + 12, i.e. image column q, gate r for image row r).
 
     Returns
     -------
     torch.Tensor
         Encoded state ``(devices, batch, 2 ** num_qubits)``.
+
+    Raises
+    ------
+    ValueError
+        If the feature count or the layout is invalid.
     """
     devices, batch, num_features = features.shape
     if num_features != 4 * num_qubits:
         raise ValueError(f"Expected {4 * num_qubits} features, got {num_features}")
+    if layout not in ENCODER_LAYOUTS:
+        raise ValueError(
+            f"Unknown encoder layout {layout!r}; expected {ENCODER_LAYOUTS}"
+        )
+    if layout == "column":
+        # Transposing the 4 x num_qubits pixel grid turns torchquantum's
+        # stride layout into the row layout handled below.
+        features = (
+            features.reshape(devices, batch, 4, num_qubits)
+            .transpose(-1, -2)
+            .reshape(devices, batch, num_features)
+        )
     angles = torch.pi * features.reshape(devices, batch, num_qubits, 4)
     # Fused per-qubit gate: last applied rotation is leftmost.
     fused = (

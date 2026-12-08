@@ -19,6 +19,7 @@ import math
 import torch
 
 from .simulator import (
+    ENCODER_LAYOUTS,
     apply_pqc,
     cnot_ring_permutation,
     complex_dtype_for,
@@ -49,13 +50,24 @@ class QSNN:
 
     group_names = ("pole", "angle")
 
-    def __init__(self, num_qubits, num_layers, num_classes, observable_scale, dtype):
+    def __init__(
+        self,
+        num_qubits,
+        num_layers,
+        num_classes,
+        observable_scale,
+        encoder_layout,
+        dtype,
+    ):
         if num_classes > num_qubits:
             raise ValueError("One qubit per class is required")
         self.num_qubits = num_qubits
         self.num_layers = num_layers
         self.num_classes = num_classes
         self.observable_scale = observable_scale
+        if encoder_layout not in ENCODER_LAYOUTS:
+            raise ValueError(f"Unknown encoder layout {encoder_layout!r}")
+        self.encoder_layout = encoder_layout
         self.dtype = dtype
         self.cdtype = complex_dtype_for(dtype)
         self.ring_perm = cnot_ring_permutation(num_qubits)
@@ -90,7 +102,9 @@ class QSNN:
     ) -> torch.Tensor:
         """Class logits ``(devices, batch, C)`` for features ``(devices, batch, 16)``."""
         ring_perm = self.ring_perm.to(features.device)
-        state = encode_features(features, self.num_qubits, self.cdtype)
+        state = encode_features(
+            features, self.num_qubits, self.cdtype, self.encoder_layout
+        )
         state = apply_pqc(state, params["angle"], ring_perm)
         z_values, x_values = pauli_z_x_expectations(state, self.num_qubits)
         observables = pole_observables(z_values, x_values, params["pole"])
@@ -202,6 +216,7 @@ def build_model(
             model_cfg["num_layers"],
             num_classes,
             model_cfg["observable_scale_w"],
+            model_cfg["encoder_layout"],
             dtype,
         )
     if kind == "qsnn_photonic":

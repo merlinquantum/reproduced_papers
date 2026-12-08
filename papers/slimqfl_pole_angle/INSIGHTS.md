@@ -49,7 +49,7 @@ Durable lessons for future reproductions of slimmable, superposition-coded or ch
 
 ## Cross-reproduction findings (`papers/slim_qfl`, same paper, independent implementation)
 
-- **Check the encoder layout against the library's source, not its name.** torchquantum's `4x4_ryzxy` gives wire k the pixels k, k+4, k+8, k+12 (image column k), with gate r = RY, RZ, RX, RY for image row r. Our encoder gave qubit q image row q, which is the transpose, and was labelled as torchquantum's. At a nominally identical untuned setting, `slim_qfl` (column layout) reached 0.691 at −40 dB against our 0.603. The layout is the leading candidate for that gap, but the two codes also differ in aggregation.
+- **Check the encoder layout against the library's source, not its name.** torchquantum's `4x4_ryzxy` gives wire k the pixels k, k+4, k+8, k+12 (image column k), with gate r = RY, RZ, RX, RY for image row r. Our encoder gave qubit q image row q, which is the transpose, and was labelled as torchquantum's. At a nominally identical untuned setting, `slim_qfl` (column layout) reached 0.691 at −40 dB against our 0.603. A predeclared check settled it: with the column layout, our SlimQFL rises from 60.3 % to 71.3 % (+10.9 pp, 5/5 seeds), at slim_qfl's level. A transposed encoder cost more accuracy than any unstated training setting we varied.
 - **Tune the optimizer family, not only the learning rate.** With SGD and Adam both in the grid, `slim_qfl` found every family preferred Adam: SlimQFL 0.733 and linear softmax (68 parameters) 0.891 at −40 dB. Our SGD-only grid gave 0.61 and 0.87. The quantum-vs-classical verdict is the same either way.
 - **Two independent reproductions agree on the threshold dependence.** Whether SlimQFL beats Vanilla QFL depends entirely on the unstated transmission threshold. Neither found a significant gap at u_whole 8.
 - **Do not send 4-qubit statevector work to a GPU.** On the L4 (gpu-reproduced-papers-1), one round took 6.0 s against about 1.05 s on one local CPU thread, about 6× slower: for a 16-dimensional state, kernel-launch overhead dominates.
@@ -57,6 +57,6 @@ Durable lessons for future reproductions of slimmable, superposition-coded or ch
 ## Open directions
 
 - Settle C1 by re-running the severe-outage cell (u_whole 9, per-group) with tuned learning rates.
-- Rerun E1 at −40 dB with torchquantum's column layout (5 paired seeds, predeclared) to test whether the layout explains the ~9 pp level gap to `papers/slim_qfl` and part of the gap to the paper.
+- Rerun the channel sweep, the severe-outage cell and the controls with torchquantum's column layout (only −40 dB was rerun) to confirm the verdicts under it.
 - Ask the authors for the thresholds and the Classical FL architecture; without them the paper's Fig. 6 levels cannot be recovered.
 - A slimmable photonic model could make the "small group" a physical readout element: the trainable beam splitters cost no extra modes. Worth checking on hardware-realistic detectors.

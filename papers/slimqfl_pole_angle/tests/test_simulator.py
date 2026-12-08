@@ -73,7 +73,7 @@ def test_batched_simulator_matches_dense_reference():
     angles = (
         torch.rand(2, 3, 4, 3, generator=generator, dtype=torch.float64) * 2 - 1
     ) * math.pi
-    state = encode_features(features, 4, torch.complex128)
+    state = encode_features(features, 4, torch.complex128, "row")
     state = apply_pqc(state, angles, cnot_ring_permutation(4))
     z_values, x_values = pauli_z_x_expectations(state, 4)
     for device in range(2):
@@ -85,6 +85,29 @@ def test_batched_simulator_matches_dense_reference():
                 x_ref = (reference.conj() @ on_qubit(X, qubit) @ reference).real
                 assert abs(z_values[device, sample, qubit] - z_ref) < 1e-10
                 assert abs(x_values[device, sample, qubit] - x_ref) < 1e-10
+
+
+# torchquantum/encoding/encodings.py, "4x4_ryzxy" (read 2026-12-08): pixel
+# index i drives gate ("ry", "rz", "rx", "ry")[i // 4] on wire i % 4, in list order.
+TORCHQUANTUM_4X4_RYZXY = [
+    (("ry", "rz", "rx", "ry")[i // 4], i, i % 4) for i in range(16)
+]
+
+
+def test_column_layout_matches_torchquantum_4x4_ryzxy():
+    builders = {"rx": rx_matrix, "ry": ry_matrix, "rz": rz_matrix}
+    generator = torch.Generator().manual_seed(5)
+    features = torch.rand(1, 3, 16, generator=generator, dtype=torch.float64)
+    encoded = encode_features(features, 4, torch.complex128, "column")
+    for sample in range(3):
+        reference = torch.zeros(16, dtype=torch.complex128)
+        reference[0] = 1
+        for func, pixel, wire in TORCHQUANTUM_4X4_RYZXY:
+            gate = builders[func](math.pi * features[0, sample, pixel])
+            reference = on_qubit(gate.to(torch.complex128), wire) @ reference
+        assert torch.allclose(encoded[0, sample], reference, atol=1e-12)
+    row = encode_features(features, 4, torch.complex128, "row")
+    assert not torch.allclose(row, encoded)
 
 
 def test_pole_readout_is_eq14_observable():

@@ -128,6 +128,22 @@
         "kind": "config_path",
         "path": "dataset.feature_scaling"
       }
+    },
+    {
+      "flags": [
+        "--encoder-layout"
+      ],
+      "help": "QSNN pixel-to-qubit layout: row (qubit q = image row q, primary) or column (torchquantum's 4x4_ryzxy: wire q = image column q)",
+      "type": "str",
+      "choices": [
+        "row",
+        "column"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.encoder_layout"
+      }
     }
   ]
 }

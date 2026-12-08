@@ -30,7 +30,7 @@ It is written as a scientific argument. It states:
 2. what evidence would refute it;
 3. the method, with known-answer checks;
 4. small live experiments;
-5. the stored full results (624 simulated runs);
+5. the stored full results (634 simulated runs, including a post-handoff encoder-layout check);
 6. fair baselines and controls;
 7. a photonic (MerLin) adaptation;
 8. a claim-by-claim verdict.
@@ -486,6 +486,40 @@ md(r"""
 """)
 
 md(r"""
+### 7b. Encoder layout check (post-handoff, 2026-12-08)
+
+Our encoder gives qubit q image **row** q. torchquantum's `4x4_ryzxy`, the library the authors used, gives wire q image **column** q (verified in its source and by `tests/test_simulator.py`). Every result above uses the row layout.
+
+The predeclared sweep `e1_column_layout` reruns SlimQFL and Vanilla QFL at −40 dB with the column layout, seeds 0-4, paired with the row-layout runs. The decision rule was fixed before launch (`LOG.md`): the layout "explains" the level gap to the independent reproduction `papers/slim_qfl` if the paired gain is at least 75 % of that gap (0.088 / 0.087) and its CI excludes 0.
+""")
+
+code(r"""
+layout_sweep = load_summary("e1_column_layout")
+print(f"e1_column_layout: {layout_sweep['verdict']}, {layout_sweep['successful_runs']}/{layout_sweep['expected_runs']} runs\n")
+SLIM_QFL_UNTUNED = {"slimqfl": 0.691, "vanilla_qfl": 0.684}
+for m in ("slimqfl", "vanilla_qfl"):
+    column = per_seed("e1_column_layout", CONFIG[m], **{"channel.noise_power_db": -40.0, "model.encoder_layout": "column"})
+    row = e1[(m, -40.0)]
+    g = paired_comparison(column, row)
+    target = SLIM_QFL_UNTUNED[m] - np.mean(list(row.values()))
+    print(f"{NAMES[m]:12s} row {100*np.mean(list(row.values())):5.1f} %  column {100*np.mean(list(column.values())):5.1f} +- {100*np.std(list(column.values()), ddof=1):.1f} %  "
+          f"gain {100*g['mean_difference']:+.1f} pp [{100*g['ci95_low']:+.1f}, {100*g['ci95_high']:+.1f}] {g['positive_seeds']}/5, "
+          f"{g['mean_difference']/target:.2f} of the gap to slim_qfl ({100*SLIM_QFL_UNTUNED[m]:.1f} %); paper ~{PAPER_FIG6[m][0]} %")
+""")
+
+md(r"""
+**Observation.** With torchquantum's column layout, SlimQFL reaches 71.3 % and Vanilla QFL 69.5 % at −40 dB: gains of +10.9 and +9.8 pp, 5/5 seeds each. That is the level of `papers/slim_qfl` (69.1 / 68.4 %) and within about 4-6 pp of the paper's digitised ~75 %.
+
+**Inference.** By the predeclared rule, the layout **explains** the level gap. The transposed encoder, not underfitting of the circuit as such, caused most of our ~15 pp shortfall at −40 dB. The earlier gap diagnosis (encoder scale, G1) found a smaller, separate effect.
+
+**Remaining uncertainty.**
+- Only −40 dB and lr 0.01 were rerun. Every verdict in §§7-11 rests on the row layout.
+- Both methods moved by the same amount here, and `papers/slim_qfl` (column layout) independently found the same verdicts: C1 unresolved; C2 and C3 unsupported, with a tuned linear model at 89 % against SlimQFL's 73 %. So the claim verdicts are not expected to change, but the column layout has not been run through the controls here.
+
+**Claim impact.** The paper's absolute accuracy level is largely recovered (level gap explained). The claim verdicts stand as stated, conditional on the row layout.
+""")
+
+md(r"""
 ## 8. Fair baseline comparison
 
 The paper's **Classical FL** has "56 parameters" but no stated architecture. Like every method in the paper, it runs at the same **untuned** lr 0.01. A learning rate shared across model families can favour one family. We therefore gave **every family the same tuning budget**:
@@ -821,9 +855,9 @@ md(r"""
 
 | Question | Answer | Evidence |
 |---|---|---|
-| Does the software execute? | Yes: 624 runs completed, and live replays reproduce the stored records exactly. | §4, §6 |
-| Does the method solve the task? | Partly: about 60 % on 4-class 4×4 MNIST (chance is 25 %); it underfits. | §7 |
-| Does the paper's metric reproduce? | No: about 60 % vs the paper's 75 % at −40 dB. The channel costs 2 pp, against the paper's 23-33 pp. | §7 |
+| Does the software execute? | Yes: 634 runs completed, and live replays reproduce the stored records exactly. | §4, §6 |
+| Does the method solve the task? | Partly: about 60 % on 4-class 4×4 MNIST with our row-layout encoder, 71 % with torchquantum's column layout (chance is 25 %). | §7, §7b |
+| Does the paper's metric reproduce? | Partly: at −40 dB, 71 % with the column layout vs the paper's ~75 % (60 % with our row layout). The channel costs 2 pp, against the paper's 23-33 pp. | §7, §7b |
 | Does the paper's explanation survive controls? | No: a classical slimmable model gains the same robustness, and the gap appears only where SlimQFL equals SlimQFL-Pole. | §9 |
 | Does the method beat a fair baseline? | No: tuned logistic regression wins by about 25 pp. | §8 |
 
@@ -837,17 +871,18 @@ md(r"""
 - **C2**, SlimQFL best everywhere / +11.7 %: SlimQFL ties Vanilla QFL and trails tuned classical models by 20-25 pp (§7, §8).
 - **C3**, QNN FL beats Classical FL at about equal parameters: contradicted under equal tuning (§8).
 - **C5**, pole-then-angle beats angle-only training: a tie on the ideal channel (§9c).
-- **The absolute accuracy levels** of Figs. 6-7 (§7, §10).
+- **The absolute accuracy levels** of Figs. 6-7 with our row-layout encoder (§7, §10). With torchquantum's column layout the −40 dB level comes within about 4-6 pp of the paper (§7b).
 
 **3. What remains unresolved**
 - **C1, channel robustness.** The sign depends on the unstated threshold and aggregation rule. The paper's pattern appears only under severe angle outage with Eq. 18 aggregation, where it equals pole-only training and a classical slimmable model gains the same margin (§9a-b).
-- **About 10 pp** of the gap to the paper's QSNN level is unexplained (§7).
+- **Verdicts under the column layout.** The level gap is explained by the encoder layout (§7b), but the channel sweep, controls and fair comparison were run with the row layout only.
 
 **4. What was not attempted**
 - Vanilla QFL and Classical FL in the L sweep.
 - Tuned learning rates in the severe-outage cell.
 - MerLin runs of A1, S1, Fig. 7, Medical MNIST and the standardised encoding.
 - Hardware execution.
+- The column-layout encoder at −30/−20 dB, in the controls and in the tuned comparison (only −40 dB, lr 0.01 was rerun, §7b).
 - Any request to the authors for their unstated settings.
 
 **5. Reproduction verdict.** **Partially reproduced, with the central claims not supported.**

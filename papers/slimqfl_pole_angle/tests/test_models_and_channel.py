@@ -15,6 +15,7 @@ MODEL_CFG = {
     "num_qubits": 4,
     "num_layers": 3,
     "observable_scale_w": 1.6,
+    "encoder_layout": "row",
     "pole_init": 0.0,
     "hidden": 3,
 }

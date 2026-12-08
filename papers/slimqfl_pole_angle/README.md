@@ -12,6 +12,8 @@
 
 A 68-parameter logistic regression beats every quantum model by about 25 points.
 
+**Update 2026-12-08.** Our encoder turned out to be the transpose of torchquantum's `4x4_ryzxy`. With torchquantum's layout, SlimQFL reaches 71 % at −40 dB instead of 60 %, close to the paper's ~75 %. The claim verdicts above were derived with our layout (see Limitations).
+
 ## Reference and Attribution
 
 - **Paper:** S. Park, H. Lee, S. B. Son, S. Jung, J. Kim, "Quantum federated learning with pole-angle quantum local training and trainable measurement", *Neural Networks* 187 (2025) 107301. DOI [10.1016/j.neunet.2025.107301](https://doi.org/10.1016/j.neunet.2025.107301).
@@ -114,7 +116,7 @@ papers/slimqfl_pole_angle/
 |   |-- report_results.py, paper_comparison_table.py, compare_merlin_gate.py, compare_fair_baselines.py
 |   |-- plot_fig6.py, plot_fig7.py, diagnostics/gap_capacity.py
 |   |-- build_notebook.py         # generates notebook.ipynb (Phase 7)
-|-- tests/                        # 25 tests
+|-- tests/                        # 26 tests
 |-- results/                      # curated tables, figures, sweep summaries (results/sweeps/)
 |-- outdir/                       # raw runs and sweeps (disposable, not committed)
 |-- notebook.ipynb                # scientific walkthrough: claims, live replays, baselines, controls, MerLin, verdict
@@ -353,7 +355,7 @@ The tuning sweeps are the only sweeps with a selection rule: validation, maximis
 **Confidence.** Reproducibility MEDIUM; implementation MEDIUM. Validity level V1 (full data, 5 paired seeds, the paper's Table 2 hyperparameters), labelled `paper-accurate (inferred protocol)` because the settings the paper leaves unstated are inferred. Failure classes:
 - **F3:** unstated thresholds, encoder, aggregation rule and classical architecture.
 - **F6:** the Classical FL baseline is undefined.
-- **F8 (partly resolved):** about 10 pp of the gap to the paper's 75 % remains unexplained.
+- **F8 (resolved 2026-12-08):** the gap to the paper's ~75 % comes mostly from our transposed encoder layout. torchquantum's column layout gives 71 % at −40 dB (see Limitations).
 
 ## Fair Baselines
 
@@ -468,11 +470,10 @@ These settings apply to every `merlin_e1` run.
   - They are digitised by eye (±3 pp).
   - The paper shows one curve per method, with no error bars.
   - Fig. 7's panels disagree with each other and with Fig. 6(c).
-- **About 10 pp of the accuracy gap is unexplained, and the encoder layout is a candidate cause.**
-  - Our best QSNN reaches about 65-70 %, centralised or federated; the paper reports about 75 %.
-  - Train and test accuracy are equal, so the model underfits.
-  - Our encoder gives qubit q image **row** q. torchquantum's `4x4_ryzxy`, the library the authors used, gives wire q image **column** q. We described ours as torchquantum's until 2026-12-08; every stored result uses the row-wise layout.
-  - The independent reproduction `papers/slim_qfl` uses the column layout. At nominally the same untuned setting (SGD 0.01, −40 dB) it reports SlimQFL 0.691 ± 0.053 against our 0.603 ± 0.014. It also differs in aggregation (per-group with keep-previous), so the layout is a candidate, not an established cause. A predeclared column-layout run would settle it.
+- **Our primary encoder is transposed relative to torchquantum's, and that explains the accuracy-level gap.**
+  - Our encoder gives qubit q image **row** q. torchquantum's `4x4_ryzxy`, the library the authors used, gives wire q image **column** q. We described ours as torchquantum's until 2026-12-08. Every result in this README except the check below uses the row layout.
+  - Predeclared check `e1_column_layout` (2026-12-08; −40 dB, lr 0.01, seeds 0-4, paired): with the column layout, SlimQFL rises from 60.3 % to **71.3 ± 0.8 %** (+10.9 pp [+8.5, +13.4], 5/5 seeds) and Vanilla QFL from 59.7 % to **69.5 ± 1.4 %** (+9.8 pp [+7.2, +12.4], 5/5). This matches the independent reproduction `papers/slim_qfl` (69.1 / 68.4 %, column layout) and comes within about 4-6 pp of the paper's ~75 %. Summary: [`results/sweeps/e1_column_layout_summary.md`](results/sweeps/e1_column_layout_summary.md).
+  - Only −40 dB was rerun. The channel sweep, controls, tuned comparison and MerLin runs use the row layout. Both methods gained the same amount, and `papers/slim_qfl` (column layout) reached the same claim verdicts, so the verdicts are not expected to change. That is not re-tested here.
 - **Our tuning grid was SGD only.** `papers/slim_qfl` also tuned over Adam: SlimQFL rose to 0.733 ± 0.023 at −40 dB, and a 68-parameter linear softmax to 0.891 ± 0.003. The quantum-vs-classical conclusion is the same, with a 16 pp gap there against our 25 pp.
 - **The MLP baseline is fragile.** Seed 1 loses its ReLU units: it collapses to 27 % at lr 0.01 and stays weak (58 %) when tuned. The logistic regression is stable.
 - **The classical tuning stopped at the grid edge (0.3).** The classical models may be slightly under-tuned, which can only understate them.
@@ -488,7 +489,7 @@ These settings apply to every `merlin_e1` run.
 
 ```bash
 cd papers/slimqfl_pole_angle
-pytest -q          # 25 tests
+pytest -q          # 26 tests
 ```
 
 The tests cover:
