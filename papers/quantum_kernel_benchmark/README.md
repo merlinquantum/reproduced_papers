@@ -237,7 +237,8 @@ Datasets are not committed. They are read from
 (git-ignored; `--data-root` overrides the root). Friedman #1
 (`sklearn.datasets.make_friedman1`), two curves diff and hidden manifold
 diff are generated at run time. QFMNIST and NH3 need a download, from the
-repository root:
+repository root (the Fashion-MNIST step needs `torchvision`, which the code
+itself does not use):
 
 ```bash
 D=data/quantum_kernel_benchmark
