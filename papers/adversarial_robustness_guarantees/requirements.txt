@@ -1,8 +1,8 @@
 # adversarial_robustness_guarantees (Dowling et al., npj QI 2026) reproduction.
-# Versions are the ones verified in .smoke_envs/adversarial_robustness_guarantees (see LOG.md).
+# Pinned versions, checked on Python 3.11.
 torch==2.12.1
-numpy==2.5.4
-scipy==1.18.1
+numpy==2.4.6
+scipy==1.17.1
 scikit-learn==1.9.1
 matplotlib==3.11.2
 # Imported by the shared runtime_lib at start-up.
