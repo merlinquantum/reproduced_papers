@@ -105,7 +105,8 @@ def paper_data_dir(cfg: dict) -> Path:
     if not path.is_dir():
         raise FileNotFoundError(
             f"Paper data directory {path} not found. Set --data-root or DATA_DIR, or "
-            "re-run data/cayley_unitary_adapters_llm/sources/download_manifest.sh"
+            "download it with data/cayley_unitary_adapters_llm/sources/download_manifest.sh "
+            "(README, Data section)"
         )
     return path
 
@@ -145,7 +146,8 @@ def _tokenize_source(
     files = sorted(mix_dir.glob(pattern))
     if not files:
         raise FileNotFoundError(
-            f"No parquet files for source {name!r} ({mix_dir}/{pattern})"
+            f"No parquet files for source {name!r} ({mix_dir}/{pattern}); "
+            "download the training mix first (README, Data section)"
         )
     eos = tokenizer.eos_token_id
     documents: list[np.ndarray] = []

@@ -42,9 +42,28 @@ def resolve_path(data_root: str | Path, relative: str) -> Path:
     return path if path.is_absolute() else Path(data_root) / path
 
 
+def require_model_folder(path: Path) -> Path:
+    """Return ``path`` if it holds a downloaded model, else fail with the fix.
+
+    Without this check ``from_pretrained`` reads a missing local folder as a
+    Hugging Face repo id and raises a misleading ``HFValidationError``.
+
+    Raises
+    ------
+    FileNotFoundError
+        If ``path/config.json`` does not exist.
+    """
+    if not (path / "config.json").is_file():
+        raise FileNotFoundError(
+            f"No model at {path}; download the data and weights first "
+            "(README, Data section)"
+        )
+    return path
+
+
 def load_tokenizer(data_root: str | Path, model_cfg: dict) -> PreTrainedTokenizerBase:
     """Load the tokenizer stored next to the backbone weights."""
-    path = resolve_path(data_root, require(model_cfg, "path"))
+    path = require_model_folder(resolve_path(data_root, require(model_cfg, "path")))
     return AutoTokenizer.from_pretrained(str(path), local_files_only=True)
 
 
@@ -71,7 +90,9 @@ def load_causal_lm(
         the model in eval mode (no dropout in Llama-family models anyway).
     """
     source = require_choice(model_cfg, "source", BACKBONE_SOURCES)
-    weights_path = resolve_path(data_root, require(model_cfg, "path"))
+    weights_path = require_model_folder(
+        resolve_path(data_root, require(model_cfg, "path"))
+    )
     torch_dtype = dtype_torch(require(model_cfg, "torch_dtype"))
     model = AutoModelForCausalLM.from_pretrained(
         str(weights_path), torch_dtype=torch_dtype, local_files_only=True
