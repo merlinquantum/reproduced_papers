@@ -1,0 +1,686 @@
+{
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "3e8edb40facc68c52d898baaa066b85c5d4278e3c9d7bc1c3e3370598b1cca0b"
+  },
+  "completed_at": "2026-11-23T14:16:39Z",
+  "error": null,
+  "expected_runs": 18,
+  "runs": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.001_b0.0_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.001_b0.0_s5\", \"candidate\": {\"name\": \"lr0.001_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.001\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 0} --hidden-units 34 --rbm-lr 0.001 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.001",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.001_b0.0"
+      },
+      "config_path": "runs/lr0.001_b0.0_s5_a1/run_20261123-151601/config_snapshot.json",
+      "metrics_path": "runs/lr0.001_b0.0_s5_a1/run_20261123-151601/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr0.001_b0.0_s5_a1/run_20261123-151601",
+      "run_id": "lr0.001_b0.0_s5",
+      "run_log": "runs/lr0.001_b0.0_s5_a1/run_20261123-151601/run.log",
+      "run_status": "runs/lr0.001_b0.0_s5_a1/run_20261123-151601/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.001_b0.0_s6_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.001_b0.0_s6\", \"candidate\": {\"name\": \"lr0.001_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.001\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 1} --hidden-units 34 --rbm-lr 0.001 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.001",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.001_b0.0"
+      },
+      "config_path": "runs/lr0.001_b0.0_s6_a1/run_20261123-151601/config_snapshot.json",
+      "metrics_path": "runs/lr0.001_b0.0_s6_a1/run_20261123-151601/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/lr0.001_b0.0_s6_a1/run_20261123-151601",
+      "run_id": "lr0.001_b0.0_s6",
+      "run_log": "runs/lr0.001_b0.0_s6_a1/run_20261123-151601/run.log",
+      "run_status": "runs/lr0.001_b0.0_s6_a1/run_20261123-151601/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.001_b0.0_s7_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.001_b0.0_s7\", \"candidate\": {\"name\": \"lr0.001_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.001\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 2} --hidden-units 34 --rbm-lr 0.001 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.001",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.001_b0.0"
+      },
+      "config_path": "runs/lr0.001_b0.0_s7_a1/run_20261123-151601/config_snapshot.json",
+      "metrics_path": "runs/lr0.001_b0.0_s7_a1/run_20261123-151601/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/lr0.001_b0.0_s7_a1/run_20261123-151601",
+      "run_id": "lr0.001_b0.0_s7",
+      "run_log": "runs/lr0.001_b0.0_s7_a1/run_20261123-151601/run.log",
+      "run_status": "runs/lr0.001_b0.0_s7_a1/run_20261123-151601/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.001_b0.9_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.001_b0.9_s5\", \"candidate\": {\"name\": \"lr0.001_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.001\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 0} --hidden-units 34 --rbm-lr 0.001 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.001",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.001_b0.9"
+      },
+      "config_path": "runs/lr0.001_b0.9_s5_a1/run_20261123-151601/config_snapshot.json",
+      "metrics_path": "runs/lr0.001_b0.9_s5_a1/run_20261123-151601/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr0.001_b0.9_s5_a1/run_20261123-151601",
+      "run_id": "lr0.001_b0.9_s5",
+      "run_log": "runs/lr0.001_b0.9_s5_a1/run_20261123-151601/run.log",
+      "run_status": "runs/lr0.001_b0.9_s5_a1/run_20261123-151601/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.001_b0.9_s6_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.001_b0.9_s6\", \"candidate\": {\"name\": \"lr0.001_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.001\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 1} --hidden-units 34 --rbm-lr 0.001 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.001",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.001_b0.9"
+      },
+      "config_path": "runs/lr0.001_b0.9_s6_a1/run_20261123-151610/config_snapshot.json",
+      "metrics_path": "runs/lr0.001_b0.9_s6_a1/run_20261123-151610/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/lr0.001_b0.9_s6_a1/run_20261123-151610",
+      "run_id": "lr0.001_b0.9_s6",
+      "run_log": "runs/lr0.001_b0.9_s6_a1/run_20261123-151610/run.log",
+      "run_status": "runs/lr0.001_b0.9_s6_a1/run_20261123-151610/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.001_b0.9_s7_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.001_b0.9_s7\", \"candidate\": {\"name\": \"lr0.001_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.001\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 2} --hidden-units 34 --rbm-lr 0.001 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.001",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.001_b0.9"
+      },
+      "config_path": "runs/lr0.001_b0.9_s7_a1/run_20261123-151610/config_snapshot.json",
+      "metrics_path": "runs/lr0.001_b0.9_s7_a1/run_20261123-151610/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/lr0.001_b0.9_s7_a1/run_20261123-151610",
+      "run_id": "lr0.001_b0.9_s7",
+      "run_log": "runs/lr0.001_b0.9_s7_a1/run_20261123-151610/run.log",
+      "run_status": "runs/lr0.001_b0.9_s7_a1/run_20261123-151610/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.01_b0.0_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.01_b0.0_s5\", \"candidate\": {\"name\": \"lr0.01_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.01\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 0} --hidden-units 34 --rbm-lr 0.01 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.01",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.01_b0.0"
+      },
+      "config_path": "runs/lr0.01_b0.0_s5_a1/run_20261123-151610/config_snapshot.json",
+      "metrics_path": "runs/lr0.01_b0.0_s5_a1/run_20261123-151610/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr0.01_b0.0_s5_a1/run_20261123-151610",
+      "run_id": "lr0.01_b0.0_s5",
+      "run_log": "runs/lr0.01_b0.0_s5_a1/run_20261123-151610/run.log",
+      "run_status": "runs/lr0.01_b0.0_s5_a1/run_20261123-151610/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.01_b0.0_s6_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.01_b0.0_s6\", \"candidate\": {\"name\": \"lr0.01_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.01\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 1} --hidden-units 34 --rbm-lr 0.01 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.01",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.01_b0.0"
+      },
+      "config_path": "runs/lr0.01_b0.0_s6_a1/run_20261123-151610/config_snapshot.json",
+      "metrics_path": "runs/lr0.01_b0.0_s6_a1/run_20261123-151610/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/lr0.01_b0.0_s6_a1/run_20261123-151610",
+      "run_id": "lr0.01_b0.0_s6",
+      "run_log": "runs/lr0.01_b0.0_s6_a1/run_20261123-151610/run.log",
+      "run_status": "runs/lr0.01_b0.0_s6_a1/run_20261123-151610/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.01_b0.0_s7_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.01_b0.0_s7\", \"candidate\": {\"name\": \"lr0.01_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.01\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 2} --hidden-units 34 --rbm-lr 0.01 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.01",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.01_b0.0"
+      },
+      "config_path": "runs/lr0.01_b0.0_s7_a1/run_20261123-151620/config_snapshot.json",
+      "metrics_path": "runs/lr0.01_b0.0_s7_a1/run_20261123-151620/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/lr0.01_b0.0_s7_a1/run_20261123-151620",
+      "run_id": "lr0.01_b0.0_s7",
+      "run_log": "runs/lr0.01_b0.0_s7_a1/run_20261123-151620/run.log",
+      "run_status": "runs/lr0.01_b0.0_s7_a1/run_20261123-151620/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.01_b0.9_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.01_b0.9_s5\", \"candidate\": {\"name\": \"lr0.01_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.01\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 0} --hidden-units 34 --rbm-lr 0.01 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.01",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.01_b0.9"
+      },
+      "config_path": "runs/lr0.01_b0.9_s5_a1/run_20261123-151620/config_snapshot.json",
+      "metrics_path": "runs/lr0.01_b0.9_s5_a1/run_20261123-151620/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr0.01_b0.9_s5_a1/run_20261123-151620",
+      "run_id": "lr0.01_b0.9_s5",
+      "run_log": "runs/lr0.01_b0.9_s5_a1/run_20261123-151620/run.log",
+      "run_status": "runs/lr0.01_b0.9_s5_a1/run_20261123-151620/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.01_b0.9_s6_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.01_b0.9_s6\", \"candidate\": {\"name\": \"lr0.01_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.01\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 1} --hidden-units 34 --rbm-lr 0.01 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.01",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.01_b0.9"
+      },
+      "config_path": "runs/lr0.01_b0.9_s6_a1/run_20261123-151620/config_snapshot.json",
+      "metrics_path": "runs/lr0.01_b0.9_s6_a1/run_20261123-151620/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/lr0.01_b0.9_s6_a1/run_20261123-151620",
+      "run_id": "lr0.01_b0.9_s6",
+      "run_log": "runs/lr0.01_b0.9_s6_a1/run_20261123-151620/run.log",
+      "run_status": "runs/lr0.01_b0.9_s6_a1/run_20261123-151620/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.01_b0.9_s7_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.01_b0.9_s7\", \"candidate\": {\"name\": \"lr0.01_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.01\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 2} --hidden-units 34 --rbm-lr 0.01 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.01",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.01_b0.9"
+      },
+      "config_path": "runs/lr0.01_b0.9_s7_a1/run_20261123-151620/config_snapshot.json",
+      "metrics_path": "runs/lr0.01_b0.9_s7_a1/run_20261123-151620/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/lr0.01_b0.9_s7_a1/run_20261123-151620",
+      "run_id": "lr0.01_b0.9_s7",
+      "run_log": "runs/lr0.01_b0.9_s7_a1/run_20261123-151620/run.log",
+      "run_status": "runs/lr0.01_b0.9_s7_a1/run_20261123-151620/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.1_b0.0_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.1_b0.0_s5\", \"candidate\": {\"name\": \"lr0.1_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.1\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 0} --hidden-units 34 --rbm-lr 0.1 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.1",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.1_b0.0"
+      },
+      "config_path": "runs/lr0.1_b0.0_s5_a1/run_20261123-151630/config_snapshot.json",
+      "metrics_path": "runs/lr0.1_b0.0_s5_a1/run_20261123-151630/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr0.1_b0.0_s5_a1/run_20261123-151630",
+      "run_id": "lr0.1_b0.0_s5",
+      "run_log": "runs/lr0.1_b0.0_s5_a1/run_20261123-151630/run.log",
+      "run_status": "runs/lr0.1_b0.0_s5_a1/run_20261123-151630/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.1_b0.0_s6_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.1_b0.0_s6\", \"candidate\": {\"name\": \"lr0.1_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.1\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 1} --hidden-units 34 --rbm-lr 0.1 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.1",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.1_b0.0"
+      },
+      "config_path": "runs/lr0.1_b0.0_s6_a1/run_20261123-151630/config_snapshot.json",
+      "metrics_path": "runs/lr0.1_b0.0_s6_a1/run_20261123-151630/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/lr0.1_b0.0_s6_a1/run_20261123-151630",
+      "run_id": "lr0.1_b0.0_s6",
+      "run_log": "runs/lr0.1_b0.0_s6_a1/run_20261123-151630/run.log",
+      "run_status": "runs/lr0.1_b0.0_s6_a1/run_20261123-151630/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.1_b0.0_s7_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.1_b0.0_s7\", \"candidate\": {\"name\": \"lr0.1_b0.0\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.1\", \"--rbm-beta1\", \"0.0\"]}, \"repetition\": 2} --hidden-units 34 --rbm-lr 0.1 --rbm-beta1 0.0",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.1",
+          "--rbm-beta1",
+          "0.0"
+        ],
+        "name": "lr0.1_b0.0"
+      },
+      "config_path": "runs/lr0.1_b0.0_s7_a1/run_20261123-151630/config_snapshot.json",
+      "metrics_path": "runs/lr0.1_b0.0_s7_a1/run_20261123-151630/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/lr0.1_b0.0_s7_a1/run_20261123-151630",
+      "run_id": "lr0.1_b0.0_s7",
+      "run_log": "runs/lr0.1_b0.0_s7_a1/run_20261123-151630/run.log",
+      "run_status": "runs/lr0.1_b0.0_s7_a1/run_20261123-151630/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.1_b0.9_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.1_b0.9_s5\", \"candidate\": {\"name\": \"lr0.1_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.1\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 0} --hidden-units 34 --rbm-lr 0.1 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.1",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.1_b0.9"
+      },
+      "config_path": "runs/lr0.1_b0.9_s5_a1/run_20261123-151630/config_snapshot.json",
+      "metrics_path": "runs/lr0.1_b0.9_s5_a1/run_20261123-151630/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr0.1_b0.9_s5_a1/run_20261123-151630",
+      "run_id": "lr0.1_b0.9_s5",
+      "run_log": "runs/lr0.1_b0.9_s5_a1/run_20261123-151630/run.log",
+      "run_status": "runs/lr0.1_b0.9_s5_a1/run_20261123-151630/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 6 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.1_b0.9_s6_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.1_b0.9_s6\", \"candidate\": {\"name\": \"lr0.1_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.1\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 1} --hidden-units 34 --rbm-lr 0.1 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.1",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.1_b0.9"
+      },
+      "config_path": "runs/lr0.1_b0.9_s6_a1/run_20261123-151637/config_snapshot.json",
+      "metrics_path": "runs/lr0.1_b0.9_s6_a1/run_20261123-151637/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/lr0.1_b0.9_s6_a1/run_20261123-151637",
+      "run_id": "lr0.1_b0.9_s6",
+      "run_log": "runs/lr0.1_b0.9_s6_a1/run_20261123-151637/run.log",
+      "run_status": "runs/lr0.1_b0.9_s6_a1/run_20261123-151637/run_status.json",
+      "seed": 6,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_rbm_classical.json --seed 7 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_rbm_mixture_h34/runs/lr0.1_b0.9_s7_a1 --sweep-context {\"sweep_id\": \"p5_tune_rbm_mixture_h34\", \"run_id\": \"lr0.1_b0.9_s7\", \"candidate\": {\"name\": \"lr0.1_b0.9\", \"config\": \"configs/e9_gaussian_mixture_rbm_classical.json\", \"flags\": [\"--hidden-units\", \"34\", \"--rbm-lr\", \"0.1\", \"--rbm-beta1\", \"0.9\"]}, \"repetition\": 2} --hidden-units 34 --rbm-lr 0.1 --rbm-beta1 0.9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+        "flags": [
+          "--hidden-units",
+          "34",
+          "--rbm-lr",
+          "0.1",
+          "--rbm-beta1",
+          "0.9"
+        ],
+        "name": "lr0.1_b0.9"
+      },
+      "config_path": "runs/lr0.1_b0.9_s7_a1/run_20261123-151637/config_snapshot.json",
+      "metrics_path": "runs/lr0.1_b0.9_s7_a1/run_20261123-151637/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/lr0.1_b0.9_s7_a1/run_20261123-151637",
+      "run_id": "lr0.1_b0.9_s7",
+      "run_log": "runs/lr0.1_b0.9_s7_a1/run_20261123-151637/run.log",
+      "run_status": "runs/lr0.1_b0.9_s7_a1/run_20261123-151637/run_status.json",
+      "seed": 7,
+      "status": "COMPLETED"
+    }
+  ],
+  "schema_version": 1,
+  "selected_candidates": [
+    "lr0.1_b0.9"
+  ],
+  "started_at": "2026-11-23T14:15:57Z",
+  "status": "COMPLETED",
+  "summary_path": "summary.json",
+  "sweep_id": "p5_tune_rbm_mixture_h34"
+}

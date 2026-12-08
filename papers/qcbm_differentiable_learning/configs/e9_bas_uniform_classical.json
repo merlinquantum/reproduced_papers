@@ -1,0 +1,28 @@
+{
+  "description": "E9 (fair baseline, claims C2/C3/C7): classical uniform scored with the same kernel and metrics as the QCBM on bas. Kernel: plain sum of Gaussians (normalization 'sum'); chosen from paper-stated loss and gradient magnitudes.",
+  "experiment": {
+    "type": "train_baseline",
+    "label": "e9_bas_uniform",
+    "claims": [
+      "C2",
+      "C3",
+      "C7"
+    ]
+  },
+  "kernel": {
+    "bandwidths": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "normalization": "sum"
+  },
+  "baseline": {
+    "type": "uniform",
+    "hidden_units": 27,
+    "learning_rate": 0.01,
+    "steps": 2000,
+    "init_std": 0.01
+  }
+}

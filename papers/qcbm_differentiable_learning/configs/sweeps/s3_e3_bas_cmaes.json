@@ -1,0 +1,40 @@
+{
+  "sweep_id": "s3_e3_bas_cmaes",
+  "purpose": "E3 (claim C4): CMA-ES (population 50, 10^4 generations) on 3x3 BAS, depth 10, at N=2000, 20000, infinity.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "cmaes_n2000",
+      "config": "configs/e3_bas_cmaes_n2000_original.json",
+      "flags": []
+    },
+    {
+      "name": "cmaes_n20000",
+      "config": "configs/e3_bas_cmaes_n20000_original.json",
+      "flags": []
+    },
+    {
+      "name": "cmaes_exact",
+      "config": "configs/e3_bas_cmaes_exact_original.json",
+      "flags": []
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": false
+  }
+}

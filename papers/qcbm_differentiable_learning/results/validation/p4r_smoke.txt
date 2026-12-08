@@ -1,0 +1,2 @@
+redo smoke: m1 Adam N=2000, 20 steps, seed 42; validate_logging.py --run-dir <run> --require-training --require-evaluation
+Logging validation passed: 1 run(s), 0 sweep(s).

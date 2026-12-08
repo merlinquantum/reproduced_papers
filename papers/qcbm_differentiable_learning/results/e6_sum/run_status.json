@@ -1,0 +1,43 @@
+{
+  "candidate": {
+    "claims": [
+      "C8"
+    ],
+    "label": "e6_gradient_stats",
+    "type": "gradient_stats"
+  },
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true
+  },
+  "completed_at": "2026-11-23T09:52:55Z",
+  "config_path": "config_snapshot.json",
+  "config_sha256": "cf22c860a2c45bf6ee012fc4e9f65e11d2bbbd526c187d7ba68a7c9c644bbc70",
+  "dataset": {
+    "name": "bars_and_stripes",
+    "preprocessing": "none (synthetic target generated from the paper definition)",
+    "splits": {
+      "test": 14,
+      "train": 14,
+      "validation": 14
+    },
+    "subset": "full"
+  },
+  "error": null,
+  "log_path": "run.log",
+  "metrics_path": "metrics.json",
+  "metrics_sha256": "cd063872cfb6b7b8c90ce43eaea9a99048d6e6c337d68b91819b7e3f595b8fbd",
+  "repetition": 0,
+  "run_id": "run_20261123-105251",
+  "schema_version": 1,
+  "seed": 0,
+  "selection": {
+    "checkpoint": "final",
+    "direction": "minimize",
+    "name": "gradient_estimator_error",
+    "split": "none"
+  },
+  "started_at": "2026-11-23T09:52:51Z",
+  "status": "COMPLETED",
+  "sweep_id": null
+}

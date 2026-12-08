@@ -1,0 +1,25 @@
+{
+  "description": "Paper-setting overlay on defaults.json. E6 (claim C8): layerwise gradient statistics at random parameters, depth 100, 9 qubits, and gradient variance vs measurement count N from 100 copies (Appendix B, Fig. 7).",
+  "experiment": {
+    "type": "gradient_stats",
+    "label": "e6_gradient_stats",
+    "claims": [
+      "C8"
+    ]
+  },
+  "model": {
+    "depth": 100
+  },
+  "gradient_stats": {
+    "num_parameter_draws": 10,
+    "num_layer_groups": 10,
+    "num_probe_parameters": 50,
+    "measurement_batch_sizes": [
+      100,
+      1000,
+      10000,
+      100000
+    ],
+    "num_copies": 100
+  }
+}

@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each run dir of m2_bas_dual_rail_layers> --sweep-dir outdir/sweeps/m2_bas_dual_rail_layers --require-evaluation --require-training
+Logging validation passed: 10 run(s), 1 sweep(s).

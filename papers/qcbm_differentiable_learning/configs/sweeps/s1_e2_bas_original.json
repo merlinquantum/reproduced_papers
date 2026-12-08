@@ -1,0 +1,45 @@
+{
+  "sweep_id": "s1_e2_bas_original",
+  "purpose": "E2 (claims C2, C3): 3x3 BAS, 9 qubits, depth 10; Adam lr 0.1 at N=2000, 20000, infinity (1000 steps) and L-BFGS-B exact (1000 iterations).",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "adam_n2000",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": []
+    },
+    {
+      "name": "adam_n20000",
+      "config": "configs/e2_bas_adam_n20000_original.json",
+      "flags": []
+    },
+    {
+      "name": "adam_exact",
+      "config": "configs/e2_bas_adam_exact_original.json",
+      "flags": []
+    },
+    {
+      "name": "lbfgsb_exact",
+      "config": "configs/e2_bas_lbfgsb_exact_original.json",
+      "flags": []
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": false
+  }
+}

@@ -1,0 +1,1668 @@
+{
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "f441c2022d6be86909733fd9f8ee74baaa2e9da89b10ba8a9c5b67d46d57f14a"
+  },
+  "completed_at": "2026-11-23T10:27:33Z",
+  "error": null,
+  "expected_runs": 50,
+  "runs": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_1_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_1_s0\", \"candidate\": {\"name\": \"depth_1\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"1\"]}, \"repetition\": 0} --depth 1",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "1"
+        ],
+        "name": "depth_1"
+      },
+      "config_path": "runs/depth_1_s0_a1/run_20261123-112609/config_snapshot.json",
+      "metrics_path": "runs/depth_1_s0_a1/run_20261123-112609/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_1_s0_a1/run_20261123-112609",
+      "run_id": "depth_1_s0",
+      "run_log": "runs/depth_1_s0_a1/run_20261123-112609/run.log",
+      "run_status": "runs/depth_1_s0_a1/run_20261123-112609/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_1_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_1_s1\", \"candidate\": {\"name\": \"depth_1\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"1\"]}, \"repetition\": 1} --depth 1",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "1"
+        ],
+        "name": "depth_1"
+      },
+      "config_path": "runs/depth_1_s1_a1/run_20261123-112609/config_snapshot.json",
+      "metrics_path": "runs/depth_1_s1_a1/run_20261123-112609/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_1_s1_a1/run_20261123-112609",
+      "run_id": "depth_1_s1",
+      "run_log": "runs/depth_1_s1_a1/run_20261123-112609/run.log",
+      "run_status": "runs/depth_1_s1_a1/run_20261123-112609/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_1_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_1_s2\", \"candidate\": {\"name\": \"depth_1\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"1\"]}, \"repetition\": 2} --depth 1",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "1"
+        ],
+        "name": "depth_1"
+      },
+      "config_path": "runs/depth_1_s2_a1/run_20261123-112609/config_snapshot.json",
+      "metrics_path": "runs/depth_1_s2_a1/run_20261123-112609/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_1_s2_a1/run_20261123-112609",
+      "run_id": "depth_1_s2",
+      "run_log": "runs/depth_1_s2_a1/run_20261123-112609/run.log",
+      "run_status": "runs/depth_1_s2_a1/run_20261123-112609/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_1_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_1_s3\", \"candidate\": {\"name\": \"depth_1\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"1\"]}, \"repetition\": 3} --depth 1",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "1"
+        ],
+        "name": "depth_1"
+      },
+      "config_path": "runs/depth_1_s3_a1/run_20261123-112609/config_snapshot.json",
+      "metrics_path": "runs/depth_1_s3_a1/run_20261123-112609/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_1_s3_a1/run_20261123-112609",
+      "run_id": "depth_1_s3",
+      "run_log": "runs/depth_1_s3_a1/run_20261123-112609/run.log",
+      "run_status": "runs/depth_1_s3_a1/run_20261123-112609/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_1_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_1_s4\", \"candidate\": {\"name\": \"depth_1\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"1\"]}, \"repetition\": 4} --depth 1",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "1"
+        ],
+        "name": "depth_1"
+      },
+      "config_path": "runs/depth_1_s4_a1/run_20261123-112613/config_snapshot.json",
+      "metrics_path": "runs/depth_1_s4_a1/run_20261123-112613/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_1_s4_a1/run_20261123-112613",
+      "run_id": "depth_1_s4",
+      "run_log": "runs/depth_1_s4_a1/run_20261123-112613/run.log",
+      "run_status": "runs/depth_1_s4_a1/run_20261123-112613/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_2_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_2_s0\", \"candidate\": {\"name\": \"depth_2\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"2\"]}, \"repetition\": 0} --depth 2",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "2"
+        ],
+        "name": "depth_2"
+      },
+      "config_path": "runs/depth_2_s0_a1/run_20261123-112613/config_snapshot.json",
+      "metrics_path": "runs/depth_2_s0_a1/run_20261123-112613/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_2_s0_a1/run_20261123-112613",
+      "run_id": "depth_2_s0",
+      "run_log": "runs/depth_2_s0_a1/run_20261123-112613/run.log",
+      "run_status": "runs/depth_2_s0_a1/run_20261123-112613/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_2_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_2_s1\", \"candidate\": {\"name\": \"depth_2\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"2\"]}, \"repetition\": 1} --depth 2",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "2"
+        ],
+        "name": "depth_2"
+      },
+      "config_path": "runs/depth_2_s1_a1/run_20261123-112613/config_snapshot.json",
+      "metrics_path": "runs/depth_2_s1_a1/run_20261123-112613/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_2_s1_a1/run_20261123-112613",
+      "run_id": "depth_2_s1",
+      "run_log": "runs/depth_2_s1_a1/run_20261123-112613/run.log",
+      "run_status": "runs/depth_2_s1_a1/run_20261123-112613/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_2_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_2_s2\", \"candidate\": {\"name\": \"depth_2\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"2\"]}, \"repetition\": 2} --depth 2",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "2"
+        ],
+        "name": "depth_2"
+      },
+      "config_path": "runs/depth_2_s2_a1/run_20261123-112613/config_snapshot.json",
+      "metrics_path": "runs/depth_2_s2_a1/run_20261123-112613/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_2_s2_a1/run_20261123-112613",
+      "run_id": "depth_2_s2",
+      "run_log": "runs/depth_2_s2_a1/run_20261123-112613/run.log",
+      "run_status": "runs/depth_2_s2_a1/run_20261123-112613/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_2_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_2_s3\", \"candidate\": {\"name\": \"depth_2\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"2\"]}, \"repetition\": 3} --depth 2",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "2"
+        ],
+        "name": "depth_2"
+      },
+      "config_path": "runs/depth_2_s3_a1/run_20261123-112617/config_snapshot.json",
+      "metrics_path": "runs/depth_2_s3_a1/run_20261123-112617/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_2_s3_a1/run_20261123-112617",
+      "run_id": "depth_2_s3",
+      "run_log": "runs/depth_2_s3_a1/run_20261123-112617/run.log",
+      "run_status": "runs/depth_2_s3_a1/run_20261123-112617/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_2_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_2_s4\", \"candidate\": {\"name\": \"depth_2\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"2\"]}, \"repetition\": 4} --depth 2",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "2"
+        ],
+        "name": "depth_2"
+      },
+      "config_path": "runs/depth_2_s4_a1/run_20261123-112618/config_snapshot.json",
+      "metrics_path": "runs/depth_2_s4_a1/run_20261123-112618/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_2_s4_a1/run_20261123-112618",
+      "run_id": "depth_2_s4",
+      "run_log": "runs/depth_2_s4_a1/run_20261123-112618/run.log",
+      "run_status": "runs/depth_2_s4_a1/run_20261123-112618/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_3_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_3_s0\", \"candidate\": {\"name\": \"depth_3\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"3\"]}, \"repetition\": 0} --depth 3",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "3"
+        ],
+        "name": "depth_3"
+      },
+      "config_path": "runs/depth_3_s0_a1/run_20261123-112618/config_snapshot.json",
+      "metrics_path": "runs/depth_3_s0_a1/run_20261123-112618/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_3_s0_a1/run_20261123-112618",
+      "run_id": "depth_3_s0",
+      "run_log": "runs/depth_3_s0_a1/run_20261123-112618/run.log",
+      "run_status": "runs/depth_3_s0_a1/run_20261123-112618/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_3_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_3_s1\", \"candidate\": {\"name\": \"depth_3\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"3\"]}, \"repetition\": 1} --depth 3",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "3"
+        ],
+        "name": "depth_3"
+      },
+      "config_path": "runs/depth_3_s1_a1/run_20261123-112618/config_snapshot.json",
+      "metrics_path": "runs/depth_3_s1_a1/run_20261123-112618/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_3_s1_a1/run_20261123-112618",
+      "run_id": "depth_3_s1",
+      "run_log": "runs/depth_3_s1_a1/run_20261123-112618/run.log",
+      "run_status": "runs/depth_3_s1_a1/run_20261123-112618/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_3_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_3_s2\", \"candidate\": {\"name\": \"depth_3\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"3\"]}, \"repetition\": 2} --depth 3",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "3"
+        ],
+        "name": "depth_3"
+      },
+      "config_path": "runs/depth_3_s2_a1/run_20261123-112622/config_snapshot.json",
+      "metrics_path": "runs/depth_3_s2_a1/run_20261123-112622/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_3_s2_a1/run_20261123-112622",
+      "run_id": "depth_3_s2",
+      "run_log": "runs/depth_3_s2_a1/run_20261123-112622/run.log",
+      "run_status": "runs/depth_3_s2_a1/run_20261123-112622/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_3_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_3_s3\", \"candidate\": {\"name\": \"depth_3\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"3\"]}, \"repetition\": 3} --depth 3",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "3"
+        ],
+        "name": "depth_3"
+      },
+      "config_path": "runs/depth_3_s3_a1/run_20261123-112623/config_snapshot.json",
+      "metrics_path": "runs/depth_3_s3_a1/run_20261123-112623/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_3_s3_a1/run_20261123-112623",
+      "run_id": "depth_3_s3",
+      "run_log": "runs/depth_3_s3_a1/run_20261123-112623/run.log",
+      "run_status": "runs/depth_3_s3_a1/run_20261123-112623/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_3_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_3_s4\", \"candidate\": {\"name\": \"depth_3\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"3\"]}, \"repetition\": 4} --depth 3",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "3"
+        ],
+        "name": "depth_3"
+      },
+      "config_path": "runs/depth_3_s4_a1/run_20261123-112623/config_snapshot.json",
+      "metrics_path": "runs/depth_3_s4_a1/run_20261123-112623/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_3_s4_a1/run_20261123-112623",
+      "run_id": "depth_3_s4",
+      "run_log": "runs/depth_3_s4_a1/run_20261123-112623/run.log",
+      "run_status": "runs/depth_3_s4_a1/run_20261123-112623/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_4_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_4_s0\", \"candidate\": {\"name\": \"depth_4\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"4\"]}, \"repetition\": 0} --depth 4",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "4"
+        ],
+        "name": "depth_4"
+      },
+      "config_path": "runs/depth_4_s0_a1/run_20261123-112624/config_snapshot.json",
+      "metrics_path": "runs/depth_4_s0_a1/run_20261123-112624/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_4_s0_a1/run_20261123-112624",
+      "run_id": "depth_4_s0",
+      "run_log": "runs/depth_4_s0_a1/run_20261123-112624/run.log",
+      "run_status": "runs/depth_4_s0_a1/run_20261123-112624/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_4_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_4_s1\", \"candidate\": {\"name\": \"depth_4\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"4\"]}, \"repetition\": 1} --depth 4",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "4"
+        ],
+        "name": "depth_4"
+      },
+      "config_path": "runs/depth_4_s1_a1/run_20261123-112628/config_snapshot.json",
+      "metrics_path": "runs/depth_4_s1_a1/run_20261123-112628/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_4_s1_a1/run_20261123-112628",
+      "run_id": "depth_4_s1",
+      "run_log": "runs/depth_4_s1_a1/run_20261123-112628/run.log",
+      "run_status": "runs/depth_4_s1_a1/run_20261123-112628/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_4_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_4_s2\", \"candidate\": {\"name\": \"depth_4\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"4\"]}, \"repetition\": 2} --depth 4",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "4"
+        ],
+        "name": "depth_4"
+      },
+      "config_path": "runs/depth_4_s2_a1/run_20261123-112629/config_snapshot.json",
+      "metrics_path": "runs/depth_4_s2_a1/run_20261123-112629/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_4_s2_a1/run_20261123-112629",
+      "run_id": "depth_4_s2",
+      "run_log": "runs/depth_4_s2_a1/run_20261123-112629/run.log",
+      "run_status": "runs/depth_4_s2_a1/run_20261123-112629/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_4_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_4_s3\", \"candidate\": {\"name\": \"depth_4\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"4\"]}, \"repetition\": 3} --depth 4",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "4"
+        ],
+        "name": "depth_4"
+      },
+      "config_path": "runs/depth_4_s3_a1/run_20261123-112629/config_snapshot.json",
+      "metrics_path": "runs/depth_4_s3_a1/run_20261123-112629/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_4_s3_a1/run_20261123-112629",
+      "run_id": "depth_4_s3",
+      "run_log": "runs/depth_4_s3_a1/run_20261123-112629/run.log",
+      "run_status": "runs/depth_4_s3_a1/run_20261123-112629/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_4_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_4_s4\", \"candidate\": {\"name\": \"depth_4\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"4\"]}, \"repetition\": 4} --depth 4",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "4"
+        ],
+        "name": "depth_4"
+      },
+      "config_path": "runs/depth_4_s4_a1/run_20261123-112630/config_snapshot.json",
+      "metrics_path": "runs/depth_4_s4_a1/run_20261123-112630/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_4_s4_a1/run_20261123-112630",
+      "run_id": "depth_4_s4",
+      "run_log": "runs/depth_4_s4_a1/run_20261123-112630/run.log",
+      "run_status": "runs/depth_4_s4_a1/run_20261123-112630/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_5_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_5_s0\", \"candidate\": {\"name\": \"depth_5\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"5\"]}, \"repetition\": 0} --depth 5",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "5"
+        ],
+        "name": "depth_5"
+      },
+      "config_path": "runs/depth_5_s0_a1/run_20261123-112634/config_snapshot.json",
+      "metrics_path": "runs/depth_5_s0_a1/run_20261123-112634/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_5_s0_a1/run_20261123-112634",
+      "run_id": "depth_5_s0",
+      "run_log": "runs/depth_5_s0_a1/run_20261123-112634/run.log",
+      "run_status": "runs/depth_5_s0_a1/run_20261123-112634/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_5_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_5_s1\", \"candidate\": {\"name\": \"depth_5\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"5\"]}, \"repetition\": 1} --depth 5",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "5"
+        ],
+        "name": "depth_5"
+      },
+      "config_path": "runs/depth_5_s1_a1/run_20261123-112634/config_snapshot.json",
+      "metrics_path": "runs/depth_5_s1_a1/run_20261123-112634/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_5_s1_a1/run_20261123-112634",
+      "run_id": "depth_5_s1",
+      "run_log": "runs/depth_5_s1_a1/run_20261123-112634/run.log",
+      "run_status": "runs/depth_5_s1_a1/run_20261123-112634/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_5_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_5_s2\", \"candidate\": {\"name\": \"depth_5\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"5\"]}, \"repetition\": 2} --depth 5",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "5"
+        ],
+        "name": "depth_5"
+      },
+      "config_path": "runs/depth_5_s2_a1/run_20261123-112635/config_snapshot.json",
+      "metrics_path": "runs/depth_5_s2_a1/run_20261123-112635/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_5_s2_a1/run_20261123-112635",
+      "run_id": "depth_5_s2",
+      "run_log": "runs/depth_5_s2_a1/run_20261123-112635/run.log",
+      "run_status": "runs/depth_5_s2_a1/run_20261123-112635/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_5_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_5_s3\", \"candidate\": {\"name\": \"depth_5\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"5\"]}, \"repetition\": 3} --depth 5",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "5"
+        ],
+        "name": "depth_5"
+      },
+      "config_path": "runs/depth_5_s3_a1/run_20261123-112636/config_snapshot.json",
+      "metrics_path": "runs/depth_5_s3_a1/run_20261123-112636/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_5_s3_a1/run_20261123-112636",
+      "run_id": "depth_5_s3",
+      "run_log": "runs/depth_5_s3_a1/run_20261123-112636/run.log",
+      "run_status": "runs/depth_5_s3_a1/run_20261123-112636/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_5_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_5_s4\", \"candidate\": {\"name\": \"depth_5\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"5\"]}, \"repetition\": 4} --depth 5",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "5"
+        ],
+        "name": "depth_5"
+      },
+      "config_path": "runs/depth_5_s4_a1/run_20261123-112640/config_snapshot.json",
+      "metrics_path": "runs/depth_5_s4_a1/run_20261123-112640/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_5_s4_a1/run_20261123-112640",
+      "run_id": "depth_5_s4",
+      "run_log": "runs/depth_5_s4_a1/run_20261123-112640/run.log",
+      "run_status": "runs/depth_5_s4_a1/run_20261123-112640/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_6_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_6_s0\", \"candidate\": {\"name\": \"depth_6\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"6\"]}, \"repetition\": 0} --depth 6",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "6"
+        ],
+        "name": "depth_6"
+      },
+      "config_path": "runs/depth_6_s0_a1/run_20261123-112641/config_snapshot.json",
+      "metrics_path": "runs/depth_6_s0_a1/run_20261123-112641/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_6_s0_a1/run_20261123-112641",
+      "run_id": "depth_6_s0",
+      "run_log": "runs/depth_6_s0_a1/run_20261123-112641/run.log",
+      "run_status": "runs/depth_6_s0_a1/run_20261123-112641/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_6_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_6_s1\", \"candidate\": {\"name\": \"depth_6\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"6\"]}, \"repetition\": 1} --depth 6",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "6"
+        ],
+        "name": "depth_6"
+      },
+      "config_path": "runs/depth_6_s1_a1/run_20261123-112641/config_snapshot.json",
+      "metrics_path": "runs/depth_6_s1_a1/run_20261123-112641/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_6_s1_a1/run_20261123-112641",
+      "run_id": "depth_6_s1",
+      "run_log": "runs/depth_6_s1_a1/run_20261123-112641/run.log",
+      "run_status": "runs/depth_6_s1_a1/run_20261123-112641/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_6_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_6_s2\", \"candidate\": {\"name\": \"depth_6\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"6\"]}, \"repetition\": 2} --depth 6",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "6"
+        ],
+        "name": "depth_6"
+      },
+      "config_path": "runs/depth_6_s2_a1/run_20261123-112643/config_snapshot.json",
+      "metrics_path": "runs/depth_6_s2_a1/run_20261123-112643/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_6_s2_a1/run_20261123-112643",
+      "run_id": "depth_6_s2",
+      "run_log": "runs/depth_6_s2_a1/run_20261123-112643/run.log",
+      "run_status": "runs/depth_6_s2_a1/run_20261123-112643/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_6_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_6_s3\", \"candidate\": {\"name\": \"depth_6\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"6\"]}, \"repetition\": 3} --depth 6",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "6"
+        ],
+        "name": "depth_6"
+      },
+      "config_path": "runs/depth_6_s3_a1/run_20261123-112647/config_snapshot.json",
+      "metrics_path": "runs/depth_6_s3_a1/run_20261123-112647/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_6_s3_a1/run_20261123-112647",
+      "run_id": "depth_6_s3",
+      "run_log": "runs/depth_6_s3_a1/run_20261123-112647/run.log",
+      "run_status": "runs/depth_6_s3_a1/run_20261123-112647/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_6_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_6_s4\", \"candidate\": {\"name\": \"depth_6\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"6\"]}, \"repetition\": 4} --depth 6",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "6"
+        ],
+        "name": "depth_6"
+      },
+      "config_path": "runs/depth_6_s4_a1/run_20261123-112648/config_snapshot.json",
+      "metrics_path": "runs/depth_6_s4_a1/run_20261123-112648/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_6_s4_a1/run_20261123-112648",
+      "run_id": "depth_6_s4",
+      "run_log": "runs/depth_6_s4_a1/run_20261123-112648/run.log",
+      "run_status": "runs/depth_6_s4_a1/run_20261123-112648/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_7_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_7_s0\", \"candidate\": {\"name\": \"depth_7\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"7\"]}, \"repetition\": 0} --depth 7",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "7"
+        ],
+        "name": "depth_7"
+      },
+      "config_path": "runs/depth_7_s0_a1/run_20261123-112648/config_snapshot.json",
+      "metrics_path": "runs/depth_7_s0_a1/run_20261123-112648/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_7_s0_a1/run_20261123-112648",
+      "run_id": "depth_7_s0",
+      "run_log": "runs/depth_7_s0_a1/run_20261123-112648/run.log",
+      "run_status": "runs/depth_7_s0_a1/run_20261123-112648/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_7_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_7_s1\", \"candidate\": {\"name\": \"depth_7\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"7\"]}, \"repetition\": 1} --depth 7",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "7"
+        ],
+        "name": "depth_7"
+      },
+      "config_path": "runs/depth_7_s1_a1/run_20261123-112650/config_snapshot.json",
+      "metrics_path": "runs/depth_7_s1_a1/run_20261123-112650/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_7_s1_a1/run_20261123-112650",
+      "run_id": "depth_7_s1",
+      "run_log": "runs/depth_7_s1_a1/run_20261123-112650/run.log",
+      "run_status": "runs/depth_7_s1_a1/run_20261123-112650/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_7_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_7_s2\", \"candidate\": {\"name\": \"depth_7\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"7\"]}, \"repetition\": 2} --depth 7",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "7"
+        ],
+        "name": "depth_7"
+      },
+      "config_path": "runs/depth_7_s2_a1/run_20261123-112654/config_snapshot.json",
+      "metrics_path": "runs/depth_7_s2_a1/run_20261123-112654/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_7_s2_a1/run_20261123-112654",
+      "run_id": "depth_7_s2",
+      "run_log": "runs/depth_7_s2_a1/run_20261123-112654/run.log",
+      "run_status": "runs/depth_7_s2_a1/run_20261123-112654/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_7_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_7_s3\", \"candidate\": {\"name\": \"depth_7\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"7\"]}, \"repetition\": 3} --depth 7",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "7"
+        ],
+        "name": "depth_7"
+      },
+      "config_path": "runs/depth_7_s3_a1/run_20261123-112655/config_snapshot.json",
+      "metrics_path": "runs/depth_7_s3_a1/run_20261123-112655/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_7_s3_a1/run_20261123-112655",
+      "run_id": "depth_7_s3",
+      "run_log": "runs/depth_7_s3_a1/run_20261123-112655/run.log",
+      "run_status": "runs/depth_7_s3_a1/run_20261123-112655/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_7_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_7_s4\", \"candidate\": {\"name\": \"depth_7\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"7\"]}, \"repetition\": 4} --depth 7",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "7"
+        ],
+        "name": "depth_7"
+      },
+      "config_path": "runs/depth_7_s4_a1/run_20261123-112656/config_snapshot.json",
+      "metrics_path": "runs/depth_7_s4_a1/run_20261123-112656/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_7_s4_a1/run_20261123-112656",
+      "run_id": "depth_7_s4",
+      "run_log": "runs/depth_7_s4_a1/run_20261123-112656/run.log",
+      "run_status": "runs/depth_7_s4_a1/run_20261123-112656/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_8_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_8_s0\", \"candidate\": {\"name\": \"depth_8\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"8\"]}, \"repetition\": 0} --depth 8",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "8"
+        ],
+        "name": "depth_8"
+      },
+      "config_path": "runs/depth_8_s0_a1/run_20261123-112658/config_snapshot.json",
+      "metrics_path": "runs/depth_8_s0_a1/run_20261123-112658/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_8_s0_a1/run_20261123-112658",
+      "run_id": "depth_8_s0",
+      "run_log": "runs/depth_8_s0_a1/run_20261123-112658/run.log",
+      "run_status": "runs/depth_8_s0_a1/run_20261123-112658/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_8_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_8_s1\", \"candidate\": {\"name\": \"depth_8\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"8\"]}, \"repetition\": 1} --depth 8",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "8"
+        ],
+        "name": "depth_8"
+      },
+      "config_path": "runs/depth_8_s1_a1/run_20261123-112702/config_snapshot.json",
+      "metrics_path": "runs/depth_8_s1_a1/run_20261123-112702/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_8_s1_a1/run_20261123-112702",
+      "run_id": "depth_8_s1",
+      "run_log": "runs/depth_8_s1_a1/run_20261123-112702/run.log",
+      "run_status": "runs/depth_8_s1_a1/run_20261123-112702/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_8_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_8_s2\", \"candidate\": {\"name\": \"depth_8\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"8\"]}, \"repetition\": 2} --depth 8",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "8"
+        ],
+        "name": "depth_8"
+      },
+      "config_path": "runs/depth_8_s2_a1/run_20261123-112703/config_snapshot.json",
+      "metrics_path": "runs/depth_8_s2_a1/run_20261123-112703/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_8_s2_a1/run_20261123-112703",
+      "run_id": "depth_8_s2",
+      "run_log": "runs/depth_8_s2_a1/run_20261123-112703/run.log",
+      "run_status": "runs/depth_8_s2_a1/run_20261123-112703/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_8_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_8_s3\", \"candidate\": {\"name\": \"depth_8\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"8\"]}, \"repetition\": 3} --depth 8",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "8"
+        ],
+        "name": "depth_8"
+      },
+      "config_path": "runs/depth_8_s3_a1/run_20261123-112704/config_snapshot.json",
+      "metrics_path": "runs/depth_8_s3_a1/run_20261123-112704/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_8_s3_a1/run_20261123-112704",
+      "run_id": "depth_8_s3",
+      "run_log": "runs/depth_8_s3_a1/run_20261123-112704/run.log",
+      "run_status": "runs/depth_8_s3_a1/run_20261123-112704/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_8_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_8_s4\", \"candidate\": {\"name\": \"depth_8\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"8\"]}, \"repetition\": 4} --depth 8",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "8"
+        ],
+        "name": "depth_8"
+      },
+      "config_path": "runs/depth_8_s4_a1/run_20261123-112706/config_snapshot.json",
+      "metrics_path": "runs/depth_8_s4_a1/run_20261123-112706/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_8_s4_a1/run_20261123-112706",
+      "run_id": "depth_8_s4",
+      "run_log": "runs/depth_8_s4_a1/run_20261123-112706/run.log",
+      "run_status": "runs/depth_8_s4_a1/run_20261123-112706/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_9_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_9_s0\", \"candidate\": {\"name\": \"depth_9\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"9\"]}, \"repetition\": 0} --depth 9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "9"
+        ],
+        "name": "depth_9"
+      },
+      "config_path": "runs/depth_9_s0_a1/run_20261123-112710/config_snapshot.json",
+      "metrics_path": "runs/depth_9_s0_a1/run_20261123-112710/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_9_s0_a1/run_20261123-112710",
+      "run_id": "depth_9_s0",
+      "run_log": "runs/depth_9_s0_a1/run_20261123-112710/run.log",
+      "run_status": "runs/depth_9_s0_a1/run_20261123-112710/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_9_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_9_s1\", \"candidate\": {\"name\": \"depth_9\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"9\"]}, \"repetition\": 1} --depth 9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "9"
+        ],
+        "name": "depth_9"
+      },
+      "config_path": "runs/depth_9_s1_a1/run_20261123-112711/config_snapshot.json",
+      "metrics_path": "runs/depth_9_s1_a1/run_20261123-112711/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_9_s1_a1/run_20261123-112711",
+      "run_id": "depth_9_s1",
+      "run_log": "runs/depth_9_s1_a1/run_20261123-112711/run.log",
+      "run_status": "runs/depth_9_s1_a1/run_20261123-112711/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_9_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_9_s2\", \"candidate\": {\"name\": \"depth_9\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"9\"]}, \"repetition\": 2} --depth 9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "9"
+        ],
+        "name": "depth_9"
+      },
+      "config_path": "runs/depth_9_s2_a1/run_20261123-112712/config_snapshot.json",
+      "metrics_path": "runs/depth_9_s2_a1/run_20261123-112712/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_9_s2_a1/run_20261123-112712",
+      "run_id": "depth_9_s2",
+      "run_log": "runs/depth_9_s2_a1/run_20261123-112712/run.log",
+      "run_status": "runs/depth_9_s2_a1/run_20261123-112712/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_9_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_9_s3\", \"candidate\": {\"name\": \"depth_9\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"9\"]}, \"repetition\": 3} --depth 9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "9"
+        ],
+        "name": "depth_9"
+      },
+      "config_path": "runs/depth_9_s3_a1/run_20261123-112714/config_snapshot.json",
+      "metrics_path": "runs/depth_9_s3_a1/run_20261123-112714/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_9_s3_a1/run_20261123-112714",
+      "run_id": "depth_9_s3",
+      "run_log": "runs/depth_9_s3_a1/run_20261123-112714/run.log",
+      "run_status": "runs/depth_9_s3_a1/run_20261123-112714/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_9_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_9_s4\", \"candidate\": {\"name\": \"depth_9\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"9\"]}, \"repetition\": 4} --depth 9",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "9"
+        ],
+        "name": "depth_9"
+      },
+      "config_path": "runs/depth_9_s4_a1/run_20261123-112718/config_snapshot.json",
+      "metrics_path": "runs/depth_9_s4_a1/run_20261123-112718/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_9_s4_a1/run_20261123-112718",
+      "run_id": "depth_9_s4",
+      "run_log": "runs/depth_9_s4_a1/run_20261123-112718/run.log",
+      "run_status": "runs/depth_9_s4_a1/run_20261123-112718/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_10_s0_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_10_s0\", \"candidate\": {\"name\": \"depth_10\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"10\"]}, \"repetition\": 0} --depth 10",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "10"
+        ],
+        "name": "depth_10"
+      },
+      "config_path": "runs/depth_10_s0_a1/run_20261123-112719/config_snapshot.json",
+      "metrics_path": "runs/depth_10_s0_a1/run_20261123-112719/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/depth_10_s0_a1/run_20261123-112719",
+      "run_id": "depth_10_s0",
+      "run_log": "runs/depth_10_s0_a1/run_20261123-112719/run.log",
+      "run_status": "runs/depth_10_s0_a1/run_20261123-112719/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_10_s1_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_10_s1\", \"candidate\": {\"name\": \"depth_10\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"10\"]}, \"repetition\": 1} --depth 10",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "10"
+        ],
+        "name": "depth_10"
+      },
+      "config_path": "runs/depth_10_s1_a1/run_20261123-112720/config_snapshot.json",
+      "metrics_path": "runs/depth_10_s1_a1/run_20261123-112720/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/depth_10_s1_a1/run_20261123-112720",
+      "run_id": "depth_10_s1",
+      "run_log": "runs/depth_10_s1_a1/run_20261123-112720/run.log",
+      "run_status": "runs/depth_10_s1_a1/run_20261123-112720/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_10_s2_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_10_s2\", \"candidate\": {\"name\": \"depth_10\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"10\"]}, \"repetition\": 2} --depth 10",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "10"
+        ],
+        "name": "depth_10"
+      },
+      "config_path": "runs/depth_10_s2_a1/run_20261123-112722/config_snapshot.json",
+      "metrics_path": "runs/depth_10_s2_a1/run_20261123-112722/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/depth_10_s2_a1/run_20261123-112722",
+      "run_id": "depth_10_s2",
+      "run_log": "runs/depth_10_s2_a1/run_20261123-112722/run.log",
+      "run_status": "runs/depth_10_s2_a1/run_20261123-112722/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_10_s3_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_10_s3\", \"candidate\": {\"name\": \"depth_10\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"10\"]}, \"repetition\": 3} --depth 10",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "10"
+        ],
+        "name": "depth_10"
+      },
+      "config_path": "runs/depth_10_s3_a1/run_20261123-112727/config_snapshot.json",
+      "metrics_path": "runs/depth_10_s3_a1/run_20261123-112727/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/depth_10_s3_a1/run_20261123-112727",
+      "run_id": "depth_10_s3",
+      "run_log": "runs/depth_10_s3_a1/run_20261123-112727/run.log",
+      "run_status": "runs/depth_10_s3_a1/run_20261123-112727/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e4_bas_lbfgsb_depth_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s2_e4_bas_depth/runs/depth_10_s4_a1 --sweep-context {\"sweep_id\": \"s2_e4_bas_depth\", \"run_id\": \"depth_10_s4\", \"candidate\": {\"name\": \"depth_10\", \"config\": \"configs/e4_bas_lbfgsb_depth_original.json\", \"flags\": [\"--depth\", \"10\"]}, \"repetition\": 4} --depth 10",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e4_bas_lbfgsb_depth_original.json",
+        "flags": [
+          "--depth",
+          "10"
+        ],
+        "name": "depth_10"
+      },
+      "config_path": "runs/depth_10_s4_a1/run_20261123-112728/config_snapshot.json",
+      "metrics_path": "runs/depth_10_s4_a1/run_20261123-112728/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/depth_10_s4_a1/run_20261123-112728",
+      "run_id": "depth_10_s4",
+      "run_log": "runs/depth_10_s4_a1/run_20261123-112728/run.log",
+      "run_status": "runs/depth_10_s4_a1/run_20261123-112728/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    }
+  ],
+  "schema_version": 1,
+  "selected_candidates": [],
+  "started_at": "2026-11-23T10:26:06Z",
+  "status": "COMPLETED",
+  "summary_path": "summary.json",
+  "sweep_id": "s2_e4_bas_depth"
+}

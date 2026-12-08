@@ -1,0 +1,171 @@
+"""Aggregate sweep results into the Phase 3 statistics report.
+
+Reads only structured ``metrics.json`` artifacts under a sweeps root and writes
+``statistics.json`` and ``statistics.md`` to the output directory.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy import stats
+
+# Single-run values quoted in the paper text (Fig. 4 discussion, Fig. 3b).
+PAPER_VALID_RATE = {
+    "adam_n2000": 0.886,
+    "adam_n20000": 0.924,
+    "adam_n20000_cmaes": None,
+}
+PAPER_BAS_EXACT_VALID_RATE = {"adam_exact": 0.954, "lbfgsb_exact": 0.999}
+PAPER_E5_FINAL_LOSS = 6.4e-4
+
+
+def collect_runs(sweep_dir: Path) -> dict[str, list[dict]]:
+    """Return metrics per candidate, one dict per completed run."""
+    summary = json.loads((sweep_dir / "summary.json").read_text())
+    by_candidate: dict[str, list[dict]] = {}
+    for run_metrics in sorted(sweep_dir.glob("runs/*/run_*/metrics.json")):
+        metrics = json.loads(run_metrics.read_text())
+        candidate = run_metrics.parents[1].name.rsplit("_s", 1)[0]
+        by_candidate.setdefault(candidate, []).append(metrics)
+    expected = sum(c["expected_runs"] for c in summary["candidates"])
+    observed = sum(len(v) for v in by_candidate.values())
+    if observed < expected:
+        raise ValueError(f"{sweep_dir}: {observed} runs found, {expected} planned")
+    return by_candidate
+
+
+def describe(values: list[float]) -> dict:
+    arr = np.asarray(values, dtype=float)
+    return {
+        "n": int(arr.size),
+        "mean": float(arr.mean()),
+        "std": float(arr.std(ddof=1)) if arr.size > 1 else 0.0,
+        "median": float(np.median(arr)),
+        "min": float(arr.min()),
+        "max": float(arr.max()),
+    }
+
+
+def candidate_table(runs: dict[str, list[dict]]) -> dict:
+    table = {}
+    for name, metrics_list in runs.items():
+        valid = [m["final"]["valid_rate"] for m in metrics_list]
+        mmd = [m["final"]["mmd_to_target"] for m in metrics_list]
+        table[name] = {
+            "valid_rate": describe(valid),
+            "mmd_to_target": describe(mmd),
+            "fraction_valid_above_0.95": float(np.mean(np.array(valid) > 0.95)),
+            "fraction_valid_above_0.99": float(np.mean(np.array(valid) > 0.99)),
+            "fraction_mmd_below_1e-5": float(np.mean(np.array(mmd) < 1e-5)),
+        }
+    return table
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sweeps-root", type=Path, required=True)
+    parser.add_argument("--out-dir", type=Path, required=True)
+    args = parser.parse_args()
+
+    report: dict = {}
+    for sweep in (
+        "s1_e2_bas_original",
+        "s1b_lbfgsb_many_inits",
+        "s1c_adam_exact_lr",
+        "s3_e3_bas_cmaes",
+    ):
+        report[sweep] = candidate_table(collect_runs(args.sweeps_root / sweep))
+
+    depth_runs = collect_runs(args.sweeps_root / "s2_e4_bas_depth")
+    report["s2_e4_bas_depth"] = candidate_table(depth_runs)
+    # Claim C6: MMD and KL track each other across the depth sweep.
+    all_runs = [m for runs in depth_runs.values() for m in runs]
+    mmd = [m["final"]["mmd_to_target"] for m in all_runs]
+    kl = [m["final"]["kl_target_to_model"] for m in all_runs]
+    rho, p_value = stats.spearmanr(mmd, kl)
+    report["c6_spearman_mmd_vs_kl_target_to_model"] = {
+        "rho": float(rho),
+        "p_value": float(p_value),
+        "n_runs": len(all_runs),
+    }
+    depth_means = {
+        int(name.split("_")[1]): report["s2_e4_bas_depth"][name]["mmd_to_target"][
+            "mean"
+        ]
+        for name in depth_runs
+    }
+    report["c5_depth_vs_mean_mmd_spearman"] = dict(
+        zip(
+            ("rho", "p_value"),
+            map(float, stats.spearmanr(list(depth_means), list(depth_means.values()))),
+        )
+    )
+
+    # Claim C3 / C4 quick comparison with the paper's single-run numbers.
+    report["paper_comparison_valid_rate"] = {
+        "paper_single_run": {
+            "adam_n2000": 0.886,
+            "adam_n20000": 0.924,
+            "adam_exact": 0.954,
+            "lbfgsb_exact": 0.999,
+        },
+        "reproduced_mean": {
+            **{
+                k: report["s1_e2_bas_original"][k]["valid_rate"]["mean"]
+                for k in report["s1_e2_bas_original"]
+            }
+        },
+    }
+
+    e5 = collect_runs(args.sweeps_root / "s4_e5_gaussian_mixture_lr")
+    report["s4_e5_gaussian_mixture_lr"] = {
+        name: {
+            "mmd_to_training": describe([m["final"]["mmd_to_training"] for m in ms]),
+            "mmd_to_validation": describe(
+                [m["final"]["mmd_to_validation"] for m in ms]
+            ),
+            "paper_final_loss": PAPER_E5_FINAL_LOSS,
+        }
+        for name, ms in e5.items()
+    }
+
+    args.out_dir.mkdir(parents=True, exist_ok=True)
+    (args.out_dir / "statistics.json").write_text(json.dumps(report, indent=2))
+    lines = ["# Phase 3 statistics (generated by utils/report_statistics.py)", ""]
+    for sweep, table in report.items():
+        if not sweep.startswith("s") or sweep.startswith("s4"):
+            continue
+        lines += [
+            f"## {sweep}",
+            "",
+            "| candidate | n | valid rate mean ± std | median | P(valid>0.95) | P(valid>0.99) | median MMD | P(MMD<1e-5) |",
+            "|---|---:|---|---:|---:|---:|---:|---:|",
+        ]
+        for name, row in sorted(table.items()):
+            v, m = row["valid_rate"], row["mmd_to_target"]
+            lines.append(
+                f"| {name} | {v['n']} | {v['mean']:.3f} ± {v['std']:.3f} | {v['median']:.3f} | "
+                f"{row['fraction_valid_above_0.95']:.2f} | {row['fraction_valid_above_0.99']:.2f} | "
+                f"{m['median']:.2e} | {row['fraction_mmd_below_1e-5']:.2f} |"
+            )
+        lines.append("")
+    lines += [
+        "## Claim checks",
+        "",
+        f"- C6 Spearman(MMD, KL target->model) over depth-sweep runs: {report['c6_spearman_mmd_vs_kl_target_to_model']}",
+        f"- C5 Spearman(depth, mean MMD): {report['c5_depth_vs_mean_mmd_spearman']}",
+        f"- E5 paper final loss {PAPER_E5_FINAL_LOSS:.1e}; reproduced mean MMD to training per lr:",
+    ]
+    for name, row in sorted(report["s4_e5_gaussian_mixture_lr"].items()):
+        lines.append(
+            f"  - {name}: {row['mmd_to_training']['mean']:.2e} ± {row['mmd_to_training']['std']:.1e}"
+        )
+    (args.out_dir / "statistics.md").write_text("\n".join(lines) + "\n")
+
+
+if __name__ == "__main__":
+    main()

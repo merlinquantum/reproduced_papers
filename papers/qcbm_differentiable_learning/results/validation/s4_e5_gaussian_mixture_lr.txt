@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each run dir of s4_e5_gaussian_mixture_lr> --sweep-dir outdir/sweeps/s4_e5_gaussian_mixture_lr/ --require-evaluation --require-training
+Logging validation passed: 15 run(s), 1 sweep(s).

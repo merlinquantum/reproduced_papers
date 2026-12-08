@@ -1,0 +1,32 @@
+{
+  "description": "Paper-setting overlay on defaults.json. E5 (claim C7): two-peak Gaussian mixture, 10 qubits, depth 10, 10^5 training samples, kernel bandwidths 0.25/10/1000, Adam, N=20000, 2000 steps. Adam lr 0.1 is an ASSUMPTION (not stated for this run). Kernel: plain sum of Gaussians (normalization 'sum'); chosen from paper-stated loss and gradient magnitudes.",
+  "experiment": {
+    "type": "train_qcbm",
+    "label": "e5_gaussian_mixture_adam_n20000",
+    "claims": [
+      "C7"
+    ]
+  },
+  "dataset": {
+    "name": "gaussian_mixture",
+    "num_qubits": 10,
+    "batch_size": 1024
+  },
+  "kernel": {
+    "bandwidths": [
+      0.25,
+      10.0,
+      1000.0
+    ],
+    "normalization": "sum"
+  },
+  "model": {
+    "depth": 10
+  },
+  "training": {
+    "optimizer": "adam",
+    "max_steps": 2000,
+    "learning_rate": 0.1,
+    "measurement_batch_size": 20000
+  }
+}

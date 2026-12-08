@@ -1,0 +1,27 @@
+2026-11-23T09:53:04Z [INFO] SWEEP_STARTED | sweep_id=s0_kernel_normalization_check | expected_runs=6 | workers=4 | commit=5e087d37b1 | dirty=True
+2026-11-23T09:53:04Z [INFO] SWEEP_PROGRESS | 0/6 runs completed · 0% done · time left unknown
+2026-11-23T09:53:04Z [INFO] CANDIDATE_STARTED | run_id=adam_exact_sum_s0 | seed=0
+2026-11-23T09:53:04Z [INFO] CANDIDATE_STARTED | run_id=adam_exact_sum_s1 | seed=1
+2026-11-23T09:53:04Z [INFO] CANDIDATE_STARTED | run_id=adam_exact_sum_s2 | seed=2
+2026-11-23T09:53:04Z [INFO] CANDIDATE_STARTED | run_id=adam_exact_mean_s0 | seed=0
+2026-11-23T09:53:04Z [INFO] SWEEP_PROGRESS | 0/6 runs completed · 0% done · time left unknown
+2026-11-23T09:53:04Z [INFO] SWEEP_PROGRESS | 0/6 runs completed · 0% done · time left unknown
+2026-11-23T09:53:04Z [INFO] SWEEP_PROGRESS | 0/6 runs completed · 0% done · time left unknown
+2026-11-23T09:53:04Z [INFO] SWEEP_PROGRESS | 0/6 runs completed · 0% done · time left unknown
+2026-11-23T09:53:20Z [INFO] SWEEP_PROGRESS | 1/6 runs completed · 17% done · about 2m left
+2026-11-23T09:53:20Z [INFO] CANDIDATE_COMPLETED | run_id=adam_exact_sum_s0 | metrics=runs/adam_exact_sum_s0_a1/run_20261123-105309/metrics.json
+2026-11-23T09:53:20Z [INFO] CANDIDATE_STARTED | run_id=adam_exact_mean_s1 | seed=1
+2026-11-23T09:53:20Z [INFO] SWEEP_PROGRESS | 1/6 runs completed · 17% done · about 2m left
+2026-11-23T09:53:20Z [INFO] SWEEP_PROGRESS | 2/6 runs completed · 33% done · about <1m left
+2026-11-23T09:53:20Z [INFO] CANDIDATE_COMPLETED | run_id=adam_exact_mean_s0 | metrics=runs/adam_exact_mean_s0_a1/run_20261123-105309/metrics.json
+2026-11-23T09:53:20Z [INFO] CANDIDATE_STARTED | run_id=adam_exact_mean_s2 | seed=2
+2026-11-23T09:53:20Z [INFO] SWEEP_PROGRESS | 2/6 runs completed · 33% done · about <1m left
+2026-11-23T09:53:20Z [INFO] SWEEP_PROGRESS | 3/6 runs completed · 50% done · about <1m left
+2026-11-23T09:53:20Z [INFO] CANDIDATE_COMPLETED | run_id=adam_exact_sum_s2 | metrics=runs/adam_exact_sum_s2_a1/run_20261123-105309/metrics.json
+2026-11-23T09:53:21Z [INFO] SWEEP_PROGRESS | 4/6 runs completed · 67% done · about <1m left
+2026-11-23T09:53:21Z [INFO] CANDIDATE_COMPLETED | run_id=adam_exact_sum_s1 | metrics=runs/adam_exact_sum_s1_a1/run_20261123-105309/metrics.json
+2026-11-23T09:53:32Z [INFO] SWEEP_PROGRESS | 5/6 runs completed · 83% done · about <1m left
+2026-11-23T09:53:32Z [INFO] CANDIDATE_COMPLETED | run_id=adam_exact_mean_s1 | metrics=runs/adam_exact_mean_s1_a1/run_20261123-105324/metrics.json
+2026-11-23T09:53:32Z [INFO] SWEEP_PROGRESS | 6/6 runs completed · 100% done · about <1m left
+2026-11-23T09:53:32Z [INFO] CANDIDATE_COMPLETED | run_id=adam_exact_mean_s2 | metrics=runs/adam_exact_mean_s2_a1/run_20261123-105324/metrics.json
+2026-11-23T09:53:32Z [INFO] SWEEP_COMPLETED | summary=summary.json | selected=[]

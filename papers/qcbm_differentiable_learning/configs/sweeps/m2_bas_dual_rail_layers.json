@@ -1,0 +1,41 @@
+{
+  "sweep_id": "m2_bas_dual_rail_layers",
+  "purpose": "Phase 4 adaptation of E4: number of stacked interferometers 2 and 3 (1 is in m1 lbfgsb_exact), L-BFGS-B exact, 3x3 BAS.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "layers_2",
+      "config": "configs/m1_bas_dual_rail_lbfgsb_exact_merlin.json",
+      "flags": [
+        "--depth",
+        "2"
+      ]
+    },
+    {
+      "name": "layers_3",
+      "config": "configs/m1_bas_dual_rail_lbfgsb_exact_merlin.json",
+      "flags": [
+        "--depth",
+        "3"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": false
+  }
+}

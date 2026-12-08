@@ -1,0 +1,98 @@
+{
+  "sweep_id": "p5_tune_rbm_bas_h27",
+  "purpose": "Phase 5 RBM tuning (bas, 27 hidden units): lr x Adam beta1, 2000 steps, seeds 5-7; selection on mean final.mmd_to_training.",
+  "workers": 4,
+  "seeds": [
+    5,
+    6,
+    7
+  ],
+  "candidates": [
+    {
+      "name": "lr0.001_b0.0",
+      "config": "configs/e9_bas_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.001",
+        "--rbm-beta1",
+        "0.0"
+      ]
+    },
+    {
+      "name": "lr0.001_b0.9",
+      "config": "configs/e9_bas_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.001",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    },
+    {
+      "name": "lr0.01_b0.0",
+      "config": "configs/e9_bas_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.01",
+        "--rbm-beta1",
+        "0.0"
+      ]
+    },
+    {
+      "name": "lr0.01_b0.9",
+      "config": "configs/e9_bas_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.01",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    },
+    {
+      "name": "lr0.1_b0.0",
+      "config": "configs/e9_bas_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.1",
+        "--rbm-beta1",
+        "0.0"
+      ]
+    },
+    {
+      "name": "lr0.1_b0.9",
+      "config": "configs/e9_bas_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.1",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate"
+  ],
+  "selection": {
+    "select": true,
+    "metric": "final.mmd_to_training",
+    "direction": "minimize",
+    "split": "training",
+    "relative_tie_tolerance": 0.05
+  }
+}

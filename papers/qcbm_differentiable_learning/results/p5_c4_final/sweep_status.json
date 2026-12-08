@@ -1,0 +1,718 @@
+{
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "3e8edb40facc68c52d898baaa066b85c5d4278e3c9d7bc1c3e3370598b1cca0b"
+  },
+  "completed_at": "2026-11-23T15:25:42Z",
+  "error": null,
+  "expected_runs": 20,
+  "runs": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n2000_s0_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n2000_s0\", \"candidate\": {\"name\": \"adam_n2000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 0} --lr 0.1 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "adam_n2000"
+      },
+      "config_path": "runs/adam_n2000_s0_a1/run_20261123-153757/config_snapshot.json",
+      "metrics_path": "runs/adam_n2000_s0_a1/run_20261123-153757/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/adam_n2000_s0_a1/run_20261123-153757",
+      "run_id": "adam_n2000_s0",
+      "run_log": "runs/adam_n2000_s0_a1/run_20261123-153757/run.log",
+      "run_status": "runs/adam_n2000_s0_a1/run_20261123-153757/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n2000_s1_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n2000_s1\", \"candidate\": {\"name\": \"adam_n2000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 1} --lr 0.1 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "adam_n2000"
+      },
+      "config_path": "runs/adam_n2000_s1_a1/run_20261123-153757/config_snapshot.json",
+      "metrics_path": "runs/adam_n2000_s1_a1/run_20261123-153757/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/adam_n2000_s1_a1/run_20261123-153757",
+      "run_id": "adam_n2000_s1",
+      "run_log": "runs/adam_n2000_s1_a1/run_20261123-153757/run.log",
+      "run_status": "runs/adam_n2000_s1_a1/run_20261123-153757/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n2000_s2_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n2000_s2\", \"candidate\": {\"name\": \"adam_n2000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 2} --lr 0.1 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "adam_n2000"
+      },
+      "config_path": "runs/adam_n2000_s2_a1/run_20261123-153757/config_snapshot.json",
+      "metrics_path": "runs/adam_n2000_s2_a1/run_20261123-153757/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/adam_n2000_s2_a1/run_20261123-153757",
+      "run_id": "adam_n2000_s2",
+      "run_log": "runs/adam_n2000_s2_a1/run_20261123-153757/run.log",
+      "run_status": "runs/adam_n2000_s2_a1/run_20261123-153757/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n2000_s3_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n2000_s3\", \"candidate\": {\"name\": \"adam_n2000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 3} --lr 0.1 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "adam_n2000"
+      },
+      "config_path": "runs/adam_n2000_s3_a1/run_20261123-153757/config_snapshot.json",
+      "metrics_path": "runs/adam_n2000_s3_a1/run_20261123-153757/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/adam_n2000_s3_a1/run_20261123-153757",
+      "run_id": "adam_n2000_s3",
+      "run_log": "runs/adam_n2000_s3_a1/run_20261123-153757/run.log",
+      "run_status": "runs/adam_n2000_s3_a1/run_20261123-153757/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n2000_s4_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n2000_s4\", \"candidate\": {\"name\": \"adam_n2000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 4} --lr 0.1 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "adam_n2000"
+      },
+      "config_path": "runs/adam_n2000_s4_a1/run_20261123-154724/config_snapshot.json",
+      "metrics_path": "runs/adam_n2000_s4_a1/run_20261123-154724/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/adam_n2000_s4_a1/run_20261123-154724",
+      "run_id": "adam_n2000_s4",
+      "run_log": "runs/adam_n2000_s4_a1/run_20261123-154724/run.log",
+      "run_status": "runs/adam_n2000_s4_a1/run_20261123-154724/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n2000_s0_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n2000_s0\", \"candidate\": {\"name\": \"cmaes_n2000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 0} --cmaes-sigma 1.0 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "cmaes_n2000"
+      },
+      "config_path": "runs/cmaes_n2000_s0_a1/run_20261123-154724/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n2000_s0_a1/run_20261123-154724/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n2000_s0_a1/run_20261123-154724",
+      "run_id": "cmaes_n2000_s0",
+      "run_log": "runs/cmaes_n2000_s0_a1/run_20261123-154724/run.log",
+      "run_status": "runs/cmaes_n2000_s0_a1/run_20261123-154724/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n2000_s1_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n2000_s1\", \"candidate\": {\"name\": \"cmaes_n2000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 1} --cmaes-sigma 1.0 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "cmaes_n2000"
+      },
+      "config_path": "runs/cmaes_n2000_s1_a1/run_20261123-154724/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n2000_s1_a1/run_20261123-154724/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n2000_s1_a1/run_20261123-154724",
+      "run_id": "cmaes_n2000_s1",
+      "run_log": "runs/cmaes_n2000_s1_a1/run_20261123-154724/run.log",
+      "run_status": "runs/cmaes_n2000_s1_a1/run_20261123-154724/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n2000_s2_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n2000_s2\", \"candidate\": {\"name\": \"cmaes_n2000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 2} --cmaes-sigma 1.0 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "cmaes_n2000"
+      },
+      "config_path": "runs/cmaes_n2000_s2_a1/run_20261123-154724/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n2000_s2_a1/run_20261123-154724/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n2000_s2_a1/run_20261123-154724",
+      "run_id": "cmaes_n2000_s2",
+      "run_log": "runs/cmaes_n2000_s2_a1/run_20261123-154724/run.log",
+      "run_status": "runs/cmaes_n2000_s2_a1/run_20261123-154724/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n2000_s3_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n2000_s3\", \"candidate\": {\"name\": \"cmaes_n2000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 3} --cmaes-sigma 1.0 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "cmaes_n2000"
+      },
+      "config_path": "runs/cmaes_n2000_s3_a1/run_20261123-155544/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n2000_s3_a1/run_20261123-155544/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n2000_s3_a1/run_20261123-155544",
+      "run_id": "cmaes_n2000_s3",
+      "run_log": "runs/cmaes_n2000_s3_a1/run_20261123-155544/run.log",
+      "run_status": "runs/cmaes_n2000_s3_a1/run_20261123-155544/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n2000_s4_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n2000_s4\", \"candidate\": {\"name\": \"cmaes_n2000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"2000\"]}, \"repetition\": 4} --cmaes-sigma 1.0 --measurement-batch-size 2000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "2000"
+        ],
+        "name": "cmaes_n2000"
+      },
+      "config_path": "runs/cmaes_n2000_s4_a1/run_20261123-155544/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n2000_s4_a1/run_20261123-155544/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n2000_s4_a1/run_20261123-155544",
+      "run_id": "cmaes_n2000_s4",
+      "run_log": "runs/cmaes_n2000_s4_a1/run_20261123-155544/run.log",
+      "run_status": "runs/cmaes_n2000_s4_a1/run_20261123-155544/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n20000_s0_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n20000_s0\", \"candidate\": {\"name\": \"adam_n20000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 0} --lr 0.1 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "adam_n20000"
+      },
+      "config_path": "runs/adam_n20000_s0_a1/run_20261123-155546/config_snapshot.json",
+      "metrics_path": "runs/adam_n20000_s0_a1/run_20261123-155546/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/adam_n20000_s0_a1/run_20261123-155546",
+      "run_id": "adam_n20000_s0",
+      "run_log": "runs/adam_n20000_s0_a1/run_20261123-155546/run.log",
+      "run_status": "runs/adam_n20000_s0_a1/run_20261123-155546/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n20000_s1_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n20000_s1\", \"candidate\": {\"name\": \"adam_n20000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 1} --lr 0.1 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "adam_n20000"
+      },
+      "config_path": "runs/adam_n20000_s1_a1/run_20261123-155652/config_snapshot.json",
+      "metrics_path": "runs/adam_n20000_s1_a1/run_20261123-155652/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/adam_n20000_s1_a1/run_20261123-155652",
+      "run_id": "adam_n20000_s1",
+      "run_log": "runs/adam_n20000_s1_a1/run_20261123-155652/run.log",
+      "run_status": "runs/adam_n20000_s1_a1/run_20261123-155652/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n20000_s2_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n20000_s2\", \"candidate\": {\"name\": \"adam_n20000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 2} --lr 0.1 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "adam_n20000"
+      },
+      "config_path": "runs/adam_n20000_s2_a1/run_20261123-160436/config_snapshot.json",
+      "metrics_path": "runs/adam_n20000_s2_a1/run_20261123-160436/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/adam_n20000_s2_a1/run_20261123-160436",
+      "run_id": "adam_n20000_s2",
+      "run_log": "runs/adam_n20000_s2_a1/run_20261123-160436/run.log",
+      "run_status": "runs/adam_n20000_s2_a1/run_20261123-160436/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n20000_s3_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n20000_s3\", \"candidate\": {\"name\": \"adam_n20000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 3} --lr 0.1 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "adam_n20000"
+      },
+      "config_path": "runs/adam_n20000_s3_a1/run_20261123-160436/config_snapshot.json",
+      "metrics_path": "runs/adam_n20000_s3_a1/run_20261123-160436/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/adam_n20000_s3_a1/run_20261123-160436",
+      "run_id": "adam_n20000_s3",
+      "run_log": "runs/adam_n20000_s3_a1/run_20261123-160436/run.log",
+      "run_status": "runs/adam_n20000_s3_a1/run_20261123-160436/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/adam_n20000_s4_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"adam_n20000_s4\", \"candidate\": {\"name\": \"adam_n20000\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 4} --lr 0.1 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "adam_n20000"
+      },
+      "config_path": "runs/adam_n20000_s4_a1/run_20261123-160517/config_snapshot.json",
+      "metrics_path": "runs/adam_n20000_s4_a1/run_20261123-160517/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/adam_n20000_s4_a1/run_20261123-160517",
+      "run_id": "adam_n20000_s4",
+      "run_log": "runs/adam_n20000_s4_a1/run_20261123-160517/run.log",
+      "run_status": "runs/adam_n20000_s4_a1/run_20261123-160517/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n20000_s0_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n20000_s0\", \"candidate\": {\"name\": \"cmaes_n20000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 0} --cmaes-sigma 1.0 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "cmaes_n20000"
+      },
+      "config_path": "runs/cmaes_n20000_s0_a1/run_20261123-160615/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n20000_s0_a1/run_20261123-160615/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n20000_s0_a1/run_20261123-160615",
+      "run_id": "cmaes_n20000_s0",
+      "run_log": "runs/cmaes_n20000_s0_a1/run_20261123-160615/run.log",
+      "run_status": "runs/cmaes_n20000_s0_a1/run_20261123-160615/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n20000_s1_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n20000_s1\", \"candidate\": {\"name\": \"cmaes_n20000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 1} --cmaes-sigma 1.0 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "cmaes_n20000"
+      },
+      "config_path": "runs/cmaes_n20000_s1_a1/run_20261123-161424/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n20000_s1_a1/run_20261123-161424/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n20000_s1_a1/run_20261123-161424",
+      "run_id": "cmaes_n20000_s1",
+      "run_log": "runs/cmaes_n20000_s1_a1/run_20261123-161424/run.log",
+      "run_status": "runs/cmaes_n20000_s1_a1/run_20261123-161424/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n20000_s2_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n20000_s2\", \"candidate\": {\"name\": \"cmaes_n20000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 2} --cmaes-sigma 1.0 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "cmaes_n20000"
+      },
+      "config_path": "runs/cmaes_n20000_s2_a1/run_20261123-161427/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n20000_s2_a1/run_20261123-161427/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n20000_s2_a1/run_20261123-161427",
+      "run_id": "cmaes_n20000_s2",
+      "run_log": "runs/cmaes_n20000_s2_a1/run_20261123-161427/run.log",
+      "run_status": "runs/cmaes_n20000_s2_a1/run_20261123-161427/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n20000_s3_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n20000_s3\", \"candidate\": {\"name\": \"cmaes_n20000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 3} --cmaes-sigma 1.0 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "cmaes_n20000"
+      },
+      "config_path": "runs/cmaes_n20000_s3_a1/run_20261123-161506/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n20000_s3_a1/run_20261123-161506/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n20000_s3_a1/run_20261123-161506",
+      "run_id": "cmaes_n20000_s3",
+      "run_log": "runs/cmaes_n20000_s3_a1/run_20261123-161506/run.log",
+      "run_status": "runs/cmaes_n20000_s3_a1/run_20261123-161506/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e3_bas_cmaes_n2000_original.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_c4_final/runs/cmaes_n20000_s4_a1 --sweep-context {\"sweep_id\": \"p5_c4_final\", \"run_id\": \"cmaes_n20000_s4\", \"candidate\": {\"name\": \"cmaes_n20000\", \"config\": \"configs/e3_bas_cmaes_n2000_original.json\", \"flags\": [\"--cmaes-sigma\", \"1.0\", \"--measurement-batch-size\", \"20000\"]}, \"repetition\": 4} --cmaes-sigma 1.0 --measurement-batch-size 20000",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e3_bas_cmaes_n2000_original.json",
+        "flags": [
+          "--cmaes-sigma",
+          "1.0",
+          "--measurement-batch-size",
+          "20000"
+        ],
+        "name": "cmaes_n20000"
+      },
+      "config_path": "runs/cmaes_n20000_s4_a1/run_20261123-161523/config_snapshot.json",
+      "metrics_path": "runs/cmaes_n20000_s4_a1/run_20261123-161523/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/cmaes_n20000_s4_a1/run_20261123-161523",
+      "run_id": "cmaes_n20000_s4",
+      "run_log": "runs/cmaes_n20000_s4_a1/run_20261123-161523/run.log",
+      "run_status": "runs/cmaes_n20000_s4_a1/run_20261123-161523/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    }
+  ],
+  "schema_version": 1,
+  "selected_candidates": [],
+  "started_at": "2026-11-23T14:37:53Z",
+  "status": "COMPLETED",
+  "summary_path": "summary.json",
+  "sweep_id": "p5_c4_final"
+}

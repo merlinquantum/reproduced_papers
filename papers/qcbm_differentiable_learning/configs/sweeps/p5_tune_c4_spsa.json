@@ -1,0 +1,61 @@
+{
+  "sweep_id": "p5_tune_c4_spsa",
+  "purpose": "Phase 5 partial SPSA arm tuning: gain a grid, perturbation 0.1, 27950 steps (10% of the matched budget), N=2000, seed 5.",
+  "workers": 4,
+  "seeds": [
+    5
+  ],
+  "candidates": [
+    {
+      "name": "a_0.03",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": [
+        "--optimizer",
+        "spsa",
+        "--max-steps",
+        "27950",
+        "--lr",
+        "0.03"
+      ]
+    },
+    {
+      "name": "a_0.1",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": [
+        "--optimizer",
+        "spsa",
+        "--max-steps",
+        "27950",
+        "--lr",
+        "0.1"
+      ]
+    },
+    {
+      "name": "a_0.3",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": [
+        "--optimizer",
+        "spsa",
+        "--max-steps",
+        "27950",
+        "--lr",
+        "0.3"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": true,
+    "metric": "final.mmd_to_target",
+    "direction": "minimize",
+    "split": "training",
+    "relative_tie_tolerance": 0.05
+  }
+}

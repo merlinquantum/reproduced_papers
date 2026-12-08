@@ -1,0 +1,258 @@
+{
+  "candidates": [
+    {
+      "candidate": "rbm_h27",
+      "expected_runs": 5,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": 0.0014963569405379766,
+          "mean": 0.0014203747502678774,
+          "min": 0.001322234468326973,
+          "per_seed": [
+            0.0014828731311499522,
+            0.001381116723364744,
+            0.0014963569405379766,
+            0.001322234468326973,
+            0.0014192924879597414
+          ],
+          "std": 7.220321973186763e-05
+        },
+        "final.mmd_to_target": {
+          "max": 7.48351794865631e-05,
+          "mean": 1.912441888013505e-05,
+          "min": 4.1411869881639984e-07,
+          "per_seed": [
+            1.8995177482029334e-06,
+            4.1411869881639984e-07,
+            7.48351794865631e-05,
+            1.5792820690814875e-05,
+            2.680457776277948e-06
+          ],
+          "std": 3.17488771553691e-05
+        },
+        "final.mmd_to_training": {
+          "max": 7.48351794865631e-05,
+          "mean": 1.912441888013505e-05,
+          "min": 4.1411869881639984e-07,
+          "per_seed": [
+            1.8995177482029334e-06,
+            4.1411869881639984e-07,
+            7.48351794865631e-05,
+            1.5792820690814875e-05,
+            2.680457776277948e-06
+          ],
+          "std": 3.17488771553691e-05
+        },
+        "final.total_variation": {
+          "max": 0.0071952807106132,
+          "mean": 0.0031371539017266575,
+          "min": 0.00141149879364692,
+          "per_seed": [
+            0.0017092729214364267,
+            0.00141149879364692,
+            0.0071952807106132,
+            0.0034224415177302805,
+            0.0019472755652064587
+          ],
+          "std": 0.002396994071878624
+        },
+        "final.valid_rate": {
+          "max": 0.9987024210010327,
+          "mean": 0.9986115687407547,
+          "min": 0.9985201924826146,
+          "per_seed": [
+            0.9985201924826146,
+            0.9986201548805939,
+            0.9986299427281259,
+            0.9987024210010327,
+            0.998585132611407
+          ],
+          "std": 6.6546878013637e-05
+        }
+      },
+      "status": "COMPLETE",
+      "successful_runs": 5
+    },
+    {
+      "candidate": "rbm_h30",
+      "expected_runs": 5,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": 0.0015529843666908915,
+          "mean": 0.001407370492713501,
+          "min": 0.0013397563455649648,
+          "per_seed": [
+            0.0015529843666908915,
+            0.0013397563455649648,
+            0.0014067247383420661,
+            0.0013807020817378213,
+            0.001356684931231762
+          ],
+          "std": 8.522869304806099e-05
+        },
+        "final.mmd_to_target": {
+          "max": 0.00020913988435142098,
+          "mean": 8.018202409018862e-05,
+          "min": 5.41292854261129e-06,
+          "per_seed": [
+            0.00020913988435142098,
+            5.41292854261129e-06,
+            0.0001205749088187558,
+            5.958406083307983e-05,
+            6.198337905075232e-06
+          ],
+          "std": 8.624093346655656e-05
+        },
+        "final.mmd_to_training": {
+          "max": 0.00020913988435142098,
+          "mean": 8.018202409018862e-05,
+          "min": 5.41292854261129e-06,
+          "per_seed": [
+            0.00020913988435142098,
+            5.41292854261129e-06,
+            0.0001205749088187558,
+            5.958406083307983e-05,
+            6.198337905075232e-06
+          ],
+          "std": 8.624093346655656e-05
+        },
+        "final.total_variation": {
+          "max": 0.010349017849580644,
+          "mean": 0.006084643092392285,
+          "min": 0.0024737430690051575,
+          "per_seed": [
+            0.010349017849580644,
+            0.0025045803726947754,
+            0.008634210283526263,
+            0.0064616638871545845,
+            0.0024737430690051575
+          ],
+          "std": 0.0035595918890864568
+        },
+        "final.valid_rate": {
+          "max": 0.998791918337998,
+          "mean": 0.9987241181504917,
+          "min": 0.9986535945521007,
+          "per_seed": [
+            0.9987887527574277,
+            0.9986694250038185,
+            0.998791918337998,
+            0.9987169001011136,
+            0.9986535945521007
+          ],
+          "std": 6.47910416252115e-05
+        }
+      },
+      "status": "COMPLETE",
+      "successful_runs": 5
+    },
+    {
+      "candidate": "independent_marginal",
+      "expected_runs": 5,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        },
+        "final.mmd_to_target": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        },
+        "final.mmd_to_training": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        },
+        "final.total_variation": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        },
+        "final.valid_rate": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        }
+      },
+      "status": "PARTIAL",
+      "successful_runs": 0
+    },
+    {
+      "candidate": "uniform",
+      "expected_runs": 5,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        },
+        "final.mmd_to_target": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        },
+        "final.mmd_to_training": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        },
+        "final.total_variation": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        },
+        "final.valid_rate": {
+          "max": null,
+          "mean": NaN,
+          "min": null,
+          "per_seed": [],
+          "std": NaN
+        }
+      },
+      "status": "PARTIAL",
+      "successful_runs": 0
+    }
+  ],
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "3e8edb40facc68c52d898baaa066b85c5d4278e3c9d7bc1c3e3370598b1cca0b"
+  },
+  "completed_runs": 10,
+  "coverage": "PARTIAL SWEEP",
+  "planned_runs": 20,
+  "purpose": "Classical baselines on bas: tuned RBMs matched to the qubit circuit and to the MerLin circuit by parameter count, independent marginals and uniform sampler.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selected_candidates": [],
+  "selection_note": "",
+  "selection_rule": {
+    "select": false
+  },
+  "sweep_id": "p5_e9_bas"
+}
