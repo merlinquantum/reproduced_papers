@@ -26,9 +26,9 @@ def test_config_builds_every_grid_point(config_path):
     if cfg["backend"] == PHOTONIC_BACKEND:
         specs = photonic_grid_specs(cfg)
         assert specs, "empty experiment grid"
-        assert config_path.stem.endswith(
-            "_merlin"
-        ), "MerLin configs carry the _merlin suffix"
+        assert config_path.stem.endswith("_merlin"), (
+            "MerLin configs carry the _merlin suffix"
+        )
         for spec in specs:
             if spec.template not in REFERENCE_TEMPLATES:
                 build_photonic_circuit(spec.template, spec.n_modes, spec.layers)
