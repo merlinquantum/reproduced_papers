@@ -113,7 +113,7 @@ papers/adaptive_linear_optics_qml/
 |   `-- experiment_logging.py
 |-- tests/                   59 tests (formulas, estimators, MerLin, Algorithms 2-5 checks, CLI, runtime)
 |-- utils/                   summaries, plots, cost comparison (read run artifacts)
-|-- results/                 curated tables and figures (README figures)
+|-- results/                 curated tables and figures (README figures); runs/ holds the stored runs the notebook reads
 |-- outdir/                  raw runs (gitignored)
 `-- INSIGHTS.md             durable lessons from the reproduction
 ```
@@ -156,7 +156,8 @@ python implementation.py --paper adaptive_linear_optics_qml --config configs/svm
 
 Each run writes `outdir/run_YYYYMMDD-HHMMSS/` with `run.log`,
 `run_status.json`, `config_snapshot.json` and `metrics.json` (per-instance
-`records` and a `summary`). To regenerate the curated tables and figures from
+`records` and a `summary`). Copies of the stored runs that the notebook
+reads are kept in `results/runs/<experiment>/`. To regenerate the curated tables and figures from
 run directories, run these from the paper folder (each docstring gives the
 exact arguments):
 
@@ -259,7 +260,7 @@ must hold for **any** feature map, and random adaptive devices can falsify
 those properties. This extension is labelled as such: it trains nothing and
 makes no accuracy claim. 15 instances: (m, n, k) in {(5,3,1), (6,3,2),
 (6,4,2)}, 5 seeds each. Run
-`outdir/extension/svm_theory/run_20261106-100129`; code `lib/svm_checks.py`.
+`results/runs/svm_theory/`; code `lib/svm_checks.py`.
 
 | Check | Question | Result | Verdict |
 |---|---|---|---|

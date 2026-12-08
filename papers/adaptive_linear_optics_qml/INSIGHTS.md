@@ -130,4 +130,4 @@ Durable observations from reproducing Chabaud, Markham & Sohbi (Quantum 5,
   that the conditioning on the heralding outcome and its normalisation appear
   in *every* formula, not just in the simulation.
 - Evidence: `configs/svm_theory.json`, run
-  `outdir/extension/svm_theory/run_20261106-100129`; `lib/svm_checks.py`.
+  `results/runs/svm_theory/`; `lib/svm_checks.py`.
