@@ -1,6 +1,6 @@
 """Analysis and figures of the Phase 04 MerLin adaptation (photonic-native descriptors).
 
-Evaluates the hypotheses H1-H6 declared in LOG.md ("Phase 4 Adaptation Plan")
+Evaluates the hypotheses H1-H6 declared in the Phase 4 adaptation plan
 before the runs, from the structured ``metrics.json`` of photonic runs. All
 results are simulated with an ideal (lossless, noiseless) MerLin simulator.
 """
@@ -87,7 +87,7 @@ def scope_text(metrics: dict) -> str:
 
 
 def evaluate_hypotheses(metrics: dict, sample_size_metrics: dict | None = None) -> dict:
-    """Evaluate H1-H5 (and H6 when ``sample_size_metrics`` is given) as declared in LOG.md.
+    """Evaluate H1-H5 (and H6 when ``sample_size_metrics`` is given) as declared before the runs.
 
     Parameters
     ----------

@@ -248,7 +248,7 @@ def main() -> None:
         ["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True
     ).stdout.strip()
     result = {
-        "protocol": "LOG.md, Phase 5 Comparison Plan (frozen 2026-12-03T14:19:32+01:00)",
+        "protocol": "Phase 5 Comparison Plan (frozen 2026-12-03T14:19:32+01:00)",
         "code_commit": commit,
         "working_tree": "dirty (paper folder uncommitted)",
         "command": "python utils/fair_comparison.py "

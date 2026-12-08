@@ -184,7 +184,7 @@ def entanglement_power_variant(
     ``power = 1`` is the Meyer-Wallach ``Q``. ``power = 1/2`` averages the
     single-qubit I-concurrences ``sqrt(2 (1 - tr rho_k^2))``. Phase 03 found the
     paper's reported entangling capabilities (Table II/III, Fig. 4) agree with
-    ``power`` of about 0.5-0.6 rather than 1 (see LOG.md, gap diagnosis).
+    ``power`` of about 0.5-0.6 rather than 1 (see the README, entangling-capability gap diagnosis).
     """
     return (single_qubit_linear_entropies(states, n_qubits) ** power).mean(dim=1)
 

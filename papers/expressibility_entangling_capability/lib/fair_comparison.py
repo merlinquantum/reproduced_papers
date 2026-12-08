@@ -1,6 +1,6 @@
 """Phase 05 fair comparison: matched controls for the paper's comparative claims.
 
-Implements the protocol frozen in LOG.md ("Phase 5 Comparison Plan"):
+Implements the Phase 5 comparison protocol, frozen before the analysis:
 
 - cost-matched view of expressibility (Phase 1 cost-confound control) on the
   E10 grid: Pareto fronts against two-qubit gate count and parameter count,

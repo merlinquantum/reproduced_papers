@@ -313,7 +313,7 @@ classical ML baseline does not apply. Its own controls are already matched and w
 - the nearest-neighbour topology at an equal gate count;
 - the Haar references.
 
-The baseline state is therefore FAIR_AND_REPRODUCED. The protocol was frozen in `LOG.md`
+The baseline state is therefore FAIR_AND_REPRODUCED. The protocol was frozen
 before the analysis. Tie rule: two means differ only if the gap exceeds
 `2·sqrt(std_a² + std_b²)` over 5 seeds. Output: `results/fair_comparison.json` and
 `results/fair_comparison.png`.
