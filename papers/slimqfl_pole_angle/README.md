@@ -3,16 +3,17 @@
 **Status: complete through Phase 7.** All runs are simulated. Phases 1-7 passed their audits; the scientific walkthrough is in [`notebook.ipynb`](notebook.ipynb). The evidence:
 - 450 Phase 3 reproduction runs;
 - 60 Phase 4 MerLin runs;
-- 114 Phase 5 tuning and comparison runs.
+- 114 Phase 5 tuning and comparison runs;
+- 142 encoder-layout check runs (2026-12-08; see below).
 
 **Verdict.** The paper's central accuracy claims are not reproduced:
 - **C1** (SlimQFL is more robust to a bad channel) is **unresolved**.
 - **C2 and C3** (SlimQFL is best in every condition; QNN FL beats Classical FL) are **unsupported**.
 - **C4** (pole-only training works) and the **Fig. 7 trends** are **supported**.
 
-A 68-parameter logistic regression beats every quantum model by about 25 points.
+A 68-parameter logistic regression beats every quantum model by about 25 points with our encoder layout, and by 14-16 points with torchquantum's.
 
-**Update 2026-12-08.** Our encoder turned out to be the transpose of torchquantum's `4x4_ryzxy`. With torchquantum's layout, SlimQFL reaches 71 % at −40 dB instead of 60 %, close to the paper's ~75 %. The claim verdicts above were derived with our layout (see Limitations).
+**Update 2026-12-08.** Our encoder turned out to be the transpose of torchquantum's `4x4_ryzxy`. With torchquantum's layout, SlimQFL reaches 71 % at −40 dB instead of 60 %, close to the paper's ~75 %. We then reran the channel sweep, the severe-outage cell, the ideal-channel controls and the tuned comparison with torchquantum's layout and applied the same rules ([`results/column_layout_verdicts.md`](results/column_layout_verdicts.md)). Every QSNN gains 10-11 pp, but no comparison moves in the paper's favour. C2-C5 keep their verdicts. **C1 becomes unsupported**: the one positive cell under our layout (u_whole 9, per-group) is inconclusive under torchquantum's. The gap to the tuned logistic regression shrinks from about 25 to 14-16 pp and stays negative in 5/5 seeds.
 
 ## Reference and Attribution
 
@@ -323,7 +324,7 @@ Its edge then equals what pole-only training gives: at u_whole 10, per-group Sli
 
 At 4×4 the task is separable by mean brightness alone: a single threshold reaches 99.95 %.
 
-**Sweeps.** Each summary in [`results/sweeps/`](results/sweeps/) lists every candidate, the successful/expected run counts, mean, std and status. All 15 evidence sweeps are `COMPLETE SWEEP` with no failed attempts:
+**Sweeps.** Each summary in [`results/sweeps/`](results/sweeps/) lists every candidate, the successful/expected run counts, mean, std and status. All 23 sweeps (766 runs) are `COMPLETE SWEEP` with no failed attempts:
 
 | Sweep | Runs |
 |---|---:|
@@ -337,6 +338,12 @@ At 4×4 the task is separable by mean brightness alone: a single threshold reach
 | `merlin_e1` | 60 |
 | tuning (6 sweeps) | 54 |
 | `p5_tuned_e1` | 60 |
+| `e1_column_layout` (column layout) | 10 |
+| `col_e1_channel` (column layout) | 40 |
+| `col_s2_severe` (column layout) | 15 |
+| `col_a1_ideal` (column layout) | 20 |
+| column-layout tuning (3 sweeps) | 27 |
+| `col_p5_tuned` (column layout) | 30 |
 
 The tuning sweeps are the only sweeps with a selection rule: validation, maximised, tie tolerance 0.005. All other sweeps report results without selecting a candidate.
 
@@ -344,8 +351,8 @@ The tuning sweeps are the only sweeps with a selection rule: validation, maximis
 
 | Claim | Verdict |
 |---|---|
-| C1: channel robustness | **Unresolved.** The sign depends on the threshold and the aggregation rule, and appears only in the severe-outage, per-group regime. A classical slimmable MLP gains the same robustness margin, so the effect belongs to the transmission scheme, not the QNN. |
-| C2: best in every condition (+11.7 %) | **Unsupported.** SlimQFL ties Vanilla QFL and trails the tuned classical models by 20-25 pp. |
+| C1: channel robustness | **Unresolved with our row layout; unsupported with torchquantum's column layout.** Row layout: the sign depends on the threshold and the aggregation rule, and appears only in the severe-outage, per-group regime (+6.8 pp [+0.8, +12.7]). A classical slimmable MLP gains the same robustness margin, so the effect belongs to the transmission scheme, not the QNN. Column layout: that cell is +3.1 pp [−6.3, +12.5] (inconclusive) and every other cell is a tie. |
+| C2: best in every condition (+11.7 %) | **Unsupported.** SlimQFL ties Vanilla QFL and trails the tuned classical models by 20-25 pp (row layout) or the tuned logistic regression by 14-16 pp (column layout). |
 | C3: QNN FL beats Classical FL at equal parameters | **Unsupported** with equal tuning (see Fair Baselines). |
 | C4: pole-only training learns | **Supported.** 33.6 %, above the 25.6 % untrained floor and below the full models. |
 | C5: pole-then-angle training beats angle-only | **Not supported.** With every message received, SlimQFL − Vanilla QFL = +0.7 pp [−1.8, +3.1]. |
@@ -473,12 +480,13 @@ These settings apply to every `merlin_e1` run.
 - **Our primary encoder is transposed relative to torchquantum's, and that explains the accuracy-level gap.**
   - Our encoder gives qubit q image **row** q. torchquantum's `4x4_ryzxy`, the library the authors used, gives wire q image **column** q. We described ours as torchquantum's until 2026-12-08. Every result in this README except the check below uses the row layout.
   - Predeclared check `e1_column_layout` (2026-12-08; −40 dB, lr 0.01, seeds 0-4, paired): with the column layout, SlimQFL rises from 60.3 % to **71.3 ± 0.8 %** (+10.9 pp [+8.5, +13.4], 5/5 seeds) and Vanilla QFL from 59.7 % to **69.5 ± 1.4 %** (+9.8 pp [+7.2, +12.4], 5/5). This matches the independent reproduction `papers/slim_qfl` (69.1 / 68.4 %, column layout) and comes within about 4-6 pp of the paper's ~75 %. Summary: [`results/sweeps/e1_column_layout_summary.md`](results/sweeps/e1_column_layout_summary.md).
-  - Only −40 dB was rerun. The channel sweep, controls, tuned comparison and MerLin runs use the row layout. Both methods gained the same amount, and `papers/slim_qfl` (column layout) reached the same claim verdicts, so the verdicts are not expected to change. That is not re-tested here.
+  - Verdict check (2026-12-08, predeclared in LOG.md): the channel sweep, severe-outage cell, ideal-channel controls and the tuned comparison were rerun with the column layout (132 runs, 7 sweeps), and the same rules were applied with `python utils/compare_column_layout.py --sweeps-dir outdir/sweeps --out results`. Result: [`results/column_layout_verdicts.md`](results/column_layout_verdicts.md). C2-C5 unchanged; C1 moves from unresolved to unsupported. Tuned (validation-selected lr: SlimQFL 0.03, Vanilla QFL 0.1), Vanilla QFL reaches 73.1 % and SlimQFL 71.9 % at −40 dB; the tuned logistic regression stays 14-16 pp ahead in every seed.
+  - The MerLin runs, Fig. 7 sweeps and Medical MNIST still use the row layout only.
 - **Our tuning grid was SGD only.** `papers/slim_qfl` also tuned over Adam: SlimQFL rose to 0.733 ± 0.023 at −40 dB, and a 68-parameter linear softmax to 0.891 ± 0.003. The quantum-vs-classical conclusion is the same, with a 16 pp gap there against our 25 pp.
 - **The MLP baseline is fragile.** Seed 1 loses its ReLU units: it collapses to 27 % at lr 0.01 and stays weak (58 %) when tuned. The logistic regression is stable.
 - **The classical tuning stopped at the grid edge (0.3).** The classical models may be slightly under-tuned, which can only understate them.
 - **Parameter budgets differ:** 40 for the QSNN vs 67-68 for the classical models. No classical model below 68 parameters uses all 16 inputs linearly.
-- **The tuned comparison did not cover the severe-outage cell (u_whole 9).** That cell keeps C1 unresolved.
+- **The tuned comparison did not cover the severe-outage cell (u_whole 9).** With the row layout, that cell keeps C1 unresolved; with the column layout it is inconclusive at lr 0.01.
 - **Medical MNIST at 4×4 is trivially separable.** It cannot discriminate between methods.
 - **The MerLin adaptation is simulated, ideal and untuned.**
   - It covers E1 and the severe-outage cell only.

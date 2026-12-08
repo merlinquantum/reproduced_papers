@@ -1,0 +1,31 @@
+{
+  "sweep_id": "tune_vanilla_qfl_column_lr03",
+  "purpose": "Predeclared conditional follow-up (column-layout verdict check, 2026-12-08): tune_vanilla_qfl_column selected lr 0.1 (grid edge), so lr 0.3 is run with seeds 0-2; selection is redone over the five values with the tune_vanilla_qfl_column rule.",
+  "metric": "last10_mean_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/a1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "grid": {
+        "training.lr": [
+          0.3
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    }
+  ]
+}

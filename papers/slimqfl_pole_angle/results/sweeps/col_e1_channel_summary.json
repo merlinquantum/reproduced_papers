@@ -1,0 +1,329 @@
+{
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 40,
+  "metric": "last10_mean_test_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "channel.noise_power_db": -30.0,
+        "config": "configs/e1_slimqfl_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_slimqfl_original channel.noise_power_db=-30.0 model.encoder_layout=column",
+      "last10_test_mean": 0.7111089728169353,
+      "last10_test_std": 0.009576408977182104,
+      "metric_mean": 0.7111089728169353,
+      "metric_std": 0.009576408977182104,
+      "metric_values": [
+        0.7046908828482078,
+        0.717416406062064,
+        0.7004570603800817,
+        0.7089247053163339,
+        0.7240558094779889
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.7125330767380322,
+      "test_std": 0.008899023965885931,
+      "test_values": [
+        0.7096463796006736,
+        0.7180659129179697,
+        0.7031513110416165,
+        0.7067596824633149,
+        0.7250420976665864
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "config": "configs/e1_slimqfl_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_slimqfl_original channel.noise_power_db=-20.0 model.encoder_layout=column",
+      "last10_test_mean": 0.6925619437094058,
+      "last10_test_std": 0.022301314398160355,
+      "metric_mean": 0.6925619437094058,
+      "metric_std": 0.022301314398160355,
+      "metric_values": [
+        0.7079384171277363,
+        0.7090209285542458,
+        0.654534520086601,
+        0.6985566514313206,
+        0.6927592013471253
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.688910271830647,
+      "test_std": 0.02246701853070449,
+      "test_values": [
+        0.7062785662737551,
+        0.7110897281693529,
+        0.6540774597065191,
+        0.6858311282174645,
+        0.6872744767861438
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -30.0,
+        "config": "configs/e1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_vanilla_qfl_original channel.noise_power_db=-30.0 model.encoder_layout=column",
+      "last10_test_mean": 0.694293961991821,
+      "last10_test_std": 0.014990788364225151,
+      "metric_mean": 0.694293961991821,
+      "metric_std": 0.014990788364225151,
+      "metric_values": [
+        0.69126774115949,
+        0.6695934568198221,
+        0.7005051719990378,
+        0.7072407986528747,
+        0.7028626413278808
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.6952610055328361,
+      "test_std": 0.01338225351519293,
+      "test_values": [
+        0.6920856386817417,
+        0.6733221072889103,
+        0.702189078662497,
+        0.7067596824633149,
+        0.7019485205677171
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "config": "configs/e1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_vanilla_qfl_original channel.noise_power_db=-20.0 model.encoder_layout=column",
+      "last10_test_mean": 0.6902670194852056,
+      "last10_test_std": 0.011838692154281058,
+      "metric_mean": 0.6902670194852056,
+      "metric_std": 0.011838692154281058,
+      "metric_values": [
+        0.7065191243685349,
+        0.6884772672600433,
+        0.6732499398604762,
+        0.6920134712533077,
+        0.691075294683666
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.6860235746932883,
+      "test_std": 0.012062015619589276,
+      "test_values": [
+        0.7048352177050757,
+        0.688958383449603,
+        0.6735626653836901,
+        0.6781332691845081,
+        0.684628337743565
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -40.0,
+        "config": "configs/e1_slimqfl_pole_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_slimqfl_pole_original channel.noise_power_db=-40.0 model.encoder_layout=column",
+      "last10_test_mean": 0.3366995429396199,
+      "last10_test_std": 0.12195268435254195,
+      "metric_mean": 0.3366995429396199,
+      "metric_std": 0.12195268435254195,
+      "metric_values": [
+        0.5091412076016358,
+        0.373995669954294,
+        0.21075294683666107,
+        0.2277604041375992,
+        0.3618474861679095
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.3387539090690401,
+      "test_std": 0.12129334178188873,
+      "test_values": [
+        0.5075775799855665,
+        0.37358672119316816,
+        0.2121722395958624,
+        0.22901130623045465,
+        0.37142169834014915
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -30.0,
+        "config": "configs/e1_slimqfl_pole_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_slimqfl_pole_original channel.noise_power_db=-30.0 model.encoder_layout=column",
+      "last10_test_mean": 0.33668510945393315,
+      "last10_test_std": 0.1219721632375144,
+      "metric_mean": 0.33668510945393315,
+      "metric_std": 0.1219721632375144,
+      "metric_values": [
+        0.5091412076016358,
+        0.373995669954294,
+        0.2106567235987491,
+        0.22778445994707722,
+        0.3618474861679095
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.3387057974500842,
+      "test_std": 0.12135613481352614,
+      "test_values": [
+        0.5075775799855665,
+        0.37358672119316816,
+        0.21193168150108252,
+        0.22901130623045465,
+        0.37142169834014915
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "config": "configs/e1_slimqfl_pole_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_slimqfl_pole_original channel.noise_power_db=-20.0 model.encoder_layout=column",
+      "last10_test_mean": 0.33689198941544385,
+      "last10_test_std": 0.12206740572222419,
+      "metric_mean": 0.33689198941544385,
+      "metric_std": 0.12206740572222419,
+      "metric_values": [
+        0.5092374308395478,
+        0.37401972576377196,
+        0.21070483521770508,
+        0.22768823670916527,
+        0.36280971854702904
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.33880202068799614,
+      "test_std": 0.12138874670340502,
+      "test_values": [
+        0.5075775799855665,
+        0.37358672119316816,
+        0.21193168150108252,
+        0.22901130623045465,
+        0.3719028145297089
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "config": "configs/e1_slimqfl_original.json",
+        "federated.aggregation": "per_group",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_slimqfl_original channel.noise_power_db=-20.0 federated.aggregation=per_group model.encoder_layout=column",
+      "last10_test_mean": 0.6986817416406061,
+      "last10_test_std": 0.034231701735177755,
+      "metric_mean": 0.6986817416406061,
+      "metric_std": 0.034231701735177755,
+      "metric_values": [
+        0.714986769304787,
+        0.7385614625932163,
+        0.6463074332451286,
+        0.7031272552321386,
+        0.6904257878277604
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.6945393312484964,
+      "test_std": 0.03449111527233498,
+      "test_values": [
+        0.7139764253067116,
+        0.7380322347847005,
+        0.645657926389223,
+        0.6882367091652634,
+        0.686793360596584
+      ]
+    }
+  ],
+  "selection": {
+    "kind": "none",
+    "note": "report-only sweep; no selection rule",
+    "selected_candidate": null,
+    "selected_label": null
+  },
+  "split": "test (full test set of the selected classes)",
+  "successful_runs": 40,
+  "sweep_id": "col_e1_channel",
+  "tie_tolerance": 0.0,
+  "verdict": "COMPLETE SWEEP"
+}

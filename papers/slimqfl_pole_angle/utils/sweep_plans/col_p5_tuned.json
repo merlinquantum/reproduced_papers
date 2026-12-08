@@ -1,0 +1,75 @@
+{
+  "sweep_id": "col_p5_tuned",
+  "purpose": "Column-layout verdict check (2026-12-08), tuned confirmation: lr selected on validation by tune_slimqfl_column (0.03, also used for SlimQFL-Pole as in Phase 5) and tune_vanilla_qfl_column + _lr03 (0.1); E1 at -40/-20 dB, seeds 0-4. Classical tuned runs are reused from p5_tuned_e1 (encoder-independent). Written after selection, before launch; no choice beyond applying the selected lr.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column",
+        "training.lr": 0.03
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_pole_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column",
+        "training.lr": 0.03
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column",
+        "training.lr": 0.1
+      }
+    }
+  ]
+}

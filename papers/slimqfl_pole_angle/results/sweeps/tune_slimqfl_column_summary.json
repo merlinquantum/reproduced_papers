@@ -1,0 +1,164 @@
+{
+  "aggregation": "mean over seeds 0-2",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 12,
+  "metric": "last10_mean_validation_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/a1_slimqfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.003
+      },
+      "expected_runs": 3,
+      "label": "a1_slimqfl_original model.encoder_layout=column training.lr=0.003",
+      "last10_test_mean": 0.651904418250341,
+      "last10_test_std": 0.04950801504394867,
+      "metric_mean": 0.6432000000000001,
+      "metric_std": 0.045150526021299,
+      "metric_values": [
+        0.6769000000000001,
+        0.6608,
+        0.5919000000000001
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.6527944832010263,
+      "test_std": 0.05033664960516768,
+      "test_values": [
+        0.6983401491460187,
+        0.6612942025499158,
+        0.5987490979071446
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_slimqfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.01
+      },
+      "expected_runs": 3,
+      "label": "a1_slimqfl_original model.encoder_layout=column training.lr=0.01",
+      "last10_test_mean": 0.7093256354743004,
+      "last10_test_std": 0.0070262046457593205,
+      "metric_mean": 0.7018666666666667,
+      "metric_std": 0.027359885477343093,
+      "metric_values": [
+        0.7085,
+        0.7253000000000001,
+        0.6718000000000002
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7097265656322668,
+      "test_std": 0.006501005551666832,
+      "test_values": [
+        0.7072407986528747,
+        0.7171036805388501,
+        0.7048352177050757
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_slimqfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.03
+      },
+      "expected_runs": 3,
+      "label": "a1_slimqfl_original model.encoder_layout=column training.lr=0.03",
+      "last10_test_mean": 0.717248015395718,
+      "last10_test_std": 0.014842005569916893,
+      "metric_mean": 0.7124666666666665,
+      "metric_std": 0.02070394487370301,
+      "metric_values": [
+        0.712,
+        0.7333999999999999,
+        0.692
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7171838665704434,
+      "test_std": 0.015230069692264083,
+      "test_values": [
+        0.7007457300938177,
+        0.7308154919413038,
+        0.7199903776762088
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_slimqfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.1
+      },
+      "expected_runs": 3,
+      "label": "a1_slimqfl_original model.encoder_layout=column training.lr=0.1",
+      "last10_test_mean": 0.7181701547590409,
+      "last10_test_std": 0.018203149344949553,
+      "metric_mean": 0.7168999999999999,
+      "metric_std": 0.021915975907999232,
+      "metric_values": [
+        0.7009999999999998,
+        0.7419,
+        0.7078
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7186272151391228,
+      "test_std": 0.0185125565987134,
+      "test_values": [
+        0.7041135434207361,
+        0.7394755833533798,
+        0.7122925186432524
+      ]
+    }
+  ],
+  "selection": {
+    "best_label": "a1_slimqfl_original model.encoder_layout=column training.lr=0.1",
+    "best_metric_mean": 0.7168999999999999,
+    "candidate_filter": {},
+    "highest_observed_label": "a1_slimqfl_original model.encoder_layout=column training.lr=0.03",
+    "kind": "argbest",
+    "note": "selected by the predeclared rule",
+    "selected_candidate": {
+      "config": "configs/a1_slimqfl_original.json",
+      "model.encoder_layout": "column",
+      "training.lr": 0.03
+    },
+    "selected_label": "a1_slimqfl_original model.encoder_layout=column training.lr=0.03",
+    "tied_labels": [
+      "a1_slimqfl_original model.encoder_layout=column training.lr=0.03",
+      "a1_slimqfl_original model.encoder_layout=column training.lr=0.1"
+    ]
+  },
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "successful_runs": 12,
+  "sweep_id": "tune_slimqfl_column",
+  "tie_tolerance": 0.005,
+  "verdict": "COMPLETE SWEEP"
+}
