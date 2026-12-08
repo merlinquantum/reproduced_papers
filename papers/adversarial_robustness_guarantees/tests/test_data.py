@@ -11,7 +11,7 @@ from adversarial_robustness_guarantees.lib.data import (
     build_dataloader,
     mnist_pca_splits,
 )
-from common import REPO_ROOT, load_runtime_ready_config
+from common import REPO_ROOT, load_runtime_ready_config, requires_mnist
 
 
 def _mnist_cfg(n_qubits: int = 6) -> dict:
@@ -30,6 +30,7 @@ def _mnist_cfg(n_qubits: int = 6) -> dict:
     return cfg
 
 
+@requires_mnist
 def test_mnist_pca_one_batch():
     loader = build_dataloader(_mnist_cfg(), split="train")
     features, labels = next(iter(loader))
@@ -38,6 +39,7 @@ def test_mnist_pca_one_batch():
     assert float(features.min()) >= 0.0 and float(features.max()) <= 3.141592653589793
 
 
+@requires_mnist
 def test_mnist_pca_split_sizes():
     cfg = _mnist_cfg()
     test_loader = build_dataloader(cfg, split="test")
@@ -45,6 +47,7 @@ def test_mnist_pca_split_sizes():
     assert len(test_loader.dataset) == 2115
 
 
+@requires_mnist
 def test_reversed_placement_puts_pc1_on_the_last_qubit():
     cfg = _mnist_cfg()
     default = mnist_pca_splits(cfg)["test"][0]
@@ -53,6 +56,7 @@ def test_reversed_placement_puts_pc1_on_the_last_qubit():
     assert torch.equal(reversed_angles, default.flip(-1))
 
 
+@requires_mnist
 def test_global_minmax_keeps_pca_variance_order():
     cfg = _mnist_cfg()
     cfg["data"]["feature_scaling"] = "global_minmax"
@@ -63,6 +67,7 @@ def test_global_minmax_keeps_pca_variance_order():
     assert float(angles.min()) >= 0.0 and float(angles.max()) <= 3.141592653589793
 
 
+@requires_mnist
 def test_standardise_centres_each_component():
     cfg = _mnist_cfg()
     cfg["data"]["feature_scaling"] = "standardise"

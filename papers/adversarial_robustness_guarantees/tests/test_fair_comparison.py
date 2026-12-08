@@ -16,7 +16,7 @@ from adversarial_robustness_guarantees.lib.classifiers import (
     QuantumBrickworkClassifier,
 )
 from adversarial_robustness_guarantees.lib.encodings import angle_encoding
-from common import PROJECT_DIR, REPO_ROOT, load_runtime_ready_config
+from common import PROJECT_DIR, REPO_ROOT, load_runtime_ready_config, requires_mnist
 
 from runtime_lib.config import deep_update, load_config
 from runtime_lib.dtypes import resolve_config_dtypes
@@ -252,6 +252,7 @@ def _overlay(name: str, **experiment) -> dict:
     return resolve_config_dtypes(cfg)
 
 
+@requires_mnist
 @pytest.mark.parametrize(
     "family, match_to, expected_models",
     [

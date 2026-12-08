@@ -605,8 +605,8 @@ All photonic results are simulations; no QPU was used.
 each claim, runs small versions of the experiments live (about 2 minutes on a
 laptop CPU), loads the full runs from `results/sweep_summaries/`, recomputes
 the Phase 05 decision from the per-seed records, and ends with a claim-by-claim
-verdict. Run it from the paper folder with the paper venv; it writes its live
-runs to `outdir/notebook_live/`. The curated summaries are rebuilt from
+verdict. Run it from the paper folder with the paper venv, after downloading
+MNIST (see Data); it writes its live runs to `outdir/notebook_live/`. The curated summaries are rebuilt from
 `outdir/sweeps/` with:
 
 ```bash

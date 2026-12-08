@@ -9,6 +9,7 @@ from common import (
     REPO_ROOT,
     build_project_cli_parser,
     load_runtime_ready_config,
+    requires_mnist,
 )
 
 from runtime_lib.config import deep_update, load_config
@@ -37,7 +38,7 @@ def _overlay(name: str) -> dict:
         ("defaults.json", ["product_adversary.npz"]),
         ("e7_loe_reduced.json", ["loe_vs_depth.npz"]),
         ("e8_approx_attack_reduced.json", ["approximate_universal_attack.npz"]),
-        ("e10_mnist_reduced.json", []),
+        pytest.param("e10_mnist_reduced.json", [], marks=requires_mnist),
     ],
 )
 def test_train_and_evaluate_writes_contract_artifacts(

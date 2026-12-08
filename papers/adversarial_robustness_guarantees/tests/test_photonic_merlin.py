@@ -17,7 +17,7 @@ from adversarial_robustness_guarantees.lib.statevector import (
     product_state,
     z0_expectation,
 )
-from common import PROJECT_DIR, REPO_ROOT, load_runtime_ready_config
+from common import PROJECT_DIR, REPO_ROOT, load_runtime_ready_config, requires_mnist
 
 from runtime_lib.config import deep_update, load_config
 from runtime_lib.dtypes import resolve_config_dtypes
@@ -200,7 +200,9 @@ def _overlay(name: str) -> dict:
             "e11_photonic_random_mesh_reduced_merlin.json",
             ["photonic_product_adversary.npz"],
         ),
-        ("e12_photonic_mnist_reduced_merlin.json", []),
+        pytest.param(
+            "e12_photonic_mnist_reduced_merlin.json", [], marks=requires_mnist
+        ),
         ("e13_photonic_loe_reduced_merlin.json", ["photonic_loe.npz"]),
     ],
 )
