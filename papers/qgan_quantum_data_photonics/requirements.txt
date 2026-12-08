@@ -1,6 +1,6 @@
-# Dependencies for the qgan_quantum_data_photonics reproduction (versions tested on 2026-10-30, Python 3.14.2).
-numpy==2.5.4
-scipy==1.18.1
+# Dependencies for the qgan_quantum_data_photonics reproduction (pinned versions, checked on Python 3.11).
+numpy==2.4.6
+scipy==1.17.1
 torch==2.12.1
 # Shared runtime (runtime_lib imports both) and the MerLin adaptation (lib/qgan_merlin.py)
 merlinquantum==0.4.2
