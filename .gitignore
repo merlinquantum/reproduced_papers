@@ -19,6 +19,8 @@ data/*
 !data/Bandwidth_tunning/**
 !data/generative_quantum_embeddings/
 !data/generative_quantum_embeddings/**
+!data/QNN_STOCK/
+!data/QNN_STOCK/**
 !data/bve_qnn/
 data/bve_qnn/*
 !data/bve_qnn/.gitkeep

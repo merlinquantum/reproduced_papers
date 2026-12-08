@@ -164,10 +164,12 @@ jupyter nbconvert --to notebook --execute --inplace notebook.ipynb
 ## Data
 
 - Public CC0 Zenodo per-ticker daily prices (Kulkarni & Tawade, 2024-06-26)
-  for the eight paper tickers. Values match Yahoo Finance exports. The raw
-  CSVs are not redistributed.
+  for the eight paper tickers. Values match Yahoo Finance exports. AAPL and
+  GOOGL, which the default config, the tests and the notebook use, are
+  committed under `data/QNN_STOCK/` (CC0); download the other six for the
+  multi-asset configs.
 - Path: `data/QNN_STOCK/sp500_daily_prices_zenodo/<TICKER>_stock_data.csv`.
-  Download (bash, repository root):
+  Download all eight (bash, repository root):
 
   ```bash
   D=data/QNN_STOCK/sp500_daily_prices_zenodo; mkdir -p "$D"
