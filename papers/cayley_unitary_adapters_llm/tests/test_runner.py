@@ -17,7 +17,7 @@ from common import PAPER_DATA_DIR, SMOLLM2_DIR, load_runtime_ready_config, tiny_
 
 requires_data = pytest.mark.skipif(
     not (PAPER_DATA_DIR / "training_mix").is_dir() or not SMOLLM2_DIR.is_dir(),
-    reason="paper data not downloaded (data/cayley_unitary_adapters_llm)",
+    reason="paper data not downloaded into data/cayley_unitary_adapters_llm (README, Data section)",
 )
 
 TOKENIZER_FILES = (
