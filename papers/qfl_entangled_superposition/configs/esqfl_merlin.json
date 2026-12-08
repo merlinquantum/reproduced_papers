@@ -1,0 +1,4 @@
+{
+  "description": "MerLin photonic ADAPTATION of eSQFL (not the paper's model): 3 photons in 6 modes, Fock space, identity-controllable MZI blocks (mzi_mesh), near-identity init N(0, 0.1^2), lr 0.01 (Phase 3 setting chosen by the user). See the README, Photonic Assessment.",
+  "model": {"backend": "merlin", "architecture": "mzi_mesh", "init": "normal", "init_scale": 0.1}
+}

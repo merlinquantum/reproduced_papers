@@ -1,0 +1,178 @@
+{
+  "sweep_id": "classical_main_comparison",
+  "purpose": "Phase 5 P5-M: classical 36-parameter control at the P5-T validation-selected lr 0.2: alpha 0.1/1/10 at 17 dB, alpha 0.1 at 11 and 19 dB, alpha 0.1 ideal channel. Comparisons against the gate and MerLin sweeps are made by utils/compare_classical.py.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 5,
+  "selection": null,
+  "comparisons": [
+    {
+      "name": "classical_snr19_vs_snr11_a0.1_L3",
+      "a": "classical_snr19_a0.1",
+      "b": "classical_snr11_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "classical_vs_ideal_channel_a0.1_L3",
+      "a": "classical_snr17_a0.1",
+      "b": "classical_ideal_channel_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "classical_snr17_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "kl",
+          "lr": 0.2
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "classical",
+          "architecture": "ring_residual",
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "classical_snr17_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "kl",
+          "lr": 0.2
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "classical",
+          "architecture": "ring_residual",
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "classical_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "kl",
+          "lr": 0.2
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "classical",
+          "architecture": "ring_residual",
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "classical_snr11_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "kl",
+          "lr": 0.2
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 11.0
+          }
+        },
+        "model": {
+          "backend": "classical",
+          "architecture": "ring_residual",
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "classical_snr19_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "kl",
+          "lr": 0.2
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 19.0
+          }
+        },
+        "model": {
+          "backend": "classical",
+          "architecture": "ring_residual",
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "classical_ideal_channel_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "kl",
+          "lr": 0.2
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "scheme": "ideal"
+        },
+        "model": {
+          "backend": "classical",
+          "architecture": "ring_residual",
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    }
+  ],
+  "expected_runs": 30
+}

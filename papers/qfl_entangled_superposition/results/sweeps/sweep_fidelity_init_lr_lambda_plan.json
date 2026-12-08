@@ -1,0 +1,405 @@
+{
+  "sweep_id": "fidelity_init_lr_lambda",
+  "purpose": "Close the fidelity-to-full-depth gap (paper Fig. 7: 0.955 L1, 0.987 L2): init {uniform 2pi, N(0,0.1^2), identity} x regulariser {lambda 0.01 teacher detached (paper), lambda 0.5 teacher gradient} x lr {0.01, 0.05, 0.2}. alpha 10, 17 dB, u'=2, IPFD, lambda on distillation.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 5,
+  "selection": {
+    "metric": "final_validation.accuracy[-1]",
+    "direction": "maximize",
+    "tie_tolerance": 0.01,
+    "groups": {
+      "all": [
+        "uniform2pi_lam0.01_lr0.01",
+        "uniform2pi_lam0.01_lr0.05",
+        "uniform2pi_lam0.01_lr0.2",
+        "uniform2pi_lam0.5tg_lr0.01",
+        "uniform2pi_lam0.5tg_lr0.05",
+        "uniform2pi_lam0.5tg_lr0.2",
+        "normal0.1_lam0.01_lr0.01",
+        "normal0.1_lam0.01_lr0.05",
+        "normal0.1_lam0.01_lr0.2",
+        "normal0.1_lam0.5tg_lr0.01",
+        "normal0.1_lam0.5tg_lr0.05",
+        "normal0.1_lam0.5tg_lr0.2",
+        "identity_lam0.01_lr0.01",
+        "identity_lam0.01_lr0.05",
+        "identity_lam0.01_lr0.2",
+        "identity_lam0.5tg_lr0.01",
+        "identity_lam0.5tg_lr0.05",
+        "identity_lam0.5tg_lr0.2"
+      ]
+    },
+    "constraint": "Constrained selection (utils/select_constrained.py): among candidates whose mean final_validation.fidelity_to_full[0] >= 0.90 and [1] >= 0.95 (paper Fig. 7 within ~0.05/0.04), maximise mean final_validation.accuracy[-1]; ties within 0.01 -> report all, prefer paper lambda (0.01, detached), then smaller lr. Test metrics are not used for selection.",
+    "tie_handling": "Unconstrained group ranking is reported for reference only."
+  },
+  "comparisons": [
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.01_fidelity_L1",
+      "a": "normal0.1_lam0.01_lr0.01",
+      "b": "uniform2pi_lam0.01_lr0.01",
+      "metric": "final_test.fidelity_to_full[0]"
+    },
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.01_fidelity_L2",
+      "a": "normal0.1_lam0.01_lr0.01",
+      "b": "uniform2pi_lam0.01_lr0.01",
+      "metric": "final_test.fidelity_to_full[1]"
+    },
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.05_fidelity_L1",
+      "a": "normal0.1_lam0.01_lr0.05",
+      "b": "uniform2pi_lam0.01_lr0.05",
+      "metric": "final_test.fidelity_to_full[0]"
+    },
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.05_fidelity_L2",
+      "a": "normal0.1_lam0.01_lr0.05",
+      "b": "uniform2pi_lam0.01_lr0.05",
+      "metric": "final_test.fidelity_to_full[1]"
+    },
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.2_fidelity_L1",
+      "a": "normal0.1_lam0.01_lr0.2",
+      "b": "uniform2pi_lam0.01_lr0.2",
+      "metric": "final_test.fidelity_to_full[0]"
+    },
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.2_fidelity_L2",
+      "a": "normal0.1_lam0.01_lr0.2",
+      "b": "uniform2pi_lam0.01_lr0.2",
+      "metric": "final_test.fidelity_to_full[1]"
+    },
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.01_acc_L3",
+      "a": "normal0.1_lam0.01_lr0.01",
+      "b": "uniform2pi_lam0.01_lr0.01",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.05_acc_L3",
+      "a": "normal0.1_lam0.01_lr0.05",
+      "b": "uniform2pi_lam0.01_lr0.05",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "normal0.1_vs_uniform_lam0.01_lr0.2_acc_L3",
+      "a": "normal0.1_lam0.01_lr0.2",
+      "b": "uniform2pi_lam0.01_lr0.2",
+      "metric": "final_test.accuracy[-1]"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "uniform2pi_lam0.01_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "uniform",
+          "init_scale": 6.283185307179586
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "name": "uniform2pi_lam0.01_lr0.05",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "uniform",
+          "init_scale": 6.283185307179586
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.05
+        }
+      }
+    },
+    {
+      "name": "uniform2pi_lam0.01_lr0.2",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "uniform",
+          "init_scale": 6.283185307179586
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.2
+        }
+      }
+    },
+    {
+      "name": "uniform2pi_lam0.5tg_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "uniform",
+          "init_scale": 6.283185307179586
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "name": "uniform2pi_lam0.5tg_lr0.05",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "uniform",
+          "init_scale": 6.283185307179586
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.05
+        }
+      }
+    },
+    {
+      "name": "uniform2pi_lam0.5tg_lr0.2",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "uniform",
+          "init_scale": 6.283185307179586
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.2
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.01_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.01_lr0.05",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.05
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.01_lr0.2",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.2
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.5tg_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.5tg_lr0.05",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.05
+        }
+      }
+    },
+    {
+      "name": "normal0.1_lam0.5tg_lr0.2",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.2
+        }
+      }
+    },
+    {
+      "name": "identity_lam0.01_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.0
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "name": "identity_lam0.01_lr0.05",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.0
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.05
+        }
+      }
+    },
+    {
+      "name": "identity_lam0.01_lr0.2",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.0
+        },
+        "training": {
+          "balance_lambda": 0.01,
+          "teacher_detached": true,
+          "lr": 0.2
+        }
+      }
+    },
+    {
+      "name": "identity_lam0.5tg_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.0
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "name": "identity_lam0.5tg_lr0.05",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.0
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.05
+        }
+      }
+    },
+    {
+      "name": "identity_lam0.5tg_lr0.2",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.0
+        },
+        "training": {
+          "balance_lambda": 0.5,
+          "teacher_detached": false,
+          "lr": 0.2
+        }
+      }
+    }
+  ]
+}

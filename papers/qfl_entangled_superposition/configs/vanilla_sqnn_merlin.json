@@ -1,0 +1,4 @@
+{
+  "description": "MerLin photonic ADAPTATION of the Vanilla SQNN ablation: slimmable training and superposition coding with fixed-mixing blocks (phase_fixed_mixing) instead of identity-controllable MZI blocks, near-identity init N(0, 0.1^2), lr 0.01.",
+  "model": {"backend": "merlin", "architecture": "phase_fixed_mixing", "init": "normal", "init_scale": 0.1}
+}

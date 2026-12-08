@@ -1,0 +1,4 @@
+{
+  "description": "eSQFL with perfect decoding for every device and depth: channel-free upper bound used as a control.",
+  "federated": {"scheme": "ideal"}
+}

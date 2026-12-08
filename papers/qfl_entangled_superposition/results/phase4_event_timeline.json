@@ -1,0 +1,43 @@
+{
+  "description": "Order of Phase 4 events, extracted from tool-call timestamps of the Claude Code session transcript (external to the repository). Timestamps are UTC, written by the session harness, not typed by hand.",
+  "source": "/Users/arnoricou/.claude/projects/-Users-arnoricou-Documents-Paper-reproduction-reproduced-papers/99ec4452-29d9-43b5-b23a-e9abec81fdc8.jsonl",
+  "source_sha256": "2e5cb15b8578bc0db927929a3c500e26177b179d69b00d6df515c03d3ac58f49",
+  "extracted_at_utc": "2026-12-07T09:31:23+00:00",
+  "events": [
+    {
+      "utc": "2026-12-07T09:07:48.044Z",
+      "event": "LOG.md: Phase 4 assessment + adaptation plan appended",
+      "tool_use_id": "toolu_01MxSoiqs7r8bwphgE3ApszF"
+    },
+    {
+      "utc": "2026-12-07T09:08:19.982Z",
+      "event": "LOG.md: amendment (FOCK) appended",
+      "tool_use_id": "toolu_01BkTXPbK92PGoBfwfknYNnF"
+    },
+    {
+      "utc": "2026-12-07T09:08:54.281Z",
+      "event": "lib/model_merlin.py written",
+      "tool_use_id": "toolu_011zMFSRG2zJrMey8yxa1ZHC"
+    },
+    {
+      "utc": "2026-12-07T09:09:08.921Z",
+      "event": "lib/runner.py build_model added",
+      "tool_use_id": "toolu_01SoBKiRErPqb72JDFgTpP9X"
+    },
+    {
+      "utc": "2026-12-07T09:09:49.704Z",
+      "event": "tests/test_model_merlin.py written",
+      "tool_use_id": "toolu_01VJ3RzSDoTZcAQWKxDf1v4c"
+    },
+    {
+      "utc": "2026-12-07T09:10:15.808Z",
+      "event": "MerLin smoke run launched",
+      "tool_use_id": "toolu_01DWE2kUdfctrEUB922bwi8m"
+    },
+    {
+      "utc": "2026-12-07T09:10:52.746Z",
+      "event": "MerLin sweep launched",
+      "tool_use_id": "toolu_01EXRk8Uiw2YBXoqQAScR1hD"
+    }
+  ]
+}

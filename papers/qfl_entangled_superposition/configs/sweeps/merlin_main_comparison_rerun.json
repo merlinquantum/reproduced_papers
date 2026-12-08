@@ -1,0 +1,385 @@
+{
+  "sweep_id": "merlin_main_comparison_rerun",
+  "purpose": "Phase 4 MerLin ADAPTATION (reduced-scope validation): 3 photons / 6 modes, Fock space, mzi_mesh (eSQNN counterpart) vs phase_fixed_mixing (Vanilla SQNN / Vanilla QFL counterpart); near-identity init N(0, 0.1^2), lr 0.01, lambda 0.01, u'=2. Paired by name and seed with gate-model sweep main_comparison_init_normal0.1 (S2c).",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 5,
+  "selection": null,
+  "comparisons": [
+    {
+      "name": "esqfl_vs_vanilla_qfl_a0.1_L3",
+      "a": "esqfl_snr17_a0.1",
+      "b": "vanilla_qfl_snr17_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a0.1_L1",
+      "a": "esqfl_snr17_a0.1",
+      "b": "vanilla_qfl_snr17_a0.1",
+      "metric": "final_test.accuracy[0]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a0.1_L3",
+      "a": "esqfl_snr17_a0.1",
+      "b": "vanilla_sqnn_snr17_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a0.1_entropy_L2",
+      "a": "esqfl_snr17_a0.1",
+      "b": "vanilla_sqnn_snr17_a0.1",
+      "metric": "final_test.entanglement_entropy[1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a1_L3",
+      "a": "esqfl_snr17_a1",
+      "b": "vanilla_qfl_snr17_a1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a1_L1",
+      "a": "esqfl_snr17_a1",
+      "b": "vanilla_qfl_snr17_a1",
+      "metric": "final_test.accuracy[0]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a1_L3",
+      "a": "esqfl_snr17_a1",
+      "b": "vanilla_sqnn_snr17_a1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a1_entropy_L2",
+      "a": "esqfl_snr17_a1",
+      "b": "vanilla_sqnn_snr17_a1",
+      "metric": "final_test.entanglement_entropy[1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a10_L3",
+      "a": "esqfl_snr17_a10",
+      "b": "vanilla_qfl_snr17_a10",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_qfl_a10_L1",
+      "a": "esqfl_snr17_a10",
+      "b": "vanilla_qfl_snr17_a10",
+      "metric": "final_test.accuracy[0]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a10_L3",
+      "a": "esqfl_snr17_a10",
+      "b": "vanilla_sqnn_snr17_a10",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_vanilla_sqnn_a10_entropy_L2",
+      "a": "esqfl_snr17_a10",
+      "b": "vanilla_sqnn_snr17_a10",
+      "metric": "final_test.entanglement_entropy[1]"
+    },
+    {
+      "name": "esqfl_snr19_vs_snr11_a10_L3",
+      "a": "esqfl_snr19_a10",
+      "b": "esqfl_snr11_a10",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "esqfl_vs_ideal_channel_a10_L3",
+      "a": "esqfl_snr17_a10",
+      "b": "esqfl_ideal_channel_a10",
+      "metric": "final_test.accuracy[-1]"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "esqfl_snr17_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "mzi_mesh"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_snr17_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          },
+          "scheme": "single_message"
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "phase_fixed_mixing"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "vanilla_sqnn_snr17_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "phase_fixed_mixing"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr17_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "mzi_mesh"
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_snr17_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          },
+          "scheme": "single_message"
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "phase_fixed_mixing"
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_sqnn_snr17_a1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "phase_fixed_mixing"
+        },
+        "dataset": {
+          "dirichlet_alpha": 1.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "mzi_mesh"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          },
+          "scheme": "single_message"
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "phase_fixed_mixing"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "vanilla_sqnn_snr17_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0
+          }
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "phase_fixed_mixing"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr11_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 11.0
+          }
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "mzi_mesh"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_snr19_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 19.0
+          }
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "mzi_mesh"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "esqfl_ideal_channel_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "scheme": "ideal"
+        },
+        "model": {
+          "backend": "merlin",
+          "init": "normal",
+          "init_scale": 0.1,
+          "architecture": "mzi_mesh"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    }
+  ],
+  "expected_runs": 60
+}
