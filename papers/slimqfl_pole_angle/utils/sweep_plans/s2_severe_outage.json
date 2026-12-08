@@ -1,0 +1,78 @@
+{
+  "sweep_id": "s2_severe_outage",
+  "purpose": "Plan amendment (2026-12-07, after S1): gap diagnosis H2. S1 shows that under Algorithm 2 a single angle reception per round suffices, so the channel costs ~2 pp until u_whole 10 at -20 dB, where no angle message arrives and both methods stay at init. The paper's Vanilla drop (75 -> 42) needs the regime in between, and a SlimQFL advantage there needs per-group aggregation (pole updates without angle). Candidates: u_whole {9, 9.5, 10} at -20 dB for Vanilla QFL, SlimQFL (algorithm2) and SlimQFL (per_group). Report-only; does not change the predeclared C1 rule's primary threshold.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.u_whole": [
+          9.0,
+          9.5,
+          10.0
+        ],
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.u_whole": [
+          9.0,
+          9.5,
+          10.0
+        ],
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.u_whole": [
+          9.0,
+          9.5,
+          10.0
+        ],
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "federated.aggregation": "per_group"
+      }
+    }
+  ]
+}

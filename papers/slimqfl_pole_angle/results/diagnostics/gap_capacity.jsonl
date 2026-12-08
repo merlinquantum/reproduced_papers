@@ -1,0 +1,25 @@
+{"method": "slimqfl", "seed": 0, "train_acc": 0.640625, "test_acc": 0.6129420399665833}
+{"method": "slimqfl", "seed": 1, "train_acc": 0.612500011920929, "test_acc": 0.5876834392547607}
+{"method": "slimqfl", "seed": 2, "train_acc": 0.614062488079071, "test_acc": 0.6196776628494263}
+{"method": "slimqfl", "seed": 3, "train_acc": 0.5859375, "test_acc": 0.5910512208938599}
+{"method": "slimqfl", "seed": 4, "train_acc": 0.6265624761581421, "test_acc": 0.6054847240447998}
+{"method": "vanilla_qfl", "seed": 0, "train_acc": 0.6328125, "test_acc": 0.6141448020935059}
+{"method": "vanilla_qfl", "seed": 1, "train_acc": 0.5687500238418579, "test_acc": 0.5458263158798218}
+{"method": "vanilla_qfl", "seed": 2, "train_acc": 0.6171875, "test_acc": 0.6187154054641724}
+{"method": "vanilla_qfl", "seed": 3, "train_acc": 0.598437488079071, "test_acc": 0.5946596264839172}
+{"method": "vanilla_qfl", "seed": 4, "train_acc": 0.6265624761581421, "test_acc": 0.6119797825813293}
+{"method": "slimqfl_pole", "seed": 0, "train_acc": 0.3125, "test_acc": 0.31994226574897766}
+{"method": "slimqfl_pole", "seed": 1, "train_acc": 0.3531250059604645, "test_acc": 0.3237912058830261}
+{"method": "slimqfl_pole", "seed": 2, "train_acc": 0.26093751192092896, "test_acc": 0.25908106565475464}
+{"method": "slimqfl_pole", "seed": 3, "train_acc": 0.3734374940395355, "test_acc": 0.3954775035381317}
+{"method": "slimqfl_pole", "seed": 4, "train_acc": 0.40937501192092896, "test_acc": 0.38369014859199524}
+{"classes": [0, 1], "n_train": 640, "epochs": 30, "seed": 0, "train_acc": 0.8921874761581421, "test_acc": 0.8794326186180115}
+{"classes": [0, 1], "n_train": 640, "epochs": 30, "seed": 1, "train_acc": 0.885937511920929, "test_acc": 0.8661938309669495}
+{"classes": [0, 1, 2, 3], "n_train": 640, "epochs": 100, "seed": 0, "train_acc": 0.668749988079071, "test_acc": 0.6088525652885437}
+{"classes": [0, 1, 2, 3], "n_train": 640, "epochs": 100, "seed": 1, "train_acc": 0.6625000238418579, "test_acc": 0.6242482662200928}
+{"classes": [0, 1, 2, 3], "n_train": 8000, "epochs": 15, "seed": 0, "train_acc": 0.5977500081062317, "test_acc": 0.5936973690986633}
+{"classes": [0, 1, 2, 3], "n_train": 8000, "epochs": 15, "seed": 1, "train_acc": 0.6460000276565552, "test_acc": 0.6415684223175049}
+{"classes": [0, 1, 2, 3], "n_train": 640, "epochs": 100, "seed": 0, "standardise": true, "train_acc": 0.7265625, "test_acc": 0.6990618109703064}
+{"classes": [0, 1, 2, 3], "n_train": 640, "epochs": 100, "seed": 1, "standardise": true, "train_acc": 0.7124999761581421, "test_acc": 0.6879961490631104}
+{"classes": [0, 1], "n_train": 640, "epochs": 30, "seed": 0, "standardise": true, "train_acc": 0.9375, "test_acc": 0.9328604936599731}
+{"classes": [0, 1], "n_train": 640, "epochs": 30, "seed": 1, "standardise": true, "train_acc": 0.9390624761581421, "test_acc": 0.9314420819282532}

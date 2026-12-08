@@ -1,0 +1,12 @@
+{
+  "description": "A1 ideal channel (every message received), mini-MNIST. SlimQFL-Pole (paper): only the 4 pole parameters trained and sent (u_small); angles frozen at the seeded init.",
+  "federated": {
+    "method": "slimqfl_pole"
+  },
+  "model": {
+    "kind": "qsnn"
+  },
+  "channel": {
+    "kind": "ideal"
+  }
+}

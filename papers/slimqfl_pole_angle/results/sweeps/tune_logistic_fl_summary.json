@@ -1,0 +1,158 @@
+{
+  "aggregation": "mean over seeds 0-2",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 12,
+  "metric": "last10_mean_validation_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/a1_logistic_fl_classical.json",
+        "training.lr": 0.003
+      },
+      "expected_runs": 3,
+      "label": "a1_logistic_fl_classical training.lr=0.003",
+      "last10_test_mean": 0.7327078822869056,
+      "last10_test_std": 0.006432054435993719,
+      "metric_mean": 0.7266,
+      "metric_std": 0.004616275555033506,
+      "metric_values": [
+        0.7315999999999999,
+        0.7257,
+        0.7224999999999999
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7373907465319541,
+      "test_std": 0.005714626189590865,
+      "test_values": [
+        0.7401972576377195,
+        0.7308154919413038,
+        0.7411594900168391
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_logistic_fl_classical.json",
+        "training.lr": 0.01
+      },
+      "expected_runs": 3,
+      "label": "a1_logistic_fl_classical training.lr=0.01",
+      "last10_test_mean": 0.8245529628738675,
+      "last10_test_std": 0.004746335775117025,
+      "metric_mean": 0.8245666666666667,
+      "metric_std": 0.007852600418545047,
+      "metric_values": [
+        0.829,
+        0.8291999999999999,
+        0.8154999999999999
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.824713334937054,
+      "test_std": 0.00451540637488607,
+      "test_values": [
+        0.8255953812845802,
+        0.8198219870098629,
+        0.8287226365167187
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_logistic_fl_classical.json",
+        "training.lr": 0.03
+      },
+      "expected_runs": 3,
+      "label": "a1_logistic_fl_classical training.lr=0.03",
+      "last10_test_mean": 0.8393392670996711,
+      "last10_test_std": 0.005280473929410713,
+      "metric_mean": 0.8359,
+      "metric_std": 0.007633478892353136,
+      "metric_values": [
+        0.8346,
+        0.8441000000000001,
+        0.829
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.8396279368134071,
+      "test_std": 0.005183640881691585,
+      "test_values": [
+        0.8342554726966562,
+        0.8400288669713736,
+        0.8445994707721914
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_logistic_fl_classical.json",
+        "training.lr": 0.1
+      },
+      "expected_runs": 3,
+      "label": "a1_logistic_fl_classical training.lr=0.1",
+      "last10_test_mean": 0.8531553203431962,
+      "last10_test_std": 0.007878280664576435,
+      "metric_mean": 0.8558,
+      "metric_std": 0.012549103553640735,
+      "metric_values": [
+        0.8512000000000001,
+        0.8699999999999999,
+        0.8462
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.8533397482158609,
+      "test_std": 0.007825844477565229,
+      "test_values": [
+        0.8453211450565311,
+        0.8537406783738273,
+        0.860957421217224
+      ]
+    }
+  ],
+  "selection": {
+    "best_label": "a1_logistic_fl_classical training.lr=0.1",
+    "best_metric_mean": 0.8558,
+    "candidate_filter": {},
+    "highest_observed_label": "a1_logistic_fl_classical training.lr=0.1",
+    "kind": "argbest",
+    "note": "selected by the predeclared rule",
+    "selected_candidate": {
+      "config": "configs/a1_logistic_fl_classical.json",
+      "training.lr": 0.1
+    },
+    "selected_label": "a1_logistic_fl_classical training.lr=0.1",
+    "tied_labels": [
+      "a1_logistic_fl_classical training.lr=0.1"
+    ]
+  },
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "successful_runs": 12,
+  "sweep_id": "tune_logistic_fl",
+  "tie_tolerance": 0.005,
+  "verdict": "COMPLETE SWEEP"
+}

@@ -1,0 +1,1061 @@
+{
+  "c1_c2_rule": {
+    "lr 0.01": "criterion not met at the primary threshold",
+    "tuned": "criterion not met at the primary threshold"
+  },
+  "comparison_classes": {
+    "lr 0.01": {
+      "robustness margin: (SlimQFL - Vanilla) drop": "tie",
+      "robustness margin: quantum slimming - classical slimming": "inconclusive",
+      "slimqfl - classical_fl @ -20 dB": "inconclusive",
+      "slimqfl - classical_fl @ -40 dB": "tie",
+      "slimqfl - logistic_fl @ -20 dB": "negative",
+      "slimqfl - logistic_fl @ -40 dB": "negative",
+      "slimqfl - slimqfl_pole @ -20 dB": "positive",
+      "slimqfl - slimqfl_pole @ -40 dB": "positive",
+      "slimqfl - vanilla_qfl @ -20 dB": "tie",
+      "slimqfl - vanilla_qfl @ -40 dB": "tie",
+      "vanilla_qfl - logistic_fl @ -20 dB": "negative",
+      "vanilla_qfl - logistic_fl @ -40 dB": "negative"
+    },
+    "tuned": {
+      "robustness margin: (SlimQFL - Vanilla) drop": "tie",
+      "robustness margin: quantum slimming - classical slimming": "tie",
+      "slimqfl - classical_fl @ -20 dB": "negative",
+      "slimqfl - classical_fl @ -40 dB": "negative",
+      "slimqfl - logistic_fl @ -20 dB": "negative",
+      "slimqfl - logistic_fl @ -40 dB": "negative",
+      "slimqfl - slimqfl_pole @ -20 dB": "positive",
+      "slimqfl - slimqfl_pole @ -40 dB": "positive",
+      "slimqfl - vanilla_qfl @ -20 dB": "tie",
+      "slimqfl - vanilla_qfl @ -40 dB": "tie",
+      "vanilla_qfl - logistic_fl @ -20 dB": "negative",
+      "vanilla_qfl - logistic_fl @ -40 dB": "negative"
+    }
+  },
+  "comparisons": {
+    "lr 0.01": {
+      "robustness margin: (SlimQFL - Vanilla) drop": {
+        "ci95_high": 0.005151317178748182,
+        "ci95_low": -0.011396205319233965,
+        "mean_difference": -0.003122444070242891,
+        "n": 5,
+        "positive_seeds": 1,
+        "std_difference": 0.00666344619877857,
+        "t_pvalue": 0.35386407125680464,
+        "wilcoxon_pvalue": 0.4375
+      },
+      "robustness margin: quantum slimming - classical slimming": {
+        "ci95_high": 0.0021981708629222607,
+        "ci95_low": -0.08503675638132466,
+        "mean_difference": -0.0414192927592012,
+        "n": 5,
+        "positive_seeds": 1,
+        "std_difference": 0.03512823411584942,
+        "t_pvalue": 0.05779026895760526,
+        "wilcoxon_pvalue": 0.125
+      },
+      "slimqfl - classical_fl @ -20 dB": {
+        "ci95_high": 0.29927318338452324,
+        "ci95_low": -0.0582051054437005,
+        "mean_difference": 0.12053403897041137,
+        "n": 5,
+        "positive_seeds": 4,
+        "std_difference": 0.14395129815528385,
+        "t_pvalue": 0.1344704478783356,
+        "wilcoxon_pvalue": 0.1875
+      },
+      "slimqfl - classical_fl @ -40 dB": {
+        "ci95_high": 0.2426250884699581,
+        "ci95_low": -0.22206218252817314,
+        "mean_difference": 0.01028145297089248,
+        "n": 5,
+        "positive_seeds": 2,
+        "std_difference": 0.18712279315111197,
+        "t_pvalue": 0.9081431432683186,
+        "wilcoxon_pvalue": 0.8125
+      },
+      "slimqfl - logistic_fl @ -20 dB": {
+        "ci95_high": -0.14556676753903192,
+        "ci95_low": -0.2626699416262314,
+        "mean_difference": -0.20411835458263167,
+        "n": 5,
+        "positive_seeds": 0,
+        "std_difference": 0.04715574191432029,
+        "t_pvalue": 0.0006375753890779862,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - logistic_fl @ -40 dB": {
+        "ci95_high": -0.19525605826509335,
+        "ci95_low": -0.24568692946644383,
+        "mean_difference": -0.2204714938657686,
+        "n": 5,
+        "positive_seeds": 0,
+        "std_difference": 0.02030777701306697,
+        "t_pvalue": 1.7082599465257873e-05,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - slimqfl_pole @ -20 dB": {
+        "ci95_high": 0.34499007979515545,
+        "ci95_low": 0.1468453784680152,
+        "mean_difference": 0.24591772913158533,
+        "n": 5,
+        "positive_seeds": 5,
+        "std_difference": 0.0797899840914223,
+        "t_pvalue": 0.0023239056436402715,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - slimqfl_pole @ -40 dB": {
+        "ci95_high": 0.34768476531772385,
+        "ci95_low": 0.18696041149247578,
+        "mean_difference": 0.2673225884050998,
+        "n": 5,
+        "positive_seeds": 5,
+        "std_difference": 0.06472135539798116,
+        "t_pvalue": 0.0007639349197014364,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - vanilla_qfl @ -20 dB": {
+        "ci95_high": 0.028732777602225618,
+        "ci95_low": -0.02259373502344282,
+        "mean_difference": 0.003069521289391397,
+        "n": 5,
+        "positive_seeds": 3,
+        "std_difference": 0.020668438764399718,
+        "t_pvalue": 0.7564983000366874,
+        "wilcoxon_pvalue": 1.0
+      },
+      "slimqfl - vanilla_qfl @ -40 dB": {
+        "ci95_high": 0.03139410799940799,
+        "ci95_low": -0.01901017728013941,
+        "mean_difference": 0.006191965359634288,
+        "n": 5,
+        "positive_seeds": 2,
+        "std_difference": 0.02029707124973586,
+        "t_pvalue": 0.5325980011139443,
+        "wilcoxon_pvalue": 0.8125
+      },
+      "vanilla_qfl - logistic_fl @ -20 dB": {
+        "ci95_high": -0.13745481020624228,
+        "ci95_low": -0.27692094153780383,
+        "mean_difference": -0.20718787587202306,
+        "n": 5,
+        "positive_seeds": 0,
+        "std_difference": 0.05616097894974737,
+        "t_pvalue": 0.0011778778863023149,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "vanilla_qfl - logistic_fl @ -40 dB": {
+        "ci95_high": -0.18643264874622703,
+        "ci95_low": -0.26689426970457875,
+        "mean_difference": -0.22666345922540287,
+        "n": 5,
+        "positive_seeds": 0,
+        "std_difference": 0.03240072236722268,
+        "t_pvalue": 9.753564468284684e-05,
+        "wilcoxon_pvalue": 0.0625
+      }
+    },
+    "tuned": {
+      "robustness margin: (SlimQFL - Vanilla) drop": {
+        "ci95_high": 0.007047004651188118,
+        "ci95_low": -0.005247630102234649,
+        "mean_difference": 0.0008996872744767348,
+        "n": 5,
+        "positive_seeds": 1,
+        "std_difference": 0.004950870272154395,
+        "t_pvalue": 0.705289503356867,
+        "wilcoxon_pvalue": 0.625
+      },
+      "robustness margin: quantum slimming - classical slimming": {
+        "ci95_high": 0.02800745275053962,
+        "ci95_low": -0.02480321892807171,
+        "mean_difference": 0.0016021169112339529,
+        "n": 5,
+        "positive_seeds": 1,
+        "std_difference": 0.02126608798958863,
+        "t_pvalue": 0.8743979449935594,
+        "wilcoxon_pvalue": 0.625
+      },
+      "slimqfl - classical_fl @ -20 dB": {
+        "ci95_high": -0.02857504242318057,
+        "ci95_low": -0.3604458861310653,
+        "mean_difference": -0.19451046427712293,
+        "n": 5,
+        "positive_seeds": 1,
+        "std_difference": 0.13363955312708634,
+        "t_pvalue": 0.031240694172665513,
+        "wilcoxon_pvalue": 0.125
+      },
+      "slimqfl - classical_fl @ -40 dB": {
+        "ci95_high": -0.04795807372300054,
+        "ci95_low": -0.3556118084035331,
+        "mean_difference": -0.20178494106326683,
+        "n": 5,
+        "positive_seeds": 1,
+        "std_difference": 0.12388767618518198,
+        "t_pvalue": 0.021924927049687466,
+        "wilcoxon_pvalue": 0.125
+      },
+      "slimqfl - logistic_fl @ -20 dB": {
+        "ci95_high": -0.23656628130379642,
+        "ci95_low": -0.2697892635602882,
+        "mean_difference": -0.2531777724320423,
+        "n": 5,
+        "positive_seeds": 0,
+        "std_difference": 0.013378410868219325,
+        "t_pvalue": 1.8642832542473714e-06,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - logistic_fl @ -40 dB": {
+        "ci95_high": -0.2410913152131205,
+        "ci95_low": -0.2662649513252486,
+        "mean_difference": -0.25367813326918454,
+        "n": 5,
+        "positive_seeds": 0,
+        "std_difference": 0.010137056461548844,
+        "t_pvalue": 6.10664226310707e-07,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - slimqfl_pole @ -20 dB": {
+        "ci95_high": 0.27204838131700976,
+        "ci95_low": 0.19765573222641092,
+        "mean_difference": 0.23485205677171034,
+        "n": 5,
+        "positive_seeds": 5,
+        "std_difference": 0.029956835826043905,
+        "t_pvalue": 6.218049310195516e-05,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - slimqfl_pole @ -40 dB": {
+        "ci95_high": 0.27633285439198885,
+        "ci95_low": 0.21023919275739772,
+        "mean_difference": 0.24328602357469328,
+        "n": 5,
+        "positive_seeds": 5,
+        "std_difference": 0.026614954500655808,
+        "t_pvalue": 3.383350556103051e-05,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - vanilla_qfl @ -20 dB": {
+        "ci95_high": 0.02264222083892547,
+        "ci95_low": -0.003416817904116791,
+        "mean_difference": 0.009612701467404339,
+        "n": 5,
+        "positive_seeds": 5,
+        "std_difference": 0.010493595199965613,
+        "t_pvalue": 0.10989485074062301,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "slimqfl - vanilla_qfl @ -40 dB": {
+        "ci95_high": 0.024916754899743425,
+        "ci95_low": -0.007490726513888218,
+        "mean_difference": 0.008713014192927604,
+        "n": 5,
+        "positive_seeds": 4,
+        "std_difference": 0.013050020561324753,
+        "t_pvalue": 0.20974254060699343,
+        "wilcoxon_pvalue": 0.3125
+      },
+      "vanilla_qfl - logistic_fl @ -20 dB": {
+        "ci95_high": -0.23373183671749478,
+        "ci95_low": -0.2918491110813985,
+        "mean_difference": -0.26279047389944665,
+        "n": 5,
+        "positive_seeds": 0,
+        "std_difference": 0.02340297956934334,
+        "t_pvalue": 1.4937531006633547e-05,
+        "wilcoxon_pvalue": 0.0625
+      },
+      "vanilla_qfl - logistic_fl @ -40 dB": {
+        "ci95_high": -0.23575443471794855,
+        "ci95_low": -0.2890278602062758,
+        "mean_difference": -0.2623911474621122,
+        "n": 5,
+        "positive_seeds": 0,
+        "std_difference": 0.021452432206053532,
+        "t_pvalue": 1.062820609252041e-05,
+        "wilcoxon_pvalue": 0.0625
+      }
+    }
+  },
+  "paper_fig6": {
+    "classical_fl": {
+      "-20.0": 0.43,
+      "-30.0": 0.4,
+      "-40.0": 0.47
+    },
+    "slimqfl": {
+      "-20.0": 0.52,
+      "-30.0": 0.65,
+      "-40.0": 0.75
+    },
+    "slimqfl_pole": {
+      "-20.0": 0.35,
+      "-30.0": 0.39,
+      "-40.0": 0.42
+    },
+    "vanilla_qfl": {
+      "-20.0": 0.42,
+      "-30.0": 0.55,
+      "-40.0": 0.75
+    }
+  },
+  "selected_lr": {
+    "classical_fl": 0.3,
+    "classical_slimfl": 0.3,
+    "logistic_fl": 0.3,
+    "slimqfl": 0.03,
+    "slimqfl_pole": 0.03,
+    "vanilla_qfl": 0.03
+  },
+  "systems": [
+    {
+      "lr": 0.03,
+      "method": "slimqfl",
+      "parameters": 40,
+      "provenance": "local",
+      "role": "paper method (QSNN)",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "tuned",
+      "stats": {
+        "-20.0": {
+          "mean": 0.6045561703151311,
+          "n": 5,
+          "std": 0.012299679163216769,
+          "values": [
+            0.5979793120038488,
+            0.5937936011546789,
+            0.6240317536685109,
+            0.5978109213375029,
+            0.6091652634111139
+          ]
+        },
+        "-40.0": {
+          "mean": 0.613384652393553,
+          "n": 5,
+          "std": 0.012541253507654162,
+          "values": [
+            0.6088765936973779,
+            0.5975703632427232,
+            0.6267500601395236,
+            0.6256916045224922,
+            0.6080346403656482
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "SlimQFL",
+      "wall_clock_s": 22.6
+    },
+    {
+      "lr": 0.01,
+      "method": "slimqfl",
+      "parameters": 40,
+      "provenance": "local",
+      "role": "paper method (QSNN)",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.5817175847967284,
+          "n": 5,
+          "std": 0.03311947727550457,
+          "values": [
+            0.6177531873947558,
+            0.5456338705797451,
+            0.6145778205436614,
+            0.5561222035121481,
+            0.5745008419533317
+          ]
+        },
+        "-40.0": {
+          "mean": 0.6031368775559297,
+          "n": 5,
+          "std": 0.014223205615633895,
+          "values": [
+            0.6133990858792397,
+            0.5873707000240558,
+            0.6196535963435169,
+            0.5898243925908107,
+            0.6054366129420256
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "SlimQFL",
+      "wall_clock_s": null
+    },
+    {
+      "lr": 0.03,
+      "method": "vanilla_qfl",
+      "parameters": 36,
+      "provenance": "local",
+      "role": "paper baseline (QSNN)",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "tuned",
+      "stats": {
+        "-20.0": {
+          "mean": 0.5949434688477268,
+          "n": 5,
+          "std": 0.021123065091453713,
+          "values": [
+            0.593625210488333,
+            0.5688477267260044,
+            0.6224681260524416,
+            0.5817656964156843,
+            0.6080105845561704
+          ]
+        },
+        "-40.0": {
+          "mean": 0.6046716382006254,
+          "n": 5,
+          "std": 0.02068564917792536,
+          "values": [
+            0.6140967043541016,
+            0.5699783497714697,
+            0.6245369256675487,
+            0.6095982679817176,
+            0.6051479432282896
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "Vanilla QFL",
+      "wall_clock_s": 17.5
+    },
+    {
+      "lr": 0.01,
+      "method": "vanilla_qfl",
+      "parameters": 36,
+      "provenance": "local",
+      "role": "paper baseline (QSNN)",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.5786480635073371,
+          "n": 5,
+          "std": 0.04274538174114358,
+          "values": [
+            0.612942025499158,
+            0.5090449843637239,
+            0.6138080346403656,
+            0.5736348328121241,
+            0.5838104402213136
+          ]
+        },
+        "-40.0": {
+          "mean": 0.5969449121962954,
+          "n": 5,
+          "std": 0.030231075603312854,
+          "values": [
+            0.6146259321626173,
+            0.5452249218186193,
+            0.6185951407264854,
+            0.5953091171517924,
+            0.6109694491219629
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "Vanilla QFL",
+      "wall_clock_s": null
+    },
+    {
+      "lr": 0.03,
+      "method": "slimqfl_pole",
+      "parameters": 4,
+      "provenance": "local",
+      "role": "paper baseline (QSNN)",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "tuned",
+      "stats": {
+        "-20.0": {
+          "mean": 0.36970411354342075,
+          "n": 5,
+          "std": 0.027125213858795672,
+          "values": [
+            0.33507337021890793,
+            0.36290594178494107,
+            0.3561222035121482,
+            0.39706519124368533,
+            0.3973538609574212
+          ]
+        },
+        "-40.0": {
+          "mean": 0.37009862881885974,
+          "n": 5,
+          "std": 0.02657199096248266,
+          "values": [
+            0.33461630983882606,
+            0.363026220832331,
+            0.35963435169593455,
+            0.39624729372143375,
+            0.39696896800577336
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "SlimQFL-Pole",
+      "wall_clock_s": 10.6
+    },
+    {
+      "lr": 0.01,
+      "method": "slimqfl_pole",
+      "parameters": 4,
+      "provenance": "local",
+      "role": "paper baseline (QSNN)",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.33579985566514314,
+          "n": 5,
+          "std": 0.05488091446408241,
+          "values": [
+            0.32015876834255474,
+            0.32338224681260525,
+            0.25838344960307913,
+            0.39535722877074814,
+            0.3817175847967284
+          ]
+        },
+        "-40.0": {
+          "mean": 0.3358142891508299,
+          "n": 5,
+          "std": 0.0549406787664077,
+          "values": [
+            0.32013471253307674,
+            0.32355063747895113,
+            0.2582391147462112,
+            0.39538128458022614,
+            0.38176569641568436
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "SlimQFL-Pole",
+      "wall_clock_s": null
+    },
+    {
+      "lr": 0.3,
+      "method": "classical_fl",
+      "parameters": 67,
+      "provenance": "local",
+      "role": "additional fair baseline",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "tuned",
+      "stats": {
+        "-20.0": {
+          "mean": 0.799066634592254,
+          "n": 5,
+          "std": 0.1388960810109918,
+          "values": [
+            0.8654558575896079,
+            0.5569160452249218,
+            0.8787587202309359,
+            0.88684147221554,
+            0.8073610777002646
+          ]
+        },
+        "-40.0": {
+          "mean": 0.8151695934568197,
+          "n": 5,
+          "std": 0.13356988873348694,
+          "values": [
+            0.8803223478470052,
+            0.580490738513351,
+            0.8900168390666346,
+            0.8938176569641568,
+            0.8312003848929516
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "Classical FL, MLP 16-3-4",
+      "wall_clock_s": 4.6
+    },
+    {
+      "lr": 0.01,
+      "method": "classical_fl",
+      "parameters": 67,
+      "provenance": "local",
+      "role": "additional fair baseline",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.46118354582631704,
+          "n": 5,
+          "std": 0.15236943418866244,
+          "values": [
+            0.43868174164060625,
+            0.24070242963675725,
+            0.5817416406062065,
+            0.6266057252826557,
+            0.41818619196535967
+          ]
+        },
+        "-40.0": {
+          "mean": 0.5928554245850373,
+          "n": 5,
+          "std": 0.1922232738593526,
+          "values": [
+            0.5826798171758479,
+            0.27303343757517434,
+            0.6926629781092133,
+            0.7748616790955015,
+            0.6410392109694492
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "Classical FL, MLP 16-3-4",
+      "wall_clock_s": null
+    },
+    {
+      "lr": 0.3,
+      "method": "classical_slimfl",
+      "parameters": 67,
+      "provenance": "local",
+      "role": "additional control (C1 mechanism)",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "tuned",
+      "stats": {
+        "-20.0": {
+          "mean": 0.7992494587442868,
+          "n": 5,
+          "std": 0.1367799189932386,
+          "values": [
+            0.8379841231657446,
+            0.5593456819821986,
+            0.8851816213615589,
+            0.8865046908828482,
+            0.8272311763290835
+          ]
+        },
+        "-40.0": {
+          "mean": 0.8160548472456097,
+          "n": 5,
+          "std": 0.1320614465071543,
+          "values": [
+            0.8801058455617031,
+            0.5840028866971373,
+            0.8915082992542699,
+            0.8926148664902573,
+            0.8320423382246813
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "Classical SlimFL, MLP 16-3-4",
+      "wall_clock_s": 5.0
+    },
+    {
+      "lr": 0.01,
+      "method": "classical_slimfl",
+      "parameters": 67,
+      "provenance": "local",
+      "role": "additional control (C1 mechanism)",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.49901852297329796,
+          "n": 5,
+          "std": 0.15745896201328763,
+          "values": [
+            0.43957180659129175,
+            0.27303343757517434,
+            0.6010103439980755,
+            0.6838585518402693,
+            0.4976184748616791
+          ]
+        },
+        "-40.0": {
+          "mean": 0.59239355304306,
+          "n": 5,
+          "std": 0.19250214824994408,
+          "values": [
+            0.5785903295645899,
+            0.27303343757517434,
+            0.6947798893432764,
+            0.7746211210007217,
+            0.6409429877315371
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "Classical SlimFL, MLP 16-3-4",
+      "wall_clock_s": null
+    },
+    {
+      "lr": 0.3,
+      "method": "logistic_fl",
+      "parameters": 68,
+      "provenance": "local",
+      "role": "additional fair baseline",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "tuned",
+      "stats": {
+        "-20.0": {
+          "mean": 0.8577339427471735,
+          "n": 5,
+          "std": 0.0068448818097932235,
+          "values": [
+            0.8513110416165504,
+            0.8610777002646139,
+            0.8633630021650228,
+            0.8635313928313687,
+            0.8493865768583113
+          ]
+        },
+        "-40.0": {
+          "mean": 0.8670627856627375,
+          "n": 5,
+          "std": 0.006179215925768111,
+          "values": [
+            0.858551840269425,
+            0.8681982198700986,
+            0.8722636516718788,
+            0.8731296608130863,
+            0.8631705556891991
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "Logistic regression FL",
+      "wall_clock_s": 4.2
+    },
+    {
+      "lr": 0.01,
+      "method": "logistic_fl",
+      "parameters": 68,
+      "provenance": "local",
+      "role": "additional fair baseline",
+      "runs": "10/10",
+      "scope": "paper-accurate (inferred protocol), simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.78583593937936,
+          "n": 5,
+          "std": 0.04289147929195874,
+          "values": [
+            0.8194611498676929,
+            0.7863844118354583,
+            0.797883088765937,
+            0.8127976906422901,
+            0.7126533557854222
+          ]
+        },
+        "-40.0": {
+          "mean": 0.8236083714216983,
+          "n": 5,
+          "std": 0.012792767750216084,
+          "values": [
+            0.825811883569882,
+            0.819629540534039,
+            0.8283136877555929,
+            0.8395718065912918,
+            0.8047149386576858
+          ]
+        }
+      },
+      "status": "COMMENSURABLE",
+      "system": "Logistic regression FL",
+      "wall_clock_s": null
+    },
+    {
+      "lr": 0.01,
+      "method": "slimqfl",
+      "parameters": 40,
+      "provenance": "local",
+      "role": "photonic adaptation (Phase 4)",
+      "runs": "10/10",
+      "scope": "reduced-scope validation, simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.5725956218426751,
+          "n": 5,
+          "std": 0.047013814530615795,
+          "values": [
+            0.5396920856386819,
+            0.6293480875631465,
+            0.5442626894394996,
+            0.6179937454895356,
+            0.5316815010825116
+          ]
+        },
+        "-40.0": {
+          "mean": 0.5949386576858311,
+          "n": 5,
+          "std": 0.041610385117623876,
+          "values": [
+            0.5604281934087082,
+            0.6367813326918451,
+            0.5581910031272552,
+            0.6428193408708204,
+            0.5764734183305269
+          ]
+        }
+      },
+      "status": "COMMENSURABLE with lr 0.01 results; PARTIALLY_COMMENSURABLE with tuned results (unequal tuning budget)",
+      "system": "SlimQFL (MerLin adaptation)",
+      "wall_clock_s": 164.72
+    },
+    {
+      "lr": 0.01,
+      "method": "vanilla_qfl",
+      "parameters": 36,
+      "provenance": "local",
+      "role": "photonic adaptation (Phase 4)",
+      "runs": "10/10",
+      "scope": "reduced-scope validation, simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.5482367091652633,
+          "n": 5,
+          "std": 0.03771649219252394,
+          "values": [
+            0.5438296848688958,
+            0.5448400288669714,
+            0.5098628818859755,
+            0.6108251142650951,
+            0.5318258359393794
+          ]
+        },
+        "-40.0": {
+          "mean": 0.5940918931922059,
+          "n": 5,
+          "std": 0.048081884605263386,
+          "values": [
+            0.6003848929516479,
+            0.6119316815010826,
+            0.5338946355544865,
+            0.6601635795044504,
+            0.5640846764493624
+          ]
+        }
+      },
+      "status": "COMMENSURABLE with lr 0.01 results; PARTIALLY_COMMENSURABLE with tuned results (unequal tuning budget)",
+      "system": "Vanilla QFL (MerLin adaptation)",
+      "wall_clock_s": 81.85
+    },
+    {
+      "lr": 0.01,
+      "method": "slimqfl_pole",
+      "parameters": 4,
+      "provenance": "local",
+      "role": "photonic adaptation (Phase 4)",
+      "runs": "10/10",
+      "scope": "reduced-scope validation, simulated",
+      "setting": "lr 0.01",
+      "stats": {
+        "-20.0": {
+          "mean": 0.44320904498436364,
+          "n": 5,
+          "std": 0.0698697712719254,
+          "values": [
+            0.45597786865528017,
+            0.5515034880923743,
+            0.36420495549675247,
+            0.40620639884532117,
+            0.4381525138320905
+          ]
+        },
+        "-40.0": {
+          "mean": 0.44318017801299014,
+          "n": 5,
+          "std": 0.06976693012765536,
+          "values": [
+            0.4560259802742362,
+            0.5512629299975944,
+            0.3641327880683185,
+            0.4064710127495791,
+            0.4380081789752225
+          ]
+        }
+      },
+      "status": "COMMENSURABLE with lr 0.01 results; PARTIALLY_COMMENSURABLE with tuned results (unequal tuning budget)",
+      "system": "SlimQFL-Pole (MerLin adaptation)",
+      "wall_clock_s": 44.6
+    }
+  ],
+  "tuning": {
+    "tune_classical_fl": {
+      "rows": [
+        {
+          "lr": 0.003,
+          "runs": "3/3",
+          "test_mean": 0.3686232058375431,
+          "validation_mean": 0.3639333333333334,
+          "validation_std": 0.09324834225514866
+        },
+        {
+          "lr": 0.01,
+          "runs": "3/3",
+          "test_mean": 0.5161013551439338,
+          "validation_mean": 0.5219,
+          "validation_std": 0.22157258404414565
+        },
+        {
+          "lr": 0.03,
+          "runs": "3/3",
+          "test_mean": 0.7047871060861198,
+          "validation_mean": 0.7108333333333333,
+          "validation_std": 0.1872454360814525
+        },
+        {
+          "lr": 0.1,
+          "runs": "3/3",
+          "test_mean": 0.7623847325795846,
+          "validation_mean": 0.7619333333333334,
+          "validation_std": 0.1928696537388226
+        },
+        {
+          "lr": 0.3,
+          "runs": "3/3",
+          "test_mean": 0.783874589046588,
+          "validation_mean": 0.7792666666666667,
+          "validation_std": 0.1857345507258499
+        }
+      ],
+      "selected_lr": 0.3,
+      "tied": [
+        "a1_classical_fl_classical training.lr=0.3"
+      ]
+    },
+    "tune_logistic_fl": {
+      "rows": [
+        {
+          "lr": 0.003,
+          "runs": "3/3",
+          "test_mean": 0.7327078822869056,
+          "validation_mean": 0.7266,
+          "validation_std": 0.004616275555033506
+        },
+        {
+          "lr": 0.01,
+          "runs": "3/3",
+          "test_mean": 0.8245529628738675,
+          "validation_mean": 0.8245666666666667,
+          "validation_std": 0.007852600418545047
+        },
+        {
+          "lr": 0.03,
+          "runs": "3/3",
+          "test_mean": 0.8393392670996711,
+          "validation_mean": 0.8359,
+          "validation_std": 0.007633478892353136
+        },
+        {
+          "lr": 0.1,
+          "runs": "3/3",
+          "test_mean": 0.8531553203431962,
+          "validation_mean": 0.8558,
+          "validation_std": 0.012549103553640735
+        },
+        {
+          "lr": 0.3,
+          "runs": "3/3",
+          "test_mean": 0.8663539411434528,
+          "validation_mean": 0.8719999999999999,
+          "validation_std": 0.012288205727444495
+        }
+      ],
+      "selected_lr": 0.3,
+      "tied": [
+        "a1_logistic_fl_classical training.lr=0.3"
+      ]
+    },
+    "tune_slimqfl": {
+      "rows": [
+        {
+          "lr": 0.003,
+          "runs": "3/3",
+          "test_mean": 0.5751824232218747,
+          "validation_mean": 0.5885666666666666,
+          "validation_std": 0.049629258843280455
+        },
+        {
+          "lr": 0.01,
+          "runs": "3/3",
+          "test_mean": 0.6069040173201827,
+          "validation_mean": 0.6207333333333332,
+          "validation_std": 0.006407287517611047
+        },
+        {
+          "lr": 0.03,
+          "runs": "3/3",
+          "test_mean": 0.6112741560420175,
+          "validation_mean": 0.6270333333333333,
+          "validation_std": 0.005907904309764366
+        },
+        {
+          "lr": 0.1,
+          "runs": "3/3",
+          "test_mean": 0.6191724801539572,
+          "validation_mean": 0.6296,
+          "validation_std": 0.006564297372910526
+        }
+      ],
+      "selected_lr": 0.03,
+      "tied": [
+        "a1_slimqfl_original training.lr=0.03",
+        "a1_slimqfl_original training.lr=0.1"
+      ]
+    },
+    "tune_vanilla_qfl": {
+      "rows": [
+        {
+          "lr": 0.003,
+          "runs": "3/3",
+          "test_mean": 0.5699863683746292,
+          "validation_mean": 0.5802666666666667,
+          "validation_std": 0.06359412970812112
+        },
+        {
+          "lr": 0.01,
+          "runs": "3/3",
+          "test_mean": 0.5927592013471253,
+          "validation_mean": 0.6085333333333333,
+          "validation_std": 0.027166584866952472
+        },
+        {
+          "lr": 0.03,
+          "runs": "3/3",
+          "test_mean": 0.603039050597386,
+          "validation_mean": 0.6211666666666665,
+          "validation_std": 0.022507850482294707
+        },
+        {
+          "lr": 0.1,
+          "runs": "3/3",
+          "test_mean": 0.6112501002325396,
+          "validation_mean": 0.6241333333333333,
+          "validation_std": 0.005002332789142822
+        }
+      ],
+      "selected_lr": 0.03,
+      "tied": [
+        "a1_vanilla_qfl_original training.lr=0.03",
+        "a1_vanilla_qfl_original training.lr=0.1"
+      ]
+    }
+  }
+}

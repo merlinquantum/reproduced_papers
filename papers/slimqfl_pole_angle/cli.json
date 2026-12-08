@@ -1,0 +1,133 @@
+{
+  "description": "SlimQFL with pole-angle local training and trainable measurement (Park, Lee, Son, Jung, Kim, Neural Networks 2025)",
+  "arguments": [
+    {
+      "flags": [
+        "--epochs"
+      ],
+      "help": "Override the number of federated communication rounds E (paper: 200)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.epochs"
+      }
+    },
+    {
+      "flags": [
+        "--lr"
+      ],
+      "help": "Override the initial SGD learning rate eta_0 (paper: 0.01)",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.lr"
+      }
+    },
+    {
+      "flags": [
+        "--batch-size"
+      ],
+      "help": "Override the local training batch size B (paper grid: 4, 8, 16, 32)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.batch_size"
+      }
+    },
+    {
+      "flags": [
+        "--num-devices"
+      ],
+      "help": "Override the number of devices N (paper grid: 2, 5, 10, 20)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "federated.num_devices"
+      }
+    },
+    {
+      "flags": [
+        "--local-iterations"
+      ],
+      "help": "Override the number of local iterations L per training phase (paper grid: 2, 5, 10, 20)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.local_iterations"
+      }
+    },
+    {
+      "flags": [
+        "--noise-db"
+      ],
+      "help": "Override the uplink noise power sigma^2 in dB (paper grid: -20, -30, -40)",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "channel.noise_power_db"
+      }
+    },
+    {
+      "flags": [
+        "--method"
+      ],
+      "help": "Federated method (lib/methods.py); the config's model.kind must match",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "federated.method"
+      }
+    },
+    {
+      "flags": [
+        "--u-whole"
+      ],
+      "help": "Whole-message rate threshold u_whole in bit/s/Hz (u_small = small_payload_fraction * u_whole; not stated in the paper)",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "channel.u_whole"
+      }
+    },
+    {
+      "flags": [
+        "--aggregation"
+      ],
+      "help": "Aggregation rule: algorithm2 (Alg. 2 line 13) or per_group (Eq. 18 per group)",
+      "type": "str",
+      "choices": [
+        "algorithm2",
+        "per_group"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "federated.aggregation"
+      }
+    },
+    {
+      "flags": [
+        "--feature-scaling"
+      ],
+      "help": "Pixel-to-angle scaling: unit (angle = pi * pixel, primary) or mnist_standardise (angle = standardised pixel, torchquantum MNIST convention; mini-MNIST only)",
+      "type": "str",
+      "choices": [
+        "unit",
+        "mnist_standardise"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "dataset.feature_scaling"
+      }
+    }
+  ]
+}

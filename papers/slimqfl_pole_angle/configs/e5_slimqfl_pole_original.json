@@ -1,0 +1,21 @@
+{
+  "description": "E5 (Tables 4-6) Medical MNIST AbdomenCT vs HeadCT; set --noise-db -40/-30/-20. SlimQFL-Pole (paper): only the 4 pole parameters trained and sent (u_small); angles frozen at the seeded init.",
+  "federated": {
+    "method": "slimqfl_pole"
+  },
+  "model": {
+    "kind": "qsnn"
+  },
+  "dataset": {
+    "name": "medical_mnist",
+    "image_side": 4,
+    "split_seed": 0,
+    "train_per_class": 7000,
+    "test_per_class": 3000,
+    "_comment_split": "Paper: 7000 train / 3000 test per class; split procedure not stated, drawn once with split_seed 0.",
+    "classes": [
+      "AbdomenCT",
+      "HeadCT"
+    ]
+  }
+}

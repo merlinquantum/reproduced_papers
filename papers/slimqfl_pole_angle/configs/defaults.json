@@ -1,0 +1,67 @@
+{
+  "description": "SlimQFL default: E1 poor channel (sigma^2 = -20 dB) on mini-MNIST with the Table 2 bold settings (N 10, L 10, B 32, E 200, SGD lr 0.01 decay 0.001, w 1.6, 64 samples/device). Unstated choices (thresholds, encoder, init, aggregation rule) are documented in LOG.md 'Reproducibility Assessment'.",
+  "seed": 0,
+  "dtype": "float32",
+  "outdir": "outdir",
+  "device": "cpu",
+  "torch_threads": 1,
+  "_comment_torch_threads": "One intra-op thread per run; parallelism comes from running several runs at once.",
+  "dataset": {
+    "name": "mini_mnist",
+    "classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "image_side": 4,
+    "_comment_image_side": "28x28 downscaled by 1/7 with inter-area (exact 7x7 block mean) -> 4x4 = 16 pixels (Sec. 5.1).",
+    "samples_per_device": 64,
+    "validation_size": 1000,
+    "_comment_validation_size": "Held out from the training pool, disjoint from device data; used only for tuning (Phase 5).",
+    "test_batch_size": 128,
+    "feature_scaling": "unit"
+  },
+  "model": {
+    "kind": "qsnn",
+    "num_qubits": 4,
+    "num_layers": 3,
+    "_comment_num_layers": "3 layers x 4 qubits x (RX, RY, RZ) = 36 angle parameters; + 4 pole = 40 (Table 2). Inferred depth.",
+    "observable_scale_w": 1.6,
+    "_comment_observable_scale_w": "Table 2 'observable hyperparameter' w; logits = w * <M_theta_k> (role inferred).",
+    "pole_init": 0.0,
+    "_comment_pole_init": "0 = Pauli-Z readout, so SlimQFL starts identical to Vanilla QFL. Angles: U(-pi, pi), seeded, shared by all devices.",
+    "hidden": 3,
+    "_comment_hidden": "Used only by kind 'mlp' (Classical FL stand-in 16-3-4, 67 params)."
+  },
+  "federated": {
+    "method": "slimqfl",
+    "_comment_method": "See lib/methods.py: slimqfl, vanilla_qfl, slimqfl_pole, classical_fl (paper); classical_slimfl, vanilla_qfl_2l, slimqfl_joint, logistic_fl (controls).",
+    "num_devices": 10,
+    "aggregation": "algorithm2",
+    "_comment_aggregation": "algorithm2: update only if every transmitted group reached the server from >= 1 device (Alg. 2 line 13). per_group: Eq. 18 per group, empty group keeps its previous value."
+  },
+  "training": {
+    "epochs": 200,
+    "_comment_epochs": "Communication rounds (x-axis 'Epoch' of Figs. 6-7).",
+    "optimizer": "sgd",
+    "lr": 0.01,
+    "lr_decay": 0.001,
+    "_comment_lr": "eta_t = lr / (1 + lr_decay * t), t = round index (decay form not stated).",
+    "local_iterations": 10,
+    "_comment_local_iterations": "L passes over the 64 local samples per training phase (Algorithm 1).",
+    "batch_size": 32
+  },
+  "channel": {
+    "kind": "rayleigh",
+    "noise_power_db": -20.0,
+    "_comment_noise_power_db": "Fig. 6: -40 good, -30 moderate, -20 poor. R = log2(1 + g / sigma^2), g ~ Exp(1).",
+    "u_whole": 8.0,
+    "small_payload_fraction": 0.1,
+    "_comment_thresholds": "Not stated in the paper. u_small = 0.1 * u_whole (pole payload 4/40). u_whole = 8 gives whole-model outage 2.5/22.5/92.2 % at -40/-30/-20 dB (proxy decision D2)."
+  },
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  }
+}

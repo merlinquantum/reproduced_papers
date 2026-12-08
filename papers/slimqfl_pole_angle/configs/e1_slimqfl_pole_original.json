@@ -1,0 +1,9 @@
+{
+  "description": "E1 (Fig. 6) mini-MNIST; set --noise-db -40/-30/-20. SlimQFL-Pole (paper): only the 4 pole parameters trained and sent (u_small); angles frozen at the seeded init.",
+  "federated": {
+    "method": "slimqfl_pole"
+  },
+  "model": {
+    "kind": "qsnn"
+  }
+}

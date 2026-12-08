@@ -1,0 +1,9 @@
+{
+  "description": "E1 (Fig. 6) mini-MNIST; set --noise-db -40/-30/-20. Logistic-regression control (added): 16x4+4 = 68 params, one message at u_whole.",
+  "federated": {
+    "method": "logistic_fl"
+  },
+  "model": {
+    "kind": "logistic"
+  }
+}

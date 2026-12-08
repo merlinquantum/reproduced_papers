@@ -1,0 +1,11 @@
+torch
+numpy
+scipy
+matplotlib
+pillow
+pytest
+merlinquantum==0.4.2
+perceval-quandela==1.3.1
+ipykernel
+nbformat
+nbclient

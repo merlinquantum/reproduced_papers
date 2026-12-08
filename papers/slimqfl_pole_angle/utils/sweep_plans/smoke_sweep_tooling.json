@@ -1,0 +1,4 @@
+{"sweep_id": "smoke_sweep_tooling", "purpose": "Tooling check only (not evidence): smoke config, 2 methods x 2 seeds.",
+ "metric": "last10_mean_test_accuracy", "direction": "maximize", "split": "test", "checkpoint": "mean of last 10 rounds",
+ "aggregation": "mean over seeds", "tie_tolerance": 0.0, "selection": {"kind": "none"},
+ "groups": [{"config": "configs/smoke_reduced.json", "grid": {"federated.method": ["slimqfl", "vanilla_qfl"]}, "seeds": [0, 1]}]}

@@ -1,0 +1,12 @@
+{
+  "description": "A1 ideal channel (every message received), mini-MNIST. Vanilla QFL with 2L angle passes (added control: same SGD steps per round as SlimQFL).",
+  "federated": {
+    "method": "vanilla_qfl_2l"
+  },
+  "model": {
+    "kind": "qsnn"
+  },
+  "channel": {
+    "kind": "ideal"
+  }
+}
