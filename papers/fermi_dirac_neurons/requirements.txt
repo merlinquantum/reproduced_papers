@@ -1,13 +1,14 @@
 # Dependencies of the fermi_dirac_neurons reproduction (arXiv:2605.24386).
-# Versions are those of the environment used for the reproduction (2026-11-09).
+# Pinned to versions that install on Python 3.11, as CI uses (tested 2026-12-08;
+# the reproduction itself ran with numpy 2.5.3, scipy 1.18.1, merlinquantum 0.4.1).
 # The paper code itself imports only numpy and scipy; torch is required by the
 # shared runtime (runtime_lib.dtypes); matplotlib is used by plotting utilities;
 # pytest runs the tests. merlinquantum (with perceval-quandela) is the photonic
 # simulator of the Phase 4 adaptation (lib/photonic.py).
-numpy>=2.0  # used: 2.5.3
-scipy>=1.11  # used: 1.18.1
-torch  # used: 2.14.1 (shared runtime; autograd of the MerLin models)
-merlinquantum==0.4.1  # used: 0.4.1 (Phase 4 photonic neuron)
-perceval-quandela>=1.2.1  # used: 1.2.4 (required by merlinquantum)
-matplotlib  # used: 3.11.1
-pytest  # used: 9.1.1
+numpy==2.4.6
+scipy==1.17.1
+torch==2.12.1
+merlinquantum==0.4.2
+perceval-quandela==1.3.1
+matplotlib==3.11.2
+pytest==9.2.0
