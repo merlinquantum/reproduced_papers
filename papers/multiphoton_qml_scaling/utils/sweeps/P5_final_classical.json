@@ -135,6 +135,6 @@
   "checkpoint": "final epoch",
   "aggregation": "mean, std, 95% t-interval, median over seeds 0..99",
   "tie_tolerance": "Welch p >= 0.01 (Holm over the 5 primary photonic-vs-classical comparisons) -> not separated",
-  "rule": "comparative sweep, no candidate selected; classical baseline (Phase 5 Comparison Plan, LOG.md 2026-11-24T15:30Z)"
+  "rule": "comparative sweep, no candidate selected; classical baseline (Phase 5 Comparison Plan, 2026-11-24T15:30Z)"
  }
 }

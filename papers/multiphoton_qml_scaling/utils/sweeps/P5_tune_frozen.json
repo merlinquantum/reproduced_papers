@@ -53,6 +53,6 @@
   "checkpoint": "final epoch",
   "aggregation": "mean over tuning seeds 100..119",
   "tie_tolerance": "candidates within 5 % (relative) of the lowest mean are tied",
-  "rule": "per model, lowest mean; among tied, closest to lr 0.1 in log10 distance, then the larger lr (Phase 5 Comparison Plan, LOG.md 2026-11-24T15:30Z); applied by utils/select_learning_rates.py"
+  "rule": "per model, lowest mean; among tied, closest to lr 0.1 in log10 distance, then the larger lr (Phase 5 Comparison Plan, 2026-11-24T15:30Z); applied by utils/select_learning_rates.py"
  }
 }

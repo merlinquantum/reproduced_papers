@@ -32,7 +32,7 @@ SAMPLES_PER_CLASS = 37
 TRAIN_PER_CLASS = 26  # round(37 * 0.7)
 BATCH_PER_CLASS = 5
 # Phase 05 learning-rate tuning: the first 21 of the authors' 26 training samples per
-# class train, the last 5 validate (Fair Baseline Plan, LOG.md).
+# class train, the last 5 validate (Fair Baseline Plan).
 TUNING_TRAIN_PER_CLASS = 21
 
 

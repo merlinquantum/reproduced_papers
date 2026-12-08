@@ -1,7 +1,7 @@
 # Insights — multi-photon QML scaling (arXiv 2511.21951)
 
 Durable lessons from reproducing Wang et al. (2025), for future photonic-QML
-reproductions. Evidence and numbers are in `README.md`, `LOG.md` and `results/`.
+reproductions. Evidence and numbers are in `README.md` and `results/`.
 
 ## Scientific findings worth reusing
 

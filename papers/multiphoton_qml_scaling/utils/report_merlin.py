@@ -8,7 +8,7 @@ Usage::
 
 Writes ``results/merlin_statistics.json`` (full precision) and
 ``results/merlin_statistics.md``. Applies the rules fixed in the Phase 4 Adaptation
-Plan and its amendment (``LOG.md``):
+Plan and its amendment:
 
 * port preserved for n when KS and Welch p >= 0.01 against the original sweep, and
   every seed's epoch-0 test loss agrees to 1e-9;

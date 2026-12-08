@@ -15,7 +15,7 @@ from multiphoton_qml_scaling.lib.metric_learning import (
 
 QUANTUM_PARAMETERS = 68
 # (embedding dimension, hidden width) -> trainable parameters, frozen in the
-# Phase 5 Comparison Plan (LOG.md): h (13 + d) + d.
+# Phase 5 Comparison Plan: h (13 + d) + d.
 CLASSICAL_MATCH = {(6, 3): 63, (15, 2): 71, (20, 1): 53, (20, 2): 86}
 
 

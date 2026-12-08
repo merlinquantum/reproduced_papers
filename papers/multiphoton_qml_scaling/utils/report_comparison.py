@@ -10,7 +10,7 @@ Usage::
 Reads only structured artifacts (``sweep_status.json``, ``metrics.json``,
 ``sweep_plan.json``) plus ``results/p5_lr_selection.json`` and the paper-reported
 (stored-log) values in ``results/statistics.json``. Applies the decision rules frozen in
-the Phase 5 Comparison Plan (``LOG.md``, 2026-11-24T15:30Z) and writes
+the Phase 5 Comparison Plan (2026-11-24T15:30Z) and writes
 ``results/comparison.json`` (full precision) and ``results/comparison.md``.
 """
 
@@ -444,7 +444,7 @@ def main() -> None:
         )
 
     report = {
-        "plan": "Phase 5 Comparison Plan, LOG.md 2026-11-24T15:30Z",
+        "plan": "Phase 5 Comparison Plan, 2026-11-24T15:30Z",
         "inputs": {k: str(v) for k, v in vars(args).items()},
         "hardware": hardware,
         "lr_selection": {

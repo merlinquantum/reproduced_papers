@@ -5,7 +5,7 @@ Usage::
     python utils/select_learning_rates.py --photonic <P5_tune_photonic sweep> \
         --classical <P5_tune_classical sweep> --frozen <P5_tune_frozen sweep>
 
-Applies the rule frozen in the Phase 5 Comparison Plan (``LOG.md``, 2026-11-24T15:30Z):
+Applies the rule frozen in the Phase 5 Comparison Plan (2026-11-24T15:30Z):
 
 * metric: mean final validation loss over tuning seeds 100..119 (minimize);
 * candidates within 5 % (relative) of the lowest mean are tied; among tied candidates
@@ -33,7 +33,7 @@ TUNING_SEEDS = list(range(100, 120))
 FINAL_SEEDS = list(range(100))
 TIE_TOLERANCE = 0.05
 REFERENCE_LR = 0.1
-PLAN = "Phase 5 Comparison Plan, LOG.md 2026-11-24T15:30Z"
+PLAN = "Phase 5 Comparison Plan, 2026-11-24T15:30Z"
 
 
 def tuning_table(sweep_dir: Path, model_keys: tuple[str, ...]) -> dict:

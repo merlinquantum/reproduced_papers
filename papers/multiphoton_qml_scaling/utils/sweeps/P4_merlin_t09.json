@@ -124,6 +124,6 @@
     "checkpoint": "final epoch (no early-stopping selection on test)",
     "aggregation": "mean, std and 95% t-interval over seeds; median",
     "tie_tolerance": "overlapping 95% CIs of the mean are reported as not separated",
-    "rule": "comparative sweep; no candidate is selected (Phase 4 plan, LOG.md 2026-11-24T09:05Z)"
+    "rule": "comparative sweep; no candidate is selected (Phase 4 plan, 2026-11-24T09:05Z)"
   }
 }

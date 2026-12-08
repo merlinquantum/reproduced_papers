@@ -54,7 +54,7 @@ of training states at which it saturates is the critical size `L_c` (Eq. 7).
   embedding is trained so same-vowel samples are similar. Metric: pairwise hinge loss
   at similarity threshold t, pairwise accuracy.
 
-**Claims** (the IDs are used throughout this README and in `LOG.md`):
+**Claims** (the IDs are used throughout this README):
 
 | ID | Claim, in plain words | Paper evidence |
 |---|---|---|
@@ -69,7 +69,7 @@ of training states at which it saturates is the critical size `L_c` (Eq. 7).
 
 ## Reproduction Scope, Claims, and Deviations
 
-**Experiments** (IDs as in `LOG.md`):
+**Experiments**:
 
 | ID | What | Paper item | Scope label |
 |---|---|---|---|
@@ -130,7 +130,7 @@ measures).
 
 ```text
 papers/multiphoton_qml_scaling/
-|-- README.md, LOG.md, FEEDBACK.md, INSIGHTS.md, CONFLUENCE.md
+|-- README.md, INSIGHTS.md
 |-- notebook.ipynb              # the reproduction as a runnable scientific walkthrough
 |-- cli.json                    # paper-specific CLI schema
 |-- configs/                    # defaults.json + one config per experiment (table below)
@@ -245,7 +245,7 @@ own shared-runtime run. It writes:
 - `summary.json/csv`, from `utils/summarize_sweep.py`.
 
 The statistics and figures are rebuilt from these artifacts by the `utils/report_*.py`
-and `utils/plot_*.py` scripts. The exact commands are in `LOG.md`.
+and `utils/plot_*.py` scripts.
 
 Each run writes `outdir/run_YYYYMMDD-HHMMSS/` with `run.log`, `run_status.json`,
 `config_snapshot.json`, `metrics.json` and, for training and recomputation runs,
@@ -264,8 +264,7 @@ python -m jupyter nbconvert --to notebook --execute --inplace notebook.ipynb
 
 Its 100-seed evidence comes from `results/per_seed_metric_learning.csv` and
 `results/per_seed_unitary_learning.csv`. These are written from the sweep directories
-by `utils/export_per_seed.py` (`--e8 ... --p5-raw-floor ...`; the command is in
-`LOG.md`), so the notebook does not need the uncommitted `outdir/`. The live runs in the
+by `utils/export_per_seed.py` (`--e8 ... --p5-raw-floor ...`), so the notebook does not need the uncommitted `outdir/`. The live runs in the
 notebook reproduce the matching stored runs to about 1e-16 (floating-point round-off).
 
 ## Configuration
@@ -466,7 +465,7 @@ stored distributions for n = 1, 2 and 3 (KS p >= 0.28). It differs for n = 4 and
 n = 5, except n = 5 at t = 0.6, which matches (p = 0.97).
 
 **The n = 4 and n = 5 logs.** These are the logs the released code cannot generate,
-even at epoch 0 (`LOG.md`, gap G1). So the paper's monotone decrease up to n = 5 is
+even at epoch 0 (gap G1). So the paper's monotone decrease up to n = 5 is
 not reproducible from the released code. With it, test loss:
 - falls from n = 1 to 2 to 3 at every threshold (p < 1e-3);
 - does not fall further from n = 3 to 4;
@@ -503,7 +502,7 @@ with n, so a matched classical learner and two controls were added.
 **Protocol.** Vowel metric learning at t = 0.9, on the paper's split, with the
 released script's Adam schedule. Each model's learning rate was chosen on a validation
 split from {0.3, 0.1, 0.03, 0.01} (20 seeds) before the 100 final seeds. The protocol
-and decision rules were fixed in `LOG.md` before any run (Phase 5 Comparison Plan).
+and decision rules were fixed before any run (Phase 5 Comparison Plan).
 
 | n | embedding d = C(6, n) | photonic, 68 params | classical MLP at the same d | frozen random circuit, 24 params | MerLin adaptation |
 |---:|---:|---|---|---|---|
