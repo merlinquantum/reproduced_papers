@@ -38,6 +38,12 @@ data/distributed_secure_kernels/*
 !data/distributed_secure_kernels/README.md
 !data/distributed_secure_kernels/parkinsons/
 !data/distributed_secure_kernels/parkinsons/**
+# adaptive_boson_sampling: the kernels digitised from the paper's Figs. 3e and 4 only
+!data/adaptive_boson_sampling/
+data/adaptive_boson_sampling/*
+!data/adaptive_boson_sampling/digitized/
+data/adaptive_boson_sampling/digitized/*
+!data/adaptive_boson_sampling/digitized/figure_kernels.npz
 models/
 !models/.gitkeep
 !papers/**/models/
