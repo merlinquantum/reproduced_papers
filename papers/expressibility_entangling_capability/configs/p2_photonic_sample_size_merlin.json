@@ -1,0 +1,45 @@
+{
+  "description": "Phase 04 MerLin adaptation, Fig. 8 analogue: sample-size convergence at (m, n) = (8, 4) for brick_mzi L = 8 and both Haar references, 5 seeds.",
+  "experiment_name": "p2_photonic_sample_size_merlin",
+  "backend": "merlin_photonic",
+  "photonic": {
+    "templates": [
+      "brick_mzi",
+      "lo_haar",
+      "fock_haar"
+    ],
+    "geometries": [
+      [
+        8,
+        4
+      ]
+    ],
+    "layers": [
+      8
+    ]
+  },
+  "descriptors": {
+    "n_sample_pairs": [
+      250,
+      500,
+      1000,
+      2500,
+      5000,
+      10000
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_bins": 75,
+    "haar_reference": "bin_integral",
+    "frame_potential_moments": 4,
+    "parameter_range": [
+      0.0,
+      6.283185307179586
+    ]
+  }
+}
