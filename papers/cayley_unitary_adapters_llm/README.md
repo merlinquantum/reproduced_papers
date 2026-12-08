@@ -5,6 +5,12 @@ Verdict in one line: random-map controls reproduced; the Llama adapter gain is r
 of its size with a matched optimizer allowance) but a classical LoRA of similar size gains more; the SmolLM2 results
 are not reproduced on our substitute backbone. Single training seed throughout: `preliminary`.
 
+**Workflow records kept outside the repository.** The reproduction log (`LOG.md`: plans, pre-registered decision
+rules, run ledger, audits), `FEEDBACK.md`, `CONFLUENCE.md` and `VISITED_URLS.md` are local working files and are not
+tracked, by repository convention (`.gitignore`). References to `LOG.md` in this README, the code comments, the configs,
+the notebook and `results/` point to that local log. The evidence behind every reported number is in this README,
+`results/` and `notebook.ipynb`.
+
 ## Reference and Attribution
 
 - Paper: Quantum-enhanced Large Language Models on Quantum Hardware via Cayley
@@ -65,7 +71,7 @@ Main deviations (full list in `LOG.md`, R1-R19 and A1-A11):
 
 ```text
 papers/cayley_unitary_adapters_llm/
-|-- README.md, LOG.md, FEEDBACK.md, INSIGHTS.md, CONFLUENCE.md, VISITED_URLS.md
+|-- README.md, INSIGHTS.md, ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md
 |-- requirements.txt, cli.json, notebook.ipynb
 |-- configs/            defaults.json, s0*/s2*/l1* experiment configs, *_merlin.json, sweeps/*.json
 |-- lib/                adapters.py (CUA, controls, LoRA, diagonal, unconstrained, QPU emulation),
@@ -179,7 +185,8 @@ they stop at the cache build because only ~130M tokens were downloaded.
 
 Data and model weights go under `data/cayley_unitary_adapters_llm/` (resolved
 via `runtime_lib.data_paths.paper_data_dir`). Every file is pinned to a Hugging
-Face revision and checked by size and hash; `LOG.md` (Data Acquisition Log)
+Face revision and checked by size and hash; the tracked manifests
+`data/cayley_unitary_adapters_llm/sources/acquisition_manifest{,_llama}.tsv` (and the local `LOG.md`, Data Acquisition Log)
 has the full list with revisions and licences.
 
 | Path under `data/cayley_unitary_adapters_llm/` | Source | Status |
@@ -440,4 +447,5 @@ The tests cover:
 ```
 
 This reproduction's code follows the repository licence. Model weights keep their own licences (Llama 3.1 Community
-License; SmolLM2 Apache-2.0), and dataset licences are listed in `LOG.md` (Data Acquisition Log).
+License; SmolLM2 Apache-2.0). Each dataset keeps the licence of its Hugging Face source repository, pinned by
+revision in `data/cayley_unitary_adapters_llm/sources/acquisition_manifest.tsv`.

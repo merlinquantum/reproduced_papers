@@ -136,7 +136,7 @@ Python 3.12. Code: `papers/cayley_unitary_adapters_llm/lib/photonic_adapter_merl
   arbitrary prepared superposition. With `g2 > 0`, the outcome space grows from 36 to 486 states.
 - Evidence: `outdir/phase4_probes/probe_noise.py` output: `{'indistinguishability': 0.95} shape (4, 36) ...
   max|pn-p0| 7.609e-02`; `{'g2': 0.01} shape (4, 486)`. Because of this uncertainty we excluded source noise from the
-  adaptation's noise rows (`LOG.md` "Phase 4 Adaptation Plan").
+  adaptation's noise rows (recorded in our pre-registered Phase 4 adaptation plan).
 - Why it matters: users combining amplitude encoding with source noise may report hardware-noise robustness for a
   model whose physical meaning is undefined.
 - Suggested action: document how source noise is applied when the input is an amplitude vector, or warn or raise when
