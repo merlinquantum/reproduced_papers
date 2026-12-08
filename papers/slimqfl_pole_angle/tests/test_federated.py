@@ -36,6 +36,7 @@ def run(cfg):
     return init, train_federated(cfg, data, model, 0, torch.device("cpu"))
 
 
+@common.requires_mnist
 def test_untrained_groups_stay_at_init():
     init, outcome = run(small_cfg("vanilla_qfl", kind="ideal"))
     final = outcome["final_parameters"]
@@ -47,6 +48,7 @@ def test_untrained_groups_stay_at_init():
     assert not torch.equal(final["pole"], torch.zeros(4))
 
 
+@common.requires_mnist
 def test_algorithm2_blocks_update_when_angles_never_arrive():
     # u_whole = 40 at -20 dB: angle never decodes, pole (u_small = 4) mostly does.
     cfg = small_cfg(
@@ -62,11 +64,13 @@ def test_algorithm2_blocks_update_when_angles_never_arrive():
     assert not torch.equal(outcome["final_parameters"]["pole"], torch.zeros(4))
 
 
+@common.requires_mnist
 def test_method_model_mismatch_is_rejected():
     with pytest.raises(ValueError):
         run(small_cfg("classical_fl", kind="ideal"))
 
 
+@common.requires_mnist
 def test_end_to_end_smoke_run_writes_contract_artifacts(tmp_path):
     original_cwd = Path.cwd()
     try:

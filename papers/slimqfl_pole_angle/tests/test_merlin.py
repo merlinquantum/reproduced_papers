@@ -147,6 +147,7 @@ def test_config_values_reach_the_model():
         build_model(cfg["model"], 16, 4, torch.float32)
 
 
+@common.requires_mnist
 def test_one_round_merlin_run_through_shared_runtime(tmp_path):
     original_cwd = Path.cwd()
     try:
