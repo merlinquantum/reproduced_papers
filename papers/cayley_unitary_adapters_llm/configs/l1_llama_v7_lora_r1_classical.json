@@ -1,0 +1,62 @@
+{
+    "description": "L1 classical baseline: LoRA rank 1 on Llama layer-7 v_proj (4096 + 1024 = 5,120 params), same data/budget/loss/evaluation as l1_llama_v7_cayley_reduced.json.",
+    "experiment": {
+        "id": "l1_llama_v7_lora_r1_classical",
+        "kind": "train_adapter",
+        "label": "L1 Llama LoRA r=1 v_proj-7 (reduced)"
+    },
+    "dtype": "float64",
+    "backbone": {
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct",
+        "compressed_path": null,
+        "torch_dtype": "bfloat16"
+    },
+    "teacher": {
+        "kind": "self_without_adapters"
+    },
+    "adapter": {
+        "type": "lora",
+        "block_size": 4,
+        "readout": "sign",
+        "fixed_kind": null,
+        "fixed_seed": 0,
+        "rank": 1,
+        "sites": [
+            "model.layers.7.self_attn.v_proj"
+        ]
+    },
+    "data": {
+        "total_tokens": 10000000,
+        "seq_len": 4096,
+        "validation_sequences": 16
+    },
+    "training": {
+        "epochs": 1,
+        "micro_batch_size": 1,
+        "grad_accumulation_steps": 16,
+        "lr": 0.0001,
+        "warmup_steps": 3,
+        "eval_every_steps": 50,
+        "loss_chunk_positions": 512,
+        "gradient_checkpointing": true,
+        "_comment_memory": "Chunked CE/KD (512 positions per slice) and decoder activation checkpointing: same losses and gradients (tests/test_training.py), needed to fit Llama-3.1-8B training at seq 4,096 on the 23 GB L4."
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": null,
+        "batch_size": 1,
+        "max_length": 4096,
+        "before_training": true,
+        "emulation_variants": [],
+        "_comment_max_length": "lm-eval window 4,096 reproduces the paper's base Llama WikiText PPL 8.877 (outdir/run_20261201-164337: 8.87797); full-document windows do not fit on the L4.",
+        "curve_every_steps": 50,
+        "_comment_curve_every_steps": "Learning curve: WikiText-2 validation word PPL every 50 optimizer steps (about 2 min each); never used to stop or select (LOG.md, 2026-12-02)."
+    },
+    "outputs": {
+        "save_adapter": true
+    }
+}

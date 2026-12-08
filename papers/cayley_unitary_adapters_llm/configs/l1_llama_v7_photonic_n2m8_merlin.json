@@ -1,0 +1,91 @@
+{
+    "description": "Phase 4 MerLin adaptation P2 (reduced): photonic block-unitary adapter on Llama-3.1-8B-Instruct layer-7 v_proj, 2 photons in 8 modes per 36-dim block (113 blocks + one 2-photon 7-mode block of 28), FOCK space / PNR detection, sign readout (eq. 5), identity init; 10M tokens, lr 2.5e-3 (G2 protocol). Requires gpu-reproduced-papers-1.",
+    "experiment": {
+        "id": "l1_llama_v7_photonic_n2m8_merlin",
+        "kind": "train_adapter",
+        "label": "Phase 4 MerLin adaptation: photonic block adapter n2m8 on Llama v_proj-7 (reduced)"
+    },
+    "dtype": "float64",
+    "backbone": {
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm_llama/llama-3.1-8b-instruct",
+        "compressed_path": null,
+        "torch_dtype": "bfloat16"
+    },
+    "teacher": {
+        "kind": "self_without_adapters"
+    },
+    "adapter": {
+        "type": "photonic_bdu",
+        "block_size": null,
+        "readout": "sign",
+        "fixed_kind": null,
+        "fixed_seed": 0,
+        "rank": null,
+        "sites": [
+            "model.layers.7.self_attn.v_proj"
+        ],
+        "photonic_blocks": [
+            {
+                "n_photons": 2,
+                "n_modes": 8,
+                "count": 113
+            },
+            {
+                "n_photons": 2,
+                "n_modes": 7,
+                "count": 1
+            }
+        ]
+    },
+    "data": {
+        "total_tokens": 10000000,
+        "seq_len": 4096,
+        "validation_sequences": 16
+    },
+    "training": {
+        "epochs": 1,
+        "micro_batch_size": 1,
+        "grad_accumulation_steps": 16,
+        "lr": 0.0025,
+        "warmup_steps": 3,
+        "eval_every_steps": 50,
+        "loss_chunk_positions": 512,
+        "gradient_checkpointing": true,
+        "_comment_memory": "Chunked CE/KD (512 positions per slice) and decoder activation checkpointing: same losses and gradients (tests/test_training.py), needed to fit Llama-3.1-8B training at seq 4,096 on the 23 GB L4.",
+        "_comment_lr": "lr 2.5e-3 = the Phase 3 G2 protocol (Cayley 2Q: -1.03%, outdir/run_20261203-131612), so the photonic adapter is compared like for like. Diagnostic setting, not the paper's 1e-4."
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": null,
+        "batch_size": 1,
+        "max_length": 4096,
+        "before_training": true,
+        "emulation_variants": [],
+        "_comment_max_length": "lm-eval window 4,096 reproduces the paper's base Llama WikiText PPL 8.877 (outdir/run_20261201-164337: 8.87797); full-document windows do not fit on the L4.",
+        "curve_every_steps": 50,
+        "_comment_curve_every_steps": "Learning curve: WikiText-2 validation word PPL every 50 optimizer steps (about 2 min each); never used to stop or select (LOG.md, 2026-12-02).",
+        "photonic_variants": [
+            {
+                "name": "shots_8192",
+                "shots": 8192,
+                "phase_imprecision": 0.0,
+                "seed": 0
+            },
+            {
+                "name": "phase_noise_0p01_shots_8192",
+                "shots": 8192,
+                "phase_imprecision": 0.01,
+                "seed": 0
+            }
+        ],
+        "_comment_photonic_variants": "Photonic rows (simulated): ideal chip + 8,192 PNR shots; and phase imprecision 0.01 rad (resampled per forward pass) + 8,192 shots. Ideal amplitude-encoded state preparation is assumed (LOG.md Phase 4 plan)."
+    },
+    "outputs": {
+        "save_adapter": true
+    },
+    "_comment_photonic": "Phase 4 MerLin adaptation, not the paper's method. 6,370 trainable mesh phases (Cayley 2Q reference: 6,144). Layout covers the 4,096 v_proj inputs exactly."
+}

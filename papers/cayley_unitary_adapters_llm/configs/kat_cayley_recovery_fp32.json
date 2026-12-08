@@ -1,0 +1,62 @@
+{
+    "description": "Known-answer recovery diagnostic (gap diagnosis, 2026-12-03): the C1 setup (float32 Cayley 2Q on layer 9 up_proj of the substitute backbone, lr 3e-3) started from a random rotation (skew params N(0, 0.5^2)) instead of the identity. The identity (K = 0) reproduces the backbone, so a working gradient/optimizer/loss path must move validation PPL back toward 54.3149. Pass (pre-registered): after-training PPL recovers at least 50% of the initial degradation. 10M tokens. Diagnostic only, not a paper experiment.",
+    "experiment": {
+        "id": "kat_cayley_recovery",
+        "kind": "train_adapter",
+        "label": "Known-answer recovery, Cayley 2Q from random rotation, float32, 10M tokens"
+    },
+    "backbone": {
+        "source": "svd_compressed",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": "cayley_unitary_adapters_llm/substitute-backbone-smollm2",
+        "torch_dtype": "float32"
+    },
+    "teacher": {
+        "kind": "hf",
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "torch_dtype": "float32"
+    },
+    "adapter": {
+        "type": "cayley_bdu",
+        "block_size": 4,
+        "readout": "sign",
+        "fixed_kind": null,
+        "fixed_seed": 0,
+        "rank": null,
+        "sites": [
+            "model.layers.9.mlp.up_proj"
+        ],
+        "init_skew_std": 0.5
+    },
+    "data": {
+        "total_tokens": 10000000,
+        "seq_len": 1024,
+        "validation_sequences": 64
+    },
+    "training": {
+        "epochs": 1,
+        "micro_batch_size": 2,
+        "grad_accumulation_steps": 64,
+        "lr": 0.003,
+        "warmup_steps": 2,
+        "eval_every_steps": 25
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "validation",
+        "limit": null,
+        "batch_size": 4,
+        "max_length": null,
+        "before_training": true,
+        "emulation_variants": [],
+        "curve_every_steps": 25
+    },
+    "outputs": {
+        "save_adapter": true
+    },
+    "_comment_batch": "Effective batch 128 x 1024 as in every S2 run, as 2 x 64 in float32 (Sweep A used 4 x 32 in bfloat16 at 10 GB peak).",
+    "_comment_training": "lr 3e-3 and batch as C1; warmup 2 of ~76 steps keeps the ~2-3% warmup fraction."
+}

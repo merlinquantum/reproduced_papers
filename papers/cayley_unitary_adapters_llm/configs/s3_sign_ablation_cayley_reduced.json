@@ -1,0 +1,102 @@
+{
+    "description": "S3 / C5 reduced budget: 2-qubit CUA on 9 v_proj layers (layers 4-12, choice recorded as LOG.md R6) of the compressed SmolLM2, trained with the sign readout and evaluated exactly and with QPU-emulated magnitudes at 1,024-16,384 shots. Variants: --readout abs (non-negative output) and --readout linear.",
+    "experiment": {
+        "id": "s3_sign_ablation",
+        "kind": "train_adapter",
+        "label": "S3 sign-correction ablation (reduced)"
+    },
+    "backbone": {
+        "source": "svd_compressed",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": "cayley_unitary_adapters_llm/substitute-backbone-smollm2",
+        "torch_dtype": "bfloat16"
+    },
+    "teacher": {
+        "kind": "hf",
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "torch_dtype": "bfloat16"
+    },
+    "adapter": {
+        "type": "cayley_bdu",
+        "block_size": 4,
+        "readout": "sign",
+        "fixed_kind": null,
+        "fixed_seed": 0,
+        "rank": null,
+        "sites": [
+            "model.layers.4.self_attn.v_proj",
+            "model.layers.5.self_attn.v_proj",
+            "model.layers.6.self_attn.v_proj",
+            "model.layers.7.self_attn.v_proj",
+            "model.layers.8.self_attn.v_proj",
+            "model.layers.9.self_attn.v_proj",
+            "model.layers.10.self_attn.v_proj",
+            "model.layers.11.self_attn.v_proj",
+            "model.layers.12.self_attn.v_proj"
+        ]
+    },
+    "data": {
+        "total_tokens": 20000000,
+        "seq_len": 1024,
+        "validation_sequences": 64
+    },
+    "training": {
+        "epochs": 1,
+        "micro_batch_size": 16,
+        "grad_accumulation_steps": 8,
+        "lr": 0.0001,
+        "warmup_steps": 3,
+        "eval_every_steps": 25
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": null,
+        "batch_size": 4,
+        "max_length": null,
+        "before_training": true,
+        "emulation_variants": [
+            {
+                "name": "shots_1024",
+                "shots": 1024,
+                "depolarizing_lambda": 0.0,
+                "readout_error": 0.0,
+                "seed": 0
+            },
+            {
+                "name": "shots_2048",
+                "shots": 2048,
+                "depolarizing_lambda": 0.0,
+                "readout_error": 0.0,
+                "seed": 0
+            },
+            {
+                "name": "shots_4096",
+                "shots": 4096,
+                "depolarizing_lambda": 0.0,
+                "readout_error": 0.0,
+                "seed": 0
+            },
+            {
+                "name": "shots_8192",
+                "shots": 8192,
+                "depolarizing_lambda": 0.0,
+                "readout_error": 0.0,
+                "seed": 0
+            },
+            {
+                "name": "shots_16384",
+                "shots": 16384,
+                "depolarizing_lambda": 0.0,
+                "readout_error": 0.0,
+                "seed": 0
+            }
+        ]
+    },
+    "outputs": {
+        "save_adapter": true
+    }
+}

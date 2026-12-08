@@ -1,0 +1,61 @@
+{
+    "description": "S2 learning-curve check (user decision 2026-12-01, LOG.md 'S2 learning-curve plan'): the S2 Cayley 2Q adapter on layer 9 up_proj with the student and teacher in float32 (removes the bfloat16 rounding floor seen in Sweep A), 100M training tokens (763 steps, 5x Sweep A), lr 3e-3, WikiText-2 validation word PPL recorded every 50 steps. Diagnostic only: decides whether a larger budget separates methods; never used for lr selection.",
+    "experiment": {
+        "id": "s2_curve_cayley_fp32",
+        "kind": "train_adapter",
+        "label": "S2 learning-curve check, Cayley 2Q, float32, 100M tokens"
+    },
+    "backbone": {
+        "source": "svd_compressed",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": "cayley_unitary_adapters_llm/substitute-backbone-smollm2",
+        "torch_dtype": "float32"
+    },
+    "teacher": {
+        "kind": "hf",
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "torch_dtype": "float32"
+    },
+    "adapter": {
+        "type": "cayley_bdu",
+        "block_size": 4,
+        "readout": "sign",
+        "fixed_kind": null,
+        "fixed_seed": 0,
+        "rank": null,
+        "sites": [
+            "model.layers.9.mlp.up_proj"
+        ]
+    },
+    "data": {
+        "total_tokens": 100000000,
+        "seq_len": 1024,
+        "validation_sequences": 64
+    },
+    "training": {
+        "epochs": 1,
+        "micro_batch_size": 2,
+        "grad_accumulation_steps": 64,
+        "lr": 0.003,
+        "warmup_steps": 15,
+        "eval_every_steps": 25
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "validation",
+        "limit": null,
+        "batch_size": 4,
+        "max_length": null,
+        "before_training": true,
+        "emulation_variants": [],
+        "curve_every_steps": 50
+    },
+    "outputs": {
+        "save_adapter": true
+    },
+    "_comment_batch": "Effective batch 128 x 1024 as in every S2 run, as 2 x 64 in float32 (Sweep A used 4 x 32 in bfloat16 at 10 GB peak).",
+    "_comment_training": "lr 3e-3: Sweep A could not select an lr (all tied); 3e-3 is the Cayley rate whose held-out CE was still falling at the end of the 20M-token run (3.1591 -> 3.1585). Warmup 15 steps keeps the ~2% warmup fraction."
+}

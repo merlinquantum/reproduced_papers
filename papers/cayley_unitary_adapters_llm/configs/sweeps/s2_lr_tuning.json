@@ -1,0 +1,357 @@
+{
+    "sweep_id": "s2_lr_tuning",
+    "description": "S2 learning-rate tuning (fair-baseline tuning protocol, amended 2026-11-30): 4 single-layer adapters on layer 9 up_proj of the healed substitute backbone x 5 learning rates, seed 0, 20M tokens each, WikiText-2 validation split. Selection per method. Plan: LOG.md 'S2 plan'.",
+    "selection": {
+        "metric": "after_training.wikitext_validation.word_perplexity",
+        "direction": "minimize",
+        "group_by": "method",
+        "tie_tolerance": 0.005,
+        "tie_break": {
+            "field": "lr",
+            "value": 0.0001,
+            "fallback_min_field": "lr"
+        }
+    },
+    "candidates": [
+        {
+            "name": "cayley_lr1e-4",
+            "method": "cayley",
+            "lr": 0.0001,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "1e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_cayley"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "cayley_lr3e-4",
+            "method": "cayley",
+            "lr": 0.0003,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "3e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_cayley"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "cayley_lr1e-3",
+            "method": "cayley",
+            "lr": 0.001,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "1e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_cayley"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "cayley_lr3e-3",
+            "method": "cayley",
+            "lr": 0.003,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "3e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_cayley"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "cayley_lr1e-2",
+            "method": "cayley",
+            "lr": 0.01,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "1e-2",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_cayley"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr1e-4",
+            "method": "lora_r1",
+            "lr": 0.0001,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_lora_r1"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr3e-4",
+            "method": "lora_r1",
+            "lr": 0.0003,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_lora_r1"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr1e-3",
+            "method": "lora_r1",
+            "lr": 0.001,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_lora_r1"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr3e-3",
+            "method": "lora_r1",
+            "lr": 0.003,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_lora_r1"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr1e-2",
+            "method": "lora_r1",
+            "lr": 0.01,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-2",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_lora_r1"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr1e-4",
+            "method": "diagonal",
+            "lr": 0.0001,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_diagonal"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr3e-4",
+            "method": "diagonal",
+            "lr": 0.0003,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_diagonal"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr1e-3",
+            "method": "diagonal",
+            "lr": 0.001,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_diagonal"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr3e-3",
+            "method": "diagonal",
+            "lr": 0.003,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_diagonal"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr1e-2",
+            "method": "diagonal",
+            "lr": 0.01,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-2",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_diagonal"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr1e-4",
+            "method": "unconstrained",
+            "lr": 0.0001,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_unconstrained"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr3e-4",
+            "method": "unconstrained",
+            "lr": 0.0003,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_unconstrained"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr1e-3",
+            "method": "unconstrained",
+            "lr": 0.001,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_unconstrained"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr3e-3",
+            "method": "unconstrained",
+            "lr": 0.003,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_unconstrained"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr1e-2",
+            "method": "unconstrained",
+            "lr": 0.01,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-2",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_lr_unconstrained"
+            ],
+            "seeds": [
+                0
+            ]
+        }
+    ]
+}

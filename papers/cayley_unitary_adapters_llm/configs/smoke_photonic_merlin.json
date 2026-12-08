@@ -1,0 +1,37 @@
+{
+    "description": "Phase 4 MerLin smoke run (not a result): original SmolLM2-135M on CPU (defaults), photonic block adapter with 2 photons in 8 modes per 36-dim block on layer 9 up_proj (16 blocks = 576), 60K training tokens, WikiText limited to 2 documents, exact and photonic shot/noise evaluation rows.",
+    "experiment": {
+        "id": "smoke_photonic_merlin",
+        "kind": "train_adapter",
+        "label": "Phase 4 MerLin smoke"
+    },
+    "adapter": {
+        "type": "photonic_bdu",
+        "readout": "sign",
+        "block_size": null,
+        "photonic_blocks": [
+            {
+                "n_photons": 2,
+                "n_modes": 8,
+                "count": 16
+            }
+        ]
+    },
+    "evaluation": {
+        "emulation_variants": [],
+        "photonic_variants": [
+            {
+                "name": "shots_1024",
+                "shots": 1024,
+                "phase_imprecision": 0.0,
+                "seed": 0
+            },
+            {
+                "name": "phase_noise_0p01_shots_1024",
+                "shots": 1024,
+                "phase_imprecision": 0.01,
+                "seed": 0
+            }
+        ]
+    }
+}

@@ -1,0 +1,25 @@
+OK   llama-3.1-8b-instruct/LICENSE
+OK   llama-3.1-8b-instruct/README.md
+OK   llama-3.1-8b-instruct/USE_POLICY.md
+OK   llama-3.1-8b-instruct/config.json
+OK   llama-3.1-8b-instruct/generation_config.json
+OK   llama-3.1-8b-instruct/model-00001-of-00004.safetensors
+curl: (56) Recv failure: Operation timed out
+exit=56
+2026-11-25T13:42:34Z
+resume started 2026-11-25T13:43:42Z
+attempt 1 2026-11-25T13:43:42Z
+OK   llama-3.1-8b-instruct/LICENSE
+OK   llama-3.1-8b-instruct/README.md
+OK   llama-3.1-8b-instruct/USE_POLICY.md
+OK   llama-3.1-8b-instruct/config.json
+OK   llama-3.1-8b-instruct/generation_config.json
+OK   llama-3.1-8b-instruct/model-00001-of-00004.safetensors
+OK   llama-3.1-8b-instruct/model-00002-of-00004.safetensors
+OK   llama-3.1-8b-instruct/model-00003-of-00004.safetensors
+OK   llama-3.1-8b-instruct/model-00004-of-00004.safetensors
+OK   llama-3.1-8b-instruct/model.safetensors.index.json
+OK   llama-3.1-8b-instruct/special_tokens_map.json
+OK   llama-3.1-8b-instruct/tokenizer.json
+OK   llama-3.1-8b-instruct/tokenizer_config.json
+exit=0 2026-11-25T13:51:48Z

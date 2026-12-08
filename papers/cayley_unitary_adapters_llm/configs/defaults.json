@@ -1,0 +1,110 @@
+{
+    "description": "Lightweight smoke run: original SmolLM2-135M (fp32, CPU), one 2-qubit sign-constrained Cayley adapter on layer 9 up_proj, self-distillation teacher, 60K-token training mix, WikiText test limited to 2 documents. Exercises the full pipeline; not a reproduction result.",
+    "experiment": {
+        "id": "smoke",
+        "kind": "train_adapter",
+        "label": "Smoke: 2Q CUA on SmolLM2-135M layer 9 up_proj"
+    },
+    "seed": 0,
+    "dtype": "float32",
+    "outdir": "outdir",
+    "device": "cpu",
+    "_comment_data_root": "Resolved relative to this paper folder by the shared runtime, i.e. the repository-level data/ directory. Override with --data-root. (A null value would make the runtime pick papers/<paper>/data because the paper-local implementation.py is taken as the repository root marker.)",
+    "data_root": "../../data",
+    "logging": {
+        "level": "info",
+        "save_config_snapshot": true
+    },
+    "backbone": {
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": null,
+        "torch_dtype": "float32"
+    },
+    "teacher": {
+        "kind": "self_without_adapters"
+    },
+    "adapter": {
+        "type": "cayley_bdu",
+        "block_size": 4,
+        "readout": "sign",
+        "fixed_kind": null,
+        "fixed_seed": 0,
+        "init_skew_std": 0.0,
+        "photonic_blocks": null,
+        "load_state_path": null,
+        "_comment_load_state_path": "Path (relative to the paper folder, the runtime's working directory) of a saved adapter_state.safetensors to evaluate without training (Phase 5 float32 re-scoring); requires training.epochs 0. Loaded after the before-training evaluation.",
+        "_comment_photonic_blocks": "Only for adapter.type photonic_bdu (Phase 4 MerLin adaptation): list of {n_photons, n_modes, count} groups whose Fock dimensions C(n_modes+n_photons-1, n_photons) add up to the projection input dim.",
+        "_comment_init_skew_std": "Cayley skew-parameter init: 0.0 = identity (paper, ED Table 2). > 0 only for the known-answer recovery diagnostic (LOG.md, 2026-12-03).",
+        "rank": null,
+        "sites": [
+            "model.layers.9.mlp.up_proj"
+        ]
+    },
+    "data": {
+        "mix_weights": {
+            "fineweb_edu": 0.38,
+            "wikipedia_en": 0.22,
+            "dclm_edu": 0.2,
+            "smoltalk": 0.07,
+            "finemath": 0.04,
+            "ultrachat_200k": 0.03,
+            "cosmopedia_v2": 0.02,
+            "infiwebmath": 0.02,
+            "squad": 0.01,
+            "boolq_train": 0.01
+        },
+        "total_tokens": 60000,
+        "seq_len": 256,
+        "validation_sequences": 8,
+        "seed": 0,
+        "cache_dirname": "token_cache"
+    },
+    "training": {
+        "epochs": 1,
+        "micro_batch_size": 4,
+        "grad_accumulation_steps": 2,
+        "lr": 0.001,
+        "warmup_steps": 2,
+        "adam_betas": [
+            0.9,
+            0.999
+        ],
+        "adam_eps": 1e-08,
+        "weight_decay": 0.0,
+        "max_grad_norm": null,
+        "kd_weight": 0.1,
+        "ce_weight": 2.0,
+        "kd_temperature": 1.5,
+        "eval_every_steps": 10,
+        "loss_chunk_positions": null,
+        "gradient_checkpointing": false
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": 2,
+        "batch_size": 1,
+        "max_length": null,
+        "softmax_dtype": "float32",
+        "_comment_softmax_dtype": "float32: lm-eval log-softmax and per-request log-likelihood sums in float32. lm-eval 0.4.9's default ('model') sums in the logits' dtype, and with a bfloat16 Llama that rounds each WikiText window total to 16-nat steps, hiding adapter effects (found 2026-12-02, see LOG.md).",
+        "before_training": true,
+        "emulation_variants": [
+            {
+                "name": "shots_1024",
+                "shots": 1024,
+                "depolarizing_lambda": 0.0,
+                "readout_error": 0.0,
+                "seed": 0
+            }
+        ],
+        "photonic_variants": [],
+        "_comment_photonic_variants": "Phase 4 MerLin adaptation only: evaluation rows {name, shots, phase_imprecision, seed} for photonic_bdu adapters (shots 0 = exact probabilities).",
+        "curve_every_steps": null
+    },
+    "outputs": {
+        "save_adapter": true
+    }
+}

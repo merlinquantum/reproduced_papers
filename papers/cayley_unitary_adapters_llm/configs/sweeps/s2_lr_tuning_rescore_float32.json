@@ -1,0 +1,437 @@
+{
+    "sweep_id": "s2_lr_tuning_rescore_float32",
+    "description": "Phase 5 float32 re-scoring of the 20 S2 Sweep A adapters (LOG.md 'Phase 5 Comparison Plan'): each candidate re-runs its Sweep A command with --epochs 0 --adapter-state <its saved adapter_state.safetensors>; the run scores the untrained substitute backbone, loads the saved adapter and scores it, both on WikiText-2 validation with float32 log-likelihood sums. No training. Rule as in Sweep A (reported per method; a gain needs a change below -0.5%).",
+    "selection": {
+        "metric": "after_training.wikitext_validation.word_perplexity",
+        "direction": "minimize",
+        "group_by": "method",
+        "tie_tolerance": 0.005,
+        "tie_break": {
+            "field": "lr",
+            "value": 0.0001,
+            "fallback_min_field": "lr"
+        }
+    },
+    "candidates": [
+        {
+            "name": "cayley_lr1e-4",
+            "method": "cayley",
+            "lr": 0.0001,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "1e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-083620/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "cayley_lr3e-4",
+            "method": "cayley",
+            "lr": 0.0003,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "3e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-090250/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "cayley_lr1e-3",
+            "method": "cayley",
+            "lr": 0.001,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "1e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-092921/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "cayley_lr3e-3",
+            "method": "cayley",
+            "lr": 0.003,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "3e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-095551/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "cayley_lr1e-2",
+            "method": "cayley",
+            "lr": 0.01,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--lr",
+                "1e-2",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-102221/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr1e-4",
+            "method": "lora_r1",
+            "lr": 0.0001,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-104844/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr3e-4",
+            "method": "lora_r1",
+            "lr": 0.0003,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-111443/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr1e-3",
+            "method": "lora_r1",
+            "lr": 0.001,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-114041/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr3e-3",
+            "method": "lora_r1",
+            "lr": 0.003,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-120641/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1_lr1e-2",
+            "method": "lora_r1",
+            "lr": 0.01,
+            "config": "configs/s2_layer9_lora_r1_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-2",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-123241/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr1e-4",
+            "method": "diagonal",
+            "lr": 0.0001,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-125844/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr3e-4",
+            "method": "diagonal",
+            "lr": 0.0003,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-132458/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr1e-3",
+            "method": "diagonal",
+            "lr": 0.001,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-135108/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr3e-3",
+            "method": "diagonal",
+            "lr": 0.003,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-141705/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "diagonal_lr1e-2",
+            "method": "diagonal",
+            "lr": 0.01,
+            "config": "configs/s2_layer9_diagonal_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-2",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-144302/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr1e-4",
+            "method": "unconstrained",
+            "lr": 0.0001,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-150859/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr3e-4",
+            "method": "unconstrained",
+            "lr": 0.0003,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-4",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-153505/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr1e-3",
+            "method": "unconstrained",
+            "lr": 0.001,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-160125/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr3e-3",
+            "method": "unconstrained",
+            "lr": 0.003,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "3e-3",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-162749/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "unconstrained_lr1e-2",
+            "method": "unconstrained",
+            "lr": 0.01,
+            "config": "configs/s2_layer9_unconstrained_classical.json",
+            "overrides": [
+                "--lr",
+                "1e-2",
+                "--wikitext-split",
+                "validation",
+                "--experiment-id",
+                "s2_rescore_float32",
+                "--epochs",
+                "0",
+                "--adapter-state",
+                "outdir/sweep_s2_lr_tuning/run_20261130-165410/adapter_state.safetensors"
+            ],
+            "seeds": [
+                0
+            ]
+        }
+    ]
+}

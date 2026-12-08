@@ -1,0 +1,61 @@
+{
+    "sweep_id": "s0b_rank_fraction_refine",
+    "description": "S0b refinement (pre-registered rule, LOG.md 'S0b plan'): the coarse grid's best (rho 0.95) is ratio 5.0e4, far beyond 5%; the target ratio 1.4651 lies between rho 0.95 and rho 1.0 (exact reconstruction, ratio 1 by test). rho in 0.01 steps strictly between them.",
+    "selection": {
+        "metric": "degradation.abs_log_ratio_error",
+        "direction": "minimize",
+        "group_by": null,
+        "tie_tolerance": 0.0,
+        "tie_break": null
+    },
+    "candidates": [
+        {
+            "name": "rho_0.96",
+            "rank_fraction": 0.96,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.96"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.97",
+            "rank_fraction": 0.97,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.97"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.98",
+            "rank_fraction": 0.98,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.98"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.99",
+            "rank_fraction": 0.99,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.99"
+            ],
+            "seeds": [
+                0
+            ]
+        }
+    ]
+}

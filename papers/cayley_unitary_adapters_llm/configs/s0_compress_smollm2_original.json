@@ -1,0 +1,41 @@
+{
+    "description": "S0: substitute for the CompactifAI backbone. Truncated-SVD compression of all 210 SmolLM2-135M projections to the paper's 94.8M total parameters (uniform retained fraction, no healing), bf16, then full WikiText-2 test word perplexity of the original (paper 24.10) and compressed model (paper 35.31). Exports the factors to data/cayley_unitary_adapters_llm/substitute-backbone-smollm2/.",
+    "experiment": {
+        "id": "s0_compress_smollm2",
+        "kind": "compress_backbone",
+        "label": "S0 substitute compressed SmolLM2 (truncated SVD, 94.8M params)"
+    },
+    "backbone": {
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": null,
+        "torch_dtype": "bfloat16"
+    },
+    "teacher": {
+        "kind": "none"
+    },
+    "adapter": {
+        "type": "none",
+        "sites": []
+    },
+    "compression": {
+        "target_total_params": 94800000,
+        "rank_allocation": "uniform_fraction",
+        "export_dirname": "substitute-backbone-smollm2"
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": null,
+        "batch_size": 1,
+        "max_length": null,
+        "before_training": true,
+        "emulation_variants": []
+    },
+    "outputs": {
+        "save_adapter": false
+    },
+    "_comment_evaluation_batch_size": "Batch size 1: S0 runs on the 16 GB laptop (MPS); four 8,192-token windows x 49,152-way logits exceed its memory. Batch size does not change lm-eval log-likelihoods."
+}

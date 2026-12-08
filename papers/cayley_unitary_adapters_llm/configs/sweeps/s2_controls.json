@@ -1,0 +1,244 @@
+{
+    "sweep_id": "s2_controls",
+    "description": "S2 fixed controls of ED Table 2 (Sweep B controls, split out 2026-12-01): untrained fixed block-diagonal maps on layer 9 up_proj of the healed substitute backbone (bfloat16, as in Sweep A), WikiText-2 test. No training, no selection: the summary is the result table (grouped by kind, mean over fixed seeds).",
+    "selection": {
+        "metric": "after_training.wikitext_test.word_perplexity",
+        "direction": "minimize",
+        "group_by": "kind",
+        "tie_tolerance": 0.005,
+        "tie_break": null
+    },
+    "candidates": [
+        {
+            "name": "identity",
+            "kind": "identity",
+            "fixed_seed": 0,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "identity",
+                "--fixed-seed",
+                "0",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "signed_permutation",
+            "kind": "signed_permutation",
+            "fixed_seed": 0,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "signed_permutation",
+                "--fixed-seed",
+                "0",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_gaussian_s0",
+            "kind": "random_gaussian",
+            "fixed_seed": 0,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_gaussian",
+                "--fixed-seed",
+                "0",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_gaussian_s1",
+            "kind": "random_gaussian",
+            "fixed_seed": 1,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_gaussian",
+                "--fixed-seed",
+                "1",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_gaussian_s2",
+            "kind": "random_gaussian",
+            "fixed_seed": 2,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_gaussian",
+                "--fixed-seed",
+                "2",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_orthogonal_s0",
+            "kind": "random_orthogonal",
+            "fixed_seed": 0,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_orthogonal",
+                "--fixed-seed",
+                "0",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_orthogonal_s1",
+            "kind": "random_orthogonal",
+            "fixed_seed": 1,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_orthogonal",
+                "--fixed-seed",
+                "1",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_orthogonal_s2",
+            "kind": "random_orthogonal",
+            "fixed_seed": 2,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_orthogonal",
+                "--fixed-seed",
+                "2",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_permutation_s0",
+            "kind": "random_permutation",
+            "fixed_seed": 0,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_permutation",
+                "--fixed-seed",
+                "0",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_permutation_s1",
+            "kind": "random_permutation",
+            "fixed_seed": 1,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_permutation",
+                "--fixed-seed",
+                "1",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "random_permutation_s2",
+            "kind": "random_permutation",
+            "fixed_seed": 2,
+            "config": "configs/s2_layer9_cayley_reduced.json",
+            "overrides": [
+                "--adapter-type",
+                "fixed_bdu",
+                "--fixed-kind",
+                "random_permutation",
+                "--fixed-seed",
+                "2",
+                "--wikitext-split",
+                "test",
+                "--experiment-id",
+                "s2_controls"
+            ],
+            "seeds": [
+                0
+            ]
+        }
+    ]
+}

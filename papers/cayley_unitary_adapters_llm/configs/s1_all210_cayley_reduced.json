@@ -1,0 +1,58 @@
+{
+    "description": "S1 / C2, C3 reduced budget (partial): CUA on all 210 projections of the compressed SmolLM2 (2-qubit blocks, sign-constrained by default). The block-size sweep varies --block-size {4,8,...,1024,full}; the regimes use --readout sign|linear (Cayley) and --adapter-type unconstrained_bdu --readout linear. Same data/budget/loss as S2 reduced.",
+    "experiment": {
+        "id": "s1_all210_cayley",
+        "kind": "train_adapter",
+        "label": "S1 210-layer CUA (reduced)"
+    },
+    "backbone": {
+        "source": "svd_compressed",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": "cayley_unitary_adapters_llm/substitute-backbone-smollm2",
+        "torch_dtype": "bfloat16"
+    },
+    "teacher": {
+        "kind": "hf",
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "torch_dtype": "bfloat16"
+    },
+    "adapter": {
+        "type": "cayley_bdu",
+        "block_size": 4,
+        "readout": "sign",
+        "fixed_kind": null,
+        "fixed_seed": 0,
+        "rank": null,
+        "sites": [
+            "all_projections"
+        ]
+    },
+    "data": {
+        "total_tokens": 20000000,
+        "seq_len": 1024,
+        "validation_sequences": 64
+    },
+    "training": {
+        "epochs": 1,
+        "micro_batch_size": 16,
+        "grad_accumulation_steps": 8,
+        "lr": 0.0001,
+        "warmup_steps": 3,
+        "eval_every_steps": 25
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": null,
+        "batch_size": 4,
+        "max_length": null,
+        "before_training": true,
+        "emulation_variants": []
+    },
+    "outputs": {
+        "save_adapter": true
+    }
+}
