@@ -1,0 +1,14 @@
+# Dependencies of the arXiv:2606.03517 reproduction (versions used for the
+# recorded runs).
+torch==2.12.1
+numpy>=2.5,<2.6
+pandas>=3.0,<3.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+# The shared runtime (runtime_lib) imports merlin and perceval.
+merlinquantum==0.4.2
+pytest
+# Figures (utils/plot_*.py) and notebook.ipynb.
+matplotlib>=3.11,<3.12
+nbconvert
+ipykernel

@@ -1,0 +1,64 @@
+{
+  "description": "MerLin adaptation (not the paper's model): 8-mode, 4-photon photonic Butterfly as the central layer of the hybrid imputer, one-feature protocol, joint autograd training. merlin_8m_product is an ablation with a product Fock input.",
+  "experiment": "imputation",
+  "methods": [
+    {
+      "name": "missforest",
+      "type": "classical",
+      "imputer": "missforest",
+      "options": {
+        "n_estimators": 100,
+        "max_iter": 10,
+        "n_jobs": 1
+      }
+    },
+    {
+      "name": "merlin_8m_magic",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 8,
+        "central": "merlin_butterfly",
+        "photonic": {
+          "input_state": "magic",
+          "computation_space": "unbunched",
+          "encoding_scale": 3.141592653589793
+        }
+      },
+      "training": {
+        "strategy": "joint",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15
+      }
+    },
+    {
+      "name": "merlin_8m_product",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 8,
+        "central": "merlin_butterfly",
+        "photonic": {
+          "input_state": "product",
+          "computation_space": "unbunched",
+          "encoding_scale": 3.141592653589793
+        }
+      },
+      "training": {
+        "strategy": "joint",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15
+      }
+    }
+  ]
+}

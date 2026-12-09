@@ -1,0 +1,96 @@
+{
+  "experiment": "gradient_check",
+  "rows": [
+    {
+      "exact_gradient_norm": 0.3433455222466444,
+      "gates_per_output_max": 4,
+      "is_last_layer": false,
+      "layer": 0,
+      "local_vs_statevector_error": 4.440892098500626e-16,
+      "n_qubits": 8,
+      "parallel_shift_gradient_error": 0.11795022833559965,
+      "parallel_shift_vs_sum_error": 0.23760931430393084,
+      "parity_gradient_max": 1.491862189340054e-16,
+      "per_parameter_shift_error": 3.885780586188048e-16
+    },
+    {
+      "exact_gradient_norm": 0.27774277226391253,
+      "gates_per_output_max": 2,
+      "is_last_layer": false,
+      "layer": 1,
+      "local_vs_statevector_error": 4.440892098500626e-16,
+      "n_qubits": 8,
+      "parallel_shift_gradient_error": 0.02701807529252094,
+      "parallel_shift_vs_sum_error": 4.163336342344337e-16,
+      "parity_gradient_max": 1.8041124150158794e-16,
+      "per_parameter_shift_error": 3.3306690738754696e-16
+    },
+    {
+      "exact_gradient_norm": 0.09243431862494483,
+      "gates_per_output_max": 1,
+      "is_last_layer": true,
+      "layer": 2,
+      "local_vs_statevector_error": 4.440892098500626e-16,
+      "n_qubits": 8,
+      "parallel_shift_gradient_error": 9.71445146547012e-17,
+      "parallel_shift_vs_sum_error": 4.163336342344337e-16,
+      "parity_gradient_max": 5.377642775528102e-17,
+      "per_parameter_shift_error": 2.983724378680108e-16
+    },
+    {
+      "exact_gradient_norm": 0.3493166065477191,
+      "gates_per_output_max": 8,
+      "is_last_layer": false,
+      "layer": 0,
+      "local_vs_statevector_error": 4.440892098500626e-16,
+      "n_qubits": 16,
+      "parallel_shift_gradient_error": 0.2934402228501895,
+      "parallel_shift_vs_sum_error": 0.338073962603883,
+      "parity_gradient_max": 2.2551405187698492e-17,
+      "per_parameter_shift_error": 3.0531133177191805e-16
+    },
+    {
+      "exact_gradient_norm": 0.28281100885563604,
+      "gates_per_output_max": 4,
+      "is_last_layer": false,
+      "layer": 1,
+      "local_vs_statevector_error": 4.440892098500626e-16,
+      "n_qubits": 16,
+      "parallel_shift_gradient_error": 0.12405046141728665,
+      "parallel_shift_vs_sum_error": 0.058202647730198565,
+      "parity_gradient_max": 2.881267273380228e-17,
+      "per_parameter_shift_error": 3.469446951953614e-16
+    },
+    {
+      "exact_gradient_norm": 0.10888790705729368,
+      "gates_per_output_max": 2,
+      "is_last_layer": false,
+      "layer": 2,
+      "local_vs_statevector_error": 4.440892098500626e-16,
+      "n_qubits": 16,
+      "parallel_shift_gradient_error": 0.1738609890604179,
+      "parallel_shift_vs_sum_error": 2.220446049250313e-16,
+      "parity_gradient_max": 1.1709383462843448e-17,
+      "per_parameter_shift_error": 3.3306690738754696e-16
+    },
+    {
+      "exact_gradient_norm": 0.3813685309294587,
+      "gates_per_output_max": 1,
+      "is_last_layer": true,
+      "layer": 3,
+      "local_vs_statevector_error": 4.440892098500626e-16,
+      "n_qubits": 16,
+      "parallel_shift_gradient_error": 1.6653345369377348e-16,
+      "parallel_shift_vs_sum_error": 4.440892098500626e-16,
+      "parity_gradient_max": 1.3877787807814457e-17,
+      "per_parameter_shift_error": 2.914335439641036e-16
+    }
+  ],
+  "summary": {
+    "max_earlier_layer_parallel_gradient_error": 0.2934402228501895,
+    "max_last_layer_parallel_gradient_error": 1.6653345369377348e-16,
+    "max_local_vs_statevector_error": 4.440892098500626e-16,
+    "max_parity_gradient": 1.8041124150158794e-16,
+    "max_per_parameter_shift_error": 3.885780586188048e-16
+  }
+}

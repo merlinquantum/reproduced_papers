@@ -1,0 +1,76 @@
+{
+  "description": "Classical controls for the 32-qubit hybrid imputer: equal-width dense layer (paper baseline, B1), parameter-matched Givens Butterfly (B2), central layer removed (B3).",
+  "experiment": "imputation",
+  "methods": [
+    {
+      "name": "missforest",
+      "type": "classical",
+      "imputer": "missforest",
+      "options": {
+        "n_estimators": 100,
+        "max_iter": 10,
+        "n_jobs": 1
+      }
+    },
+    {
+      "name": "dense_32",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 32,
+        "central": "dense"
+      },
+      "training": {
+        "strategy": "joint",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15
+      }
+    },
+    {
+      "name": "givens_32",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 32,
+        "central": "givens_butterfly",
+        "qnn": {
+          "angle_init_scale": 3.141592653589793
+        }
+      },
+      "training": {
+        "strategy": "joint",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15
+      }
+    },
+    {
+      "name": "no_central_32",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 32,
+        "central": "none"
+      },
+      "training": {
+        "strategy": "joint",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15
+      }
+    }
+  ]
+}
