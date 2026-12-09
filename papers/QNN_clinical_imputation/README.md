@@ -105,8 +105,7 @@ python papers/QNN_clinical_imputation/utils/run_seeds.py \
 ```
 
 The shared runtime changes into the paper folder, so single imputation runs
-need an absolute `--data-root` (or `DATA_DIR`). `utils/slurm_*.sbatch` are
-optional Slurm wrappers.
+need an absolute `--data-root` (or `DATA_DIR`).
 
 Notebook (about five minutes on a laptop CPU; uses a synthetic table for its
 live cells when the data file is absent):
