@@ -1,0 +1,7 @@
+{
+  "description": "Smoke run: one epoch of MolGAN-QRL on a 5% subset of the QM9 5k sample, small evaluation set.",
+  "framework": "molgan_qrl",
+  "data_subset": 0.05,
+  "epochs": 1,
+  "n_eval_samples": 64
+}

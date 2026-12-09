@@ -1,0 +1,7 @@
+{
+  "description": "Exp4 reduced, Phase 5 mechanism baseline (b): MolGAN-QRL with the VQC actually trained (paper's described semantics), QM9 SMILES 5k, 50 epochs, matching the as-released reduced runs for seeds 1/2/3.",
+  "framework": "molgan_qrl",
+  "reward_backend": "pennylane",
+  "epochs": 50,
+  "vqc_trainable": true
+}

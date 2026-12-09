@@ -1,0 +1,7 @@
+{
+  "description": "Exp4 reduced, Phase 5 mechanism baseline (c): MolGAN-QRL with a parameter-matched classical random-projection reward control (frozen 9x9 random matrix + cos + trained Linear(9,1)), QM9 SMILES 5k, 50 epochs, matching the as-released reduced runs for seeds 1/2/3.",
+  "framework": "molgan_qrl",
+  "reward_backend": "classical_random",
+  "epochs": 50,
+  "vqc_trainable": false
+}
