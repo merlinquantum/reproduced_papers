@@ -80,6 +80,13 @@ Deviations:
 pip install -r papers/QNN_clinical_imputation/requirements.txt
 ```
 
+The recorded sweeps used Python 3.12 with numpy 2.5.4 and xgboost 3.4.1, and
+those versions are installed on Python 3.12 or later. Both need Python 3.12,
+so on Python 3.11 the file installs numpy 2.4.6 and xgboost 3.2.0 instead.
+With those, seed 0 of the classical imputers (actual, zero, mean, KNN) gives
+mean fold AUCs within 0.007 of the recorded values, about the seed-to-seed
+spread.
+
 Quick checks (no data needed):
 
 ```bash
@@ -141,6 +148,17 @@ the same seed share folds, masks and the MissForest base, so they are paired.
   (MD5 `32677acbbd78c76e49db39c349952b6e`), path `DATA/MIMIC_III/MIMIC_rand_sub.csv`.
   The paper's pipeline reference (Kazdaghli et al., arXiv:2303.17893) uses
   this table; that the paper itself does is inferred.
+- Licence: the Zenodo record is CC BY 4.0; cite Shadbahr et al. when using it.
+
+Download (from the repository root; the zip is 90 MB, only the 1.8 MB table
+is kept):
+
+```bash
+D=data/QNN_clinical_imputation/mimic_iii_processed; mkdir -p "$D"
+curl -sSfL -o "$D/hmd.zip" https://zenodo.org/api/records/8234032/files/handling_missing_data-main.zip/content
+echo "32677acbbd78c76e49db39c349952b6e  $D/hmd.zip" | md5sum -c
+unzip -j -o "$D/hmd.zip" "*/DATA/MIMIC_III/MIMIC_rand_sub.csv" -d "$D" && rm "$D/hmd.zip"
+```
 
 
 ## Results Obtained and Comparison with the Paper
