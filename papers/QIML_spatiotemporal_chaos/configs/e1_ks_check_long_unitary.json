@@ -1,0 +1,48 @@
+{
+  "description": "Undertraining check U3 (LOG.md, Undertraining checks plan, 2026-12-08): U1 (100 epochs, StepLR step 40) plus the unitarity penalty with weight 1. Everything else identical to e1_ks_classical.json. Single seed, preliminary.",
+  "dataset": {
+    "n_trajectories": 300,
+    "split_fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "t_end": 1800,
+    "train_window": 1600,
+    "batch_size": 400
+  },
+  "prior": {
+    "n_bins": 1024,
+    "n_qubits": 10,
+    "n_layers": 8,
+    "n_components": 80,
+    "fit_mode": "global",
+    "fit_epochs": 500,
+    "max_units": 1,
+    "log_every": 100,
+    "kind": "none"
+  },
+  "model": {
+    "hidden": 1024,
+    "latent": 512
+  },
+  "loss": {
+    "rollout_steps": 10,
+    "target_bins": 128,
+    "lambda_kl": 1000.0,
+    "lambda_mmd": 1000.0,
+    "lambda_unitary": 1.0
+  },
+  "training": {
+    "epochs": 100,
+    "scheduler_step": 40
+  },
+  "evaluation": {
+    "horizon": 500,
+    "autocorr_max_lag": 200,
+    "max_trajectories": 30
+  },
+  "output": {
+    "save_checkpoint": true
+  }
+}

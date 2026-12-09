@@ -1,0 +1,12 @@
+# Paper-specific dependencies for QIML_spatiotemporal_chaos.
+# E1 (KS) needs only torch and numpy: the QCBM Q-Prior is simulated with this
+# repository's own exact-statevector torch code (lib/qcbm.py), not PennyLane.
+# merlinquantum (which pulls in perceval) is imported by the shared runtime banner
+# and is used by the planned Phase 4 photonic Born machine.
+# matplotlib is used by the plotting utilities in utils/.
+# Versions tested: torch 2.12.1, numpy 2.5.4, merlinquantum 0.4.1, matplotlib 3.11.2, pytest 9.1.1.
+torch>=2.2
+numpy>=1.26
+matplotlib>=3.8
+merlinquantum>=0.4.1
+pytest

@@ -1,0 +1,48 @@
+{
+  "sweep_name": "e1_main",
+  "description": "E1 KS main comparison at the calibrated reduced budget (full 1,600-transition window, 30 epochs, hidden 1024 / latent 512), released prior loss (V-code), released lambda_KL = lambda_MMD = 1000 for every prior arm. Comparison sweep: no candidate is selected; analysis is the predeclared paired comparison in LOG.md (Sweep S1 plan).",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "candidates": [
+    {
+      "label": "A0_none",
+      "config": "configs/e1_ks_classical.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    },
+    {
+      "label": "A1_qcbm",
+      "config": "configs/e1_ks_reduced.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    },
+    {
+      "label": "A2_empirical",
+      "config": "configs/e1_ks_empirical_classical.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    },
+    {
+      "label": "A5_uniform",
+      "config": "configs/e1_ks_uniform_classical.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    }
+  ],
+  "selection": {
+    "metric": null,
+    "direction": "minimize",
+    "tie_tolerance_relative": 0.0
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "checkpoints": {
+  "S1_A1_seed0": {
+   "run_dir": "outdir/sweeps/e1_main_20261105-121437/A1_qcbm/seed0/run_20261105-123813",
+   "model_state.pt_sha256": "8c244e05f606e383c78c88bc60347aa2ad3d5ad14eef5a4b0124ef9b5d11b790",
+   "prior.npy_sha256": "b8c20bdd76d72e0719c8bc87ac31cdfa867238811eecebda94dd81bee62f2a07"
+  },
+  "S3_A3_seed0": {
+   "run_dir": "outdir/sweeps/e1_fair_gmm_20261112-130101/A3_gmm/seed0/run_20261112-130104",
+   "model_state.pt_sha256": "64463b232abbedfcf4720fe52dcd2e040e7a5499e9caa901f94e2273d1ed8268",
+   "prior.npy_sha256": "46d62c15132ac1ac563d2ab659a72a5658888fe71edb265179eb65da28769450"
+  },
+  "A1P_seed0": {
+   "run_dir": "outdir/sweeps/e1_merlin_20261110-155442/A1P_photonic/seed0/run_20261110-155447",
+   "model_state.pt_sha256": "a420e464eae3d3af9b90b0bd9aa55ed71417e5821dd2de5776c88324fead9886",
+   "prior.npy_sha256": "e105050659d64b20706e6ed0b80cb7423f0edc1d2af2a7dc24d1947f8eb92c5e"
+  },
+  "S1_A2_seed0": {
+   "run_dir": "outdir/sweeps/e1_main_20261105-121437/A2_empirical/seed0/run_20261105-144936",
+   "model_state.pt_sha256": "2118a5ec9d2abb713633755c0e5eac65065d832c14f6a6e13a6a6a58a3a8c30d",
+   "prior.npy_sha256": "fa3aad2057e5f8b2305364fbfd66be38256fba60e96feb1a85f170476a80faa1"
+  }
+ },
+ "floor_js_train_vs_test": {
+  "bins_1024": 8.64674695236361e-06,
+  "bins_128": 3.439638250526234e-06
+ },
+ "expected_l2sq_noise_5000_samples": 0.00019965989687323123,
+ "priors": {
+  "qcbm_seed0": {
+   "js_test_1024": 0.06273386343309253,
+   "js_test_128": 0.03150484382783832,
+   "l2sq_to_test": 0.0003675949832726554,
+   "sd": 1.5920748733125656
+  },
+  "gmm_seed0": {
+   "js_test_1024": 0.001704827436617117,
+   "js_test_128": 0.0014841549622314752,
+   "l2sq_to_test": 1.8491771258270004e-05,
+   "sd": 1.3083430743065099
+  },
+  "photonic_seed0": {
+   "js_test_1024": 0.07350442808453103,
+   "js_test_128": 0.037341008376837,
+   "l2sq_to_test": 0.0005024871940471623,
+   "sd": 1.6707557672700009
+  },
+  "all_data_histogram": {
+   "js_test_1024": 8.64674695236361e-06,
+   "js_test_128": 3.439638250526234e-06,
+   "l2sq_to_test": 6.4413486926002e-08,
+   "sd": 1.3178923782685172
+  },
+  "target_5000_samples_seed0_draw": {
+   "js_test_1024": 0.020526140450405177,
+   "js_test_128": 0.0021856469089664553,
+   "l2sq_to_test": 0.000203639402452017,
+   "sd": 1.3108540472579315
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "description": "E1 KS arm A1P (Phase 4 MerLin ADAPTATION, not the paper's method): the Q-Prior generator is replaced by a photonic boson-sampling Born machine (13 modes, 5 photons, input [1,0,0,1,0,0,1,0,0,1,0,0,1], one trainable entangling mesh, 156 phases, UNBUNCHED / threshold detection, exact probabilities), its 1,287 outcomes pooled contiguously into the 1,024 value bins. Fit target, loss, optimizer and every other setting are identical to e1_ks_reduced.json (A1). Label: partial, reduced-scope.",
+  "dataset": {
+    "n_trajectories": 300,
+    "split_fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "t_end": 1800,
+    "train_window": 1600,
+    "batch_size": 400
+  },
+  "prior": {
+    "n_bins": 1024,
+    "fit_mode": "global",
+    "fit_epochs": 500,
+    "max_units": 1,
+    "log_every": 100,
+    "kind": "photonic",
+    "n_modes": 13,
+    "n_photons": 5,
+    "computation_space": "unbunched"
+  },
+  "model": {
+    "hidden": 1024,
+    "latent": 512
+  },
+  "loss": {
+    "rollout_steps": 10,
+    "target_bins": 128,
+    "lambda_kl": 1000.0,
+    "lambda_mmd": 1000.0
+  },
+  "training": {
+    "epochs": 30
+  },
+  "evaluation": {
+    "horizon": 500,
+    "autocorr_max_lag": 200,
+    "max_trajectories": 30
+  },
+  "output": {
+    "save_checkpoint": true
+  }
+}

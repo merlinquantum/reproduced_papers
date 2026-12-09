@@ -1,0 +1,38 @@
+{
+  "sweep_name": "e1_check_stability",
+  "description": "Undertraining checks (LOG.md, Undertraining checks plan, 2026-12-08). No-prior forecaster only, seed 0, preliminary. U1 trains longer with a slower learning-rate decay; U2 adds the paper's unitarity penalty at the S1 budget; U3 combines both. Compared with S1 A0 seed 0 and S2 D1 (stored). No candidate is selected.",
+  "seeds": [
+    0
+  ],
+  "candidates": [
+    {
+      "label": "U1_A0_long",
+      "config": "configs/e1_ks_check_long.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    },
+    {
+      "label": "U2_A0_unitary",
+      "config": "configs/e1_ks_check_unitary.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    },
+    {
+      "label": "U3_A0_long_unitary",
+      "config": "configs/e1_ks_check_long_unitary.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    }
+  ],
+  "selection": {
+    "metric": null,
+    "direction": "minimize",
+    "tie_tolerance_relative": 0.0
+  }
+}

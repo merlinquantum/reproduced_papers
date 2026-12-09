@@ -1,0 +1,24 @@
+{
+  "sweep_name": "e1_merlin",
+  "description": "Phase 4 (LOG.md, Phase 4 Adaptation Plan 2026-11-10): arm A1P, photonic Born machine prior, V-code loss, lambda 1e3, settings identical to S1 A1. Seeds 0-2, paired by seed with S1 e1_main_20261105-121437. Comparison sweep: no candidate is selected.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "candidates": [
+    {
+      "label": "A1P_photonic",
+      "config": "configs/e1_ks_merlin.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    }
+  ],
+  "selection": {
+    "metric": null,
+    "direction": "minimize",
+    "tie_tolerance_relative": 0.0
+  }
+}
