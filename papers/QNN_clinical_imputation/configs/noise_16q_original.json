@@ -1,0 +1,120 @@
+{
+  "description": "E6 (Fig. 5, simulation arms only): coupling layer of the 16-qubit hybrid imputer trained with exact expectations, with 1000 shots, and with 1000 shots plus two-qubit depolarising noise. Shot count and noise strengths are not stated in the paper.",
+  "experiment": "imputation",
+  "methods": [
+    {
+      "name": "missforest",
+      "type": "classical",
+      "imputer": "missforest",
+      "options": {
+        "n_estimators": 100,
+        "max_iter": 10,
+        "n_jobs": 1
+      }
+    },
+    {
+      "name": "hybrid_16q_ideal",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 16,
+        "central": "butterfly_qnn",
+        "qnn": {
+          "angle_init_scale": 3.141592653589793,
+          "shots": null,
+          "depolarizing_probability": 0.0
+        }
+      },
+      "training": {
+        "strategy": "layerwise",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15,
+        "stage1_epochs": 70,
+        "stage2_gradient": "parallel_shift_last_layer"
+      }
+    },
+    {
+      "name": "hybrid_16q_shots1000",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 16,
+        "central": "butterfly_qnn",
+        "qnn": {
+          "angle_init_scale": 3.141592653589793,
+          "shots": 1000,
+          "depolarizing_probability": 0.0
+        }
+      },
+      "training": {
+        "strategy": "layerwise",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15,
+        "stage1_epochs": 70,
+        "stage2_gradient": "parallel_shift_last_layer"
+      }
+    },
+    {
+      "name": "hybrid_16q_shots1000_depol0.005",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 16,
+        "central": "butterfly_qnn",
+        "qnn": {
+          "angle_init_scale": 3.141592653589793,
+          "shots": 1000,
+          "depolarizing_probability": 0.005
+        }
+      },
+      "training": {
+        "strategy": "layerwise",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15,
+        "stage1_epochs": 70,
+        "stage2_gradient": "parallel_shift_last_layer"
+      }
+    },
+    {
+      "name": "hybrid_16q_shots1000_depol0.05",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 16,
+        "central": "butterfly_qnn",
+        "qnn": {
+          "angle_init_scale": 3.141592653589793,
+          "shots": 1000,
+          "depolarizing_probability": 0.05
+        }
+      },
+      "training": {
+        "strategy": "layerwise",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15,
+        "stage1_epochs": 70,
+        "stage2_gradient": "parallel_shift_last_layer"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "description": "E4 reduced: 8-qubit hybrid imputer, one-feature protocol. Layer-wise training with the parallel shift (paper protocol) and joint autograd training (E5 control, not in the paper).",
+  "experiment": "imputation",
+  "methods": [
+    {
+      "name": "missforest",
+      "type": "classical",
+      "imputer": "missforest",
+      "options": {
+        "n_estimators": 100,
+        "max_iter": 10,
+        "n_jobs": 1
+      }
+    },
+    {
+      "name": "hybrid_8q_layerwise",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 8,
+        "central": "butterfly_qnn",
+        "qnn": {
+          "angle_init_scale": 3.141592653589793,
+          "shots": null,
+          "depolarizing_probability": 0.0
+        }
+      },
+      "training": {
+        "strategy": "layerwise",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15,
+        "stage1_epochs": 70,
+        "stage2_gradient": "parallel_shift_last_layer"
+      }
+    },
+    {
+      "name": "hybrid_8q_joint",
+      "type": "network",
+      "model": {
+        "outer_width": 128,
+        "central_width": 8,
+        "central": "butterfly_qnn",
+        "qnn": {
+          "angle_init_scale": 3.141592653589793,
+          "shots": null,
+          "depolarizing_probability": 0.0
+        }
+      },
+      "training": {
+        "strategy": "joint",
+        "epochs": 100,
+        "batch_size": 64,
+        "learning_rates": [
+          0.001,
+          0.01
+        ],
+        "validation_fraction": 0.15
+      }
+    }
+  ]
+}

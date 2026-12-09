@@ -1,0 +1,19 @@
+# Dependencies of the arXiv:2606.03517 reproduction.
+# The recorded sweeps ran on Python 3.12 with numpy 2.5.4 and xgboost 3.4.1,
+# which need Python >= 3.12; on Python 3.11 (CI) the newest compatible
+# releases are installed instead (see the README, Install and How to Run).
+torch==2.12.1
+numpy==2.5.4; python_version >= "3.12"
+numpy==2.4.6; python_version < "3.12"
+pandas==3.1.2
+scikit-learn==1.9.1
+xgboost==3.4.1; python_version >= "3.12"
+xgboost==3.2.0; python_version < "3.12"
+# The shared runtime (runtime_lib) imports merlin and perceval.
+merlinquantum==0.4.2
+perceval-quandela==1.3.1
+pytest==9.2.0
+# Figures (utils/plot_*.py) and notebook.ipynb.
+matplotlib==3.11.2
+nbconvert==7.17.2
+ipykernel==7.4.0

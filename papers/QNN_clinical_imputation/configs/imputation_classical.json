@@ -1,0 +1,63 @@
+{
+  "description": "E3 (Table II, classical rows): classical imputers and the no-missingness reference, 30% MCAR, downstream XGBoost AUC.",
+  "experiment": "imputation",
+  "methods": [
+    {
+      "name": "actual",
+      "type": "reference"
+    },
+    {
+      "name": "zero",
+      "type": "classical",
+      "imputer": "zero",
+      "options": {}
+    },
+    {
+      "name": "mean",
+      "type": "classical",
+      "imputer": "mean",
+      "options": {}
+    },
+    {
+      "name": "knn",
+      "type": "classical",
+      "imputer": "knn",
+      "options": {
+        "n_neighbors": 5
+      }
+    },
+    {
+      "name": "mice",
+      "type": "classical",
+      "imputer": "mice",
+      "options": {
+        "max_iter": 10
+      }
+    },
+    {
+      "name": "missforest",
+      "type": "classical",
+      "imputer": "missforest",
+      "options": {
+        "n_estimators": 100,
+        "max_iter": 10,
+        "n_jobs": 1
+      }
+    },
+    {
+      "name": "deep_mice",
+      "type": "classical",
+      "imputer": "deep_mice",
+      "options": {
+        "hidden_layer_sizes": [
+          128,
+          128,
+          128,
+          128
+        ],
+        "network_epochs": 50,
+        "max_iter": 10
+      }
+    }
+  ]
+}
