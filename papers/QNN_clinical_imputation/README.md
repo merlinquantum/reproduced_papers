@@ -322,4 +322,4 @@ smoke run through the shared runtime.
 ```
 
 Code in this folder follows the repository `LICENSE`. The data table is not
-part of this repository; see "Data" for its terms.
+part of this repository.
