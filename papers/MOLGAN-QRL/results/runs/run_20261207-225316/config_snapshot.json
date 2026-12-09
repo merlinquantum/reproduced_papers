@@ -1,0 +1,44 @@
+{
+  "batch_size": 32,
+  "d_conv_dim": [
+    [
+      128,
+      64
+    ],
+    128,
+    [
+      128,
+      64
+    ]
+  ],
+  "d_lr": 0.0001,
+  "data_root": "data",
+  "data_subset": 1.0,
+  "description": "Exp1: classical MolGAN, QM9 SDF 5k subset, 200 epochs (paper Table 1, PC setting).",
+  "device": "cuda:0",
+  "dropout": 0.0,
+  "dtype": null,
+  "epochs": 200,
+  "framework": "molgan",
+  "g_conv_dim": [
+    128,
+    256,
+    512
+  ],
+  "g_lr": 0.0001,
+  "lambda_gp": 10.0,
+  "lambda_wgan": 0.5,
+  "logging": {
+    "level": "info"
+  },
+  "mol_data": "gdb9_sample.sparsedataset",
+  "n_critic": 5,
+  "n_eval_samples": null,
+  "post_method": "softmax",
+  "ramp_epochs": 0,
+  "reward_metric": "validity,qed",
+  "seed": 42,
+  "vqc_trainable": false,
+  "warmup_epochs": 0,
+  "z_dim": 8
+}

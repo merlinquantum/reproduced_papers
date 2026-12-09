@@ -1,0 +1,45 @@
+{
+  "batch_size": 32,
+  "d_conv_dim": [
+    [
+      128,
+      64
+    ],
+    128,
+    [
+      128,
+      64
+    ]
+  ],
+  "d_lr": 0.0001,
+  "data_root": "data",
+  "data_subset": 1.0,
+  "description": "Exp4 reduced, Phase 5 mechanism baseline (c): MolGAN-QRL with a parameter-matched classical random-projection reward control (frozen 9x9 random matrix + cos + trained Linear(9,1)), QM9 SMILES 5k, 50 epochs, matching the as-released reduced runs for seeds 1/2/3.",
+  "device": "cuda:0",
+  "dropout": 0.0,
+  "dtype": null,
+  "epochs": 50,
+  "framework": "molgan_qrl",
+  "g_conv_dim": [
+    128,
+    256,
+    512
+  ],
+  "g_lr": 0.0001,
+  "lambda_gp": 10.0,
+  "lambda_wgan": 0.5,
+  "logging": {
+    "level": "info"
+  },
+  "mol_data": "qm9_sample.sparsedataset",
+  "n_critic": 5,
+  "n_eval_samples": null,
+  "post_method": "softmax",
+  "ramp_epochs": 0,
+  "reward_backend": "classical_random",
+  "reward_metric": "validity,qed",
+  "seed": 1,
+  "vqc_trainable": false,
+  "warmup_epochs": 0,
+  "z_dim": 8
+}
