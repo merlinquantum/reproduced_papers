@@ -31,9 +31,10 @@ Added, not in the paper: a logistic regression on the same features, a plain pro
 ### Install dependencies
 
 ```bash
+# from the repository root
 python -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r papers/DQuLearn/requirements.txt
 ```
 
 ### Command-line interface
@@ -137,16 +138,9 @@ Notes:
 
 ## Configuration
 
-Place configuration files in `configs/`.
-
 - `defaults.json`: a lightweight smoke run; every named config overlays it. Named configs: `worker_scaling_original.json` and its `_pool_baseline` and `_batched_baseline` variants; `multi_tenant_original.json`, `multi_tenant_single_tenant.json`, `multi_tenant_sequential_jobs.json`, `multi_tenant_round_robin.json`, `multi_tenant_fig6_job_sizes.json` and the diagnostic `multi_tenant_latency_bound.json`; `accuracy_original.json`, `accuracy_quclassi_reference.json`, `accuracy_classical.json`, `accuracy_shots.json`; smoke sizes `multi_tenant_reduced.json` and `accuracy_reduced.json`; for the MerLin adaptation `photonic_accuracy_original.json`, `photonic_accuracy_quclassi_reference.json`, `photonic_accuracy_exact_shift.json` and `worker_scaling_merlin.json`. Each file's `description` says what it runs.
 - `cli.json` declares the CLI arguments, their types, and the config keys they mutate.
 - The shared runtime automatically loads `configs/defaults.json`, `cli.json`, and calls `lib/runner.py::train_and_evaluate`, so keep that entry point in every project.
-- Any config value named `dtype` is normalized into a `(label, torch.dtype)` pair at runtime via `runtime_lib.dtypes`, so you can inspect both the requested string and the resolved `torch.dtype` without duplicating conversion logic.
-- Keys typically include: dataset, model, training, evaluation, logging.
-- Precision control: add a top-level `"dtype"` entry (mirrors `"seed"`) to force the entire pipeline (datasets + models) to run in a specific torch dtype; individual models may still expose a `model.dtype` override if required.
-
-**Placeholder guard:** If any config value still contains a `<<...>>` placeholder (e.g., `"teacher_path": "<<TEACHER_PATH>>"`), the shared runner aborts early with a clear error. Replace these placeholders with real paths/values before launching a run.
 
 ## Results and Analysis
 
