@@ -1,0 +1,64 @@
+{
+  "description": "Defaults: GoiEner substitute data rules and forecast protocol; light runnable run (QGP on group A, one window, few iterations). Named configs overlay this file.",
+  "seed": 42,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "data_root": "../../data",
+  "_comment_data_root": "Repository data root relative to this paper folder; --data-root or DATA_DIR override it.",
+  "dataset": {
+    "name": "goiener_smart_meters",
+    "window_start": "2017-12-01 01:00:00",
+    "window_end": "2018-02-01 00:00:00",
+    "min_mean_kwh": 0.05,
+    "n_customers": 103,
+    "correlated_size": 15,
+    "selection_end": "2018-01-01 00:00:00",
+    "group": "A"
+  },
+  "protocol": {
+    "n_train": 15,
+    "n_test": 5,
+    "window_starts": [
+      "2018-01-08 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "qgp_groups"
+  },
+  "params": {
+    "qgp_groups": {
+      "groups": [
+        "A"
+      ],
+      "models": [
+        "qgp",
+        "gp_rbf",
+        "persistence"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0
+      ],
+      "qgp": {
+        "angle_scale": 3.141592653589793,
+        "pairs": "adjacent",
+        "simulator": "statevector",
+        "iterations": 10,
+        "lr_grid": [
+          0.05
+        ]
+      },
+      "classical_gp": {
+        "iterations": 50,
+        "lr": 0.05,
+        "restarts": 2,
+        "lmc_rank": 2
+      }
+    }
+  },
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  }
+}

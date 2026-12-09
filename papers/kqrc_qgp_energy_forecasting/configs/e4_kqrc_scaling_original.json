@@ -1,0 +1,81 @@
+{
+  "description": "E4 (App. C, Fig. 10): KQRC-RM average relative error vs system qubits per customer (2..15), with and without inter-stream coupling; triplet B; 5 windows; 3 seeds.",
+  "device": "cuda",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00",
+      "2018-01-10 01:00:00",
+      "2018-01-12 01:00:00",
+      "2018-01-14 01:00:00",
+      "2018-01-16 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "kqrc_scaling"
+  },
+  "params": {
+    "kqrc_scaling": {
+      "triplet": "B",
+      "n_qubits_list": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "couplings": [
+        "chain",
+        "none"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "warmup_hours": 0,
+      "kqrc": {
+        "n_qubits": 15,
+        "angle_scale": 3.141592653589793,
+        "phi_grid": [
+          0.0,
+          0.7853981633974483
+        ],
+        "coupling": "chain",
+        "coupling_order": "before_measure",
+        "intra": "none",
+        "shots": 4096,
+        "chunk": 1024,
+        "readout_mode": "stacked"
+      },
+      "readout_grid": {
+        "window_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "gamma_factors": [
+          0.1,
+          1.0,
+          10.0
+        ],
+        "lambdas": [
+          1e-06,
+          0.0001,
+          0.01,
+          1.0
+        ]
+      }
+    }
+  }
+}

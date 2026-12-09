@@ -1,0 +1,31 @@
+{
+  "description": "E1 (Fig. 3): geometric difference g_CQ and model complexity kappa vs N for the fidelity kernel of the KQRC-RM encoding (15 qubits per customer, triplet A inputs) vs RBF, Laplacian, RQ, Matern kernels; one-step target of the first customer; 10 iterations of random December blocks.",
+  "device": "cpu",
+  "experiment": {
+    "name": "kernel_diagnostics"
+  },
+  "params": {
+    "kernel_diagnostics": {
+      "triplet": "A",
+      "n_list": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        140
+      ],
+      "iterations": 10,
+      "n_qubits": 15,
+      "phi": 0.0,
+      "angle_scale": 3.141592653589793,
+      "reg": 0.001,
+      "classical_kernels": [
+        "rbf",
+        "laplacian",
+        "rq",
+        "matern52"
+      ]
+    }
+  }
+}

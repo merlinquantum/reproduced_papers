@@ -1,0 +1,15 @@
+# kqrc_qgp_energy_forecasting dependencies (remote venv is built from this file alone).
+# The compute machine (a remote NVIDIA H100) has driver 570.124 (CUDA <= 12.8),
+# so torch comes from the PyTorch CUDA 12.8 wheel index; cu128 wheels also run on newer drivers.
+--extra-index-url https://download.pytorch.org/whl/cu128
+# merlinquantum (with perceval-quandela) is imported by the shared runtime_lib.
+merlinquantum
+numpy
+scipy
+torch
+matplotlib
+pytest
+# Notebook execution only (utils/execute_notebook.py); not used by any experiment.
+nbclient
+nbformat
+ipykernel
