@@ -1,7 +1,7 @@
 {
   "sweep_id": "zinc_photon2_reduced",
   "description": "Phase 4 MerLin adaptation on reduced ZINC (claim C1): GRIT with RRWP plus the two-photon threshold-detection walk encoding, four seeds, 200 of 2000 epochs, same protocol as zinc_reduced.json. Compared with the Phase 3 candidates through zinc_photonic_comparison.json. Results are partial.",
-  "machine": "merlin-ai",
+  "machine": "remote machine C",
   "max_epochs": 200,
   "metric": "test_mae",
   "direction": "minimize",

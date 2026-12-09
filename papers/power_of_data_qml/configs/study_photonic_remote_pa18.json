@@ -1,5 +1,5 @@
 {
-  "description": "Step 3b: PA only, k=floor(m/2)=9 photons in 18 modes, n=18 (PB n=18 needs 19 modes, beyond host memory), 10 seeds, CV at n=18. MerLin photonic adaptation on gpu-reproduced-papers-1 (NVIDIA L4), FOCK, threshold detectors, float32 on cuda:0; all study components, paper grids, paper + 5-fold CV; fidelity kernel at every size. batch_memory_mb counts output amplitudes only (MerLin peaks at about 22x on the device); gram_memory_mb is per Gram block. Limits from the photonic scaling probe (LOG.md).",
+  "description": "Step 3b: PA only, k=floor(m/2)=9 photons in 18 modes, n=18 (PB n=18 needs 19 modes, beyond host memory), 10 seeds, CV at n=18. MerLin photonic adaptation on remote machine A (NVIDIA L4), FOCK, threshold detectors, float32 on cuda:0; all study components, paper grids, paper + 5-fold CV; fidelity kernel at every size. batch_memory_mb counts output amplitudes only (MerLin peaks at about 22x on the device); gram_memory_mb is per Gram block. Limits from the photonic scaling probe (LOG.md).",
   "dtype": "float32",
   "device": "cuda:0",
   "study": {

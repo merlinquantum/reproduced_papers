@@ -1,5 +1,5 @@
 {
-  "description": "Reduced study for gpu-reproduced-papers-1 (NVIDIA L4, 23 GB; partial): n=17-20, 10 seeds, paper grids, complex64 simulation on cuda:0. QK up to 21 qubits. Extend system_sizes once the smoke run measures L4 throughput.",
+  "description": "Reduced study for remote machine A (NVIDIA L4, 23 GB; partial): n=17-20, 10 seeds, paper grids, complex64 simulation on cuda:0. QK up to 21 qubits. Extend system_sizes once the smoke run measures L4 throughput.",
   "dtype": "float32",
   "device": "cuda:0",
   "study": {

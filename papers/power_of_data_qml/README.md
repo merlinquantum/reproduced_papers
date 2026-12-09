@@ -365,7 +365,7 @@ The remaining Fig. 1b/2/S1 values at n = 8, 12, 18 and both protocols are in
 ### Extension to n = 18, 20 (remote NVIDIA L4)
 
 Both remote batches covered seeds 0–9 at n = 18 and 20. They used float32
-simulation on `gpu-reproduced-papers-1`, and every component ran. CV was run at
+simulation on remote machine A, and every component ran. CV was run at
 n = 20 only, so n = 18 has the `paper` protocol only. Together with the local
 runs this gives 640/640 records (`results/study_extended.json.gz`). Tables:
 `results/claim_table_extended.md` and `results/comparison_extended.md`.

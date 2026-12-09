@@ -1,6 +1,6 @@
 {
     "sweep_id": "fig3c_movies_haar_determinism_check",
-    "description": "Determinism / cross-machine check (audit P3-08, P3-12): two fig3c_movies_haar candidates, seed 0, rerun on gpu-reproduced-papers-1 with code fingerprint; compared value by value with the original runs on gpu-reproduced-papers-2.",
+    "description": "Determinism / cross-machine check (audit P3-08, P3-12): two fig3c_movies_haar candidates, seed 0, rerun on remote machine A with code fingerprint; compared value by value with the original runs on remote machine B.",
     "seeds": [
         0
     ],

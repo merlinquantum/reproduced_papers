@@ -1,5 +1,5 @@
 {
-    "description": "L1 / C1 (+ L2 noise row) reduced budget (partial): as l1_llama_v7_cayley_original.json with 10M tokens and effective batch 16 x 4096 (~150 steps), plus a Heron-r2 noise emulation (lambda 0.012, readout 6.8e-3 per qubit, 8,192 shots). Requires gpu-reproduced-papers-1 (pass --device cuda:0).",
+    "description": "L1 / C1 (+ L2 noise row) reduced budget (partial): as l1_llama_v7_cayley_original.json with 10M tokens and effective batch 16 x 4096 (~150 steps), plus a Heron-r2 noise emulation (lambda 0.012, readout 6.8e-3 per qubit, 8,192 shots). Requires remote machine A (pass --device cuda:0).",
     "experiment": {
         "id": "l1_llama_v7_cayley_reduced",
         "kind": "train_adapter",

@@ -195,7 +195,7 @@ def dataset_block(dataset: str, index: dict) -> dict:
         _system(
             f"Photonic kernel n = {TOP_N}",
             "method (reproduced)",
-            "local run (rp-2)",
+            "local run (machine B)",
             rel(photonic_role),
             scope_label(index[photonic_role]),
             photonic_cov,
@@ -226,7 +226,7 @@ def dataset_block(dataset: str, index: dict) -> dict:
             _system(
                 name,
                 role,
-                "local run (rp-2)",
+                "local run (machine B)",
                 rel(classical_role),
                 scope_label(index[classical_role]),
                 classical_cov,
@@ -254,7 +254,7 @@ def dataset_block(dataset: str, index: dict) -> dict:
                 _system(
                     label,
                     key,
-                    "local run (rp-2)",
+                    "local run (machine B)",
                     rel(role),
                     scope_label(index[role]),
                     cov,
@@ -272,7 +272,7 @@ def dataset_block(dataset: str, index: dict) -> dict:
             _system(
                 f"MerLin FidelityKernel n = {n_values}",
                 "MerLin adaptation (Phase 4)",
-                "local run (rp-2)",
+                "local run (machine B)",
                 rel(role),
                 scope_label(index[role]),
                 cov,

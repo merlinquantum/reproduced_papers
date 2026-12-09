@@ -1,6 +1,6 @@
 {
   "sweep_id": "gpu_cost_probe",
-  "purpose": "Cost probe on gpu-reproduced-papers-2 (NVIDIA L4) at n = 12 with the same reduced settings profiled on the CPU; timings only, not results.",
+  "purpose": "Cost probe on remote machine B (NVIDIA L4) at n = 12 with the same reduced settings profiled on the CPU; timings only, not results.",
   "workers": 1,
   "selection": {
     "rule": "none"

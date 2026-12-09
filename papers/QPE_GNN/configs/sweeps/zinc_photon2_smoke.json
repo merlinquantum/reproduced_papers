@@ -1,7 +1,7 @@
 {
   "sweep_id": "zinc_photon2_smoke",
   "description": "Smoke sweep for the photonic ZINC encoding on its remote machine: seed 0, 2 epochs, one worker. Downloads the ZINC subset in a single process before the parallel sweep, and checks the MerLin cross-check, GPU placement, parameter count and the first-epoch feature precompute time.",
-  "machine": "merlin-ai",
+  "machine": "remote machine C",
   "max_epochs": 2,
   "metric": "test_mae",
   "direction": "minimize",

@@ -6,7 +6,7 @@ Paper-reported values: Fig. 3a / 3e plots only, not digitized: EVIDENCE_MISSING 
 
 ## C4 — boson-sampling data (Fig. 3a), m=256, n=16
 
-Primary metric: Gaussian MMD² on binarized samples. Locally executed on NVIDIA L4 machine `gpu-reproduced-papers-1` (QCBM: GPU/JAX; RBMs: CPU/sklearn).
+Primary metric: Gaussian MMD² on binarized samples. Locally executed on NVIDIA L4 machine remote machine A (QCBM: GPU/JAX; RBMs: CPU/sklearn).
 
 | System | Role | Provenance | Scope | Runs | sigma | Binarized (primary) | Walsh | Raw counts | Parameters | Train time / seed (s) |
 |---|---|---|---|---:|---|---:|---:|---:|---:|---:|

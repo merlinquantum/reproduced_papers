@@ -1,5 +1,5 @@
 {
-  "description": "Retry of the table1 runs that did not finish before launch 20261106-105341-reproduced-papers-1 hit its 4 h limit (6 cut off, 4 never started). Same configs, seeds and budget as table1.json; run_seeds keeps each run's original repetition index.",
+  "description": "Retry of the table1 runs that did not finish before launch 20261106-105341-machine-a hit its 4 h limit (6 cut off, 4 never started). Same configs, seeds and budget as table1.json; run_seeds keeps each run's original repetition index.",
   "sweep_id": "table1_leftovers",
   "max_epochs": 100,
   "entries": [

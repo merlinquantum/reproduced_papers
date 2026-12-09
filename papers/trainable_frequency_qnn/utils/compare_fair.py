@@ -43,7 +43,7 @@ FIELDS = ("u", "v", "p")
 K_VALUES = range(1, 8)
 
 TOY_LOCAL = "local Apple M3 CPU, 6 workers"
-NS_REMOTE = "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers"
+NS_REMOTE = "remote machine A (L4 host, 8 vCPU), 4 workers"
 
 
 def system(

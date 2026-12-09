@@ -3,7 +3,7 @@
   "completed_runs": 4,
   "coverage_complete": true,
   "expected_runs": 4,
-  "purpose": "Fig. 2c on gpu-reproduced-papers-2: product-U3 adversaries (lr 0.05) vs random Haar brickwork, paper settings (depths 2-34 step 2, 20 circuits, 32000/10000 states) for n = 6, 8, 10, 12.",
+  "purpose": "Fig. 2c on remote machine B: product-U3 adversaries (lr 0.05) vs random Haar brickwork, paper settings (depths 2-34 step 2, 20 circuits, 32000/10000 states) for n = 6, 8, 10, 12.",
   "runs": [
     {
       "candidate": {

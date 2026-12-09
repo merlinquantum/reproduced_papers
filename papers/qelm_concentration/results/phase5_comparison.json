@@ -2203,7 +2203,7 @@
     {
       "label": "qubit N=24",
       "kind": "qubit QELM",
-      "machine": "gpu-reproduced-papers-2",
+      "machine": "remote machine B",
       "run": "outdir/narma_n24/run_20261027-120754",
       "window": 12,
       "wall_clock_s": 17442.0,
@@ -2466,7 +2466,7 @@
     {
       "run": "outdir/landsat_n24_eval/run_20261026-094113+outdir/landsat_n24_remainder/run_20261026-084131",
       "workload": "Landsat qubit QELM qubit N=24 (min-max) (all readouts and sweeps)",
-      "machine": "gpu-reproduced-papers-2",
+      "machine": "remote machine B",
       "seconds": 30846.0
     },
     {
@@ -2478,7 +2478,7 @@
     {
       "run": "outdir/landsat_n24_standard/run_20261026-171518",
       "workload": "Landsat qubit QELM qubit N=24 (z-score) (all readouts and sweeps)",
-      "machine": "gpu-reproduced-papers-2",
+      "machine": "remote machine B",
       "seconds": 66032.0
     },
     {
@@ -2514,7 +2514,7 @@
     {
       "run": "outdir/narma_n24/run_20261027-120754",
       "workload": "NARMA qubit QELM qubit N=24 (QELM 3 conditions + baselines)",
-      "machine": "gpu-reproduced-papers-2",
+      "machine": "remote machine B",
       "seconds": 17442.0
     },
     {

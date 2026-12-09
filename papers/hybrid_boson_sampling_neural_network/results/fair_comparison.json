@@ -9,7 +9,7 @@
         {
           "system": "Photonic kernel n = 5",
           "role": "method (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163355",
           "scope": "paper-accurate",
           "runs": "COMPLETE 25/25",
@@ -23,7 +23,7 @@
         {
           "system": "paper_linear",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163554",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -37,7 +37,7 @@
         {
           "system": "paper_sigmoid",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163554",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -51,7 +51,7 @@
         {
           "system": "paper_nn",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163554",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -65,7 +65,7 @@
         {
           "system": "tuned_linear",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163554",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -79,7 +79,7 @@
         {
           "system": "tuned_rbf",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163554",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -93,7 +93,7 @@
         {
           "system": "tuned_sigmoid",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163554",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -107,7 +107,7 @@
         {
           "system": "tuned_nn",
           "role": "B2",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163554",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -121,7 +121,7 @@
         {
           "system": "Gaussian kernel on trained embedding",
           "role": "B3",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-214859",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -135,7 +135,7 @@
         {
           "system": "Distinguishable-photon kernel n = 1..5",
           "role": "B4",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-215102",
           "scope": "paper-accurate",
           "runs": "COMPLETE 25/25",
@@ -149,7 +149,7 @@
         {
           "system": "MerLin FidelityKernel n = [2, 3, 4, 5]",
           "role": "MerLin adaptation (Phase 4)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-115207",
           "scope": "paper-accurate",
           "runs": "COMPLETE 20/20",
@@ -1968,7 +1968,7 @@
         {
           "system": "Photonic kernel n = 5",
           "role": "method (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-163644",
           "scope": "paper-accurate",
           "runs": "COMPLETE 25/25",
@@ -1982,7 +1982,7 @@
         {
           "system": "paper_linear",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-170636",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -1996,7 +1996,7 @@
         {
           "system": "paper_sigmoid",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-170636",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -2010,7 +2010,7 @@
         {
           "system": "paper_nn",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-170636",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -2024,7 +2024,7 @@
         {
           "system": "tuned_linear",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-170636",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -2038,7 +2038,7 @@
         {
           "system": "tuned_rbf",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-170636",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -2052,7 +2052,7 @@
         {
           "system": "tuned_sigmoid",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-170636",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -2066,7 +2066,7 @@
         {
           "system": "tuned_nn",
           "role": "B2",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-170636",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -2080,7 +2080,7 @@
         {
           "system": "Gaussian kernel on trained embedding",
           "role": "B3",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-215303",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -2094,7 +2094,7 @@
         {
           "system": "Distinguishable-photon kernel n = 1..5",
           "role": "B4",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-215504",
           "scope": "paper-accurate",
           "runs": "COMPLETE 25/25",
@@ -3529,7 +3529,7 @@
         {
           "system": "Photonic kernel n = 5",
           "role": "method (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-171025",
           "scope": "paper-accurate",
           "runs": "COMPLETE 25/25",
@@ -3543,7 +3543,7 @@
         {
           "system": "paper_linear",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-174919",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -3557,7 +3557,7 @@
         {
           "system": "paper_sigmoid",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-174919",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -3571,7 +3571,7 @@
         {
           "system": "paper_nn",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-174919",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -3585,7 +3585,7 @@
         {
           "system": "tuned_linear",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-174919",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -3599,7 +3599,7 @@
         {
           "system": "tuned_rbf",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-174919",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -3613,7 +3613,7 @@
         {
           "system": "tuned_sigmoid",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-174919",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -3627,7 +3627,7 @@
         {
           "system": "tuned_nn",
           "role": "B2",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-174919",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -3641,7 +3641,7 @@
         {
           "system": "Gaussian kernel on trained embedding",
           "role": "B3",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-220807",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -3655,7 +3655,7 @@
         {
           "system": "Distinguishable-photon kernel n = 1..5",
           "role": "B4",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-221158",
           "scope": "paper-accurate",
           "runs": "COMPLETE 25/25",
@@ -3669,7 +3669,7 @@
         {
           "system": "MerLin FidelityKernel n = [3]",
           "role": "MerLin adaptation (Phase 4)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-115624",
           "scope": "paper-accurate",
           "runs": "COMPLETE 3/3",
@@ -5408,7 +5408,7 @@
         {
           "system": "Photonic kernel n = 5",
           "role": "method (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-201936",
           "scope": "paper-accurate",
           "runs": "COMPLETE 25/25",
@@ -5422,7 +5422,7 @@
         {
           "system": "paper_linear",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-205931",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -5436,7 +5436,7 @@
         {
           "system": "paper_sigmoid",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-205931",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -5450,7 +5450,7 @@
         {
           "system": "paper_nn",
           "role": "paper baseline (reproduced)",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-205931",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -5464,7 +5464,7 @@
         {
           "system": "tuned_linear",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-205931",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -5478,7 +5478,7 @@
         {
           "system": "tuned_rbf",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-205931",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -5492,7 +5492,7 @@
         {
           "system": "tuned_sigmoid",
           "role": "B1",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-205931",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -5506,7 +5506,7 @@
         {
           "system": "tuned_nn",
           "role": "B2",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261203-205931",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -5520,7 +5520,7 @@
         {
           "system": "Gaussian kernel on trained embedding",
           "role": "B3",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-224222",
           "scope": "paper-accurate",
           "runs": "COMPLETE 5/5",
@@ -5534,7 +5534,7 @@
         {
           "system": "Distinguishable-photon kernel n = 1..5",
           "role": "B4",
-          "provenance": "local run (rp-2)",
+          "provenance": "local run (machine B)",
           "sweep": "outdir\\run_20261204-224611",
           "scope": "paper-accurate",
           "runs": "COMPLETE 25/25",

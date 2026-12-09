@@ -1,7 +1,7 @@
 {
   "sweep_id": "synthetic_degree_smoke",
   "description": "Smoke sweep for the Phase 5 degree-feature control (claim C3): seed 0, 2 epochs, on the machine of every compared synthetic run.",
-  "machine": "reproduced-papers-1",
+  "machine": "remote machine A",
   "metric": "test_acc",
   "direction": "maximize",
   "split": "test (10% of the 800 generated graphs, split seed 1729)",

@@ -122,7 +122,7 @@ def main(argv: list[str] | None = None) -> int:
     figure.tight_layout(rect=(0, 0.02, 1, 0.93))
     scope_note(
         figure,
-        "paper-accurate local runs (rp-2), 5 paired seeds; bars ±2 SE; "
+        "paper-accurate local runs (machine B), 5 paired seeds; bars ±2 SE; "
         "Phase 5 fair comparison",
     )
     for path in save_figure(figure, "fair_comparison", sweep_dirs):

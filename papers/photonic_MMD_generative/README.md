@@ -70,7 +70,7 @@ Updates and deviations:
   script). Unverified against the authors' files.
 - Added fair baselines: B4 independent-marginal fixed-weight sampler and B5
   distinguishable-photon twin (same circuit, classically samplable).
-- Hardware: paper runs on two NVIDIA L4 machines (`gpu-reproduced-papers-1/2`, JAX CUDA); local
+- Hardware: paper runs on two NVIDIA L4 machines (remote machines A and B, JAX CUDA); local
   checks on an Apple M5 CPU. The paper used "a laptop" (CPU).
 - Added in Phase 05: a tuned RBM (B6) trained on binarized data, the fair classical baseline for
   the boson-sampling claim.
@@ -346,7 +346,7 @@ The tuned RBM has a limitation. At the selected setting its validation scores
 because of selection among 18 noisy candidates and unstable refits. This was not
 investigated further.
 
-Training time per seed on `gpu-reproduced-papers-1`, an NVIDIA L4 machine:
+Training time per seed on remote machine A, an NVIDIA L4 machine:
 
 | Model | Time per seed | Hardware |
 |---|---:|---|
@@ -523,7 +523,7 @@ counts); distinguishability uses Perceval's model.
 - Perceval's `Clifford2017Backend` ignores `pcvl.random_seed`, so Phase 03 QCBM
   samples are not bitwise reproducible (0.3–0.7% effect on sample metrics); the
   MerLin sampler (Phase 04) is seeded.
-- Fig. 3c (gpu-reproduced-papers-2) and Fig. 3d (gpu-reproduced-papers-1) ran on
+- Fig. 3c (remote machine B) and Fig. 3d (remote machine A) ran on
   different machines; the Haar-vs-butterfly part is labelled partial (accepted
   deviation, backed by a bitwise cross-machine determinism check).
 - Fig. 2 is a single seed (preliminary); C10 (bandwidth warm start) was not run.

@@ -26,7 +26,7 @@ from plot_common import SERIES, TEXT, load_sweep_runs, plt, save, style_axes
 TITLES = {
     "fig3b": "Fig. 3b reproduction — sushi m=100, n=10, Gaussian σ=3, near-identity init, by ansatz",
     "fig3cd": "Fig. 3c/3d reproduction — movies m=100, n=10 (rebuilt, unverified), by initialization and σ\n"
-    "Partial comparison: Haar ran on gpu-reproduced-papers-2, both butterflies on gpu-reproduced-papers-1 (same L4 model); "
+    "Partial comparison: Haar ran on remote machine B, both butterflies on remote machine A (same L4 model); "
     "code identity across these launches is not verifiable from artifacts",
     "fig3e": "Fig. 3e reproduction — movies m=100, n=10 (rebuilt, unverified), Haar, by kernel",
     "fig3f": "Fig. 3f reproduction — bioinformatics m=100, n=10 (rebuilt, unverified), Haar, weak-unbiased init, by kernel",

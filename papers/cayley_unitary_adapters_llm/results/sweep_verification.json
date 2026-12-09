@@ -63,8 +63,8 @@
     "undeclared_config_differences": [],
     "keys_differing_between_candidate_configs": [],
     "launch": {
-      "stamp": "20261126-124634-gpu-reproduced-papers-1",
-      "machine": "gpu-reproduced-papers-1",
+      "stamp": "20261126-124634-machine-a",
+      "machine": "remote machine A",
       "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
       "dirty": true,
       "outcome": null,
@@ -260,8 +260,8 @@
     "undeclared_config_differences": [],
     "keys_differing_between_candidate_configs": [],
     "launch": {
-      "stamp": "20261126-132150-gpu-reproduced-papers-1",
-      "machine": "gpu-reproduced-papers-1",
+      "stamp": "20261126-132150-machine-a",
+      "machine": "remote machine A",
       "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
       "dirty": true,
       "outcome": null,
@@ -488,8 +488,8 @@
       "experiment.label"
     ],
     "launch": {
-      "stamp": "20261130-083558-gpu-reproduced-papers-1",
-      "machine": "gpu-reproduced-papers-1",
+      "stamp": "20261130-083558-machine-a",
+      "machine": "remote machine A",
       "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
       "dirty": true,
       "outcome": null,
@@ -972,8 +972,8 @@
     "undeclared_config_differences": [],
     "keys_differing_between_candidate_configs": [],
     "launch": {
-      "stamp": "20261201-090428-gpu-reproduced-papers-1",
-      "machine": "gpu-reproduced-papers-1",
+      "stamp": "20261201-090428-machine-a",
+      "machine": "remote machine A",
       "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
       "dirty": true,
       "outcome": null,
@@ -1312,8 +1312,8 @@
     "undeclared_config_differences": [],
     "keys_differing_between_candidate_configs": [],
     "launch": {
-      "stamp": "20261202-140256-gpu-reproduced-papers-1",
-      "machine": "gpu-reproduced-papers-1",
+      "stamp": "20261202-140256-machine-a",
+      "machine": "remote machine A",
       "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
       "dirty": true,
       "outcome": null,
@@ -1704,8 +1704,8 @@
       "experiment.label"
     ],
     "launch": {
-      "stamp": "20261207-102121-gpu-reproduced-papers-1",
-      "machine": "gpu-reproduced-papers-1",
+      "stamp": "20261207-102121-machine-a",
+      "machine": "remote machine A",
       "commit": "e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9",
       "dirty": true,
       "outcome": null,

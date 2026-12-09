@@ -1,5 +1,5 @@
 {
-  "description": "Photonic scaling probe on gpu-reproduced-papers-1 (NVIDIA L4): simulation time and memory of the MerLin PA/PB banks (800 points, fidelity Gram + no-click features + labels) vs Fock dimension. Uncapped k=floor(m/2) for PA n=14-18 and PB n=13-17; capped k=5-8 at n=20; CPU complex128 cross-check at n=10. No models trained. batch_memory_mb counts output amplitudes only (MerLin peaks at about 22x that on the device); gram_memory_mb is per Gram block.",
+  "description": "Photonic scaling probe on remote machine A (NVIDIA L4): simulation time and memory of the MerLin PA/PB banks (800 points, fidelity Gram + no-click features + labels) vs Fock dimension. Uncapped k=floor(m/2) for PA n=14-18 and PB n=13-17; capped k=5-8 at n=20; CPU complex128 cross-check at n=10. No models trained. batch_memory_mb counts output amplitudes only (MerLin peaks at about 22x that on the device); gram_memory_mb is per Gram block.",
   "experiment": "photonic_scaling",
   "dtype": "float32",
   "device": "cuda:0",

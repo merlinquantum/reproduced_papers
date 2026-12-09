@@ -1717,7 +1717,7 @@
    "role": "method",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "",
    "sweeps": [
     "e6_table1"
@@ -1782,7 +1782,7 @@
    "role": "paper baseline (B1)",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "same circuit, \u03b8_F = 1",
    "sweeps": [
     "e6_table1"
@@ -1847,7 +1847,7 @@
    "role": "fairness control (B2)",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "same circuit + 3 scales / QNN",
    "sweeps": [
     "e6_controls"
@@ -1912,7 +1912,7 @@
    "role": "method, min\u2013max inputs",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "",
    "sweeps": [
     "e6_minmax"
@@ -1977,7 +1977,7 @@
    "role": "paper baseline, min\u2013max inputs",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "same circuit, \u03b8_F = 1",
    "sweeps": [
     "e6_minmax"
@@ -2042,7 +2042,7 @@
    "role": "classical context (B4, selected lr)",
    "modality": "classical",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "\u2248 same params, not circuit-matched",
    "sweeps": [
     "e6_controls"
@@ -2107,7 +2107,7 @@
    "role": "method",
    "modality": "qubit",
    "scope": "paper-accurate (union of 2 sweeps)",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "",
    "sweeps": [
     "e7_appc",
@@ -2173,7 +2173,7 @@
    "role": "paper baseline (B1)",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "same circuit, \u03b8_F = 1",
    "sweeps": [
     "e7_appc"
@@ -2238,7 +2238,7 @@
    "role": "fairness control (B2)",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "same circuit + 3 scales / QNN",
    "sweeps": [
     "e7_scaling_controls"
@@ -2303,7 +2303,7 @@
    "role": "method, min\u2013max inputs",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "",
    "sweeps": [
     "e7_scaling_controls"
@@ -2368,7 +2368,7 @@
    "role": "paper baseline, min\u2013max inputs",
    "modality": "qubit",
    "scope": "paper-accurate",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "same circuit, \u03b8_F = 1",
    "sweeps": [
     "e7_scaling_controls"
@@ -2829,7 +2829,7 @@
    "role": "photonic method",
    "modality": "merlin",
    "scope": "MerLin adaptation (simulation)",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "",
    "sweeps": [
     "m6_table1_tf"
@@ -2894,7 +2894,7 @@
    "role": "photonic paper-baseline analogue",
    "modality": "merlin",
    "scope": "MerLin adaptation (simulation)",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "same circuit, w = 1",
    "sweeps": [
     "m6_table1_ff"
@@ -2959,7 +2959,7 @@
    "role": "photonic fairness control",
    "modality": "merlin",
    "scope": "MerLin adaptation (simulation)",
-   "hardware": "remote gpu-reproduced-papers-1 (L4 host, 8 vCPU), 4 workers",
+   "hardware": "remote machine A (L4 host, 8 vCPU), 4 workers",
    "matching": "same circuit + 3 scales / network",
    "sweeps": [
     "m6_table1_ffs"

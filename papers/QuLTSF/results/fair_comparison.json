@@ -2,7 +2,7 @@
   "schema_version": 1,
   "protocol": "LOG.md 'Phase 5 Comparison Plan'",
   "rule": "QuLTSF better than a system if its mean test MSE is lower by > 2x the larger seed std and DM p < 0.05 (seed-averaged per-window squared errors, lag window T); worse symmetrically; otherwise tie",
-  "hardware": "NVIDIA L4 (reproduced-papers-1), float32; MerLin exact simulation",
+  "hardware": "NVIDIA L4 (remote machine A), float32; MerLin exact simulation",
   "not_commensurable": {
     "C4 PatchTST / MTST": "INCOMPARABLE: values quoted from Zhang et al. 2024 (different pipeline, RevIN); not rerun",
     "Transformer baselines (FEDformer, Autoformer, Informer)": "INCOMPARABLE: quoted from Zeng et al. 2023, not rerun; far worse than the linear models"
