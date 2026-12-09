@@ -3,7 +3,7 @@
   "completed_runs": 3,
   "coverage_complete": true,
   "expected_runs": 3,
-  "purpose": "Fig. 2d Haar-init reading on gpu-reproduced-papers-2, n = 8, 10, 12, depths {2, 2n, 3n, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered in LOG.md.",
+  "purpose": "Fig. 2d Haar-init reading on remote machine B, n = 8, 10, 12, depths {2, 2n, 3n, 50}, classifier seed 0, 20 adversaries (lr 0.05). Pre-registered in LOG.md.",
   "runs": [
     {
       "candidate": {

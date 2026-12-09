@@ -1,6 +1,6 @@
 {
   "sweep_id": "e8_approx_attack",
-  "purpose": "Fig. 2b / Eq. 22 on gpu-reproduced-papers-2: W_approx success vs normalised distance, HEA depth 2n, 10 circuits x 5 attacks, 2000 Haar states, n = 6, 8, 10, 12.",
+  "purpose": "Fig. 2b / Eq. 22 on remote machine B: W_approx success vs normalised distance, HEA depth 2n, 10 circuits x 5 attacks, 2000 Haar states, n = 6, 8, 10, 12.",
   "workers": 2,
   "selection": {
     "rule": "none"

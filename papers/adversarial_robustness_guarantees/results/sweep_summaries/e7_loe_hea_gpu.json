@@ -3,7 +3,7 @@
   "completed_runs": 4,
   "coverage_complete": true,
   "expected_runs": 4,
-  "purpose": "Fig. 2a on gpu-reproduced-papers-2: LOE of W_univ and Z_U vs HEA depth 0-16, 10 circuits, all cuts, complex128, n = 6, 8, 10, 12.",
+  "purpose": "Fig. 2a on remote machine B: LOE of W_univ and Z_U vs HEA depth 0-16, 10 circuits, all cuts, complex128, n = 6, 8, 10, 12.",
   "runs": [
     {
       "candidate": {

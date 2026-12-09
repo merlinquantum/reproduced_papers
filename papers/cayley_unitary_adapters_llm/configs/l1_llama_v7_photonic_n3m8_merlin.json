@@ -1,5 +1,5 @@
 {
-    "description": "Phase 4 MerLin adaptation P3 (reduced, scaling point): as P2 with 3 photons in 8 modes per 120-dim block (34 blocks + 2-photon blocks of 6 and 10), FOCK space / PNR detection, sign readout, identity init; 10M tokens, lr 2.5e-3. Requires gpu-reproduced-papers-1.",
+    "description": "Phase 4 MerLin adaptation P3 (reduced, scaling point): as P2 with 3 photons in 8 modes per 120-dim block (34 blocks + 2-photon blocks of 6 and 10), FOCK space / PNR detection, sign readout, identity init; 10M tokens, lr 2.5e-3. Requires remote machine A.",
     "experiment": {
         "id": "l1_llama_v7_photonic_n3m8_merlin",
         "kind": "train_adapter",

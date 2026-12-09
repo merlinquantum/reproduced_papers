@@ -1,5 +1,5 @@
 {
-    "description": "L1 protocol check (R12/A8): WikiText-2 test word PPL of the untrained Llama-3.1-8B-Instruct (paper 8.877), no adapter, no training. lm-eval max_length 4,096 (the paper's Llama sequence length): full-document windows (up to 16,082 tokens) need ~12 GB of float32 logits and do not fit next to the 16 GB of weights on the L4. Requires gpu-reproduced-papers-1 (pass --device cuda:0 and --data for both data folders).",
+    "description": "L1 protocol check (R12/A8): WikiText-2 test word PPL of the untrained Llama-3.1-8B-Instruct (paper 8.877), no adapter, no training. lm-eval max_length 4,096 (the paper's Llama sequence length): full-document windows (up to 16,082 tokens) need ~12 GB of float32 logits and do not fit next to the 16 GB of weights on the L4. Requires remote machine A (pass --device cuda:0 and --data for both data folders).",
     "experiment": {
         "id": "l1_llama_base_ppl_check",
         "kind": "train_adapter",

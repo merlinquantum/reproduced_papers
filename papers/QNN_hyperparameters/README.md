@@ -360,7 +360,7 @@ the photonic adaptation comes out higher rest on:
 They are **unresolved**, not evidence of a photonic advantage. No quantum or
 photonic advantage is claimed.
 
-**Timing** (merlin-ai, 8 workers):
+**Timing** (remote machine C, 8 workers):
 - **Training time per run (means per dataset):**
   - qubit QNN: 3-38 s on CPU;
   - photonic: 51-105 s on a shared L4;

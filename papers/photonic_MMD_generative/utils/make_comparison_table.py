@@ -395,7 +395,7 @@ def render_markdown(result: dict) -> str:
         "## C4 — boson-sampling data (Fig. 3a), m=256, n=16",
         "",
         "Primary metric: Gaussian MMD² on binarized samples. Locally executed on NVIDIA L4 machine "
-        "`gpu-reproduced-papers-1` (QCBM: GPU/JAX; RBMs: CPU/sklearn).",
+        "remote machine A (QCBM: GPU/JAX; RBMs: CPU/sklearn).",
         "",
         "| System | Role | Provenance | Scope | Runs | sigma | Binarized (primary) | Walsh | Raw counts | Parameters | Train time / seed (s) |",
         "|---|---|---|---|---:|---|---:|---:|---:|---:|---:|",

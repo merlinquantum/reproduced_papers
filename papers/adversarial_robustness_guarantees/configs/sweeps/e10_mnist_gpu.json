@@ -1,6 +1,6 @@
 {
   "sweep_id": "e10_mnist_gpu",
-  "purpose": "Fig. 2d on gpu-reproduced-papers-2: trained MNIST 0/1 brickwork classifiers (depths 1-50, 3 classifier seeds, 20 adversaries, lr 0.05) for n = 6, 8, 10, 12 on CUDA, plus the parameter-matched classical baseline (CPU of the same machine).",
+  "purpose": "Fig. 2d on remote machine B: trained MNIST 0/1 brickwork classifiers (depths 1-50, 3 classifier seeds, 20 adversaries, lr 0.05) for n = 6, 8, 10, 12 on CUDA, plus the parameter-matched classical baseline (CPU of the same machine).",
   "workers": 2,
   "selection": {
     "rule": "none"

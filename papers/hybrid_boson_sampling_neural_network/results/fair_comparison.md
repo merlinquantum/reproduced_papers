@@ -6,17 +6,17 @@ Protocol: Phase 5 Comparison Plan (2026-12-04T21:40:00Z). Test accuracy in %, me
 
 | system | role | provenance | scope | runs | params | s/run | matching | status |
 |---|---|---|---|---|---|---|---|---|
-| Photonic kernel n = 5 | method (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 25/25 | 1050 | 6.6 | reference | reference |
-| paper_linear | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 0.0 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| paper_sigmoid | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 0.0 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| paper_nn | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 1112 | 0.3 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| tuned_linear | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 1.1 | same data; 5 CV configurations | COMMENSURABLE |
-| tuned_rbf | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 0.2 | same data; 25 CV configurations | COMMENSURABLE |
-| tuned_sigmoid | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 0.3 | same data; 50 CV configurations | COMMENSURABLE |
-| tuned_nn | B2 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 1112 | 0.5 | same NN architecture as the paper; lr grid, early stopping | COMMENSURABLE |
-| Gaussian kernel on trained embedding | B3 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 1050 | 0.7 | same network, loss, 50 steps, SVM protocol | COMMENSURABLE |
-| Distinguishable-photon kernel n = 1..5 | B4 | local run (rp-2) | paper-accurate | COMPLETE 25/25 | 1050 | 2.5 | same circuit, network, loss, 50 steps, n | COMMENSURABLE |
-| MerLin FidelityKernel n = [2, 3, 4, 5] | MerLin adaptation (Phase 4) | local run (rp-2) | paper-accurate | COMPLETE 20/20 | 1050 | 11.2 | same network, loss, SVM protocol; repetitions [0, 1, 2, 3, 4] | COMMENSURABLE |
+| Photonic kernel n = 5 | method (reproduced) | local run (machine B) | paper-accurate | COMPLETE 25/25 | 1050 | 6.6 | reference | reference |
+| paper_linear | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 0.0 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| paper_sigmoid | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 0.0 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| paper_nn | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 1112 | 0.3 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| tuned_linear | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 1.1 | same data; 5 CV configurations | COMMENSURABLE |
+| tuned_rbf | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 0.2 | same data; 25 CV configurations | COMMENSURABLE |
+| tuned_sigmoid | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 0.3 | same data; 50 CV configurations | COMMENSURABLE |
+| tuned_nn | B2 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 1112 | 0.5 | same NN architecture as the paper; lr grid, early stopping | COMMENSURABLE |
+| Gaussian kernel on trained embedding | B3 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 1050 | 0.7 | same network, loss, 50 steps, SVM protocol | COMMENSURABLE |
+| Distinguishable-photon kernel n = 1..5 | B4 | local run (machine B) | paper-accurate | COMPLETE 25/25 | 1050 | 2.5 | same circuit, network, loss, 50 steps, n | COMMENSURABLE |
+| MerLin FidelityKernel n = [2, 3, 4, 5] | MerLin adaptation (Phase 4) | local run (machine B) | paper-accurate | COMPLETE 20/20 | 1050 | 11.2 | same network, loss, SVM protocol; repetitions [0, 1, 2, 3, 4] | COMMENSURABLE |
 | Paper Table I | paper-reported | paper (arXiv:2510.13332v2) | paper-reported | single values, no seeds | - | - | not paired | INCOMPARABLE (no per-seed values; context only) |
 
 Paper-reported Table I (context only): quantum 93.24, linear 86.20, sigmoid 64.79, nn 64.79
@@ -66,16 +66,16 @@ B4 sanity check, n = 1 equals the photonic kernel: max |Δ| = 0.00e+00 pp
 
 | system | role | provenance | scope | runs | params | s/run | matching | status |
 |---|---|---|---|---|---|---|---|---|
-| Photonic kernel n = 5 | method (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 25/25 | 6380 | 64.2 | reference | reference |
-| paper_linear | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 0.2 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| paper_sigmoid | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 0.3 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| paper_nn | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 6602 | 0.2 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| tuned_linear | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 2.1 | same data; 5 CV configurations | COMMENSURABLE |
-| tuned_rbf | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 8.0 | same data; 25 CV configurations | COMMENSURABLE |
-| tuned_sigmoid | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 18.5 | same data; 50 CV configurations | COMMENSURABLE |
-| tuned_nn | B2 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 6602 | 7.6 | same NN architecture as the paper; lr grid, early stopping | COMMENSURABLE |
-| Gaussian kernel on trained embedding | B3 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 6380 | 7.9 | same network, loss, 50 steps, SVM protocol | COMMENSURABLE |
-| Distinguishable-photon kernel n = 1..5 | B4 | local run (rp-2) | paper-accurate | COMPLETE 25/25 | 6380 | 30.5 | same circuit, network, loss, 50 steps, n | COMMENSURABLE |
+| Photonic kernel n = 5 | method (reproduced) | local run (machine B) | paper-accurate | COMPLETE 25/25 | 6380 | 64.2 | reference | reference |
+| paper_linear | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 0.2 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| paper_sigmoid | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 0.3 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| paper_nn | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 6602 | 0.2 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| tuned_linear | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 2.1 | same data; 5 CV configurations | COMMENSURABLE |
+| tuned_rbf | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 8.0 | same data; 25 CV configurations | COMMENSURABLE |
+| tuned_sigmoid | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 18.5 | same data; 50 CV configurations | COMMENSURABLE |
+| tuned_nn | B2 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 6602 | 7.6 | same NN architecture as the paper; lr grid, early stopping | COMMENSURABLE |
+| Gaussian kernel on trained embedding | B3 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 6380 | 7.9 | same network, loss, 50 steps, SVM protocol | COMMENSURABLE |
+| Distinguishable-photon kernel n = 1..5 | B4 | local run (machine B) | paper-accurate | COMPLETE 25/25 | 6380 | 30.5 | same circuit, network, loss, 50 steps, n | COMMENSURABLE |
 | Paper Table I | paper-reported | paper (arXiv:2510.13332v2) | paper-reported | single values, no seeds | - | - | not paired | INCOMPARABLE (no per-seed values; context only) |
 
 Paper-reported Table I (context only): quantum 90.84, linear 89.49, sigmoid 79.28, nn 60.50
@@ -117,17 +117,17 @@ B4 sanity check, n = 1 equals the photonic kernel: max |Δ| = 1.09e-01 pp
 
 | system | role | provenance | scope | runs | params | s/run | matching | status |
 |---|---|---|---|---|---|---|---|---|
-| Photonic kernel n = 5 | method (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 25/25 | 103620 | 126.1 | reference | reference |
-| paper_linear | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 0.7 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| paper_sigmoid | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 2.0 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| paper_nn | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 104950 | 0.3 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| tuned_linear | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 48.9 | same data; 5 CV configurations | COMMENSURABLE |
-| tuned_rbf | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 1044.8 | same data; 25 CV configurations | COMMENSURABLE |
-| tuned_sigmoid | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 693.7 | same data; 50 CV configurations | COMMENSURABLE |
-| tuned_nn | B2 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 104950 | 6.8 | same NN architecture as the paper; lr grid, early stopping | COMMENSURABLE |
-| Gaussian kernel on trained embedding | B3 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 103620 | 38.6 | same network, loss, 50 steps, SVM protocol | COMMENSURABLE |
-| Distinguishable-photon kernel n = 1..5 | B4 | local run (rp-2) | paper-accurate | COMPLETE 25/25 | 103620 | 71.3 | same circuit, network, loss, 50 steps, n | COMMENSURABLE |
-| MerLin FidelityKernel n = [3] | MerLin adaptation (Phase 4) | local run (rp-2) | paper-accurate | COMPLETE 3/3 | 103620 | 10634.6 | same network, loss, SVM protocol; repetitions [0, 1, 2] | PARTIALLY_COMMENSURABLE |
+| Photonic kernel n = 5 | method (reproduced) | local run (machine B) | paper-accurate | COMPLETE 25/25 | 103620 | 126.1 | reference | reference |
+| paper_linear | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 0.7 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| paper_sigmoid | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 2.0 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| paper_nn | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 104950 | 0.3 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| tuned_linear | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 48.9 | same data; 5 CV configurations | COMMENSURABLE |
+| tuned_rbf | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 1044.8 | same data; 25 CV configurations | COMMENSURABLE |
+| tuned_sigmoid | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 693.7 | same data; 50 CV configurations | COMMENSURABLE |
+| tuned_nn | B2 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 104950 | 6.8 | same NN architecture as the paper; lr grid, early stopping | COMMENSURABLE |
+| Gaussian kernel on trained embedding | B3 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 103620 | 38.6 | same network, loss, 50 steps, SVM protocol | COMMENSURABLE |
+| Distinguishable-photon kernel n = 1..5 | B4 | local run (machine B) | paper-accurate | COMPLETE 25/25 | 103620 | 71.3 | same circuit, network, loss, 50 steps, n | COMMENSURABLE |
+| MerLin FidelityKernel n = [3] | MerLin adaptation (Phase 4) | local run (machine B) | paper-accurate | COMPLETE 3/3 | 103620 | 10634.6 | same network, loss, SVM protocol; repetitions [0, 1, 2] | PARTIALLY_COMMENSURABLE |
 | Paper Table I | paper-reported | paper (arXiv:2510.13332v2) | paper-reported | single values, no seeds | - | - | not paired | INCOMPARABLE (no per-seed values; context only) |
 
 Paper-reported Table I (context only): quantum 92.94, linear 91.82, sigmoid 83.17, nn 80.31
@@ -177,16 +177,16 @@ B4 sanity check, n = 1 equals the photonic kernel: max |Δ| = 1.40e-01 pp
 
 | system | role | provenance | scope | runs | params | s/run | matching | status |
 |---|---|---|---|---|---|---|---|---|
-| Photonic kernel n = 5 | method (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 25/25 | 103620 | 128.9 | reference | reference |
-| paper_linear | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 0.9 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| paper_sigmoid | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 2.6 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| paper_nn | paper baseline (reproduced) | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 104950 | 0.3 | paper protocol (C = 1, untuned) | COMMENSURABLE |
-| tuned_linear | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 59.8 | same data; 5 CV configurations | COMMENSURABLE |
-| tuned_rbf | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 997.3 | same data; 25 CV configurations | COMMENSURABLE |
-| tuned_sigmoid | B1 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 0 | 708.2 | same data; 50 CV configurations | COMMENSURABLE |
-| tuned_nn | B2 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 104950 | 6.6 | same NN architecture as the paper; lr grid, early stopping | COMMENSURABLE |
-| Gaussian kernel on trained embedding | B3 | local run (rp-2) | paper-accurate | COMPLETE 5/5 | 103620 | 42.0 | same network, loss, 50 steps, SVM protocol | COMMENSURABLE |
-| Distinguishable-photon kernel n = 1..5 | B4 | local run (rp-2) | paper-accurate | COMPLETE 25/25 | 103620 | 73.5 | same circuit, network, loss, 50 steps, n | COMMENSURABLE |
+| Photonic kernel n = 5 | method (reproduced) | local run (machine B) | paper-accurate | COMPLETE 25/25 | 103620 | 128.9 | reference | reference |
+| paper_linear | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 0.9 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| paper_sigmoid | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 2.6 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| paper_nn | paper baseline (reproduced) | local run (machine B) | paper-accurate | COMPLETE 5/5 | 104950 | 0.3 | paper protocol (C = 1, untuned) | COMMENSURABLE |
+| tuned_linear | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 59.8 | same data; 5 CV configurations | COMMENSURABLE |
+| tuned_rbf | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 997.3 | same data; 25 CV configurations | COMMENSURABLE |
+| tuned_sigmoid | B1 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 0 | 708.2 | same data; 50 CV configurations | COMMENSURABLE |
+| tuned_nn | B2 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 104950 | 6.6 | same NN architecture as the paper; lr grid, early stopping | COMMENSURABLE |
+| Gaussian kernel on trained embedding | B3 | local run (machine B) | paper-accurate | COMPLETE 5/5 | 103620 | 42.0 | same network, loss, 50 steps, SVM protocol | COMMENSURABLE |
+| Distinguishable-photon kernel n = 1..5 | B4 | local run (machine B) | paper-accurate | COMPLETE 25/25 | 103620 | 73.5 | same circuit, network, loss, 50 steps, n | COMMENSURABLE |
 | Paper Table I | paper-reported | paper (arXiv:2510.13332v2) | paper-reported | single values, no seeds | - | - | not paired | INCOMPARABLE (no per-seed values; context only) |
 
 Paper-reported Table I (context only): quantum 82.89, linear 80.36, sigmoid 35.77, nn 60.76

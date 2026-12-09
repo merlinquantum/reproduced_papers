@@ -104,7 +104,7 @@ python implementation.py --paper cayley_unitary_adapters_llm --config configs/de
 python ../../implementation.py --config configs/defaults.json
 ```
 
-Reproduction runs (Phase 3; GPU runs on `gpu-reproduced-papers-1` with
+Reproduction runs (Phase 3; GPU runs on remote machine A with
 `--device cuda:0`):
 
 ```bash

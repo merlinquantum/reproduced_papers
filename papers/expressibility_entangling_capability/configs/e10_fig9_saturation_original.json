@@ -1,5 +1,5 @@
 {
-  "description": "E10 / Fig. 9, App. C: all 19 templates at n=4, L=1..10, plus the Haar-sample bias floor (paper: 0.0039), 5000 pairs, 5 seeds. Approved for reproduced-papers-2.",
+  "description": "E10 / Fig. 9, App. C: all 19 templates at n=4, L=1..10, plus the Haar-sample bias floor (paper: 0.0039), 5000 pairs, 5 seeds. Approved for remote machine B.",
   "experiment_name": "e10_fig9_saturation_original",
   "circuits": {
     "ids": [

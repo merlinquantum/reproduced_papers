@@ -44,9 +44,9 @@ DETECTION = {
 }
 MEASUREMENT = "MeasurementStrategy.probs → fixed click observable (#clicks even modes − #clicks odd modes)"
 WHERE = {
-    "m6_table1_tf": "remote gpu-reproduced-papers-1 (NVIDIA L4), 4 workers",
-    "m6_table1_ff": "remote gpu-reproduced-papers-1 (NVIDIA L4), 4 workers",
-    "m6_table1_ffs": "remote gpu-reproduced-papers-1 (NVIDIA L4), 4 workers",
+    "m6_table1_tf": "remote machine A (NVIDIA L4), 4 workers",
+    "m6_table1_ff": "remote machine A (NVIDIA L4), 4 workers",
+    "m6_table1_ffs": "remote machine A (NVIDIA L4), 4 workers",
 }
 
 

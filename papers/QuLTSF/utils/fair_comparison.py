@@ -160,7 +160,7 @@ def build(runs: dict[str, dict], plan_paths: list[Path]) -> dict:
             "larger seed std and DM p < 0.05 (seed-averaged per-window squared "
             "errors, lag window T); worse symmetrically; otherwise tie"
         ),
-        "hardware": "NVIDIA L4 (reproduced-papers-1), float32; MerLin exact simulation",
+        "hardware": "NVIDIA L4 (remote machine A), float32; MerLin exact simulation",
         "not_commensurable": NOT_COMMENSURABLE,
         "horizons": horizons,
     }

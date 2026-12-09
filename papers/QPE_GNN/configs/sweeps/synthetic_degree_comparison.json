@@ -1,7 +1,7 @@
 {
   "sweep_id": "synthetic_degree_comparison",
-  "description": "Analysis plan only (not launched), fixed in the Phase 5 Comparison Plan 2026-11-09T11:00+01:00 before any degree-feature run: combines the Phase 3 synthetic sweep (outdir/sweep_synthetic) with the Phase 5 degree control (outdir/sweep_synthetic_degree), all on reproduced-papers-1. Amended 2026-11-09T11:13+01:00 (technical, after the degree result): added synthetic_quantum_top3 because the summariser requires every run in the sweep folders to be in the plan; the decision rule is unchanged.",
-  "machine": "reproduced-papers-1",
+  "description": "Analysis plan only (not launched), fixed in the Phase 5 Comparison Plan 2026-11-09T11:00+01:00 before any degree-feature run: combines the Phase 3 synthetic sweep (outdir/sweep_synthetic) with the Phase 5 degree control (outdir/sweep_synthetic_degree), all on remote machine A. Amended 2026-11-09T11:13+01:00 (technical, after the degree result): added synthetic_quantum_top3 because the summariser requires every run in the sweep folders to be in the plan; the decision rule is unchanged.",
+  "machine": "remote machine A",
   "metric": "test_acc",
   "direction": "maximize",
   "split": "test (10% of the 800 generated graphs, split seed 1729)",

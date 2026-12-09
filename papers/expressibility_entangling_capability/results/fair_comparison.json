@@ -58,7 +58,7 @@
         3,
         4
       ],
-      "hardware": "reproduced-papers-2, NVIDIA L4",
+      "hardware": "remote machine B, NVIDIA L4",
       "wall_clock_seconds": 131.0,
       "comparison_status": "COMMENSURABLE (C8 orderings)"
     },
@@ -77,7 +77,7 @@
         3,
         4
       ],
-      "hardware": "reproduced-papers-2, NVIDIA L4",
+      "hardware": "remote machine B, NVIDIA L4",
       "wall_clock_seconds": 58.0,
       "comparison_status": "COMMENSURABLE (C2/C10 cost-matched)"
     },
@@ -96,7 +96,7 @@
         3,
         4
       ],
-      "hardware": "reproduced-papers-2, NVIDIA L4",
+      "hardware": "remote machine B, NVIDIA L4",
       "wall_clock_seconds": 41.0,
       "comparison_status": "COMMENSURABLE within photonic (M1); PARTIALLY_COMMENSURABLE with gate results (trends only); absolute values INCOMPARABLE"
     }

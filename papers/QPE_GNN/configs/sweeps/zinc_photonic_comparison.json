@@ -1,7 +1,7 @@
 {
   "sweep_id": "zinc_photonic_comparison",
-  "description": "Analysis plan only (not launched): combines the Phase 3 reduced ZINC sweep (outdir/sweep_zinc_reduced_seeds01 and outdir/sweep_zinc_reduced_seeds23, reproduced-papers-1) with the Phase 4 photonic sweep (outdir/sweep_zinc_photon2_reduced) to compare the two-photon encoding with RRWP, 1-CQRW, 2-QiRW and the RRWP-41 control under one tie rule. Fixed 2026-11-08 before any photonic result. MAE only; wall-clock and GPU memory are not compared across machines.",
-  "machine": "reproduced-papers-1 (Phase 3 candidates) and the machine named in zinc_photon2_reduced.json",
+  "description": "Analysis plan only (not launched): combines the Phase 3 reduced ZINC sweep (outdir/sweep_zinc_reduced_seeds01 and outdir/sweep_zinc_reduced_seeds23, remote machine A) with the Phase 4 photonic sweep (outdir/sweep_zinc_photon2_reduced) to compare the two-photon encoding with RRWP, 1-CQRW, 2-QiRW and the RRWP-41 control under one tie rule. Fixed 2026-11-08 before any photonic result. MAE only; wall-clock and GPU memory are not compared across machines.",
+  "machine": "remote machine A (Phase 3 candidates) and the machine named in zinc_photon2_reduced.json",
   "max_epochs": 200,
   "metric": "test_mae",
   "direction": "minimize",

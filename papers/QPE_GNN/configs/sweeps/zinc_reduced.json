@@ -1,7 +1,7 @@
 {
   "sweep_id": "zinc_reduced",
   "description": "Reduced Table 1 ZINC comparison (claim C1): GRIT with RRWP, RRWP plus 1-CQRW, RRWP plus 2-QiRW and the matched-width RRWP-41 control, four seeds each, 200 of 2000 epochs. Results are partial.",
-  "machine": "reproduced-papers-1",
+  "machine": "remote machine A",
   "max_epochs": 200,
   "metric": "test_mae",
   "direction": "minimize",

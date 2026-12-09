@@ -417,7 +417,7 @@ These settings apply to every executed MerLin configuration (P0, P1, P2):
 | Shot count | not applicable (exact amplitudes) |
 | Gradients | none (no training) |
 | Loss and noise | lossless, perfectly indistinguishable photons |
-| Hardware | NVIDIA L4 on `reproduced-papers-2` |
+| Hardware | NVIDIA L4 on remote machine B |
 | Wall-clock | P0 9 s; P1 49 s (peak GPU memory 8798 MiB); P2 20 s (18338 MiB) |
 | Seeds | 0-4 |
 

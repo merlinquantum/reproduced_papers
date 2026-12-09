@@ -31,7 +31,7 @@ for Quantum Neural Networks* (IEEE QCE 2024,
 evidence, and ends with an *Observation / Inference / Remaining uncertainty /
 Claim impact* block. Cells marked **LIVE** run here on a CPU (the whole
 notebook takes about 5 minutes). Cells marked **STORED** load results from the
-full sweeps, which ran on a GPU server (`merlin-ai`: 8 vCPU, NVIDIA L4). Their
+full sweeps, which ran on a GPU server (remote machine C: 8 vCPU, NVIDIA L4). Their
 provenance is given in the cell. The full record is in `README.md`.
 
 **Verdict up front.** The released numbers reproduce. The paper's main claim,
@@ -524,7 +524,7 @@ because scikit-learn >= 1.5 flips two components (see section 9).
 
 code(r"""
 # STORED: agreement of our Rice re-runs with the released runs, paired by circuit.
-# Source: results/*_agreement.csv, written by utils/analyze_sweeps.py from merlin-ai sweeps
+# Source: results/*_agreement.csv, written by utils/analyze_sweeps.py from remote machine C sweeps
 # (code 861a180; E-C2 252/252 and E-D2 48/48 runs, 1 seed per circuit).
 agreement = pd.concat(
     {
@@ -602,7 +602,7 @@ classical_live.groupby("model")[["parameters", "val_accuracy", "test_accuracy"]]
 code(r"""
 # STORED: the frozen Phase 5 comparison (configuration chosen on validation, test reported).
 # Source: results/phase5_*.csv from utils/compare_systems.py over E-B (288), E-F (420) and E-P (144) runs,
-# all on merlin-ai; recomputed independently by utils/recompute_check.py (max discrepancy 6.7e-16).
+# all on remote machine C; recomputed independently by utils/recompute_check.py (max discrepancy 6.7e-16).
 systems = pd.read_csv(RESULTS / "phase5_systems.csv").query("scaling == 'minmax'")
 display(systems[["data", "system", "selected_configuration", "selected_runs", "selected_val_mean",
                  "selected_test_mean", "selected_test_sd", "capacity_min", "capacity_max"]].round(3))
@@ -653,7 +653,7 @@ md(r"""
 
 code(r"""
 # STORED: E-B paired effects. Source: results/E-B_mechanism_effects_val.csv
-# (merlin-ai, 288/288 runs; clean-commit rerun at 861a180 gave identical tables).
+# (remote machine C, 288/288 runs; clean-commit rerun at 861a180 gave identical tables).
 effects = pd.read_csv(RESULTS / "E-B_mechanism_effects_val.csv")
 display(effects[["data", "effect", "comparison", "n_pairs", "mean_diff", "ci95", "holm_p"]].round(4))
 
@@ -844,7 +844,7 @@ pd.DataFrame(photonic_rows).round(3)
 
 code(r"""
 # STORED: the full E-P sweep (144 runs: data x scaling x init x photons {2,4} x depth {1,2} x 3 seeds),
-# merlin-ai NVIDIA L4, exact expectations. Source: results/E-P_photonic_mechanism_*.csv.
+# remote machine C NVIDIA L4, exact expectations. Source: results/E-P_photonic_mechanism_*.csv.
 photonic_cells = pd.read_csv(RESULTS / "E-P_photonic_mechanism_cell_means_val.csv")
 display(photonic_cells.pivot_table(index=["data", "scaling"], columns="init", values="mean").round(3))
 photonic_effects = pd.read_csv(RESULTS / "E-P_photonic_mechanism_effects_val.csv")

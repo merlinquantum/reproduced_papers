@@ -31,7 +31,7 @@ PAPER_DIR = Path(__file__).resolve().parents[1]
 LANDSAT_QELM_RUNS = {
     "qubit N=16 (min-max)": ("laptop", ["outdir/run_20261023-173640"]),
     "qubit N=24 (min-max)": (
-        "gpu-reproduced-papers-2",
+        "remote machine B",
         [
             "outdir/landsat_n24_eval/run_20261026-094113",
             "outdir/landsat_n24_remainder/run_20261026-084131",
@@ -42,7 +42,7 @@ LANDSAT_QELM_RUNS = {
         ["outdir/landsat_n16_standard/run_20261026-155536"],
     ),
     "qubit N=24 (z-score)": (
-        "gpu-reproduced-papers-2",
+        "remote machine B",
         ["outdir/landsat_n24_standard/run_20261026-171518"],
     ),
     "photonic 16/4": ("laptop", ["outdir/merlin_landsat_m16/run_20261028-121441"]),

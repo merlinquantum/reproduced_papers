@@ -1,7 +1,7 @@
 {
   "sweep_id": "synthetic_lr_sensitivity",
   "description": "Gap diagnosis for claim C3 (user approved 2026-11-08): the synthetic RRWP GatedGCN with the PR's cosine learning-rate decay, same 4 seeds, dataset, split and model as candidate synthetic_rrwp of sweep synthetic (constant lr). Compared against that candidate's runs.",
-  "machine": "reproduced-papers-1",
+  "machine": "remote machine A",
   "max_epochs": 200,
   "metric": "test_acc",
   "direction": "maximize",

@@ -36,7 +36,7 @@ from lib.plotting import (  # noqa: E402
 
 HARDWARE = {
     "local": "local CPU (WSL, Python 3.12.3)",
-    "remote": "reproduced-papers-2, NVIDIA L4",
+    "remote": "remote machine B, NVIDIA L4",
 }
 
 

@@ -155,7 +155,7 @@ real-dataset claim, and this reproduction makes none either.
 
 ## Results Obtained and Comparison with the Paper
 
-All runs ran on the remote machine reproduced-papers-2 (E11 on its CPU), seed 42. Scope labels: E1-E10 are
+All runs ran on the remote machine B (E11 on its CPU), seed 42. Scope labels: E1-E10 are
 **synthetic-data, paper setting, multi-seed** (the theorems' own distributions). E11 is a **partial RED-tier
 run** (extension, reduced grid, lr not tuned). The paper reports no numerical values, so "paper value" is
 the analytic statement. Run directories and the generated table: `results/phase3_summary.md`
@@ -234,7 +234,7 @@ the paper's 2-design laws need not transfer.
 
 ### P5: random photonic models (parity readout)
 
-Run `outdir/run_20261208-193920/`: 12 groups x 200 draws x 2 arms, 34 s on the rp-2 CPU. Scope: photonic
+Run `outdir/run_20261208-193920/`: 12 groups x 200 draws x 2 arms, 34 s on the machine B CPU. Scope: photonic
 adaptation, simulated lossless PNR, multi-draw. Generated table: `results/phase4_summary_parity_p5.md`.
 Figure: `results/p5_photonic_norms_parity.png`.
 
@@ -261,7 +261,7 @@ exponential encoding. A departure appears only at the largest m tested. Reduced 
 
 ### P11: trained photonic models vs MNLS (parity readout)
 
-Run `outdir/run_20261208-194031/`: 50 fits plus 25 baseline rows, 1 h 29 min on the rp-1 CPU. Scope: photonic
+Run `outdir/run_20261208-194031/`: 50 fits plus 25 baseline rows, 1 h 29 min on the machine A CPU. Scope: photonic
 adaptation, synthetic data, reduced-scope validation, lr not tuned. Generated table:
 `results/phase4_summary_parity.md`. Figure: `results/p11_photonic_vs_mnls_parity.png`.
 
@@ -330,7 +330,7 @@ parity once the root cause below was found.
 | Interferometers | fixed Haar U(m) as `pcvl.Unitary` | two trainable rectangular MZI meshes (`pcvl.GenericInterferometer`), 2 m (m-1) phases |
 | Measurement strategy | `MeasurementStrategy.probs(computation_space=FOCK)`, then O = (-1)^{n_0} weighted over outcomes matched through `layer.output_keys` | same |
 | Postselection | none | none |
-| Simulator / QPU | MerLin 0.4.1 (merlinquantum 0.4.2) analytic simulator, float64, CPU of reproduced-papers-2 | same simulator, CPU of reproduced-papers-1 |
+| Simulator / QPU | MerLin 0.4.1 (merlinquantum 0.4.2) analytic simulator, float64, CPU of remote machine B | same simulator, CPU of remote machine A |
 | Shot count | n/a (exact probabilities, shots = 0) | n/a |
 | Gradients | n/a | exact autograd through the simulator |
 | Wall-clock | 34 s total | 1 h 29 min total (5354 s of fitting) |
@@ -341,8 +341,8 @@ detectors: threshold detection cannot read it. The superseded runs used the same
 measurement strategy (`mode_expectations(FOCK)`, reading <n_0>).
 
 **Machines.** Two remote machines were used overall. Both have an NVIDIA L4 GPU and driver 580.126.20.
-- **reproduced-papers-2:** every E1-E11 run, both P5 runs, and the P11 smoke run.
-- **reproduced-papers-1:** both P11 runs. It was used because rp-2 was occupied.
+- **remote machine B:** every E1-E11 run, both P5 runs, and the P11 smoke run.
+- **remote machine A:** both P11 runs. It was used because machine B was occupied.
 
 The photonic metrics are exact float64 CPU simulations, so they do not depend on the machine. Only the
 wall-clock times are not comparable across machines.
@@ -385,8 +385,8 @@ MSE in every case. For the VQC eligible groups the gap is +0.035 to +0.075, beyo
 interpolating fits it is +0.015 to +0.081 per case, with 2 of 4 cases tied within 2 SE. **No quantum or
 photonic advantage is claimed or observed.**
 
-**Cost.** E11 took 27329 s for 360 VQC fits on the rp-2 CPU. P11 parity took 5356 s, of which 5354 s was
-photonic fitting (rp-1 CPU). B1-B4 are closed-form or small-CV solves on M <= 40 points and take seconds.
+**Cost.** E11 took 27329 s for 360 VQC fits on the machine B CPU. P11 parity took 5356 s, of which 5354 s was
+photonic fitting (machine A CPU). B1-B4 are closed-form or small-CV solves on M <= 40 points and take seconds.
 
 ## Limitations
 

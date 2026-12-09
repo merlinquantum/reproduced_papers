@@ -1,6 +1,6 @@
 # QuLTSF fair comparison (Phase 5)
 
-Protocol: LOG.md 'Phase 5 Comparison Plan'. Rule: QuLTSF better than a system if its mean test MSE is lower by > 2x the larger seed std and DM p < 0.05 (seed-averaged per-window squared errors, lag window T); worse symmetrically; otherwise tie. Hardware: NVIDIA L4 (reproduced-papers-1), float32; MerLin exact simulation. Wall-clock is per run, with the number of runs sharing the GPU in brackets; it describes cost, not a speed claim.
+Protocol: LOG.md 'Phase 5 Comparison Plan'. Rule: QuLTSF better than a system if its mean test MSE is lower by > 2x the larger seed std and DM p < 0.05 (seed-averaged per-window squared errors, lag window T); worse symmetrically; otherwise tie. Hardware: NVIDIA L4 (remote machine A), float32; MerLin exact simulation. Wall-clock is per run, with the number of runs sharing the GPU in brackets; it describes cost, not a speed claim.
 
 ## T = 96
 

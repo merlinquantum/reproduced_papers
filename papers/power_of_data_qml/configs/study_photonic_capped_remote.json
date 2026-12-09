@@ -1,5 +1,5 @@
 {
-  "description": "Step 4 (separate regime): PA and PB with the photon number capped at k=min(floor(m/2), 8), n=17-20, 10 seeds, CV at n=20. Not merged with the k=floor(m/2) results. MerLin photonic adaptation on gpu-reproduced-papers-1 (NVIDIA L4), FOCK, threshold detectors, float32 on cuda:0; all study components, paper grids, paper + 5-fold CV; fidelity kernel at every size. batch_memory_mb counts output amplitudes only (MerLin peaks at about 22x on the device); gram_memory_mb is per Gram block. Limits from the photonic scaling probe (LOG.md).",
+  "description": "Step 4 (separate regime): PA and PB with the photon number capped at k=min(floor(m/2), 8), n=17-20, 10 seeds, CV at n=20. Not merged with the k=floor(m/2) results. MerLin photonic adaptation on remote machine A (NVIDIA L4), FOCK, threshold detectors, float32 on cuda:0; all study components, paper grids, paper + 5-fold CV; fidelity kernel at every size. batch_memory_mb counts output amplitudes only (MerLin peaks at about 22x on the device); gram_memory_mb is per Gram block. Limits from the photonic scaling probe (LOG.md).",
   "dtype": "float32",
   "device": "cuda:0",
   "study": {

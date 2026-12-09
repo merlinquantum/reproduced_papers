@@ -1,7 +1,7 @@
 {
   "sweep_id": "synthetic",
   "description": "Appendix D.2 ladder-concatenation task (claim C3): GCN with Ising ground-state correlation eigenvectors against GCN with Laplacian eigenvectors, GatedGCN with RRWP edges and GCN without encoding, four seeds each, the paper's 200 epochs. Amended 2026-11-08 before launch (user decision): added the top-3 eigenvector control synthetic_quantum_top3, so 20 runs.",
-  "machine": "reproduced-papers-1",
+  "machine": "remote machine A",
   "max_epochs": 200,
   "metric": "test_acc",
   "direction": "maximize",

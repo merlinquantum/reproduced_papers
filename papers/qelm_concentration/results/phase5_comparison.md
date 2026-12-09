@@ -94,14 +94,14 @@ ESN-400 has true memory and is an upper reference, not a matched baseline.
 | Run | Workload | Machine | Wall-clock (s) |
 |---|---|---|---:|
 | `outdir/run_20261023-173640` | Landsat qubit QELM qubit N=16 (min-max) (all readouts and sweeps) | laptop | 1923 |
-| `outdir/landsat_n24_eval/run_20261026-094113+outdir/landsat_n24_remainder/run_20261026-084131` | Landsat qubit QELM qubit N=24 (min-max) (all readouts and sweeps) | gpu-reproduced-papers-2 | 30846 |
+| `outdir/landsat_n24_eval/run_20261026-094113+outdir/landsat_n24_remainder/run_20261026-084131` | Landsat qubit QELM qubit N=24 (min-max) (all readouts and sweeps) | remote machine B | 30846 |
 | `outdir/landsat_n16_standard/run_20261026-155536` | Landsat qubit QELM qubit N=16 (z-score) (all readouts and sweeps) | laptop | 2764 |
-| `outdir/landsat_n24_standard/run_20261026-171518` | Landsat qubit QELM qubit N=24 (z-score) (all readouts and sweeps) | gpu-reproduced-papers-2 | 66032 |
+| `outdir/landsat_n24_standard/run_20261026-171518` | Landsat qubit QELM qubit N=24 (z-score) (all readouts and sweeps) | remote machine B | 66032 |
 | `outdir/merlin_landsat_m16/run_20261028-121441` | Landsat MerLin adaptation photonic 16/4 (all readouts and sweeps) | laptop | 82 |
 | `outdir/merlin_landsat_m24/run_20261028-121443` | Landsat MerLin adaptation photonic 24/6 (all readouts and sweeps) | laptop | 2670 |
 | `outdir/run_20261023-172941` | Landsat classical baselines (minmax) | laptop | 438 |
 | `outdir/landsat_classical_standard/run_20261028-152509` | Landsat classical baselines (standard) | laptop | 457 |
 | `outdir/narma_n16/run_20261026-094003` | NARMA qubit QELM qubit N=16 (QELM 3 conditions + baselines) | laptop | 698 |
-| `outdir/narma_n24/run_20261027-120754` | NARMA qubit QELM qubit N=24 (QELM 3 conditions + baselines) | gpu-reproduced-papers-2 | 17442 |
+| `outdir/narma_n24/run_20261027-120754` | NARMA qubit QELM qubit N=24 (QELM 3 conditions + baselines) | remote machine B | 17442 |
 | `outdir/merlin_narma_m16/run_20261028-121446` | NARMA MerLin adaptation photonic 16/4 (QELM 3 conditions + baselines) | laptop | 143 |
 | `outdir/merlin_narma_m24/run_20261028-121449` | NARMA MerLin adaptation photonic 24/6 (QELM 3 conditions + baselines) | laptop | 1775 |

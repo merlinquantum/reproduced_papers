@@ -5,7 +5,7 @@
 - Spec: `/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/configs/sweeps/s0b_rank_fraction.json`. Rule: `degradation.abs_log_ratio_error` (minimize), group `None`, relative tie tolerance 0.0, tie break None.
 - Coverage: 8 / 8 planned runs COMPLETED with finite metrics; missing none; unplanned none; problems none. Recorded status COMPLETED.
 - Logging validator: 8 / 8 runs pass with the sweep dir.
-- Launch: {'stamp': '20261126-124634-gpu-reproduced-papers-1', 'machine': 'gpu-reproduced-papers-1', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
+- Launch: {'stamp': '20261126-124634-machine-a', 'machine': 'remote machine A', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
 - Undeclared config differences within a base config: none.
 - Keys differing between candidate base configs (declared sweep dimension): none.
 
@@ -31,7 +31,7 @@ Recomputed selection ['rho_0.95'] vs recorded ['rho_0.95']: MATCH.
 - Spec: `/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/configs/sweeps/s0b_rank_fraction_refine.json`. Rule: `degradation.abs_log_ratio_error` (minimize), group `None`, relative tie tolerance 0.0, tie break None.
 - Coverage: 4 / 4 planned runs COMPLETED with finite metrics; missing none; unplanned none; problems none. Recorded status COMPLETED.
 - Logging validator: 4 / 4 runs pass with the sweep dir.
-- Launch: {'stamp': '20261126-132150-gpu-reproduced-papers-1', 'machine': 'gpu-reproduced-papers-1', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
+- Launch: {'stamp': '20261126-132150-machine-a', 'machine': 'remote machine A', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
 - Undeclared config differences within a base config: none.
 - Keys differing between candidate base configs (declared sweep dimension): none.
 
@@ -53,7 +53,7 @@ Recomputed selection ['rho_0.99'] vs recorded ['rho_0.99']: MATCH.
 - Spec: `/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/configs/sweeps/s2_lr_tuning.json`. Rule: `after_training.wikitext_validation.word_perplexity` (minimize), group `method`, relative tie tolerance 0.005, tie break {'field': 'lr', 'value': 0.0001, 'fallback_min_field': 'lr'}.
 - Coverage: 20 / 20 planned runs COMPLETED with finite metrics; missing none; unplanned none; problems none. Recorded status COMPLETED.
 - Logging validator: 20 / 20 runs pass with the sweep dir.
-- Launch: {'stamp': '20261130-083558-gpu-reproduced-papers-1', 'machine': 'gpu-reproduced-papers-1', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
+- Launch: {'stamp': '20261130-083558-machine-a', 'machine': 'remote machine A', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
 - Undeclared config differences within a base config: none.
 - Keys differing between candidate base configs (declared sweep dimension): ['adapter.rank', 'adapter.readout', 'adapter.type', 'description', 'experiment.id', 'experiment.label'].
 
@@ -94,7 +94,7 @@ Recomputed selection ['cayley_lr1e-4', 'diagonal_lr1e-4', 'lora_r1_lr1e-4', 'unc
 - Spec: `/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/outdir/sweep_s2_controls/spec.json`. Rule: `after_training.wikitext_test.word_perplexity` (minimize), group `kind`, relative tie tolerance 0.005, tie break None.
 - Coverage: 11 / 11 planned runs COMPLETED with finite metrics; missing none; unplanned none; problems none. Recorded status COMPLETED.
 - Logging validator: 11 / 11 runs pass with the sweep dir.
-- Launch: {'stamp': '20261201-090428-gpu-reproduced-papers-1', 'machine': 'gpu-reproduced-papers-1', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
+- Launch: {'stamp': '20261201-090428-machine-a', 'machine': 'remote machine A', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
 - Undeclared config differences within a base config: none.
 - Keys differing between candidate base configs (declared sweep dimension): none.
 
@@ -127,7 +127,7 @@ Recomputed selection ['identity', 'random_gaussian_s0', 'random_orthogonal_s0', 
 - Spec: `/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/outdir/sweep_s2_controls_float32/spec.json`. Rule: `after_training.wikitext_test.word_perplexity` (minimize), group `kind`, relative tie tolerance 0.005, tie break None.
 - Coverage: 11 / 11 planned runs COMPLETED with finite metrics; missing none; unplanned none; problems none. Recorded status COMPLETED.
 - Logging validator: 11 / 11 runs pass with the sweep dir.
-- Launch: {'stamp': '20261202-140256-gpu-reproduced-papers-1', 'machine': 'gpu-reproduced-papers-1', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
+- Launch: {'stamp': '20261202-140256-machine-a', 'machine': 'remote machine A', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
 - Undeclared config differences within a base config: none.
 - Keys differing between candidate base configs (declared sweep dimension): none.
 
@@ -160,7 +160,7 @@ Recomputed selection ['identity', 'random_gaussian_s0', 'random_orthogonal_s0', 
 - Spec: `/Users/vassilisapostolou/Documents/reproduced_papers/papers/cayley_unitary_adapters_llm/outdir/sweep_s2_lr_tuning_rescore_float32/spec.json`. Rule: `after_training.wikitext_validation.word_perplexity` (minimize), group `method`, relative tie tolerance 0.005, tie break {'field': 'lr', 'value': 0.0001, 'fallback_min_field': 'lr'}.
 - Coverage: 20 / 20 planned runs COMPLETED with finite metrics; missing none; unplanned none; problems none. Recorded status COMPLETED.
 - Logging validator: 20 / 20 runs pass with the sweep dir.
-- Launch: {'stamp': '20261207-102121-gpu-reproduced-papers-1', 'machine': 'gpu-reproduced-papers-1', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
+- Launch: {'stamp': '20261207-102121-machine-a', 'machine': 'remote machine A', 'commit': 'e7beb6a4f0a7b25298e44b37083fcdcb8ebeade9', 'dirty': True, 'outcome': None, 'exit_code': 0}. Code: commit e7beb6a4 + uncommitted paper tree (one launch = one code copy for every run of the sweep).
 - Undeclared config differences within a base config: none.
 - Keys differing between candidate base configs (declared sweep dimension): ['adapter.load_state_path', 'adapter.rank', 'adapter.readout', 'adapter.type', 'description', 'experiment.label'].
 

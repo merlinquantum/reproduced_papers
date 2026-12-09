@@ -1,5 +1,5 @@
 {
-  "description": "E9 / Fig. 8, App. B: circuit 6, L=1, n=4 and n=8, sample-pair counts up to 10^4, 5 seeds. Approved for reproduced-papers-2.",
+  "description": "E9 / Fig. 8, App. B: circuit 6, L=1, n=4 and n=8, sample-pair counts up to 10^4, 5 seeds. Approved for remote machine B.",
   "experiment_name": "e9_fig8_sample_size_original",
   "circuits": {
     "ids": [

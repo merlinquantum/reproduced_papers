@@ -1,5 +1,5 @@
 {
-  "description": "E8 / Fig. 7, App. A: all 19 templates at n=6 and n=8, L=1,2, 5000 pairs, 5 seeds (paper: 3 repeats). Approved for reproduced-papers-2.",
+  "description": "E8 / Fig. 7, App. A: all 19 templates at n=6 and n=8, L=1,2, 5000 pairs, 5 seeds (paper: 3 repeats). Approved for remote machine B.",
   "experiment_name": "e8_fig7_widths_original",
   "circuits": {
     "ids": [

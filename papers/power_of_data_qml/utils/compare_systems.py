@@ -462,7 +462,7 @@ def main(argv=None) -> int:
         "machines": {
             "local": "arm64 Apple M5 (10 cores: 4P + 6E), macOS, CPU, float64, "
             "joblib n_jobs = 8 (model fitting)",
-            "remote": "gpu-reproduced-papers-1: NVIDIA L4 (23 GB), CUDA, float32 (complex64) "
+            "remote": "remote machine A: NVIDIA L4 (23 GB), CUDA, float32 (complex64) "
             "simulation, joblib n_jobs = 8; used for gate n = 18, 20 and photonic n >= 15 "
             "(and the capped regime)",
         },

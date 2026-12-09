@@ -970,7 +970,7 @@ Decision rule (frozen): quantum − best classical paired 95% CI must exclude 0,
 {
   "machines": {
     "local": "arm64 Apple M5 (10 cores: 4P + 6E), macOS, CPU, float64, joblib n_jobs = 8 (model fitting)",
-    "remote": "gpu-reproduced-papers-1: NVIDIA L4 (23 GB), CUDA, float32 (complex64) simulation, joblib n_jobs = 8; used for gate n = 18, 20 and photonic n >= 15 (and the capped regime)"
+    "remote": "remote machine A: NVIDIA L4 (23 GB), CUDA, float32 (complex64) simulation, joblib n_jobs = 8; used for gate n = 18, 20 and photonic n >= 15 (and the capped regime)"
   },
   "simulation": "NumPy/torch statevector (gate), MerLin 0.2.3 FOCK (photonic)",
   "workload_per_unit": "simulate 800 states and fit every candidate of every family for all requested components (both protocols where CV applies). Unit wall-clock was measured on the remote machine for gate n >= 18 and photonic n >= 15",

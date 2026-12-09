@@ -1,7 +1,7 @@
 {
   "sweep_id": "zinc_smoke",
   "description": "Smoke sweep for the remote machine: the four reduced ZINC configs, seed 0, 3 epochs, run 4 at a time, to check the coordinator, GPU placement, parameter counts and per-epoch time under parallel load before zinc_reduced.json.",
-  "machine": "reproduced-papers-1",
+  "machine": "remote machine A",
   "max_epochs": 3,
   "metric": "test_mae",
   "direction": "minimize",
