@@ -1,0 +1,4 @@
+L=64 S= 1 | best 13.24 % | median 15.32 % | typical best-of-6 13.57 % | lib rescore 13.205 (4001) 13.196 (16001) | 256s
+L=32 S= 2 | best 16.21 % | median 19.71 % | typical best-of-6 17.81 % | lib rescore 16.152 (4001) 16.138 (16001) | 129s
+L=16 S= 4 | best 23.88 % | median 24.76 % | typical best-of-6 23.89 % | lib rescore 23.820 (4001) 23.807 (16001) | 97s
+L= 8 S= 8 | best 29.63 % | median 31.98 % | typical best-of-6 29.64 % | lib rescore 29.571 (4001) 29.558 (16001) | 68s

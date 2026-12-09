@@ -1,0 +1,39 @@
+{
+  "description": "Phase 4 MerLin ADAPTATION (not the original method) of the E4 QCS: 2 photons in 4 modes, signal phase 2u re-uploaded on modes 0 (u_x) and 2 (u_y) L = 32 times between trainable MZI meshes, PNR (FOCK) detection, S = 1, N = 32. Reduced budget: 1 restart x 2 rounds x 40 epochs.",
+  "task": {
+    "name": "logspirals",
+    "num_samples_per_class": 6000
+  },
+  "model": {
+    "sensor": "merlin",
+    "num_qubits": null,
+    "num_modes": 4,
+    "input_state": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "sensing_modes": [
+      0,
+      2
+    ],
+    "computation_space": "fock",
+    "entangling_gates": false,
+    "entangling_preparation": false,
+    "entangler_trainable": false,
+    "num_layers": 32,
+    "num_shots": 1
+  },
+  "training": {
+    "num_models": 1,
+    "num_rounds": 2,
+    "epochs_per_round": 40,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 1
+  }
+}

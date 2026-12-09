@@ -1,0 +1,179 @@
+{
+  "sweep_id": "p5_count_bayes",
+  "purpose": "Phase 5 control B-C34 (LOG.md, Phase 5 Comparison Plan): replace the MLP read-out of the saved Fig. 3 QS and QCS models by the plug-in Bayes-optimal classifier on the S-shot counts; evaluation only, no training.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "common_overrides": {
+    "training": {
+      "num_models": 3,
+      "num_rounds": 2,
+      "epochs_per_round": 40
+    },
+    "selection": {
+      "top_k": 3
+    }
+  },
+  "metric_declaration": "count_bayes_test_error (exact expected test error % over shot noise, mean over the 3 validation-selected models of a run), minimize, mean and sample std over seeds 0,1,2. Separation: A beats B when mean_B - mean_A > std_A + std_B.",
+  "selection": {
+    "rule": "none",
+    "reason": "control evaluation; no hyperparameter is chosen."
+  },
+  "candidates": [
+    {
+      "name": "binary_qs_ramsey_countbayes",
+      "base_config": "configs/fig14_ramsey_qs_logspirals_binary_original.json",
+      "overrides": {
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "binary_qs_ramsey"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_ramsey (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "binary_qs_general_angle2_countbayes",
+      "base_config": "configs/fig3_logspirals_binary_qs_angle2.json",
+      "overrides": {
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "binary_qs_general_angle2"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_general_angle2 (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "binary_qs_general_angle1_countbayes",
+      "base_config": "configs/fig3_logspirals_binary_qs_original.json",
+      "overrides": {
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "binary_qs_general_angle1"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_general_angle1 (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "binary_qcs_ent_fixed_countbayes",
+      "base_config": "configs/fig3_logspirals_binary_qcs_reduced.json",
+      "overrides": {
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "binary_qcs_ent_fixed"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of binary_qcs_ent_fixed (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "binary_qcs_ent_trained_countbayes",
+      "base_config": "configs/fig3_logspirals_binary_qcs_reduced.json",
+      "overrides": {
+        "model": {
+          "entangler_trainable": true
+        },
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "binary_qcs_ent_trained"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of binary_qcs_ent_trained (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "4class_qs_ramsey_countbayes",
+      "base_config": "configs/fig14_ramsey_qs_logspirals_binary_original.json",
+      "overrides": {
+        "task": {
+          "name": "logspirals_mc2",
+          "num_samples_per_class": 3000
+        },
+        "model": {
+          "num_shots": 64
+        },
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "4class_qs_ramsey"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_ramsey (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "4class_qs_general_angle2_countbayes",
+      "base_config": "configs/fig3_logspirals_4class_qs_angle2.json",
+      "overrides": {
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "4class_qs_general_angle2"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_general_angle2 (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "4class_qs_general_angle1_countbayes",
+      "base_config": "configs/fig3_logspirals_4class_qs_original.json",
+      "overrides": {
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "4class_qs_general_angle1"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_general_angle1 (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "4class_qcs_ent_fixed_countbayes",
+      "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+      "overrides": {
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "4class_qcs_ent_fixed"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qcs_ent_fixed (e4e5_fig3_entangled)."
+    },
+    {
+      "name": "4class_qcs_ent_trained_countbayes",
+      "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+      "overrides": {
+        "model": {
+          "entangler_trainable": true
+        },
+        "experiment": {
+          "type": "count_bayes_postprocessing"
+        },
+        "source": {
+          "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+          "candidate": "4class_qcs_ent_trained"
+        }
+      },
+      "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qcs_ent_trained (e4e5_fig3_entangled)."
+    }
+  ]
+}

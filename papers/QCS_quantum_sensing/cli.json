@@ -1,0 +1,101 @@
+{
+  "description": "QCS_quantum_sensing: quantum computational sensing with QSP and QNN qubit sensors (arXiv:2507.15845)",
+  "arguments": [
+    {
+      "flags": [
+        "--epochs"
+      ],
+      "help": "Epochs per training round",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.epochs_per_round"
+      }
+    },
+    {
+      "flags": [
+        "--lr"
+      ],
+      "help": "Adam learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.lr"
+      }
+    },
+    {
+      "flags": [
+        "--num-models"
+      ],
+      "help": "Independent restarts",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.num_models"
+      }
+    },
+    {
+      "flags": [
+        "--num-rounds"
+      ],
+      "help": "Warm-started training rounds per restart",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.num_rounds"
+      }
+    },
+    {
+      "flags": [
+        "--layers"
+      ],
+      "help": "Sensing operations per shot L",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.num_layers"
+      }
+    },
+    {
+      "flags": [
+        "--shots"
+      ],
+      "help": "Shots per inference S (N = L * S)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "model.num_shots"
+      }
+    },
+    {
+      "flags": [
+        "--regions"
+      ],
+      "help": "Regions per class R of the 1D interval task",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "task.num_regions"
+      }
+    },
+    {
+      "flags": [
+        "--top-k"
+      ],
+      "help": "Number of selected candidates summarized",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "selection.top_k"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "description": "Phase 4 MerLin ADAPTATION of the E4 conventional sensor: same photonic register, L = 1 (trainable probe mesh, one sensing pass, trainable measurement mesh), S = N = 32.",
+  "task": {
+    "name": "logspirals",
+    "num_samples_per_class": 6000
+  },
+  "model": {
+    "sensor": "merlin",
+    "num_qubits": null,
+    "num_modes": 4,
+    "input_state": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "sensing_modes": [
+      0,
+      2
+    ],
+    "computation_space": "fock",
+    "entangling_gates": false,
+    "entangling_preparation": false,
+    "entangler_trainable": false,
+    "num_layers": 1,
+    "num_shots": 32
+  },
+  "training": {
+    "num_models": 1,
+    "num_rounds": 2,
+    "epochs_per_round": 40,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "description": "E1 Ramsey QS (L = 1, S = N) with a trained MLP readout; the exact Bayes QS curve is fig2_ramsey_bayes_curve_original. ramsey_zeta = -3 pi/8 as in the authors' Fig. 2 QS (P(0) = 1 - sin^2(theta - 3 pi/8)).",
+  "task": {
+    "name": "interval_1d",
+    "num_regions": 6,
+    "num_samples_per_class": 6000,
+    "start_spacing": 0.05,
+    "permutation_index": 0,
+    "equal_spacing": false
+  },
+  "model": {
+    "sensor": "qs_ramsey",
+    "num_qubits": 1,
+    "num_layers": 1,
+    "num_shots": 64,
+    "ramsey_zeta": -1.1780972450961724
+  },
+  "training": {
+    "num_models": 10,
+    "num_rounds": 6,
+    "epochs_per_round": 250,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 5
+  },
+  "bayes": {
+    "grid_points": 4001
+  }
+}

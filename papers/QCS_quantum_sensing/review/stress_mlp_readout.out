@@ -1,0 +1,26 @@
+== binary S=32: plug-in Bayes test 32.73 % ==
+A_repo_w10_2x40 seed 0: val 35.27 test 34.57 (13s)
+A_repo_w10_2x40 seed 1: val 39.43 test 38.26 (16s)
+A_repo_w10_2x40 seed 2: val 39.90 test 38.78 (15s)
+A_repo_w10_2x40: test mean 37.21 +- 2.30; val-selected 34.57
+B_w10_300_cosine seed 0: val 40.62 test 39.51 (37s)
+B_w10_300_cosine seed 1: val 34.36 test 33.40 (51s)
+B_w10_300_cosine seed 2: val 38.69 test 37.40 (64s)
+B_w10_300_cosine: test mean 36.77 +- 3.10; val-selected 33.40
+C_w64_300_cosine seed 0: val 34.08 test 33.20 (46s)
+C_w64_300_cosine seed 1: val 33.83 test 32.82 (46s)
+C_w64_300_cosine seed 2: val 33.86 test 32.81 (63s)
+C_w64_300_cosine: test mean 32.94 +- 0.23; val-selected 32.82
+== 4class S=64: plug-in Bayes test 23.10 % ==
+A_repo_w10_2x40 seed 0: val 34.18 test 33.61 (27s)
+A_repo_w10_2x40 seed 1: val 39.07 test 38.70 (38s)
+A_repo_w10_2x40 seed 2: val 41.98 test 41.45 (28s)
+A_repo_w10_2x40: test mean 37.92 +- 3.98; val-selected 33.61
+B_w10_300_cosine seed 0: val 29.39 test 29.11 (49s)
+B_w10_300_cosine seed 1: val 26.72 test 26.36 (45s)
+B_w10_300_cosine seed 2: val 25.77 test 25.28 (52s)
+B_w10_300_cosine: test mean 26.92 +- 1.98; val-selected 25.28
+C_w64_300_cosine seed 0: val 23.75 test 23.19 (49s)
+C_w64_300_cosine seed 1: val 23.76 test 23.19 (49s)
+C_w64_300_cosine seed 2: val 23.79 test 23.22 (55s)
+C_w64_300_cosine: test mean 23.20 +- 0.01; val-selected 23.19

@@ -1,0 +1,27 @@
+{
+  "description": "E5 / Fig. 3f-k: 4-class Logspirals, 2 qubits, N = 2^6 with L = 64, S = 1. 2-qubit QNN as in the authors' Fig. 3 notebook (cell 29): ent_gates = ent_prep = True; entanglers fixed at their random initialization, as the authors' detached QuTiP construction leaves them.",
+  "task": {
+    "name": "logspirals_mc2",
+    "num_samples_per_class": 3000
+  },
+  "model": {
+    "sensor": "qcs",
+    "num_qubits": 2,
+    "num_layers": 64,
+    "num_shots": 1,
+    "entangling_gates": true,
+    "entangling_preparation": true,
+    "entangler_trainable": false
+  },
+  "training": {
+    "num_models": 10,
+    "num_rounds": 5,
+    "epochs_per_round": 250,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 5
+  }
+}

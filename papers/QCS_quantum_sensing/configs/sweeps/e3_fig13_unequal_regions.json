@@ -1,0 +1,188 @@
+{
+  "sweep_id": "e3_fig13_unequal_regions",
+  "purpose": "E3 / Fig. 13, unequal regions: task complexity R = 1..6 at N = L = 64, S = 1. QCS trained with the reduced budget (3 x 2 x 40 epochs); QS = exact Bayes error of the analytic Ramsey sensor at N = 64.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "common_overrides": {
+    "training": {
+      "num_models": 3,
+      "num_rounds": 2,
+      "epochs_per_round": 40
+    },
+    "selection": {
+      "top_k": 3
+    }
+  },
+  "metric_declaration": "Primary: bayes_error_val_selected for QCS and bayes_error_ramsey_N64 for QS (exact Bayes error %), minimize, mean and sample std over seeds 0,1,2 for QCS.",
+  "selection": {
+    "rule": "none",
+    "reason": "scaling sweep over task complexity R; no hyperparameter is chosen."
+  },
+  "candidates": [
+    {
+      "name": "R6_qcs_L64_S1",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 6
+        }
+      }
+    },
+    {
+      "name": "R5_qcs_L64_S1",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 5
+        }
+      }
+    },
+    {
+      "name": "R4_qcs_L64_S1",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 4
+        }
+      }
+    },
+    {
+      "name": "R3_qcs_L64_S1",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 3
+        }
+      }
+    },
+    {
+      "name": "R2_qcs_L64_S1",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 2
+        }
+      }
+    },
+    {
+      "name": "R1_qcs_L64_S1",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 1
+        }
+      }
+    },
+    {
+      "name": "R1_qs_ramsey_bayes",
+      "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+      "seeds": [
+        0
+      ],
+      "description": "analytic, deterministic: one evaluation",
+      "overrides": {
+        "task": {
+          "num_regions": 1
+        },
+        "bayes": {
+          "sensing_periods": [
+            64
+          ]
+        }
+      }
+    },
+    {
+      "name": "R2_qs_ramsey_bayes",
+      "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+      "seeds": [
+        0
+      ],
+      "description": "analytic, deterministic: one evaluation",
+      "overrides": {
+        "task": {
+          "num_regions": 2
+        },
+        "bayes": {
+          "sensing_periods": [
+            64
+          ]
+        }
+      }
+    },
+    {
+      "name": "R3_qs_ramsey_bayes",
+      "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+      "seeds": [
+        0
+      ],
+      "description": "analytic, deterministic: one evaluation",
+      "overrides": {
+        "task": {
+          "num_regions": 3
+        },
+        "bayes": {
+          "sensing_periods": [
+            64
+          ]
+        }
+      }
+    },
+    {
+      "name": "R4_qs_ramsey_bayes",
+      "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+      "seeds": [
+        0
+      ],
+      "description": "analytic, deterministic: one evaluation",
+      "overrides": {
+        "task": {
+          "num_regions": 4
+        },
+        "bayes": {
+          "sensing_periods": [
+            64
+          ]
+        }
+      }
+    },
+    {
+      "name": "R5_qs_ramsey_bayes",
+      "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+      "seeds": [
+        0
+      ],
+      "description": "analytic, deterministic: one evaluation",
+      "overrides": {
+        "task": {
+          "num_regions": 5
+        },
+        "bayes": {
+          "sensing_periods": [
+            64
+          ]
+        }
+      }
+    },
+    {
+      "name": "R6_qs_ramsey_bayes",
+      "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+      "seeds": [
+        0
+      ],
+      "description": "analytic, deterministic: one evaluation",
+      "overrides": {
+        "task": {
+          "num_regions": 6
+        },
+        "bayes": {
+          "sensing_periods": [
+            64
+          ]
+        }
+      }
+    }
+  ]
+}

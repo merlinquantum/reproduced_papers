@@ -1,0 +1,24 @@
+{
+  "description": "Reduced E5 run. 2-qubit QNN as in the authors' Fig. 3 notebook (cell 29): ent_gates = ent_prep = True; entanglers fixed at their random initialization, as the authors' detached QuTiP construction leaves them.",
+  "task": {
+    "name": "logspirals_mc2",
+    "num_samples_per_class": 3000
+  },
+  "model": {
+    "sensor": "qcs",
+    "num_qubits": 2,
+    "num_layers": 64,
+    "num_shots": 1,
+    "entangling_gates": true,
+    "entangling_preparation": true,
+    "entangler_trainable": false
+  },
+  "training": {
+    "num_models": 3,
+    "num_rounds": 2,
+    "epochs_per_round": 40
+  },
+  "selection": {
+    "top_k": 3
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "description": "Phase 5 smoke for control B-C34: Bayes-optimal count read-out of the saved binary Ramsey QS models (seed 0) from the Phase 3 sweep e4e5_fig3_entangled. Task and model sections must equal the source run's.",
+  "experiment": {
+    "type": "count_bayes_postprocessing"
+  },
+  "task": {
+    "name": "logspirals",
+    "num_samples_per_class": 6000
+  },
+  "model": {
+    "sensor": "qs_ramsey",
+    "num_qubits": 2,
+    "num_layers": 1,
+    "num_shots": 32,
+    "ramsey_zeta": 2.356194490192345
+  },
+  "training": {
+    "num_models": 3,
+    "num_rounds": 2,
+    "epochs_per_round": 40
+  },
+  "selection": {
+    "top_k": 3
+  },
+  "source": {
+    "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630",
+    "candidate": "binary_qs_ramsey"
+  }
+}

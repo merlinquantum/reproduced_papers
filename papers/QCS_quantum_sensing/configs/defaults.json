@@ -1,0 +1,58 @@
+{
+  "description": "Lightweight runnable default: single-qubit QSP sensor on the R = 6 interval task with reduced data and training. Paper settings live in configs/<experiment>_original.json.",
+  "seed": 42,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "experiment": {
+    "type": "qubit_classification"
+  },
+  "task": {
+    "name": "interval_1d",
+    "num_regions": 6,
+    "num_samples_per_class": 500,
+    "start_spacing": 0.05,
+    "permutation_index": 0,
+    "equal_spacing": false
+  },
+  "model": {
+    "sensor": "qcs",
+    "num_qubits": 1,
+    "num_layers": 8,
+    "num_shots": 8,
+    "apply_int_z": true,
+    "hidden_width": 10,
+    "exact_probabilities": false,
+    "entangling_gates": false,
+    "entangling_preparation": false,
+    "entangler_trainable": false,
+    "angle_factor": 2.0
+  },
+  "training": {
+    "batch_size": 50,
+    "lr": 0.01,
+    "num_models": 2,
+    "num_rounds": 1,
+    "epochs_per_round": 2,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 2
+  },
+  "bayes": {
+    "grid_points": 2001,
+    "sensing_periods": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ]
+  },
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  }
+}

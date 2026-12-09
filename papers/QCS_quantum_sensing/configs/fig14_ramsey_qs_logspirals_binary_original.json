@@ -1,0 +1,25 @@
+{
+  "description": "E18 / Fig. 14: uncoupled Ramsey QS (fixed angles, L = 1, S = 32) + trained MLP on binary Logspirals. ramsey_zeta = 3 pi/4 as in the authors' nqs_train=False branch.",
+  "task": {
+    "name": "logspirals",
+    "num_samples_per_class": 6000
+  },
+  "model": {
+    "sensor": "qs_ramsey",
+    "num_qubits": 2,
+    "num_layers": 1,
+    "num_shots": 32,
+    "ramsey_zeta": 2.356194490192345
+  },
+  "training": {
+    "num_models": 10,
+    "num_rounds": 5,
+    "epochs_per_round": 250,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 5
+  }
+}

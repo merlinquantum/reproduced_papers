@@ -1,0 +1,67 @@
+{
+  "sweep_id": "e4e5_fig3_qcs_vs_qs",
+  "purpose": "E4/E5 (Fig. 3) and E18 (Fig. 14): 2-qubit QNN QCS vs entangled-probe QS (angle factor 1 = authors' code, 2 = paper text) vs uncoupled Ramsey QS, binary Logspirals at N = 32 and 4-class Logspirals at N = 64. All candidates use the same reduced training budget (3 x 2 x 40 epochs).",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "common_overrides": {
+    "training": {
+      "num_models": 3,
+      "num_rounds": 2,
+      "epochs_per_round": 40
+    },
+    "selection": {
+      "top_k": 3
+    }
+  },
+  "metric_declaration": "Primary: test_error_val_selected (test error %, top-3 candidates ranked on validation accuracy), minimize, mean and sample std over seeds 0,1,2. Also reported: test_error_authors (authors' test-ranked top-k).",
+  "selection": {
+    "rule": "none",
+    "reason": "comparison sweep between different sensors at equal N; no hyperparameter is chosen. Differences are called separated only when means differ by more than the sum of the two seed stds."
+  },
+  "candidates": [
+    {
+      "name": "4class_qcs_L64_S1",
+      "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json"
+    },
+    {
+      "name": "binary_qcs_L32_S1",
+      "base_config": "configs/fig3_logspirals_binary_qcs_reduced.json"
+    },
+    {
+      "name": "binary_qs_general_angle1",
+      "base_config": "configs/fig3_logspirals_binary_qs_original.json"
+    },
+    {
+      "name": "binary_qs_general_angle2",
+      "base_config": "configs/fig3_logspirals_binary_qs_angle2.json"
+    },
+    {
+      "name": "binary_qs_ramsey",
+      "base_config": "configs/fig14_ramsey_qs_logspirals_binary_original.json"
+    },
+    {
+      "name": "4class_qs_general_angle1",
+      "base_config": "configs/fig3_logspirals_4class_qs_original.json"
+    },
+    {
+      "name": "4class_qs_general_angle2",
+      "base_config": "configs/fig3_logspirals_4class_qs_angle2.json"
+    },
+    {
+      "name": "4class_qs_ramsey",
+      "base_config": "configs/fig14_ramsey_qs_logspirals_binary_original.json",
+      "overrides": {
+        "task": {
+          "name": "logspirals_mc2",
+          "num_samples_per_class": 3000
+        },
+        "model": {
+          "num_shots": 64
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "sweep_id": "e1_fig2_qcs_layers",
+  "purpose": "E1 / Fig. 2f: single-qubit QSP sensor, error vs L at fixed N = 64 (S = 64/L) and vs N at S = 1 (N = L = 8, 16, 32, 64). RED-tier reduced training budget (3 restarts x 2 rounds x 40 epochs instead of 10 x 6 x 250).",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "common_overrides": {
+    "training": {
+      "num_models": 3,
+      "num_rounds": 2,
+      "epochs_per_round": 40
+    },
+    "selection": {
+      "top_k": 3
+    }
+  },
+  "metric_declaration": "Primary: bayes_error_val_selected (exact Bayes error %, top-3 candidates ranked on validation accuracy, end of each round), minimize, mean and sample std over seeds 0,1,2. Also reported: test_error_val_selected, test_error_authors, bayes_error_authors.",
+  "selection": {
+    "rule": "none",
+    "reason": "scaling sweep: every (L, S) point is reported; no hyperparameter is chosen. Two points are called separated only when their means differ by more than the larger seed std."
+  },
+  "candidates": [
+    {
+      "name": "L64_S1",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 64",
+      "overrides": {
+        "model": {
+          "num_layers": 64,
+          "num_shots": 1
+        }
+      }
+    },
+    {
+      "name": "L32_S2",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 64",
+      "overrides": {
+        "model": {
+          "num_layers": 32,
+          "num_shots": 2
+        }
+      }
+    },
+    {
+      "name": "L32_S1",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 32",
+      "overrides": {
+        "model": {
+          "num_layers": 32,
+          "num_shots": 1
+        }
+      }
+    },
+    {
+      "name": "L16_S4",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 64",
+      "overrides": {
+        "model": {
+          "num_layers": 16,
+          "num_shots": 4
+        }
+      }
+    },
+    {
+      "name": "L16_S1",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 16",
+      "overrides": {
+        "model": {
+          "num_layers": 16,
+          "num_shots": 1
+        }
+      }
+    },
+    {
+      "name": "L8_S8",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 64",
+      "overrides": {
+        "model": {
+          "num_layers": 8,
+          "num_shots": 8
+        }
+      }
+    },
+    {
+      "name": "L8_S1",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 8",
+      "overrides": {
+        "model": {
+          "num_layers": 8,
+          "num_shots": 1
+        }
+      }
+    },
+    {
+      "name": "L4_S16",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 64",
+      "overrides": {
+        "model": {
+          "num_layers": 4,
+          "num_shots": 16
+        }
+      }
+    },
+    {
+      "name": "L2_S32",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 64",
+      "overrides": {
+        "model": {
+          "num_layers": 2,
+          "num_shots": 32
+        }
+      }
+    },
+    {
+      "name": "L1_S64",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "description": "N = 64",
+      "overrides": {
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      }
+    }
+  ]
+}
