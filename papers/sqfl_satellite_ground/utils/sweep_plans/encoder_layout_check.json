@@ -1,0 +1,47 @@
+{
+ "metric": "final_test_accuracy",
+ "direction": "maximize",
+ "split": "test (MNIST test split, classes 0-3, 4157 images)",
+ "checkpoint": "final round (100)",
+ "aggregation": "mean and sample std over seeds 0-4 (paired across methods)",
+ "tie_tolerance": 0.0,
+ "selection": {
+  "kind": "none"
+ },
+ "sweep_id": "encoder_layout_check",
+ "purpose": "Encoder layout sensitivity (amendment 2026-12-09): E2 Proposed and Quantum FL with torchquantum's column pixel assignment (model.encoder_layout=column), frozen e2_main settings, seeds 0-4. Compared paired against the row-layout e2_main cells.",
+ "groups": [
+  {
+   "config": "configs/e2_proposed_original.json",
+   "overrides": {
+    "training.lr": 0.01,
+    "training.local_epochs": 5,
+    "model.beta": 5.0,
+    "model.encoder_layout": "column"
+   },
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "config": "configs/e2_quantum_fl_original.json",
+   "overrides": {
+    "training.lr": 0.01,
+    "training.local_epochs": 5,
+    "model.beta": 5.0,
+    "model.encoder_layout": "column"
+   },
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ ]
+}

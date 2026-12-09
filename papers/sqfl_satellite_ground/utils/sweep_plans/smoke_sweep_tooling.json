@@ -1,0 +1,14 @@
+{
+  "sweep_id": "smoke_sweep_tooling",
+  "purpose": "Tooling check of utils/run_sweep.py on the smoke config (2 rounds, 3 devices). Not evidence.",
+  "metric": "final_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation",
+  "checkpoint": "final round",
+  "aggregation": "mean over seeds",
+  "tie_tolerance": 0.005,
+  "selection": {"kind": "argbest", "tie_break": [{"path": "training.lr", "prefer": 0.01}]},
+  "groups": [
+    {"config": "configs/smoke_reduced.json", "grid": {"training.lr": [0.01, 0.03]}, "seeds": [0, 1]}
+  ]
+}

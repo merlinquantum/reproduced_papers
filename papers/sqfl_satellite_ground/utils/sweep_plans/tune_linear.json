@@ -1,0 +1,19 @@
+{
+  "sweep_id": "tune_linear",
+  "purpose": "Predeclared tuning of the linear softmax control: lr x T_Local, validation, alpha 100, ideal channel, 100 rounds.",
+  "metric": "final_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1000 images held out from the MNIST training pool)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {"kind": "argbest", "tie_break": [
+    {"path": "training.lr", "prefer": 0.01},
+    {"path": "training.local_epochs", "prefer": "min"}]},
+  "fixed_overrides": {"channel.kind": "ideal"},
+  "groups": [
+    {"config": "configs/e2_linear_classical.json",
+     "grid": {"training.lr": [0.003, 0.01, 0.03], "training.local_epochs": [1, 5]},
+     "seeds": [0, 1, 2]}
+  ]
+}

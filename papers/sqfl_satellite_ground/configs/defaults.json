@@ -1,0 +1,87 @@
+{
+  "description": "E2 Proposed (SQFL) at alpha=100, 20 dB (paper Fig. 5). Paper-stated values: Adam lr 0.01, 80 angle + 2 pole parameters, satellite constants (Sec. IV-A), 100 rounds and 10 devices (Figs. 5-6). Every other value is a Phase-1 decision recorded in LOG.md 'Reproducibility Assessment'.",
+  "seed": 0,
+  "dtype": "float32",
+  "outdir": "outdir",
+  "device": "cpu",
+  "dataset": {
+    "name": "mini_mnist_4x4_classes_0_3",
+    "_comment_name": "Paper never names its dataset. MNIST classes 0-3 at 4x4 is the parent paper's task (SlimQFL, arXiv 2207.10221); LINEAGE choice.",
+    "classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "image_shape": [
+      4,
+      4
+    ],
+    "_comment_image_shape": "[4, 4] = 16 pixels, 4 per qubit (default). [4, 2] = 8 pixels, 2 per qubit, the literal reading of Fig. 1 (one RX-RY pair per qubit).",
+    "num_devices": 10,
+    "samples_per_device": 64,
+    "dirichlet_alpha": 100.0,
+    "validation_size": 1000,
+    "batch_size": 16
+  },
+  "model": {
+    "kind": "sqnn",
+    "_comment_kind": "sqnn: slimmable QNN (Fig. 2). slim_mlp: Classical SlimFL stand-in (16 -> hidden -> 4, two widths). linear: softmax regression control.",
+    "num_qubits": 4,
+    "num_layers": 10,
+    "beta": 1.6,
+    "_comment_beta": "Softmax temperature of Eq. 12, not stated; 1.6 is the observable hyperparameter w of SlimQFL [24]. Tuned over {1, 1.6, 5} in Phase 3.",
+    "pole_trainable": true,
+    "pole_init": [
+      0.0,
+      0.0
+    ],
+    "_comment_pole": "Pole = (polar, azimuthal) angle of one measurement axis shared by all qubits (QM2ARL [22]); init at the z-axis, so the untrained sQNN equals the Fig. 1 QNN.",
+    "angle_init": "uniform",
+    "angle_init_scale": 6.283185307179586,
+    "_comment_angle_init": "Not stated. uniform: U[0, angle_init_scale).",
+    "encoder_layout": "row",
+    "_comment_encoder_layout": "Pixel-to-qubit assignment (sqnn only). row: qubit q reads image row q (every result before 2026-12-09). column: torchquantum's 4x4_ryzxy stride, qubit q reads image column q. LOG.md 'Encoder layout check'."
+  },
+  "training": {
+    "rounds": 100,
+    "local_epochs": 1,
+    "_comment_local_epochs": "T_Local of Algorithm 1 in passes over the local data, per phase. Not stated; chosen from {1, 5} in Phase 3.",
+    "lr": 0.01,
+    "lr_decay": 0.001,
+    "_comment_lr": "Adam, initial lr 0.01 (stated); eta_t = lr / (1 + lr_decay * t) with decay 0.001 from SlimQFL [24]. A fresh Adam state per device, round and phase.",
+    "optimizer": "adam",
+    "local_training": "pole_to_angle",
+    "_comment_local_training": "pole_to_angle (Algorithm 1), joint, angle_only (quantum); slimmable_joint, joint (classical)."
+  },
+  "federated": {
+    "method_label": "proposed_sqfl",
+    "scheme": "sc_sd",
+    "_comment_scheme": "sc_sd: two superposition-coded messages, successive decoding, per-group aggregation (Eq. 21). single_message: all parameters in one message at full power (Quantum FL). standalone: no communication.",
+    "eval_every": 1
+  },
+  "channel": {
+    "kind": "rayleigh",
+    "_comment_kind": "rayleigh: per-device, per-round fading delta ~ Exp(1) (Eq. 15). ideal: every message is decoded (used for tuning).",
+    "avg_snr_db": 20.0,
+    "_comment_avg_snr_db": "Mean received SNR gamma_bar in dB. Paper Eq. 22 defines gamma_bar = P / sigma^2; we read it as including path loss (otherwise nothing decodes; LOG.md gap 5).",
+    "threshold_mode": "literal",
+    "_comment_threshold_mode": "literal: decode iff W_n log2(1 + SINR) >= u with W_n = W / N (stated constants). normalized: decode iff log2(1 + SINR) >= normalized_rate (parent-paper convention). LOG.md gaps 5-6.",
+    "normalized_rate": 2.0,
+    "_comment_normalized_rate": "Used only when threshold_mode is 'normalized'. Predeclared grid {1, 2, 3}.",
+    "power_split": "min_expected_failures",
+    "_comment_power_split": "Share lambda of P on message 1 (pole). min_expected_failures: lambda in (0.5, 1) minimising the expected number of undecoded messages at gamma_bar (our implementation of SlimFL [11] Prop. 1). fixed: use power_split_value.",
+    "power_split_value": 0.9,
+    "center_frequency_hz": 20000000000.0,
+    "bandwidth_hz": 800000000.0,
+    "satellite_altitude_m": 600000.0,
+    "transmit_power_w": 0.338,
+    "code_rate_bps": 8000000.0,
+    "satellite_antenna_gain": 2.0,
+    "device_antenna_gain": 2.0
+  },
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  }
+}

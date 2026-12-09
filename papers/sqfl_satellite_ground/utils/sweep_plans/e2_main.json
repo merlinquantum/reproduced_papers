@@ -1,0 +1,22 @@
+{
+  "sweep_id": "e2_main",
+  "purpose": "E2 (Fig. 5, C2) at alpha 100, 20 dB, literal channel, 100 rounds, with frozen tuned settings; plus E4 (C5) joint and angle-only sQNN, the 8-feature encoder check, and the paper-faithful lr 0.01 copy of the linear model (its tuned lr is 0.03).",
+  "metric": "final_test_accuracy",
+  "direction": "maximize",
+  "split": "test (MNIST test split, classes 0-3, 4157 images)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean and sample std over seeds 0-4 (paired across methods)",
+  "tie_tolerance": 0.0,
+  "selection": {"kind": "none"},
+  "groups": [
+    {"config": "configs/e2_proposed_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e2_quantum_fl_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e2_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e2_linear_classical.json", "overrides": {"training.lr": 0.03, "training.local_epochs": 5}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e2_linear_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e4_joint_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e4_angle_only_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e2_proposed_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "dataset.image_shape": [4, 2]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e2_quantum_fl_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "dataset.image_shape": [4, 2]}, "seeds": [0, 1, 2, 3, 4]}
+  ]
+}

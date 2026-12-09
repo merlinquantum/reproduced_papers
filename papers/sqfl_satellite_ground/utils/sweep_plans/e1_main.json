@@ -1,0 +1,24 @@
+{
+  "sweep_id": "e1_main",
+  "purpose": "E1 (Fig. 4, C1): accuracy vs average SNR for Proposed (SC/SD), Quantum FL (single message), Classical SlimFL w4 through SC/SD and through a single message (C1 control); channel variants literal and normalized u' in {1,2,3}; alpha 100; frozen tuned settings.",
+  "metric": "final_test_accuracy",
+  "direction": "maximize",
+  "split": "test (MNIST test split, classes 0-3, 4157 images)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean and sample std over seeds 0-4 (paired across methods)",
+  "tie_tolerance": 0.0,
+  "selection": {"kind": "none"},
+  "groups": [
+    {"config": "configs/e1_proposed_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "literal"}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0, 17.5, 20.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e1_proposed_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "normalized"}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0, 17.5, 20.0], "channel.normalized_rate": [1.0, 2.0, 3.0]}, "seeds": [0, 1, 2, 3, 4]}
+,
+    {"config": "configs/e1_quantum_fl_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "literal"}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0, 17.5, 20.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e1_quantum_fl_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "normalized"}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0, 17.5, 20.0], "channel.normalized_rate": [1.0, 2.0, 3.0]}, "seeds": [0, 1, 2, 3, 4]}
+,
+    {"config": "configs/e1_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "channel.threshold_mode": "literal"}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0, 17.5, 20.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e1_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "channel.threshold_mode": "normalized"}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0, 17.5, 20.0], "channel.normalized_rate": [1.0, 2.0, 3.0]}, "seeds": [0, 1, 2, 3, 4]}
+,
+    {"config": "configs/e1_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "federated.scheme": "single_message", "federated.method_label": "classical_slimfl_single", "channel.threshold_mode": "literal"}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0, 17.5, 20.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e1_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "federated.scheme": "single_message", "federated.method_label": "classical_slimfl_single", "channel.threshold_mode": "normalized"}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0, 17.5, 20.0], "channel.normalized_rate": [1.0, 2.0, 3.0]}, "seeds": [0, 1, 2, 3, 4]}
+  ]
+}
