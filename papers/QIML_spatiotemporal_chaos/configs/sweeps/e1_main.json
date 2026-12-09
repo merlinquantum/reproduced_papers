@@ -1,6 +1,6 @@
 {
   "sweep_name": "e1_main",
-  "description": "E1 KS main comparison at the calibrated reduced budget (full 1,600-transition window, 30 epochs, hidden 1024 / latent 512), released prior loss (V-code), released lambda_KL = lambda_MMD = 1000 for every prior arm. Comparison sweep: no candidate is selected; analysis is the predeclared paired comparison in LOG.md (Sweep S1 plan).",
+  "description": "E1 KS main comparison at the calibrated reduced budget (full 1,600-transition window, 30 epochs, hidden 1024 / latent 512), released prior loss (V-code), released lambda_KL = lambda_MMD = 1000 for every prior arm. Comparison sweep: no candidate is selected; analysis is the predeclared paired comparison in utils/analyze_e1_sweep.py (Sweep S1).",
   "seeds": [
     0,
     1,

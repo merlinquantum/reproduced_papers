@@ -1,4 +1,4 @@
-"""Apply the predeclared Sweep S1 analysis (LOG.md) to an E1 comparison sweep.
+"""Apply the predeclared Sweep S1 analysis to an E1 comparison sweep.
 
 Reads ``sweep_status.json`` and every run's ``run_status.json`` / ``metrics.json``
 from a sweep directory, checks coverage against the plan, and writes:

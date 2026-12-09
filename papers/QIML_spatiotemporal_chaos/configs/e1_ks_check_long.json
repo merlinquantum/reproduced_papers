@@ -1,5 +1,5 @@
 {
-  "description": "Undertraining check U1 (LOG.md, Undertraining checks plan, 2026-12-08): arm A0 (no prior) at the E1 reduced budget, trained longer: 100 epochs with StepLR step 40 instead of 10, so the learning rate stays at 1e-4, 5e-5 and 2.5e-5 for 40/40/20 epochs. Everything else identical to e1_ks_classical.json. Single seed, preliminary.",
+  "description": "Undertraining check U1 (Undertraining checks plan, 2026-12-08): arm A0 (no prior) at the E1 reduced budget, trained longer: 100 epochs with StepLR step 40 instead of 10, so the learning rate stays at 1e-4, 5e-5 and 2.5e-5 for 40/40/20 epochs. Everything else identical to e1_ks_classical.json. Single seed, preliminary.",
   "dataset": {
     "n_trajectories": 300,
     "split_fractions": [

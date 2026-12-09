@@ -65,7 +65,7 @@ def test_released_prior_terms_reach_parameters_unless_detached():
         _small_model(), inputs, probs, centers, {**LOSS_CFG, "detach_prior_input": True}
     )
     assert attached["kl"] > 0 and attached["mmd"] > 0
-    # Released KF/TCF behaviour (LOG.md D6): no gradient reaches the predictor.
+    # Released KF/TCF behaviour: no gradient reaches the predictor.
     assert detached["kl"] == 0.0 and detached["mmd"] == 0.0 and detached["peak"] == 0.0
 
 

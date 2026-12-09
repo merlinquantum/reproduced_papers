@@ -1,5 +1,5 @@
 {
-  "description": "E1 KS arm A1 (Q-Prior: 10-qubit, 8-layer exact-statevector QCBM, 240 params, fitted once to the training histogram). Reduced budget shared by every E1 arm: 300 trajectories (240/30/30 by trajectory), all 1,600 released training transitions per trajectory (budget calibrated 2026-11-05, LOG.md), 1,024/1,024/512 MLP Koopman AE, 30 epochs, 10-step rollout prior term, 500-step test rollouts. Label: partial.",
+  "description": "E1 KS arm A1 (Q-Prior: 10-qubit, 8-layer exact-statevector QCBM, 240 params, fitted once to the training histogram). Reduced budget shared by every E1 arm: 300 trajectories (240/30/30 by trajectory), all 1,600 released training transitions per trajectory (budget calibrated 2026-11-05), 1,024/1,024/512 MLP Koopman AE, 30 epochs, 10-step rollout prior term, 500-step test rollouts. Label: partial.",
   "dataset": {
     "n_trajectories": 300,
     "split_fractions": [

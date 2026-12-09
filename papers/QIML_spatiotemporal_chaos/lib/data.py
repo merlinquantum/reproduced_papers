@@ -3,15 +3,14 @@
 The authors' KS array (Zenodo record 16994052, ``KS_data.npy``) has shape
 ``(trajectory, time, space) = (1200, 2000, 512)`` in float64. This repository
 stores the leading 300 trajectories as
-``data/QIML_spatiotemporal_chaos/ks/KS_data_traj0000-0299.npy`` (see LOG.md,
-Data Acquisition Log).
+``data/QIML_spatiotemporal_chaos/ks/KS_data_traj0000-0299.npy`` (written by ``utils/fetch_data.py``).
 
 Conventions that, if broken, silently corrupt results:
 
 * Splits are made at the **trajectory** level with a dedicated ``split_seed``,
   so no test trajectory contributes training pairs or prior statistics. The
   released code drew KS priors from trajectories 0–499 regardless of its random
-  split (LOG.md D9); here every prior is fitted on training trajectories only.
+  split; here every prior is fitted on training trajectories only.
 * A training pair is ``(u_{t-1}, u_t)`` for ``t`` in ``[t_start, t_end)``, which
   matches the authors' ``train_a = data[:, T_in-1:T_out-1]`` /
   ``train_u = data[:, T_in:T_out]`` with ``T_in = 200``.

@@ -1,4 +1,4 @@
-"""Photonic Born machine prior (MerLin adaptation of the Q-Prior, LOG.md Phase 4).
+"""Photonic Born machine prior (MerLin adaptation of the Q-Prior).
 
 This is a **photonic adaptation**, not part of the original method. It replaces
 the qubit QCBM (``lib/qcbm.py``) with an input-free boson-sampling Born machine

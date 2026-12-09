@@ -1,4 +1,4 @@
-"""Apply the Phase 4 Adaptation Plan analysis (LOG.md) to the photonic-prior runs.
+"""Apply the Phase 4 Adaptation Plan analysis to the photonic-prior runs.
 
 Compares arm A1P (MerLin photonic Born machine prior) with the Phase 3 sweeps:
 

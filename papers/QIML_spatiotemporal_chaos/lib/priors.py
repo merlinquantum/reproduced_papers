@@ -2,7 +2,7 @@
 
 Every prior is a probability vector over the same ``n_bins`` equal-width bins of
 the **field value** ``u``, spanning the training-split range. This is the target
-the released generator scripts fit (LOG.md D1). Arms (Fair Baseline Plan):
+the released generator scripts fit. Arms (Fair Baseline Plan):
 
 ==========  ===========================================  ==================
 kind        meaning                                      trainable params

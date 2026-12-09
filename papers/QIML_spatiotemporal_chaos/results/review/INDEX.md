@@ -1,6 +1,6 @@
 # Review diagnostics — index (2026-12-09)
 
-Read-only diagnostics from the 2026-12-09 challenge review. None of them trains a forecaster or downloads anything. Findings are summarised in `../../README.md` ("Prior coupling", "Why the gap", Limitations); the full record is in the local, git-ignored working log `LOG.md`.
+Read-only diagnostics from the 2026-12-09 challenge review. None of them trains a forecaster or downloads anything. Findings are summarised in `../../README.md` ("Prior coupling", "Why the gap", Limitations).
 
 ## How to run
 

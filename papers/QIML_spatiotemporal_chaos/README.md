@@ -5,7 +5,7 @@
 - The **released prior coupling**, which the 3-seed sweeps reproduce faithfully, does not do what the paper describes. It compares softmax mass over chunks of flattened batch-row × grid positions with the prior's value-bin probabilities, so its intended reading as value-distribution matching is unsupported (see "Prior coupling").
 - The 30 test trajectories were **reused for development** decisions, so every forecast number below is exploratory.
 
-What does hold is a prior-fit result: a classical generator of the same size, fitted to the same samples in the same way, matches the target distribution 15–34 times more closely than the quantum prior, so a quantum-specific benefit is **unsupported at the prior-fit level**. A photonic (MerLin) adaptation of the quantum prior was run in simulation; its fitted distribution resembles the qubit prior's. Two independent reviews (2026-12-08 and 2026-12-09) are summarised under Limitations. Reusable lessons are in [`INSIGHTS.md`](INSIGHTS.md). Mentions of `LOG.md` below refer to the reproduction's working log (full history, commands, ledgers and audits), which the repository's `.gitignore` keeps out of version control; everything needed to read the results is in this README and `results/`.
+What does hold is a prior-fit result: a classical generator of the same size, fitted to the same samples in the same way, matches the target distribution 15–34 times more closely than the quantum prior, so a quantum-specific benefit is **unsupported at the prior-fit level**. A photonic (MerLin) adaptation of the quantum prior was run in simulation; its fitted distribution resembles the qubit prior's. Two independent reviews (2026-12-08 and 2026-12-09) are summarised under Limitations. Reusable lessons are in [`INSIGHTS.md`](INSIGHTS.md). Everything needed to read the results is in this README and `results/`.
 
 ## Reference and Attribution
 
@@ -71,7 +71,7 @@ A note on the released code for KF and TCF, which matters for anyone extending t
 
 ```text
 papers/QIML_spatiotemporal_chaos/
-|-- README.md, INSIGHTS.md     (LOG.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md and the MerLin feedback note are local working files, git-ignored)
+|-- README.md, INSIGHTS.md
 |-- notebook.ipynb            walkthrough: claim, sanity checks, live prior fits, stored results (about 1.5–4 min on CPU, depending on load)
 |-- cli.json                  paper-specific CLI flags
 |-- configs/                  defaults, one file per E1 arm, sweeps/ plans
@@ -125,7 +125,7 @@ python papers/QIML_spatiotemporal_chaos/utils/sweep.py --plan papers/QIML_spatio
 python papers/QIML_spatiotemporal_chaos/utils/sweep.py --plan papers/QIML_spatiotemporal_chaos/configs/sweeps/e1_fair_gmm_diag.json --max-parallel 1
 python papers/QIML_spatiotemporal_chaos/utils/sweep.py --plan papers/QIML_spatiotemporal_chaos/configs/sweeps/e1_check_stability.json --max-parallel 1   # undertraining checks U1-U3
 
-# Fair-comparison analysis (run from papers/QIML_spatiotemporal_chaos; see LOG.md for the exact sweep directories)
+# Fair-comparison analysis (run from papers/QIML_spatiotemporal_chaos; sweep directories as in the sweep table under Results)
 python utils/prior_fit_study.py --config-snapshot outdir/sweeps/e1_main_<ts>/A1_qcbm/seed0/run_<ts>/config_snapshot.json --out results
 python utils/compare_e1_fair.py --sweep-dir outdir/sweeps/e1_main_<ts> --sweep-dir outdir/sweeps/e1_merlin_<ts> --sweep-dir outdir/sweeps/e1_fair_gmm_<ts> --diag-dir outdir/sweeps/e1_gap_diag_<ts> --diag-dir outdir/sweeps/e1_merlin_diag_<ts> --diag-dir outdir/sweeps/e1_fair_gmm_diag_<ts> --out results
 python utils/plot_e1_fair.py --comparison results/e1_fair_comparison.json --out results
@@ -196,7 +196,14 @@ Original data from the authors' Zenodo record [10.5281/zenodo.16994052](https://
 | KF | `kf/kf_2d_re1000_256_120seed_traj000-039.npy` | (40, 320, 256, 256) float32 | first 40 of 120 trajectories (the paper states 40) |
 | TCF | `tcf/reduced_data.npy` | (595, 192, 192, 3) float64 | full file, md5-verified |
 
-Acquisition: `reduced_data.npy` is downloaded whole; KS and KF are HTTP byte ranges of the leading trajectories with a rewritten `.npy` header. Exact commands and checksums are in `LOG.md` (Data Acquisition Log).
+Acquisition: `reduced_data.npy` is downloaded whole; KS and KF are HTTP byte ranges of the leading trajectories with a rewritten `.npy` header. Both are done by `utils/fetch_data.py`, which also checks the full TCF file against the md5 published by Zenodo. From the repository root:
+
+```bash
+python papers/QIML_spatiotemporal_chaos/utils/fetch_data.py --only ks   # E1 needs only KS (about 2.5 GB)
+python papers/QIML_spatiotemporal_chaos/utils/fetch_data.py             # KS, KF and TCF
+```
+
+SHA-256 of the files as used here: `ks/KS_data_traj0000-0299.npy` `eca21f35a15572f4c530acd898f1c17087ade2c5b62c3e0b6cfab631e5911262`, `kf/kf_2d_re1000_256_120seed_traj000-039.npy` `32d1db5a412a4e3ef1adb8e134c7bea9d7e1969f676ac16b189b330fd1cf0f75`, `tcf/reduced_data.npy` `aed887672fe6ef6a3ececa6b1b5975841a16226f646c0a15e406e851e715b3c9` (from `results/provenance/snapshot_20261209.json`).
 
 Limitations: KS uses 25% of the trajectories. The authors' TCF training file (`TCF_train_set_vxyz_s2_1_64.npy`, 12.35 GB) was not downloaded; its header declares 64 sequences but the uploaded file is truncated at about 23.5, so the authors' TCF training set cannot be loaded as released.
 
@@ -220,7 +227,7 @@ Limitations: KS uses 25% of the trajectories. The authors' TCF training file (`T
 | Sweep | Arms × seeds | Runs completed / planned | Classification | Full table |
 |---|---|---|---|---|
 | S1 `e1_main_20261105-121437` | A0, A1, A2, A5 × 3 | 12 / 12 | COMPLETE | [`results/e1_sweep_table.md`](results/e1_sweep_table.md) |
-| S2 `e1_gap_diag_20261109-103509` | D1–D4 × 1 | 4 / 4 | COMPLETE, preliminary (1 seed) | table below (from each run's `metrics.json`; see `LOG.md`, Sweep S2 result) |
+| S2 `e1_gap_diag_20261109-103509` | D1–D4 × 1 | 4 / 4 | COMPLETE, preliminary (1 seed) | table below (from each run's `metrics.json`) |
 | Photonic `e1_merlin_20261110-155442` + `e1_merlin_seed2_20261112-103614` | A1P × 3 | 3 / 3 (seed 2 on its second attempt; the first was interrupted and is excluded) | COMPLETE across the two sweeps | [`results/e1_merlin_table.md`](results/e1_merlin_table.md) |
 | `e1_merlin_diag_20261112-111925` | DP3 × 1 | 1 / 1 | COMPLETE, preliminary (1 seed) | [`results/e1_merlin_table.md`](results/e1_merlin_table.md) |
 | `e1_fair_gmm_20261112-130101` | A3 × 3 | 3 / 3 | COMPLETE | [`results/e1_fair_comparison.md`](results/e1_fair_comparison.md) |
@@ -235,7 +242,7 @@ All results are for **E1 (Kuramoto–Sivashinsky)** and are labelled **`partial`
 - a 10-qubit, 8-layer QCBM prior with 240 parameters;
 - the released loss and λ = 1,000, unless stated otherwise.
 
-The paper-accurate configuration (`configs/e1_ks_original.json`) is RED, at about 190 h, and has not been run. The commands, ledgers and validation for every number below are in `LOG.md`.
+The paper-accurate configuration (`configs/e1_ks_original.json`) is RED, at about 190 h, and has not been run.
 
 **Sweep S1** (`e1_main_20261105-121437`) uses 3 seeds per arm. Each seed's value is the mean over 30 test trajectories. The reduction is relative to the no-prior model A0, so positive means better than A0. Values are mean ± sd over seeds.
 
@@ -251,13 +258,13 @@ The paper-accurate configuration (`configs/e1_ks_original.json`) is RED, at abou
 - Full tables: [`results/e1_sweep_table.md`](results/e1_sweep_table.md). Figures: [`results/e1_sweep_metrics.png`](results/e1_sweep_metrics.png), [`results/e1_sweep_statistics.png`](results/e1_sweep_statistics.png) and [`results/e1_sweep_rollouts.png`](results/e1_sweep_rollouts.png).
 
 **Why the gap: diagnostics.**
-- Every reduced model, the no-prior model included, is autoregressively unstable. The predicted-field amplitude grows about 1.3 % per step (RMS 1.33 at the start, about 5 by step 100; `LOG.md`, gap diagnosis, from `results/e1_gap_diagnostics.json`).
+- Every reduced model, the no-prior model included, is autoregressively unstable. The predicted-field amplitude grows about 1.3 % per step (RMS 1.33 at the start, about 5 by step 100; `results/e1_gap_diagnostics.json`).
 - Over the first 100 steps, every model does worse than predicting zero (MSE 1.81) or repeating the initial state (persistence, MSE 2.76). These two references are over the first 10 test trajectories; over all 30 they are 1.78 and 2.80. The authors' released full-size model stays bounded.
 - With the released loss, the gradient of the prior terms is 0.7–1.0 % of the gradient of the prediction loss, measured on one training batch at the checkpoint (`prior_pull` in `results/e1_gap_diagnostics.json`); the 2026-12-09 review measured 0.5–4 % across checkpoints, batches and priors. This is not the prior's share of the loss value, which is about 4 %. More importantly, the direction of that gradient does not carry the prior's shape (see "Prior coupling").
 - **The forecasters are undertrained.** On the validation trajectories (where the checkpoint is chosen), the no-prior models' best one-step error is 0.0053–0.0054. Repeating the current frame (persistence) gives 0.0086, and extrapolating linearly from the last two frames, with no training at all, gives 0.0002. The test trajectories give the same picture (persistence 0.0083, extrapolation 0.0002). Validation error was still falling at epoch 30 (by 2.5 % in the last epoch for seed 0), and the selected checkpoint is the last epoch in every run. In optimiser steps the reduced run is about 12 times shorter than the released one, with a model about 18 times smaller.
 - The learned one-step map amplifies perturbations: for the no-prior seed-0 model, the Koopman matrix has spectral radius 1.1 and the Jacobian of the full map at test states has spectral radius 1.4–1.6, with growth concentrated in the wavenumbers where KS itself is unstable (k ≈ 11–40). A plain least-squares linear map stays bounded (rollout MSE 2.3 over 100 steps). These figures come from the independent review (see Limitations).
 - So S1 compares undertrained, unstable predictors under a prior term whose expected gradient, averaged over minibatch order, carries no information about the prior's shape beyond overall scale. The differences between arms measure how fast rollouts blow up, not forecast skill. It does not test the paper's claim as stated.
-- **Undertraining checks (2026-12-08, no-prior model, seed 0, preliminary).** Three extra runs tested whether the instability is a budget effect or needs the paper's unitarity penalty on the Koopman matrix, with a decision rule fixed before launch (`LOG.md`, "Undertraining checks plan"). A rollout counts as bounded if its mean amplitude at step 500 is at most twice the data's (2.65). Results ([`results/e1_stability_checks.md`](results/e1_stability_checks.md), [figure](results/e1_stability_checks.png)):
+- **Undertraining checks (2026-12-08, no-prior model, seed 0, preliminary).** Three extra runs tested whether the instability is a budget effect or needs the paper's unitarity penalty on the Koopman matrix, with a decision rule fixed before launch (the flags in `utils/analyze_e1_stability.py`). A rollout counts as bounded if its mean amplitude at step 500 is at most twice the data's (2.65). Results ([`results/e1_stability_checks.md`](results/e1_stability_checks.md), [figure](results/e1_stability_checks.png)):
 
   | Run | Change from S1 no-prior | Test one-step MSE | Field MSE 1–100 (zero field 1.78) | Mean RMS at step 500 (data 1.32) |
   |---|---|---|---|---|
@@ -320,7 +327,7 @@ The random-direction control (same step norm) moves the same statistics by at mo
 
 ## Fair Baselines
 
-All values are **`partial` · `reduced-scope`** (E1 only, 3 seeds unless stated) and locally executed. The plan, matching rules and decision rule were written to `LOG.md` before the runs.
+All values are **`partial` · `reduced-scope`** (E1 only, 3 seeds unless stated) and locally executed. The plan, matching rules and decision rule were fixed before the runs.
 
 **What is compared, and why.**
 
@@ -396,7 +403,7 @@ No quantum or photonic advantage is claimed by this reproduction, and **successf
 - **Rejected alternatives.** A dual-rail 10-qubit emulation (20 modes, 10 photons, postselected) is a gate-level copy with no added value. Photon-number-resolving detection departs from the default without a reason from the paper. A photonic forecaster would test a different claim.
 - **Assumptions.** Indistinguishable photons, no loss, no detector noise, exact probabilities (no shots).
 
-Results (`partial` · `reduced-scope`; 3 seeds paired with sweep S1). The plan and its tolerances were written to `LOG.md` before the runs.
+Results (`partial` · `reduced-scope`; 3 seeds paired with sweep S1). The plan and its tolerances were fixed before the runs.
 
 | Check | Photonic prior (A1P) | QCBM prior (A1) | Outcome |
 |---|---|---|---|

@@ -1,5 +1,5 @@
 {
-  "description": "Undertraining check U2 (LOG.md, Undertraining checks plan, 2026-12-08): arm A0 (no prior) at the S1 budget (30 epochs, StepLR step 10) plus the paper's unitarity penalty ||K^T K - I||_F^2 with weight 1 (paper main-text loss; commented out in the released code). Everything else identical to e1_ks_classical.json. Single seed, preliminary.",
+  "description": "Undertraining check U2 (Undertraining checks plan, 2026-12-08): arm A0 (no prior) at the S1 budget (30 epochs, StepLR step 10) plus the paper's unitarity penalty ||K^T K - I||_F^2 with weight 1 (paper main-text loss; commented out in the released code). Everything else identical to e1_ks_classical.json. Single seed, preliminary.",
   "dataset": {
     "n_trajectories": 300,
     "split_fractions": [

@@ -1,6 +1,6 @@
 """MLP Koopman autoencoder for 1D KS (independent re-implementation of the released design).
 
-Matches the authors' ``KoopmanAE`` in ``lib/vae_base.py`` (LOG.md D10):
+Matches the authors' ``KoopmanAE`` in ``lib/vae_base.py``:
 
 * encoder: Linear layers ``[in, hidden, hidden, latent]`` with the nonlinearity
   after every layer except the last;
@@ -12,8 +12,8 @@ Matches the authors' ``KoopmanAE`` in ``lib/vae_base.py`` (LOG.md D10):
 * decoder: Linear layers ``[latent, hidden, hidden, in]``, nonlinearity between.
 
 With ``in=512, hidden=5120, latent=2048`` this has 87,054,848 parameters.
-The paper's unitarity penalty ``‖KᵀK − I‖²_F`` is not in the released loss
-(LOG.md D7). It is available here as ``unitary_penalty()`` and is used only when
+The paper's unitarity penalty ``‖KᵀK − I‖²_F`` is not in the released loss.
+It is available here as ``unitary_penalty()`` and is used only when
 ``loss.lambda_unitary > 0``.
 """
 

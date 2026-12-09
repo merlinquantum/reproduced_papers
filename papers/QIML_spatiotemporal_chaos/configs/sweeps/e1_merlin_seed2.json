@@ -1,6 +1,6 @@
 {
   "sweep_name": "e1_merlin_seed2",
-  "description": "Phase 4 amendment 2026-11-12 (LOG.md): second and last attempt of A1P seed 2, identical settings to configs/sweeps/e1_merlin.json. The first attempt in e1_merlin_20261110-155442 was killed at epoch 25/30 when the launching session ended.",
+  "description": "Phase 4 amendment 2026-11-12: second and last attempt of A1P seed 2, identical settings to configs/sweeps/e1_merlin.json. The first attempt in e1_merlin_20261110-155442 was killed at epoch 25/30 when the launching session ended.",
   "seeds": [
     2
   ],

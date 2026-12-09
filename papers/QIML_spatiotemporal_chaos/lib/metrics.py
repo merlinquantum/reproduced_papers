@@ -1,7 +1,7 @@
 """Autoregressive rollout evaluation for KS (metrics from the Fair Baseline Plan).
 
 The released code does not contain the computation behind the paper's
-percentages (LOG.md D14), so the metrics are defined here explicitly. All are
+percentages, so the metrics are defined here explicitly. All are
 computed per test trajectory over a rollout of ``horizon`` steps that starts
 from the ground-truth state ``u_{t_start-1}``:
 

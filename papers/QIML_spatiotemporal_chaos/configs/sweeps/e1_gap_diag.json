@@ -1,6 +1,6 @@
 {
   "sweep_name": "e1_gap_diag",
-  "description": "E1 gap diagnosis (LOG.md, Sweep S2 plan). Single seed, preliminary. D1 tests H1 (base-predictor instability vs training budget); D2-D4 test H2 (prior signal strength: paper-text V-fixed loss, released and 10x lambda) with an empirical-histogram control. Soft histogram estimated on 131,072 sampled predicted values per batch. No candidate is selected.",
+  "description": "E1 gap diagnosis (Sweep S2 plan). Single seed, preliminary. D1 tests H1 (base-predictor instability vs training budget); D2-D4 test H2 (prior signal strength: paper-text V-fixed loss, released and 10x lambda) with an empirical-histogram control. Soft histogram estimated on 131,072 sampled predicted values per batch. No candidate is selected.",
   "seeds": [
     0
   ],

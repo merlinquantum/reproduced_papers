@@ -13,7 +13,7 @@ For each run directory, reads ``config_snapshot.json``, ``metrics.json`` and
   Koopman matrix K, and the spectral radius of the Jacobian of the full
   one-step map at the first frame of the first five test trajectories.
 
-Predeclared flags (LOG.md, "Undertraining checks plan — 2026-12-08"):
+Predeclared flags ("Undertraining checks plan — 2026-12-08"):
 
 * ``bounded``: mean rollout RMS at step 500 <= 2 x data RMS;
 * ``beats_zero_field``: field MSE over steps 1-100 < zero-field MSE on the same

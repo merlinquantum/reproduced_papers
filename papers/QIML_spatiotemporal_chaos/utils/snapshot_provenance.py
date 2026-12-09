@@ -123,7 +123,7 @@ def main() -> None:
         "historical_runs_recorded": {
             "code": "commit bd0976559f98f9710419b79a9ce1d1f60205f4b5, dirty (folder untracked)",
             "data": "lib.data._file_fingerprint = sha256(file size + first MiB) only",
-            "code_hash_U1_U3_sweep": "207a8e1c8afdb989, recorded before and after the 2026-12-08 U1-U3 sweep only (sha256 of per-file sha256 of lib/, utils/, configs/ .py/.json and cli.json; LOG.md)",
+            "code_hash_U1_U3_sweep": "207a8e1c8afdb989, recorded before and after the 2026-12-08 U1-U3 sweep only (sha256 of per-file sha256 of lib/, utils/, configs/ .py/.json and cli.json)",
         },
     }
     review_common.write_json(snapshot, out)

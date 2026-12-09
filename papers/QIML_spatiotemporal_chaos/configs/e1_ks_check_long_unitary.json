@@ -1,5 +1,5 @@
 {
-  "description": "Undertraining check U3 (LOG.md, Undertraining checks plan, 2026-12-08): U1 (100 epochs, StepLR step 40) plus the unitarity penalty with weight 1. Everything else identical to e1_ks_classical.json. Single seed, preliminary.",
+  "description": "Undertraining check U3 (Undertraining checks plan, 2026-12-08): U1 (100 epochs, StepLR step 40) plus the unitarity penalty with weight 1. Everything else identical to e1_ks_classical.json. Single seed, preliminary.",
   "dataset": {
     "n_trajectories": 300,
     "split_fractions": [

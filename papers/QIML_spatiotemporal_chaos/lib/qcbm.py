@@ -1,7 +1,7 @@
 """Exact statevector quantum circuit Born machine (QCBM) for the Q-Prior.
 
 Circuit layout follows the authors' released generator
-(``script/QPRIOR_ks_final.py``; LOG.md D3), not the paper's text:
+(``script/QPRIOR_ks_final.py``), not the paper's text:
 
 * ``n_layers`` layers; each applies, on every qubit ``i``,
   ``RY(θ[l,0,i])`` then ``RZ(θ[l,1,i])`` then ``RX(θ[l,2,i])``, followed by a
@@ -15,7 +15,7 @@ Basis ordering: qubit 0 is the most significant bit of the bitstring index
 (PennyLane's wire order), so ``p`` is indexed like ``qml.probs``.
 
 The released training loss is ``Σ_x (p(x) − h(x))²`` against an empirical
-histogram ``h`` (called "MMD" in the code but kernel-free; LOG.md D2).
+histogram ``h`` (called "MMD" in the code but kernel-free).
 """
 
 from __future__ import annotations
@@ -120,7 +120,7 @@ class QCBM(torch.nn.Module):
         super().__init__()
         self.n_qubits = n_qubits
         self.n_layers = n_layers
-        # The released code uses torch.randn (N(0,1)); the paper states U[-π, π] (LOG.md D4).
+        # The released code uses torch.randn (N(0,1)); the paper states U[-π, π].
         self.params = torch.nn.Parameter(
             torch.randn(3 * n_qubits * n_layers, generator=generator, dtype=_REAL)
         )

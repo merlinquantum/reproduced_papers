@@ -1,6 +1,6 @@
 """Training loop for the Koopman predictor with optional prior regularisation.
 
-Objective per batch (released KS script, LOG.md D7/D8)::
+Objective per batch (released KS script)::
 
     L = MSE_sum(û_{t+1}, u_{t+1}) + MSE_sum(ψ(φ(u_t)), u_t)
         + λ_unitary ‖KᵀK − I‖²_F
@@ -72,7 +72,7 @@ def reachability_batch(train_loader: DataLoader, advance_loader: bool) -> torch.
     Drawing a batch with ``next(iter(train_loader))`` advances the loader's seeded
     shuffling generator. Up to 2026-12-09 this happened in prior arms only, so a
     prior arm and the no-prior arm with the same seed saw different minibatch
-    orders (LOG.md, "Data-order pairing fix"). With ``advance_loader=False`` the
+    orders. With ``advance_loader=False`` the
     generator state is restored, so the training loop then sees the same batch
     order as the no-prior arm, starting with the batch returned here.
 

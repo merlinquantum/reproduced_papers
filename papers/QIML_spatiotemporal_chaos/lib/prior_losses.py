@@ -1,6 +1,6 @@
 """Prior-regularisation terms that couple a prior over value bins to the predictor.
 
-Two formulations are implemented (Fair Baseline Plan, LOG.md D5/D6):
+Two formulations are implemented (Fair Baseline Plan):
 
 ``code`` (V-code) — the released ``script/train_q_KS.py`` term, reproduced
 line by line:

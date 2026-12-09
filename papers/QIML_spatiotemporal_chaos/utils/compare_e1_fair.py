@@ -1,4 +1,4 @@
-"""Generate the Phase 5 fair-comparison table for E1 (LOG.md, Phase 5 Comparison Plan).
+"""Generate the Phase 5 fair-comparison table for E1 (Phase 5 Comparison Plan).
 
 Systems, all at the reduced E1 scope with seeds 0-2 paired by seed:
 

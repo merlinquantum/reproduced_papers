@@ -1,6 +1,6 @@
 {
   "sweep_name": "e1_fair_gmm_diag",
-  "description": "Phase 5 (LOG.md, Phase 5 Comparison Plan 2026-11-12): DG3, Gaussian-mixture prior (240 params) with the paper-text V-fixed loss at lambda 1e4, soft histogram on 131,072 sampled values, seed 0. Preliminary; compared with D3, D4 and DP3. No candidate is selected.",
+  "description": "Phase 5 (Phase 5 Comparison Plan 2026-11-12): DG3, Gaussian-mixture prior (240 params) with the paper-text V-fixed loss at lambda 1e4, soft histogram on 131,072 sampled values, seed 0. Preliminary; compared with D3, D4 and DP3. No candidate is selected.",
   "seeds": [
     0
   ],
