@@ -118,7 +118,7 @@ The `p5_count_bayes` plan points at `outdir/sweeps/e4e5_fig3_entangled_20261208-
 
 Full paper budget (not run; about 17–21 CPU-h each): the `configs/*_original.json` configs.
 
-The notebook (`notebook.ipynb`) is the recommended entry point. It runs in about 3.5 minutes on one CPU and reads stored numbers only from `results/`. To execute it in a fresh kernel and record the execution evidence in `results/notebook_execution.{json,log}`:
+The notebook (`notebook.ipynb`) is the recommended entry point. It runs in about 3.5 minutes on a recent laptop CPU (about 21 minutes on a slower server CPU) and reads stored numbers only from `results/`. To execute it in a fresh kernel and record the execution evidence in `results/notebook_execution.{json,log}`:
 
 ```bash
 cd papers/QCS_quantum_sensing
