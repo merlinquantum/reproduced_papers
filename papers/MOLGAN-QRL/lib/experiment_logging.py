@@ -32,9 +32,7 @@ def configure_logging(
 
     path = Path(log_file)
     path.parent.mkdir(parents=True, exist_ok=True)
-    handlers: list[logging.Handler] = [
-        logging.FileHandler(path, encoding="utf-8")
-    ]
+    handlers: list[logging.Handler] = [logging.FileHandler(path, encoding="utf-8")]
     if console:
         handlers.append(logging.StreamHandler(sys.stderr))
     logging.Formatter.converter = time.gmtime

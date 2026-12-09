@@ -84,7 +84,9 @@ def train_and_evaluate(cfg, run_dir):
     seed = cfg.get("seed")
     framework = cfg.get("framework", "molgan")
     if framework not in ("molgan", "molgan_qrl"):
-        raise ValueError(f"Unknown framework: {framework!r}; use 'molgan' or 'molgan_qrl'")
+        raise ValueError(
+            f"Unknown framework: {framework!r}; use 'molgan' or 'molgan_qrl'"
+        )
     reward_backend = cfg.get("reward_backend", "pennylane")
     if reward_backend not in ("pennylane", "merlin", "classical_random"):
         raise ValueError(
@@ -123,7 +125,10 @@ def train_and_evaluate(cfg, run_dir):
     el.write_json(run_dir / "run_status.json", status)
     module_logger.info(
         "RUN_STARTED | run_id=%s | framework=%s | seed=%s | candidate=%s",
-        run_id, framework, seed, status["candidate"],
+        run_id,
+        framework,
+        seed,
+        status["candidate"],
     )
 
     try:
@@ -131,7 +136,9 @@ def train_and_evaluate(cfg, run_dir):
             torch.manual_seed(seed)
             np.random.seed(seed)
 
-        device = torch.device(cfg.get("device") or ("cuda" if torch.cuda.is_available() else "cpu"))
+        device = torch.device(
+            cfg.get("device") or ("cuda" if torch.cuda.is_available() else "cpu")
+        )
         module_logger.info("DEVICE | %s", device)
 
         data_root = paper_data_dir(cfg)
@@ -144,7 +151,9 @@ def train_and_evaluate(cfg, run_dir):
         m_dim = data.atom_num_types
         b_dim = data.bond_num_types
 
-        G = Generator(g_conv_dim, z_dim, data.vertexes, b_dim, m_dim, dropout).to(device)
+        G = Generator(g_conv_dim, z_dim, data.vertexes, b_dim, m_dim, dropout).to(
+            device
+        )
         D = Discriminator(d_conv_dim, m_dim, b_dim - 1, dropout_rate=dropout).to(device)
         if framework == "molgan_qrl":
             if reward_backend == "merlin":
@@ -157,9 +166,13 @@ def train_and_evaluate(cfg, run_dir):
                 # random projection, same input and readout contract.
                 V = RandomProjectionReward().to(device)
             else:
-                V = HybridModel(trainable=bool(cfg.get("vqc_trainable", False))).to(device)
+                V = HybridModel(trainable=bool(cfg.get("vqc_trainable", False))).to(
+                    device
+                )
         else:
-            V = Discriminator(d_conv_dim, m_dim, b_dim - 1, dropout_rate=dropout).to(device)
+            V = Discriminator(d_conv_dim, m_dim, b_dim - 1, dropout_rate=dropout).to(
+                device
+            )
 
         g_optimizer = torch.optim.RMSprop(G.parameters(), lr=cfg.get("g_lr", 1e-4))
         d_optimizer = torch.optim.RMSprop(D.parameters(), lr=cfg.get("d_lr", 1e-4))
@@ -178,8 +191,16 @@ def train_and_evaluate(cfg, run_dir):
             "TRAINING_STARTED | epochs=%d | steps_per_epoch=%d | batch_size=%d | n_critic=%d | "
             "lambda_wgan=%s | lambda_gp=%s | post_method=%s | reward_metric=%s | vqc_trainable=%s | "
             "reward_backend=%s",
-            num_epochs, num_steps, batch_size, n_critic, la, la_gp, post_method, metric,
-            cfg.get("vqc_trainable", False), reward_backend,
+            num_epochs,
+            num_steps,
+            batch_size,
+            n_critic,
+            la,
+            la_gp,
+            post_method,
+            metric,
+            cfg.get("vqc_trainable", False),
+            reward_backend,
         )
 
         start_time = time.time()
@@ -202,14 +223,20 @@ def train_and_evaluate(cfg, run_dir):
                 logits_real, _ = D(a_tensor, None, x_tensor)
 
                 edges_logits, nodes_logits = G(z)
-                (edges_hat, nodes_hat) = postprocess((edges_logits, nodes_logits), post_method)
+                (edges_hat, nodes_hat) = postprocess(
+                    (edges_logits, nodes_logits), post_method
+                )
                 logits_fake, _ = D(edges_hat, None, nodes_hat)
 
                 eps = torch.rand(logits_real.size(0), 1, 1, 1).to(device)
                 x_int0 = (eps * a_tensor + (1.0 - eps) * edges_hat).requires_grad_(True)
-                x_int1 = (eps.squeeze(-1) * x_tensor + (1.0 - eps.squeeze(-1)) * nodes_hat).requires_grad_(True)
+                x_int1 = (
+                    eps.squeeze(-1) * x_tensor + (1.0 - eps.squeeze(-1)) * nodes_hat
+                ).requires_grad_(True)
                 grad0, grad1 = D(x_int0, None, x_int1)
-                grad_penalty = gradient_penalty_fn(device, grad0, x_int0) + gradient_penalty_fn(device, grad1, x_int1)
+                grad_penalty = gradient_penalty_fn(
+                    device, grad0, x_int0
+                ) + gradient_penalty_fn(device, grad1, x_int1)
 
                 d_loss_real = torch.mean(logits_real)
                 d_loss_fake = torch.mean(logits_fake)
@@ -224,7 +251,9 @@ def train_and_evaluate(cfg, run_dir):
 
                 # 2. Generator and reward-network update.
                 edges_logits, nodes_logits = G(z)
-                (edges_hat, nodes_hat) = postprocess((edges_logits, nodes_logits), post_method)
+                (edges_hat, nodes_hat) = postprocess(
+                    (edges_logits, nodes_logits), post_method
+                )
                 logits_fake, _ = D(edges_hat, None, nodes_hat)
 
                 if framework == "molgan_qrl":
@@ -240,15 +269,21 @@ def train_and_evaluate(cfg, run_dir):
                     value_logit_real, _ = V(a_tensor, None, x_tensor, torch.sigmoid)
                     value_logit_fake, _ = V(edges_hat, None, nodes_hat, torch.sigmoid)
 
-                reward_r = torch.from_numpy(
-                    chemistry_reward(mols, data, metric, data_root)
-                ).to(device).float()
-                reward_f = _get_reward(data, nodes_hat, edges_hat, post_method, metric, data_root, device)
+                reward_r = (
+                    torch.from_numpy(chemistry_reward(mols, data, metric, data_root))
+                    .to(device)
+                    .float()
+                )
+                reward_f = _get_reward(
+                    data, nodes_hat, edges_hat, post_method, metric, data_root, device
+                )
 
                 loss_G = -logits_fake
                 # Original TF loss_V used squares; the official PyTorch port
                 # uses absolute values, and the paper's eq. 5 states L1.
-                loss_V = torch.abs(value_logit_real - reward_r) + torch.abs(value_logit_fake - reward_f)
+                loss_V = torch.abs(value_logit_real - reward_r) + torch.abs(
+                    value_logit_fake - reward_f
+                )
                 loss_RL = -value_logit_fake
 
                 loss_G = torch.mean(loss_G)
@@ -256,8 +291,10 @@ def train_and_evaluate(cfg, run_dir):
                 loss_RL = torch.mean(loss_RL)
 
                 alpha = torch.abs(loss_G.detach() / loss_RL.detach()).detach()
-                train_step_G = cur_la_step(la, epoch_i, num_epochs, cfg) * loss_G \
+                train_step_G = (
+                    cur_la_step(la, epoch_i, num_epochs, cfg) * loss_G
                     + (1 - cur_la_step(la, epoch_i, num_epochs, cfg)) * alpha * loss_RL
+                )
                 train_step_V = loss_V
 
                 if cur_step % n_critic == 0:
@@ -276,13 +313,18 @@ def train_and_evaluate(cfg, run_dir):
 
             module_logger.info(
                 "TRAIN_EPOCH_COMPLETED | epoch=%d/%d | loss_G=%.6f | loss_D=%.6f | loss_RL=%.6f | loss_V=%.6f",
-                epoch_i + 1, num_epochs,
-                float(np.mean(losses["l_G"])), float(np.mean(losses["l_D"])),
-                float(np.mean(losses["l_RL"])), float(np.mean(losses["l_V"])),
+                epoch_i + 1,
+                num_epochs,
+                float(np.mean(losses["l_G"])),
+                float(np.mean(losses["l_D"])),
+                float(np.mean(losses["l_RL"])),
+                float(np.mean(losses["l_V"])),
             )
 
         training_seconds = time.time() - start_time
-        module_logger.info("TRAINING_COMPLETED | wall_clock_seconds=%.1f", training_seconds)
+        module_logger.info(
+            "TRAINING_COMPLETED | wall_clock_seconds=%.1f", training_seconds
+        )
 
         # 3. Evaluation: generate the full validation-size sample set, as the
         # paper does (497 molecules for the 5k dataset, 13,317 for 130k).
@@ -301,7 +343,9 @@ def train_and_evaluate(cfg, run_dir):
         metrics = {
             "framework": framework,
             "reward_backend": reward_backend if framework == "molgan_qrl" else None,
-            "vqc_trainable": bool(cfg.get("vqc_trainable", False)) if framework == "molgan_qrl" else None,
+            "vqc_trainable": bool(cfg.get("vqc_trainable", False))
+            if framework == "molgan_qrl"
+            else None,
             "seed": seed,
             "n_generated": n_eval,
             "n_valid_molecules": len(m0["QED"]) if len(m0["QED"]) else 0,
@@ -318,13 +362,18 @@ def train_and_evaluate(cfg, run_dir):
         }
         module_logger.info(
             "EVALUATION_COMPLETED | split=generated-samples | validity=%.4f | uniqueness=%.4f | nvu=%d",
-            metrics["validity_percent"], metrics["uniqueness_percent"], metrics["nvu"],
+            metrics["validity_percent"],
+            metrics["uniqueness_percent"],
+            metrics["nvu"],
         )
         el.write_json(run_dir / "metrics.json", metrics)
         module_logger.info(
             "METRICS_WRITTEN | validity=%.4f | uniqueness=%.4f | novelty=%.4f | nvu=%d | qed=%.4f",
-            metrics["validity_percent"], metrics["uniqueness_percent"],
-            metrics["novelty_percent"], metrics["nvu"], metrics["qed"] or 0.0,
+            metrics["validity_percent"],
+            metrics["uniqueness_percent"],
+            metrics["novelty_percent"],
+            metrics["nvu"],
+            metrics["qed"] or 0.0,
         )
 
         status.update(status="COMPLETED", completed_at=el.utc_now())

@@ -27,11 +27,15 @@ class SparseMolecularDataset:
         with open(filename, "rb") as f:
             self.__dict__.update(pickle.load(f))
 
-        self.train_idx = np.random.choice(self.train_idx, int(len(self.train_idx) * subset), replace=False)
+        self.train_idx = np.random.choice(
+            self.train_idx, int(len(self.train_idx) * subset), replace=False
+        )
         self.validation_idx = np.random.choice(
             self.validation_idx, int(len(self.validation_idx) * subset), replace=False
         )
-        self.test_idx = np.random.choice(self.test_idx, int(len(self.test_idx) * subset), replace=False)
+        self.test_idx = np.random.choice(
+            self.test_idx, int(len(self.test_idx) * subset), replace=False
+        )
 
         self.train_count = len(self.train_idx)
         self.validation_count = len(self.validation_idx)
@@ -43,15 +47,27 @@ class SparseMolecularDataset:
         with open(filename, "wb") as f:
             pickle.dump(self.__dict__, f)
 
-    def generate(self, filename, add_h=False, filters=lambda x: True, size=None, validation=0.1, test=0.1):
+    def generate(
+        self,
+        filename,
+        add_h=False,
+        filters=lambda x: True,
+        size=None,
+        validation=0.1,
+        test=0.1,
+    ):
         from rdkit import Chem
 
         self.log(f"Extracting {filename}..")
 
         if filename.endswith(".sdf"):
-            self.data = list(filter(lambda x: x is not None, Chem.SDMolSupplier(filename)))
+            self.data = list(
+                filter(lambda x: x is not None, Chem.SDMolSupplier(filename))
+            )
         elif filename.endswith(".smi"):
-            self.data = [Chem.MolFromSmiles(line) for line in open(filename).readlines()]
+            self.data = [
+                Chem.MolFromSmiles(line) for line in open(filename).readlines()
+            ]
 
         self.data = list(map(Chem.AddHs, self.data)) if add_h else self.data
         self.data = list(filter(filters, self.data))
@@ -77,7 +93,11 @@ class SparseMolecularDataset:
         self._generate_train_validation_test(validation, test)
         logger.info(
             "DATASET_GENERATED | file=%s | molecules=%d | vertexes=%d | atom_types=%d | bond_types=%d",
-            filename, len(self.data), self.vertexes, self.atom_num_types, self.bond_num_types,
+            filename,
+            len(self.data),
+            self.vertexes,
+            self.atom_num_types,
+            self.bond_num_types,
         )
         return n_source
 
@@ -85,26 +105,36 @@ class SparseMolecularDataset:
         from rdkit import Chem
 
         self.log("Creating atoms encoder and decoder..")
-        atom_labels = sorted({atom.GetAtomicNum() for mol in self.data for atom in mol.GetAtoms()} | {0})
+        atom_labels = sorted(
+            {atom.GetAtomicNum() for mol in self.data for atom in mol.GetAtoms()} | {0}
+        )
         self.atom_encoder_m = {label: i for i, label in enumerate(atom_labels)}
         self.atom_decoder_m = dict(enumerate(atom_labels))
         self.atom_num_types = len(atom_labels)
-        self.log(f"Created atoms encoder and decoder with {self.atom_num_types} atom types and 1 PAD symbol!")
+        self.log(
+            f"Created atoms encoder and decoder with {self.atom_num_types} atom types and 1 PAD symbol!"
+        )
 
         self.log("Creating bonds encoder and decoder..")
-        bond_labels = [Chem.rdchem.BondType.ZERO] + sorted({bond.GetBondType() for mol in self.data for bond in mol.GetBonds()})
+        bond_labels = [Chem.rdchem.BondType.ZERO] + sorted(
+            {bond.GetBondType() for mol in self.data for bond in mol.GetBonds()}
+        )
 
         self.bond_encoder_m = {label: i for i, label in enumerate(bond_labels)}
         self.bond_decoder_m = dict(enumerate(bond_labels))
         self.bond_num_types = len(bond_labels)
-        self.log(f"Created bonds encoder and decoder with {self.bond_num_types} bond types and 1 PAD symbol!")
+        self.log(
+            f"Created bonds encoder and decoder with {self.bond_num_types} bond types and 1 PAD symbol!"
+        )
 
         self.log("Creating SMILES encoder and decoder..")
         smiles_labels = ["E", *{c for mol in self.data for c in Chem.MolToSmiles(mol)}]
         self.smiles_encoder_m = {label: i for i, label in enumerate(smiles_labels)}
         self.smiles_decoder_m = dict(enumerate(smiles_labels))
         self.smiles_num_types = len(smiles_labels)
-        self.log(f"Created SMILES encoder and decoder with {self.smiles_num_types} types and 1 PAD symbol!")
+        self.log(
+            f"Created SMILES encoder and decoder with {self.smiles_num_types} types and 1 PAD symbol!"
+        )
 
     def _generate_AX(self):
         from rdkit import Chem
@@ -143,7 +173,9 @@ class SparseMolecularDataset:
                 data_Lv.append(Lv)
 
         self.log(date=False)
-        self.log(f"Created {len(data)} features and adjacency matrices out of {len(self.data)} molecules!")
+        self.log(
+            f"Created {len(data)} features and adjacency matrices out of {len(self.data)} molecules!"
+        )
 
         self.data = data
         self.smiles = smiles
@@ -162,7 +194,10 @@ class SparseMolecularDataset:
 
         A = np.zeros(shape=(max_length, max_length), dtype=np.int32)
 
-        begin, end = [b.GetBeginAtomIdx() for b in mol.GetBonds()], [b.GetEndAtomIdx() for b in mol.GetBonds()]
+        begin, end = (
+            [b.GetBeginAtomIdx() for b in mol.GetBonds()],
+            [b.GetEndAtomIdx() for b in mol.GetBonds()],
+        )
         bond_type = [self.bond_encoder_m[b.GetBondType()] for b in mol.GetBonds()]
 
         A[begin, end] = bond_type
@@ -185,7 +220,9 @@ class SparseMolecularDataset:
     def _genS(self, mol, max_length=None):
         from rdkit import Chem
 
-        max_length = max_length if max_length is not None else len(Chem.MolToSmiles(mol))
+        max_length = (
+            max_length if max_length is not None else len(Chem.MolToSmiles(mol))
+        )
 
         return np.array(
             [self.smiles_encoder_m[c] for c in Chem.MolToSmiles(mol)]
@@ -217,7 +254,9 @@ class SparseMolecularDataset:
             dtype=np.int32,
         )
 
-        return np.vstack((features, np.zeros((max_length - features.shape[0], features.shape[1]))))
+        return np.vstack(
+            (features, np.zeros((max_length - features.shape[0], features.shape[1])))
+        )
 
     def matrices2mol(self, node_labels, edge_labels, strict=False):
         from rdkit import Chem
@@ -229,7 +268,9 @@ class SparseMolecularDataset:
 
         for start, end in zip(*np.nonzero(edge_labels)):
             if start > end:
-                mol.AddBond(int(start), int(end), self.bond_decoder_m[edge_labels[start, end]])
+                mol.AddBond(
+                    int(start), int(end), self.bond_decoder_m[edge_labels[start, end]]
+                )
 
         if strict:
             try:
@@ -242,7 +283,9 @@ class SparseMolecularDataset:
     def seq2mol(self, seq, strict=False):
         from rdkit import Chem
 
-        mol = Chem.MolFromSmiles("".join([self.smiles_decoder_m[e] for e in seq if e != 0]))
+        mol = Chem.MolFromSmiles(
+            "".join([self.smiles_decoder_m[e] for e in seq if e != 0])
+        )
 
         if strict:
             try:
@@ -318,7 +361,10 @@ class SparseMolecularDataset:
 
     def next_train_batch(self, batch_size=None):
         out = self._next_batch(
-            counter=self.train_counter, count=self.train_count, idx=self.train_idx, batch_size=batch_size
+            counter=self.train_counter,
+            count=self.train_count,
+            idx=self.train_idx,
+            batch_size=batch_size,
         )
         self.train_counter = out[0]
 
@@ -337,7 +383,10 @@ class SparseMolecularDataset:
 
     def next_test_batch(self, batch_size=None):
         out = self._next_batch(
-            counter=self.test_counter, count=self.test_count, idx=self.test_idx, batch_size=batch_size
+            counter=self.test_counter,
+            count=self.test_count,
+            idx=self.test_idx,
+            batch_size=batch_size,
         )
         self.test_counter = out[0]
 
@@ -345,7 +394,11 @@ class SparseMolecularDataset:
 
     @staticmethod
     def log(msg="", date=True):
-        print(str(datetime.now().strftime("%Y-%m-%d %H:%M:%S")) + " " + str(msg) if date else str(msg))
+        print(
+            str(datetime.now().strftime("%Y-%m-%d %H:%M:%S")) + " " + str(msg)
+            if date
+            else str(msg)
+        )
 
     def __len__(self):
         return self.__len
@@ -391,7 +444,14 @@ def build_dataloader(cfg, split="train"):
     dataset.load(str(filename), subset=float(cfg.get("data_subset", 1.0)))
     logger.info(
         "DATASET_READY | file=%s | split=%s | total=%d | train=%d | validation=%d | test=%d | vertexes=%d | atom_types=%d | bond_types=%d",
-        filename, split, len(dataset), dataset.train_count, dataset.validation_count,
-        dataset.test_count, dataset.vertexes, dataset.atom_num_types, dataset.bond_num_types,
+        filename,
+        split,
+        len(dataset),
+        dataset.train_count,
+        dataset.validation_count,
+        dataset.test_count,
+        dataset.vertexes,
+        dataset.atom_num_types,
+        dataset.bond_num_types,
     )
     return dataset

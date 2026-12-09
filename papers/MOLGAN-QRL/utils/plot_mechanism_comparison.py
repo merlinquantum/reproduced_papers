@@ -21,7 +21,9 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 def load(run_dir: str) -> dict:
     metrics = json.loads((Path(run_dir) / "metrics.json").read_text(encoding="utf-8"))
-    config = json.loads((Path(run_dir) / "config_snapshot.json").read_text(encoding="utf-8"))
+    config = json.loads(
+        (Path(run_dir) / "config_snapshot.json").read_text(encoding="utf-8")
+    )
     n = metrics.get("n_generated") or metrics.get("n_valid_molecules") or 0
     return {
         "seed": config["seed"],
@@ -43,10 +45,20 @@ def main() -> None:
         data.append(sorted((load(r) for r in runs.split(",")), key=lambda r: r["seed"]))
 
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), constrained_layout=True)
-    for ax, key, ylabel in ((axes[0], "val", "validity %"), (axes[1], "nvu", "NVU (distinct valid, recomputed)")):
+    for ax, key, ylabel in (
+        (axes[0], "val", "validity %"),
+        (axes[1], "nvu", "NVU (distinct valid, recomputed)"),
+    ):
         for i, runs in enumerate(data):
             xs = [i + (s["seed"] - 2) * 0.12 for s in runs]
-            ax.scatter(xs, [s[key] for s in runs], s=28, alpha=0.75, label=f"seed {runs[0]['seed']}-{runs[-1]['seed']}" if i == 0 else None, color=f"C{i}")
+            ax.scatter(
+                xs,
+                [s[key] for s in runs],
+                s=28,
+                alpha=0.75,
+                label=f"seed {runs[0]['seed']}-{runs[-1]['seed']}" if i == 0 else None,
+                color=f"C{i}",
+            )
             mean = sum(s[key] for s in runs) / len(runs)
             ax.hlines(mean, i - 0.22, i + 0.22, color=f"C{i}", linewidth=2)
         ax.set_xticks(range(len(labels)))
@@ -55,7 +67,10 @@ def main() -> None:
         ax.grid(axis="y", alpha=0.3)
     axes[0].set_title("Validity per seed (mean bar)")
     axes[1].set_title("NVU per seed (mean bar)")
-    fig.suptitle("Phase 5 mechanism comparison: reward substrates, seeds 1/2/3, 50 epochs (partial, V2)", fontsize=10)
+    fig.suptitle(
+        "Phase 5 mechanism comparison: reward substrates, seeds 1/2/3, 50 epochs (partial, V2)",
+        fontsize=10,
+    )
     fig.savefig(args.output, dpi=160)
     print(f"saved {args.output}")
 

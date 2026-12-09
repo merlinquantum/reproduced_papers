@@ -75,11 +75,17 @@ def test_input_truncation_matches_released_code(node_batch):
 def test_construction_is_seed_dependent_and_reproducible():
     """Experiment seeds must give independent photonic circuits (runner seeds torch)."""
     torch.manual_seed(0)
-    params_a = [p.detach().clone() for p in MerLinRewardModel(trainable=True).parameters()]
+    params_a = [
+        p.detach().clone() for p in MerLinRewardModel(trainable=True).parameters()
+    ]
     torch.manual_seed(1)
-    params_b = [p.detach().clone() for p in MerLinRewardModel(trainable=True).parameters()]
+    params_b = [
+        p.detach().clone() for p in MerLinRewardModel(trainable=True).parameters()
+    ]
     torch.manual_seed(0)
-    params_c = [p.detach().clone() for p in MerLinRewardModel(trainable=True).parameters()]
+    params_c = [
+        p.detach().clone() for p in MerLinRewardModel(trainable=True).parameters()
+    ]
     assert any(not torch.equal(a, b) for a, b in zip(params_a, params_b))
     assert all(torch.equal(a, c) for a, c in zip(params_a, params_c))
 

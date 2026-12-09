@@ -49,7 +49,9 @@ class QuantumLayer(nn.Module):
         self.trainable = trainable
         # Weights layout follows the official code: (layers, wires, 3 angles),
         # the shape PennyLane's StronglyEntanglingLayers template expects.
-        self.weights = nn.Parameter(torch.randn(N_LAYERS, N_QUBITS, 3), requires_grad=trainable)
+        self.weights = nn.Parameter(
+            torch.randn(N_LAYERS, N_QUBITS, 3), requires_grad=trainable
+        )
 
         if trainable:
             dev = qml.device("default.qubit", wires=N_QUBITS)
@@ -75,7 +77,9 @@ class QuantumLayer(nn.Module):
         device = x.device
         results = []
         for input_tensor in x.cpu():
-            detached_input = input_tensor.clone().detach().requires_grad_(False).to(torch.float64)
+            detached_input = (
+                input_tensor.clone().detach().requires_grad_(False).to(torch.float64)
+            )
             # The released code flattens the node matrix and keeps only the
             # first 9 values, one per qubit.
             if len(detached_input.shape) != 1 or detached_input.shape[0] != N_QUBITS:
@@ -84,7 +88,9 @@ class QuantumLayer(nn.Module):
                 weights_arg = self.weights.to(torch.float64).cpu()
                 quantum_output = self.qnode(detached_input, weights_arg)
                 results.append(
-                    torch.stack(quantum_output) if not isinstance(quantum_output, torch.Tensor) else quantum_output
+                    torch.stack(quantum_output)
+                    if not isinstance(quantum_output, torch.Tensor)
+                    else quantum_output
                 )
                 continue
 

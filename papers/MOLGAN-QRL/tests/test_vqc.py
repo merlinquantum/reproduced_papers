@@ -30,7 +30,9 @@ def test_as_released_vqc_weights_receive_no_gradients(node_batch):
     loss.backward()
     for name, param in model.named_parameters():
         if name.startswith("quantum_layer"):
-            assert param.grad is None, f"VQC parameter {name} must stay frozen in released semantics"
+            assert param.grad is None, (
+                f"VQC parameter {name} must stay frozen in released semantics"
+            )
         else:
             assert param.grad is not None, f"Readout {name} must receive gradients"
 

@@ -56,7 +56,10 @@ def load_run(run_dir: str) -> dict:
 
 def main(argv: list[str]) -> int:
     if len(argv) < 2:
-        print("usage: build_comparison.py label=run_dir [label=run_dir ...]", file=sys.stderr)
+        print(
+            "usage: build_comparison.py label=run_dir [label=run_dir ...]",
+            file=sys.stderr,
+        )
         return 2
     systems: dict[str, list[dict]] = defaultdict(list)
     for arg in argv[1:]:
@@ -66,7 +69,9 @@ def main(argv: list[str]) -> int:
             return 2
         systems[label].append(load_run(run_dir))
 
-    print("| System | Role | Seeds | validity % (mean ± std) | uniqueness % (mean ± std) | NVU recomputed (mean ± std) | NVU runtime | QED (mean) | Wall-clock/run |")
+    print(
+        "| System | Role | Seeds | validity % (mean ± std) | uniqueness % (mean ± std) | NVU recomputed (mean ± std) | NVU runtime | QED (mean) | Wall-clock/run |"
+    )
     print("|---|---|---|---|---|---|---|---|---|")
     for label, runs in systems.items():
         seeds = sorted(r["seed"] for r in runs)
@@ -75,10 +80,12 @@ def main(argv: list[str]) -> int:
         vals = [r["val"] for r in runs]
         uniqs = [r["uniq"] for r in runs]
         nvus = [r["nvu_recomputed"] for r in runs]
-        nvu_runtime = "/".join(str(r["nvu"]) for r in sorted(runs, key=lambda r: r["seed"]))
+        nvu_runtime = "/".join(
+            str(r["nvu"]) for r in sorted(runs, key=lambda r: r["seed"])
+        )
         qeds = [r["qed"] for r in runs if r["qed"] is not None]
         walls = [r["train_s"] / 60 for r in runs if r["train_s"]]
-        std = lambda xs: (st.stdev(xs) if len(xs) > 1 else 0.0)  # noqa: E731
+        std = lambda xs: st.stdev(xs) if len(xs) > 1 else 0.0  # noqa: E731
         qed_cell = f"{st.mean(qeds):.3f}" if qeds else "—"
         wall_cell = f"{st.mean(walls):.1f} min" if walls else "—"
         role = f"{runs[0]['framework']}/{runs[0]['reward_backend']}/trainable={runs[0]['vqc_trainable']}/{runs[0]['epochs']}ep"
@@ -91,7 +98,8 @@ def main(argv: list[str]) -> int:
             f"| {qed_cell} | {wall_cell} |"
         )
         per_seed = ", ".join(
-            f"s{r['seed']}: {r['val']:.1f}/{r['uniq']:.1f}/{r['nvu_recomputed']:.1f}" for r in sorted(runs, key=lambda r: r["seed"])
+            f"s{r['seed']}: {r['val']:.1f}/{r['uniq']:.1f}/{r['nvu_recomputed']:.1f}"
+            for r in sorted(runs, key=lambda r: r["seed"])
         )
         print(f"  - per-seed (val/uniq/NVU recomputed): {per_seed}")
     return 0

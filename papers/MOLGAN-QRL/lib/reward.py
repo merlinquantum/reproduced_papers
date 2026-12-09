@@ -48,7 +48,11 @@ def _load_score_models(data_root):
     with gzip.open(np_path, "rb") as fh:
         _NP_MODEL = pickle.load(fh, encoding="latin1")
     _MODELS_PATH = str(data_root)
-    logger.info("SCORE_MODELS_LOADED | sa_entries=%d | np_type=%s", len(_SA_MODEL), type(_NP_MODEL).__name__)
+    logger.info(
+        "SCORE_MODELS_LOADED | sa_entries=%d | np_type=%s",
+        len(_SA_MODEL),
+        type(_NP_MODEL).__name__,
+    )
 
 
 class MolecularMetrics:
@@ -78,7 +82,9 @@ class MolecularMetrics:
 
     @staticmethod
     def valid_scores(mols):
-        return np.array([MolecularMetrics.valid_lambda_special(x) for x in mols], dtype=np.float32)
+        return np.array(
+            [MolecularMetrics.valid_lambda_special(x) for x in mols], dtype=np.float32
+        )
 
     @staticmethod
     def valid_filter(mols):
@@ -88,7 +94,9 @@ class MolecularMetrics:
 
     @staticmethod
     def valid_total_score(mols):
-        return np.array([MolecularMetrics.valid_lambda(x) for x in mols], dtype=np.float32).mean()
+        return np.array(
+            [MolecularMetrics.valid_lambda(x) for x in mols], dtype=np.float32
+        ).mean()
 
     @staticmethod
     def novel_scores(mols, data):
@@ -96,7 +104,8 @@ class MolecularMetrics:
 
         return np.array(
             [
-                MolecularMetrics.valid_lambda(x) and Chem.MolToSmiles(x) not in data.smiles
+                MolecularMetrics.valid_lambda(x)
+                and Chem.MolToSmiles(x) not in data.smiles
                 for x in mols
             ]
         )
@@ -106,7 +115,13 @@ class MolecularMetrics:
         from rdkit import Chem
 
         return list(
-            filter(lambda x: MolecularMetrics.valid_lambda(x) and Chem.MolToSmiles(x) not in data.smiles, mols)
+            filter(
+                lambda x: (
+                    MolecularMetrics.valid_lambda(x)
+                    and Chem.MolToSmiles(x) not in data.smiles
+                ),
+                mols,
+            )
         )
 
     @staticmethod
@@ -122,9 +137,16 @@ class MolecularMetrics:
     def unique_scores(mols):
         from rdkit import Chem
 
-        smiles = [Chem.MolToSmiles(x) if MolecularMetrics.valid_lambda(x) else "" for x in mols]
+        smiles = [
+            Chem.MolToSmiles(x) if MolecularMetrics.valid_lambda(x) else ""
+            for x in mols
+        ]
         return np.clip(
-            0.75 + np.array([1 / smiles.count(x) if x != "" else 0 for x in smiles], dtype=np.float32),
+            0.75
+            + np.array(
+                [1 / smiles.count(x) if x != "" else 0 for x in smiles],
+                dtype=np.float32,
+            ),
             0,
             1,
         )
@@ -145,7 +167,9 @@ class MolecularMetrics:
         scores = [
             sum(
                 _NP_MODEL.get(bit, 0)
-                for bit in Chem.rdMolDescriptors.GetMorganFingerprint(mol, 2).GetNonzeroElements()
+                for bit in Chem.rdMolDescriptors.GetMorganFingerprint(
+                    mol, 2
+                ).GetNonzeroElements()
             )
             / float(mol.GetNumAtoms())
             if mol is not None
@@ -166,7 +190,9 @@ class MolecularMetrics:
         ]
 
         scores = np.array([-4 if x is None else x for x in scores])
-        scores = np.clip(MolecularMetrics.remap(scores, -3, 1), 0.0, 1.0) if norm else scores
+        scores = (
+            np.clip(MolecularMetrics.remap(scores, -3, 1), 0.0, 1.0) if norm else scores
+        )
 
         return scores
 
@@ -178,7 +204,9 @@ class MolecularMetrics:
             [
                 0 if x is None else x
                 for x in [
-                    MolecularMetrics._avoid_sanitization_error(lambda mol=mol: QED.qed(mol))
+                    MolecularMetrics._avoid_sanitization_error(
+                        lambda mol=mol: QED.qed(mol)
+                    )
                     if mol is not None
                     else None
                     for mol in mols
@@ -192,14 +220,21 @@ class MolecularMetrics:
 
         scores = [
             MolecularMetrics._avoid_sanitization_error(
-                lambda mol=mol: Crippen.MolLogP(mol) / (mol.GetNumAtoms() if mol.GetNumAtoms() else 1)
+                lambda mol=mol: (
+                    Crippen.MolLogP(mol)
+                    / (mol.GetNumAtoms() if mol.GetNumAtoms() else 1)
+                )
             )
             if mol is not None
             else None
             for mol in mols
         ]
         scores = np.array([-3 if x is None else x for x in scores])
-        scores = np.clip(MolecularMetrics.remap(scores, -0.4, -2.6), 0.0, 1.0) if norm else scores
+        scores = (
+            np.clip(MolecularMetrics.remap(scores, -0.4, -2.6), 0.0, 1.0)
+            if norm
+            else scores
+        )
 
         return scores
 
@@ -240,7 +275,14 @@ class MolecularMetrics:
         if nMacrocycles > 0:
             macrocyclePenalty = math.log10(2)
 
-        score2 = 0.0 - sizePenalty - stereoPenalty - spiroPenalty - bridgePenalty - macrocyclePenalty
+        score2 = (
+            0.0
+            - sizePenalty
+            - stereoPenalty
+            - spiroPenalty
+            - bridgePenalty
+            - macrocyclePenalty
+        )
 
         # correction for the fingerprint density, added in SA version 1.1
         score3 = 0.0
@@ -265,9 +307,16 @@ class MolecularMetrics:
 
     @staticmethod
     def synthetic_accessibility_score_scores(mols, norm=False):
-        scores = [MolecularMetrics._compute_SAS(mol) if mol is not None else None for mol in mols]
+        scores = [
+            MolecularMetrics._compute_SAS(mol) if mol is not None else None
+            for mol in mols
+        ]
         scores = np.array([10 if x is None else x for x in scores])
-        scores = np.clip(MolecularMetrics.remap(scores, 5, 1.5), 0.0, 1.0) if norm else scores
+        scores = (
+            np.clip(MolecularMetrics.remap(scores, 5, 1.5), 0.0, 1.0)
+            if norm
+            else scores
+        )
 
         return scores
 
@@ -277,7 +326,8 @@ class MolecularMetrics:
 
         rand_mols = np.random.choice(data.data, 100)
         fps = [
-            Chem.rdMolDescriptors.GetMorganFingerprintAsBitVect(mol, 4, nBits=2048) for mol in rand_mols
+            Chem.rdMolDescriptors.GetMorganFingerprintAsBitVect(mol, 4, nBits=2048)
+            for mol in rand_mols
         ]
 
         scores = np.array(
@@ -294,7 +344,9 @@ class MolecularMetrics:
     def _compute_diversity(mol, fps):
         from rdkit import Chem, DataStructs
 
-        ref_fps = Chem.rdMolDescriptors.GetMorganFingerprintAsBitVect(mol, 4, nBits=2048)
+        ref_fps = Chem.rdMolDescriptors.GetMorganFingerprintAsBitVect(
+            mol, 4, nBits=2048
+        )
         dist = DataStructs.BulkTanimotoSimilarity(ref_fps, fps, returnDistance=True)
         score = np.mean(dist)
         return score
@@ -303,7 +355,11 @@ class MolecularMetrics:
     def drugcandidate_scores(mols, data):
         scores = (
             MolecularMetrics.constant_bump(
-                MolecularMetrics.water_octanol_partition_coefficient_scores(mols, norm=True), 0.210, 0.945
+                MolecularMetrics.water_octanol_partition_coefficient_scores(
+                    mols, norm=True
+                ),
+                0.210,
+                0.945,
             )
             + MolecularMetrics.synthetic_accessibility_score_scores(mols, norm=True)
             + MolecularMetrics.novel_scores(mols, data)
@@ -332,11 +388,15 @@ def reward(mols, data, metric, data_root):
         if m == "np":
             rr *= MolecularMetrics.natural_product_scores(mols, norm=True)
         elif m == "logp":
-            rr *= MolecularMetrics.water_octanol_partition_coefficient_scores(mols, norm=True)
+            rr *= MolecularMetrics.water_octanol_partition_coefficient_scores(
+                mols, norm=True
+            )
         elif m == "sas":
             rr *= MolecularMetrics.synthetic_accessibility_score_scores(mols, norm=True)
         elif m == "qed":
-            rr *= MolecularMetrics.quantitative_estimation_druglikeness_scores(mols, norm=True)
+            rr *= MolecularMetrics.quantitative_estimation_druglikeness_scores(
+                mols, norm=True
+            )
         elif m == "novelty":
             rr *= MolecularMetrics.novel_scores(mols, data)
         elif m == "dc":
@@ -362,8 +422,12 @@ def all_scores(mols, data, norm=False, data_root=None):
         for k, v in {
             "NP": MolecularMetrics.natural_product_scores(mols, norm=norm),
             "QED": MolecularMetrics.quantitative_estimation_druglikeness_scores(mols),
-            "Solute": MolecularMetrics.water_octanol_partition_coefficient_scores(mols, norm=norm),
-            "SA": MolecularMetrics.synthetic_accessibility_score_scores(mols, norm=norm),
+            "Solute": MolecularMetrics.water_octanol_partition_coefficient_scores(
+                mols, norm=norm
+            ),
+            "SA": MolecularMetrics.synthetic_accessibility_score_scores(
+                mols, norm=norm
+            ),
             "diverse": MolecularMetrics.diversity_scores(mols, data),
             "drugcand": MolecularMetrics.drugcandidate_scores(mols, data),
         }.items()

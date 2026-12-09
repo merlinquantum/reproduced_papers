@@ -19,7 +19,9 @@ def generator():
 
 @pytest.fixture
 def discriminator():
-    return Discriminator(([[128, 64], 128, [128, 64]]), N_ATOMS, N_BONDS - 1, dropout_rate=0.0)
+    return Discriminator(
+        ([[128, 64], 128, [128, 64]]), N_ATOMS, N_BONDS - 1, dropout_rate=0.0
+    )
 
 
 def test_generator_output_shapes(generator):
@@ -62,7 +64,7 @@ def test_postprocess_softmax():
 def test_gradient_penalty():
     device = torch.device("cpu")
     x = torch.randn(4, 6, requires_grad=True)
-    y = (x ** 2).sum(dim=1)
+    y = (x**2).sum(dim=1)
     gp = gradient_penalty_fn(device, y, x)
     assert gp.ndim == 0
     assert torch.isfinite(gp)

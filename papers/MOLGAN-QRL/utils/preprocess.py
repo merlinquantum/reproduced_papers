@@ -67,7 +67,9 @@ def sdf_subset(args) -> None:
             canon = Chem.MolToSmiles(mol) if mol is not None else None
             if canon in canon_to_id:
                 wanted_ids.add(canon_to_id[canon])
-        print(f"resolved {len(wanted_ids)} of {len(wanted)} wanted molecules to gdb ids")
+        print(
+            f"resolved {len(wanted_ids)} of {len(wanted)} wanted molecules to gdb ids"
+        )
 
     if wanted_ids is None:
         # No ids file: fall back to canonical-SMILES matching (incomplete for
@@ -116,11 +118,18 @@ def main() -> int:
     p1.set_defaults(func=from_smi)
 
     p2 = sub.add_parser(
-        "sdf-subset", help="Extract a gdb9.sdf subset matching a .smi list and build its sparse dataset"
+        "sdf-subset",
+        help="Extract a gdb9.sdf subset matching a .smi list and build its sparse dataset",
     )
     p2.add_argument("source", help="Path to gdb9.sdf")
-    p2.add_argument("smi_list", help="Path to the .smi file listing the wanted molecules")
-    p2.add_argument("--ids", default=None, help="Optional .smi file mapping SMILES to gdb ids ('<smiles> <gdb_N>')")
+    p2.add_argument(
+        "smi_list", help="Path to the .smi file listing the wanted molecules"
+    )
+    p2.add_argument(
+        "--ids",
+        default=None,
+        help="Optional .smi file mapping SMILES to gdb ids ('<smiles> <gdb_N>')",
+    )
     p2.add_argument("--outdir", default=".", help="Output directory")
     p2.set_defaults(func=sdf_subset)
 

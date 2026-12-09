@@ -14,7 +14,9 @@ from rdkit import Chem  # noqa: E402
 def mols():
     # "not_a_molecule" fails RDKit parsing and yields None, as generated
     # invalid molecules do; passing None itself raises in modern rdkit.
-    return [Chem.MolFromSmiles(s) for s in ["CCO", "c1ccccc1", "CCO", "not_a_molecule", ""]]
+    return [
+        Chem.MolFromSmiles(s) for s in ["CCO", "c1ccccc1", "CCO", "not_a_molecule", ""]
+    ]
 
 
 def test_valid_scores(mols):

@@ -43,8 +43,15 @@ def nvu_paper(m):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--molgan-reduced", nargs="+", default=[], help="MolGAN 3-seed reduced run dirs")
-    ap.add_argument("--qrl-reduced", nargs="+", default=[], help="MolGAN-QRL 3-seed reduced run dirs")
+    ap.add_argument(
+        "--molgan-reduced", nargs="+", default=[], help="MolGAN 3-seed reduced run dirs"
+    )
+    ap.add_argument(
+        "--qrl-reduced",
+        nargs="+",
+        default=[],
+        help="MolGAN-QRL 3-seed reduced run dirs",
+    )
     ap.add_argument(
         "--original",
         action="append",
@@ -67,20 +74,31 @@ def main():
     labels = ("validity %", "uniqueness %", "NVU")
     width = 0.35
     xs = range(len(metrics))
-    for offset, group, name in ((-width / 2, molgan, "MolGAN"), (width / 2, qrl, "MolGAN-QRL")):
+    for offset, group, name in (
+        (-width / 2, molgan, "MolGAN"),
+        (width / 2, qrl, "MolGAN-QRL"),
+    ):
         for mi, key in enumerate(metrics):
             vals = [nvu_paper(m) if key == "nvu_paper" else m[key] for m in group]
-            ax.bar(mi + offset, [sum(vals) / len(vals)] if vals else [0],
-                   width, capsize=3,
-                   color="#4C72B0" if name == "MolGAN" else "#DD8452",
-                   label=name if mi == 0 else None)
+            ax.bar(
+                mi + offset,
+                [sum(vals) / len(vals)] if vals else [0],
+                width,
+                capsize=3,
+                color="#4C72B0" if name == "MolGAN" else "#DD8452",
+                label=name if mi == 0 else None,
+            )
             # spread across seeds
             if vals:
-                ax.scatter([mi + offset] * len(vals), vals, color="black", s=14, zorder=3)
+                ax.scatter(
+                    [mi + offset] * len(vals), vals, color="black", s=14, zorder=3
+                )
     ax.set_xticks(list(xs))
     ax.set_xticklabels(labels)
     ax.set_yscale("symlog", linthresh=1)
-    ax.set_title("Reduced 3-seed pairs, 50 epochs (partial, V2)\nmarkers = individual seeds")
+    ax.set_title(
+        "Reduced 3-seed pairs, 50 epochs (partial, V2)\nmarkers = individual seeds"
+    )
     ax.legend()
     ax.grid(axis="y", alpha=0.3)
 
@@ -98,7 +116,9 @@ def main():
         paper_val.append(pv)
     ys = range(len(ours_labels))
     ax.scatter(list(ys), ours_val, color="#4C72B0", label="ours: validity %")
-    ax.scatter(list(ys), paper_val, color="#4C72B0", marker="x", label="paper: validity %")
+    ax.scatter(
+        list(ys), paper_val, color="#4C72B0", marker="x", label="paper: validity %"
+    )
     ax2 = ax.twinx()
     ax2.scatter(list(ys), ours_nvu, color="#DD8452", label="ours: NVU")
     ax2.scatter(list(ys), paper_nvu, color="#DD8452", marker="x", label="paper: NVU")
@@ -106,14 +126,19 @@ def main():
     ax.set_xticklabels(ours_labels, rotation=20, ha="right", fontsize=8)
     ax.set_ylabel("validity % (blue)")
     ax2.set_ylabel("NVU (orange)")
-    ax.set_title("Paper-accurate originals, 200 epochs, seed 42 (preliminary)\nX = paper value")
+    ax.set_title(
+        "Paper-accurate originals, 200 epochs, seed 42 (preliminary)\nX = paper value"
+    )
     h1, l1 = ax.get_legend_handles_labels()
     h2, l2 = ax2.get_legend_handles_labels()
     ax.legend(h1 + h2, l1 + l2, fontsize=8)
     ax.grid(axis="y", alpha=0.3)
 
     fig.tight_layout()
-    for out in (results_dir, Path(args.molgan_reduced[0]).parent if args.molgan_reduced else results_dir):
+    for out in (
+        results_dir,
+        Path(args.molgan_reduced[0]).parent if args.molgan_reduced else results_dir,
+    ):
         fig.savefig(out / "figure_results_comparison.png", dpi=160)
         print(f"saved {out / 'figure_results_comparison.png'}")
 

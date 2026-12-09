@@ -34,7 +34,9 @@ class Generator(nn.Module):
 
     def forward(self, x):
         output = self.multi_dense_layer(x)
-        edges_logits = self.edges_layer(output).view(-1, self.edges, self.vertexes, self.vertexes)
+        edges_logits = self.edges_layer(output).view(
+            -1, self.edges, self.vertexes, self.vertexes
+        )
         edges_logits = (edges_logits + edges_logits.permute(0, 1, 3, 2)) / 2
         edges_logits = self.dropout(edges_logits.permute(0, 2, 3, 1))
 
@@ -47,16 +49,26 @@ class Generator(nn.Module):
 class Discriminator(nn.Module):
     """Discriminator network (RGCN); also used as classical reward network V."""
 
-    def __init__(self, conv_dim, m_dim, b_dim, with_features=False, f_dim=0, dropout_rate=0.0):
+    def __init__(
+        self, conv_dim, m_dim, b_dim, with_features=False, f_dim=0, dropout_rate=0.0
+    ):
         super().__init__()
         self.activation_f = torch.nn.Tanh()
         graph_conv_dim, aux_dim, linear_dim = conv_dim
         self.gcn_layer = GraphConvolution(
-            m_dim, graph_conv_dim, b_dim, with_features, f_dim, dropout_rate)
+            m_dim, graph_conv_dim, b_dim, with_features, f_dim, dropout_rate
+        )
         self.agg_layer = GraphAggregation(
-            graph_conv_dim[-1] + m_dim, aux_dim, self.activation_f, with_features, f_dim, dropout_rate)
+            graph_conv_dim[-1] + m_dim,
+            aux_dim,
+            self.activation_f,
+            with_features,
+            f_dim,
+            dropout_rate,
+        )
         self.multi_dense_layer = MultiDenseLayer(
-            aux_dim, linear_dim, self.activation_f, dropout_rate=dropout_rate)
+            aux_dim, linear_dim, self.activation_f, dropout_rate=dropout_rate
+        )
 
         self.output_layer = nn.Linear(linear_dim[-1], 1)
 
@@ -101,18 +113,22 @@ def postprocess(inputs, method, temperature=1.0):
     if method == "soft_gumbel":
         softmax = [
             F.gumbel_softmax(
-                e_logits.contiguous().view(-1, e_logits.size(-1)) / temperature, hard=False
+                e_logits.contiguous().view(-1, e_logits.size(-1)) / temperature,
+                hard=False,
             ).view(e_logits.size())
             for e_logits in listify(inputs)
         ]
     elif method == "hard_gumbel":
         softmax = [
             F.gumbel_softmax(
-                e_logits.contiguous().view(-1, e_logits.size(-1)) / temperature, hard=True
+                e_logits.contiguous().view(-1, e_logits.size(-1)) / temperature,
+                hard=True,
             ).view(e_logits.size())
             for e_logits in listify(inputs)
         ]
     else:
-        softmax = [F.softmax(e_logits / temperature, -1) for e_logits in listify(inputs)]
+        softmax = [
+            F.softmax(e_logits / temperature, -1) for e_logits in listify(inputs)
+        ]
 
     return [delistify(e) for e in softmax]
