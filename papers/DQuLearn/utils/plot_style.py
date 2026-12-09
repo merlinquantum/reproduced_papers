@@ -1,8 +1,8 @@
 """Shared look of the reproduction's figures: palette, ink, marks and saving.
 
 Colours follow a fixed categorical order, checked for colour-vision-deficiency
-separation of neighbouring series on the light surface. Filled markers are this
-reproduction; hollow markers of the same hue are the paper's values.
+separation of neighbouring series on the light surface. Figures follow the
+paper's axes: the paper's values and this reproduction's runs sit in separate rows.
 """
 
 from __future__ import annotations
@@ -61,37 +61,16 @@ def apply_style() -> None:
     )
 
 
-def dots(
-    ax, x, y, error, color: str, label: str, hollow: bool = False, marker: str = "o"
-):
-    """Draw one series as dots with whiskers; ``error`` is (below, above) or None.
+def grouped_bars(ax, groups, means, labels) -> None:
+    """Draw grouped bars as in the paper's figures, one series per label.
 
-    Filled dots carry a surface-coloured ring; hollow dots (paper values) keep
-    the series hue as their outline.
+    ``means[i][g]`` is the bar height of series ``i`` in group ``g``.
     """
-    style = (
-        {"markerfacecolor": SURFACE, "markeredgecolor": color, "markeredgewidth": 1.8}
-        if hollow
-        else {
-            "markerfacecolor": color,
-            "markeredgecolor": SURFACE,
-            "markeredgewidth": 1.2,
-        }
-    )
-    return ax.errorbar(
-        x,
-        y,
-        yerr=error,
-        fmt=marker,
-        markersize=7,
-        color=color,
-        ecolor=color,
-        elinewidth=1.4,
-        capsize=0,
-        label=label,
-        zorder=3,
-        **style,
-    )
+    width = 0.8 / len(labels)
+    for i, (label, colour) in enumerate(zip(labels, SERIES, strict=False)):
+        positions = [g - 0.4 + width * (i + 0.5) for g in range(len(groups))]
+        ax.bar(positions, means[i], width * 0.92, color=colour, label=label, zorder=2)
+    ax.set_xticks(range(len(groups)), groups)
 
 
 def scope_note(fig, text: str) -> None:

@@ -147,6 +147,7 @@ def _stats(values: list[float]) -> dict:
         "n": int(array.size),
         "mean": float(array.mean()),
         "std": float(array.std(ddof=1)) if array.size > 1 else None,
+        "values": [float(v) for v in array],
     }
 
 
@@ -200,7 +201,8 @@ def accuracy(sweeps_dir: Path) -> dict:
             "expected_runs": 12,
             "parameters": parameters,
             "pairs": {
-                pair: _stats(list(by_system[key][pair].values())) for pair in PAIRS
+                pair: _stats([v for _, v in sorted(by_system[key][pair].items())])
+                for pair in PAIRS
             },
             "mean_run_seconds": float(np.mean(seconds[key])),
         }

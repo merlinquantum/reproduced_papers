@@ -1,16 +1,16 @@
-"""Plot the multi-tenant result: completion time of each job, and the multi- vs single-tenant change.
+"""Plot the multi-tenant result on the axes of the paper's Fig. 6.
 
 Usage (from the repository root)::
 
-    python papers/DQuLearn/utils/plot_multi_tenant.py \\
-        --sweep papers/DQuLearn/outdir/sweep_multi_tenant
+    python papers/DQuLearn/utils/plot_multi_tenant.py
 
-Reads the sweep's ``sweep_summary.json``. Left: completion time of each of the
-four concurrent jobs from their common start, per tenancy mode, mean ± std over
-3 seeds. Right: change of each job's completion time, multi- vs single-tenant,
-as paired ratio − 1 with its 95% Student-t interval, against the paper's text
-(Sec. IV-C2) and its Fig. 6 bars (measured on the rendered page). Saves
-``multi_tenant.png`` in the sweep folder and in ``results/``.
+Reads ``results/multi_tenant.json`` (built by ``build_results.py``). Top row:
+the paper's Fig. 6 values (bars measured on the rendered page). Bottom row:
+this reproduction, four jobs submitted together to workers of 5, 10, 15 and 20
+qubits, single-tenant (one circuit per worker) and multi-tenant (DQuLearn's
+lowest-CPU rule); mean of 3 seeds as bars. (a) runtime of each
+job, here its completion time from the common start, (b) its circuits per
+second. Saves ``results/multi_tenant.png``.
 """
 
 from __future__ import annotations
@@ -20,103 +20,50 @@ import json
 from pathlib import Path
 
 import matplotlib.pyplot as plt
-from build_results import PAPER_MULTI_TENANT, RUNTIME_SCOPE, _comparison, _stat
-from plot_style import BASELINE, SERIES, apply_style, dots, save, scope_note
+from plot_style import apply_style, grouped_bars, save, scope_note
 
 JOBS = ("5Q/1L", "5Q/2L", "7Q/1L", "7Q/2L")
-MODES = (
-    ("multi_least_cpu", "multi-tenant, lowest CPU (DQuLearn)"),
-    ("single_least_cpu", "single-tenant, one circuit per worker"),
-    ("sequential_least_cpu", "jobs one after another"),
-    ("multi_round_robin", "multi-tenant, round-robin"),
-)
+MODES = ("single_least_cpu", "multi_least_cpu")
+LABELS = ("single-tenant", "multi-tenant")
 
 
-def plot(summary: dict):
+def _ours(cells: dict) -> list:
+    return [[cells[mode][job]["mean"] for job in JOBS] for mode in MODES]
+
+
+def _paper(data: dict, key: str) -> list:
+    return [[data["paper"][job][key][i] for job in JOBS] for i in range(len(MODES))]
+
+
+def plot(data: dict):
+    """Draw the paper's Fig. 6 values above this reproduction's, on the same axes."""
     apply_style()
-    fig, (completion, change) = plt.subplots(1, 2, figsize=(8.6, 3.9))
-    positions = range(len(JOBS))
-
-    offsets = (-0.21, -0.07, 0.07, 0.21)
-    for (mode, label), color, offset in zip(MODES, SERIES, offsets, strict=True):
-        stats = [
-            _stat(summary, mode, f"completion_{job.replace('/', '_')}") for job in JOBS
-        ]
-        dots(
-            completion,
-            [x + offset for x in positions],
-            [s["mean"] for s in stats],
-            [s["std"] for s in stats],
-            color,
-            label,
+    fig, axes = plt.subplots(2, 2, figsize=(8.6, 6.0))
+    paper = (_paper(data, "bars"), _paper(data, "cps_bars"))
+    ours = (_ours(data["modes"]), _ours(data["circuits_per_second"]))
+    sources = ("Paper", "This reproduction, one laptop")
+    for source, row, (runtime, rate) in zip(sources, axes, (paper, ours), strict=True):
+        grouped_bars(row[0], JOBS, runtime, LABELS)
+        grouped_bars(row[1], JOBS, rate, LABELS)
+        row[0].set(
+            title=f"{source}: (a) runtime",
+            xlabel="number of qubits and layers",
+            ylabel="runtime (s)",
         )
-    completion.set(
-        title="Completion time of each job",
-        xlabel="job (qubits / layers)",
-        ylabel="seconds from the common start",
-        xticks=positions,
-        xticklabels=JOBS,
-        xlim=(-0.5, len(JOBS) - 0.5),
-        ylim=(0, 220),
-    )
-    completion.legend(loc="upper left")
-
-    ours, below, above = [], [], []
-    for job in JOBS:
-        ci = _comparison(summary, f"multi_vs_single_completion_{job.replace('/', '_')}")
-        ours.append(100 * (ci["mean"] - 1))
-        below.append(100 * (ci["mean"] - ci["ci95"][0]))
-        above.append(100 * (ci["ci95"][1] - ci["mean"]))
-    dots(
-        change,
-        [x - 0.14 for x in positions],
-        ours,
-        (below, above),
-        SERIES[0],
-        "this reproduction",
-    )
-    text = [
-        (x, PAPER_MULTI_TENANT[job]["text_reduction"])
-        for x, job in zip(positions, JOBS, strict=True)
-    ]
-    dots(
-        change,
-        [x for x, value in text if value is not None],
-        [-value for _, value in text if value is not None],
-        None,
-        SERIES[0],
-        "paper, text",
-        hollow=True,
-    )
-    bars = [PAPER_MULTI_TENANT[job]["bars"] for job in JOBS]
-    dots(
-        change,
-        [x + 0.14 for x in positions],
-        [100 * (multi / single - 1) for single, multi in bars],
-        None,
-        SERIES[0],
-        "paper, Fig. 6 bars",
-        hollow=True,
-        marker="D",
-    )
-    change.axhline(0, color=BASELINE, linewidth=0.8, zorder=1)
-    change.set(
-        title="Change in completion time, multi- vs single-tenant",
-        xlabel="job (qubits / layers)",
-        ylabel="change (%), below 0 = earlier",
-        xticks=positions,
-        xticklabels=JOBS,
-        xlim=(-0.5, len(JOBS) - 0.5),
-        ylim=(-100, 60),
-    )
-    change.legend(loc="lower right")
-
-    fig.subplots_adjust(bottom=0.25, wspace=0.28)
+        row[1].set(
+            title=f"{source}: (b) circuits per second",
+            xlabel="number of qubits and layers",
+            ylabel="circuits per second",
+        )
+    axes[0][0].legend(loc="upper left")
+    fig.subplots_adjust(hspace=0.55, wspace=0.28, bottom=0.18, top=0.94)
     scope_note(
         fig,
-        f"Scope: {RUNTIME_SCOPE}. Four jobs submitted together to workers of 5, 10, 15 and 20 "
-        "qubits. Whiskers: left, ±\u00a0std over 3 seeds (the seed shuffles the submission order); "
-        "right, 95% interval of the paired ratio. Paper bars measured on the rendered Fig. 6.",
+        "Fig. 6 (four concurrent jobs on workers of 5, 10, 15, 20 qubits) on the paper's axes; "
+        "the two rows have different scales. Paper: bars read from its Fig. 6. Ours: runtime = "
+        "each job's completion time from the common start; 7-qubit jobs of 2,016 × layers "
+        "circuits (Sec. IV-C1), about 1,440 × layers in Fig. 6; bars = mean of 3 seeds "
+        f"(the seed shuffles the submission order). Scope: {data['scope']}.",
     )
     return fig
 
@@ -124,16 +71,11 @@ def plot(summary: dict):
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument(
-        "--sweep", type=Path, required=True, help="sweep_multi_tenant folder"
-    )
-    parser.add_argument(
         "--results", type=Path, default=Path(__file__).resolve().parents[1] / "results"
     )
     args = parser.parse_args()
-    summary = json.loads((args.sweep / "sweep_summary.json").read_text())
-    if not summary["complete_sweep"]:
-        raise SystemExit(f"{args.sweep} is not a complete sweep; refusing to plot it")
-    for path in save(plot(summary), "multi_tenant", args.sweep, args.results):
+    data = json.loads((args.results / "multi_tenant.json").read_text())
+    for path in save(plot(data), "multi_tenant", args.results):
         print(f"wrote {path}")
     return 0
 

@@ -256,3 +256,21 @@ def test_photonic_training_through_two_workers_is_identical_to_local(tmp_path):
     assert all(count > 0 for count in used.values()), used
     np.testing.assert_array_equal(distributed_model.parameters, local_model.parameters)
     assert distributed_accuracy == local_accuracy
+
+
+def test_merlin_workload_is_allowed_for_worker_scaling_only():
+    from DQuLearn.lib.runner import _require_qiskit_workload, _require_two_point_rule
+
+    merlin = {
+        "model": {"workload": "merlin"},
+        "training": {"gradient_rule": "two_point"},
+    }
+    _require_two_point_rule(merlin, "runtime")  # worker scaling: allowed
+    with pytest.raises(ValueError, match="qubit circuits only"):
+        _require_qiskit_workload(merlin, "multi_tenant")
+    exact = {
+        "model": {"workload": "merlin"},
+        "training": {"gradient_rule": "exact_shift"},
+    }
+    with pytest.raises(ValueError, match="two-point rule"):
+        _require_two_point_rule(exact, "runtime")

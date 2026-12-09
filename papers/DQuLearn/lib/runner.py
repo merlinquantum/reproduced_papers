@@ -16,7 +16,7 @@
 
 ``model.workload`` selects the circuits: ``qiskit`` (QuClassi's swap-test
 circuits, the reproduction) or ``merlin`` (the photonic counterpart of the
-MerLin adaptation, :mod:`lib.photonic_merlin`; accuracy runs only).
+MerLin adaptation, :mod:`lib.photonic_merlin`; accuracy and worker-scaling runs).
 
 Artifacts written to the run directory (paths relative to it): ``metrics.json``,
 ``run_status.json`` and, with the manager backend, ``worker-<i>.log`` and
@@ -98,12 +98,17 @@ def _execution_settings(execution: dict, workload: str = "qiskit") -> ExecutionS
 
 
 def _require_qiskit_workload(cfg: dict, kind: str) -> None:
-    """Runtime and multi-tenant runs keep QuClassi's circuits and the two-point rule."""
+    """Multi-tenant runs keep QuClassi's circuits; runtime runs also keep the two-point rule."""
     if cfg["model"]["workload"] != "qiskit":
         raise ValueError(
             f"{kind} runs use QuClassi's qubit circuits only; the MerLin adaptation "
-            "covers accuracy runs (model.workload must be 'qiskit')"
+            "covers accuracy and worker-scaling runs (model.workload must be 'qiskit')"
         )
+    _require_two_point_rule(cfg, kind)
+
+
+def _require_two_point_rule(cfg: dict, kind: str) -> None:
+    """Runtime and multi-tenant runs time Algorithm 1's two-point rule."""
     if cfg["training"]["gradient_rule"] != "two_point":
         raise ValueError(
             f"{kind} runs use the two-point rule of Algorithm 1 "
@@ -262,17 +267,26 @@ def _manager_state(resources: dict) -> dict:
 
 
 def _run_runtime(cfg: dict, run_dir: Path, status: dict) -> dict:
-    _require_qiskit_workload(cfg, "runtime")
-    layout = QuClassiLayout(int(cfg["model"]["qubits"]), int(cfg["model"]["layers"]))
+    workload = cfg["model"]["workload"]
+    if workload == "merlin":
+        _require_two_point_rule(cfg, "runtime")
+        layout = PhotonicLayout(
+            int(cfg["model"]["qubits"]), int(cfg["model"]["layers"])
+        )
+        model_class = PhotonicQuClassiModel
+    else:
+        _require_qiskit_workload(cfg, "runtime")
+        layout = QuClassiLayout(
+            int(cfg["model"]["qubits"]), int(cfg["model"]["layers"])
+        )
+        model_class = QuClassiModel
     training, execution = cfg["training"], cfg["execution"]
     dataset = _prepare_data(cfg, {layout.n_features}, status, run_dir)[
         layout.n_features
     ]
     budget = resolve_circuit_budget(training["circuits_per_epoch"], layout)
     _check_budget(dataset.train, layout, budget)
-    model = QuClassiModel(
-        layout, N_CLASSES, cfg["model"]["init_range"], int(cfg["seed"])
-    )
+    model = model_class(layout, N_CLASSES, cfg["model"]["init_range"], int(cfg["seed"]))
     epochs = int(training["epochs"])
     with _single_client_executor(cfg, run_dir, layout) as (executor, resources):
         warm_up_circuits = _warm_up(executor, model, dataset.train, int(cfg["seed"]))
@@ -332,6 +346,7 @@ def _run_runtime(cfg: dict, run_dir: Path, status: dict) -> dict:
         )
         metrics = {
             "experiment": "runtime",
+            "workload": workload,
             "backend": execution["backend"],
             "workers": int(execution["workers"]),
             "cpu_slots": int(execution["cpu_slots"]),

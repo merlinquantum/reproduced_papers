@@ -1,0 +1,8 @@
+{
+  "description": "MerLin extension of worker_scaling_original (claim worker-scaling, Fig. 5 analogue): one client trains one epoch of the photonic model (2 photons in 4 modes by default, 12-phase mesh, 24 circuits per sample, exact FOCK probabilities) through the co-Manager; workers evaluate MerLin layers instead of Qiskit circuits. Default budget: 1,440 circuits (60 samples). The sweep worker_scaling_merlin_photons runs --workers 1,2,4 with --qubits 5,7,9 (2, 3, 4 photons) and 60 samples per epoch (--circuits-per-epoch 1440, 3600, 6720). Simulation only: says nothing about photonic hardware.",
+  "experiment": {"kind": "runtime"},
+  "data": {"pair": [3, 6], "subsample": {"mode": "first", "size": 3000}, "validation_fraction": 0.0},
+  "model": {"qubits": 5, "layers": 1, "init_range": "pi", "workload": "merlin"},
+  "training": {"epochs": 1, "lr": 0.001, "update_rule": "simultaneous", "shift_schedule": "fixed", "gradient_rule": "two_point", "dispatch_unit": "sample", "circuits_per_epoch": 1440},
+  "execution": {"backend": "manager", "workers": 1, "worker_qubits": null, "cpu_slots": 1, "shots": 10000, "exact": true, "compile_mode": "per_circuit", "policy": "least_cpu", "tenancy": "multi"}
+}

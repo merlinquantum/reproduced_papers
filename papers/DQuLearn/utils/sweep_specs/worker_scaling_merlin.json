@@ -1,0 +1,223 @@
+{
+  "sweep_id": "worker_scaling_merlin",
+  "purpose": "worker-scaling with MerLin workers (Fig. 5 analogue, extension, simulation only): DQuLearn manager, 1/2/4 workers, 1,440/2,880/4,320 photonic circuits per epoch",
+  "order": "interleaved",
+  "order_seed": 0,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "candidates": [
+    {
+      "name": "merlin_w1_c1440",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "1",
+        "--circuits-per-epoch",
+        "1440"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 1,
+        "circuits_per_epoch": 1440
+      }
+    },
+    {
+      "name": "merlin_w1_c2880",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "1",
+        "--circuits-per-epoch",
+        "2880"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 1,
+        "circuits_per_epoch": 2880
+      }
+    },
+    {
+      "name": "merlin_w1_c4320",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "1",
+        "--circuits-per-epoch",
+        "4320"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 1,
+        "circuits_per_epoch": 4320
+      }
+    },
+    {
+      "name": "merlin_w2_c1440",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "2",
+        "--circuits-per-epoch",
+        "1440"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 2,
+        "circuits_per_epoch": 1440
+      }
+    },
+    {
+      "name": "merlin_w2_c2880",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "2",
+        "--circuits-per-epoch",
+        "2880"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 2,
+        "circuits_per_epoch": 2880
+      }
+    },
+    {
+      "name": "merlin_w2_c4320",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "2",
+        "--circuits-per-epoch",
+        "4320"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 2,
+        "circuits_per_epoch": 4320
+      }
+    },
+    {
+      "name": "merlin_w4_c1440",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "4",
+        "--circuits-per-epoch",
+        "1440"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 4,
+        "circuits_per_epoch": 1440
+      }
+    },
+    {
+      "name": "merlin_w4_c2880",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "4",
+        "--circuits-per-epoch",
+        "2880"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 4,
+        "circuits_per_epoch": 2880
+      }
+    },
+    {
+      "name": "merlin_w4_c4320",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "4",
+        "--circuits-per-epoch",
+        "4320"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 4,
+        "circuits_per_epoch": 4320
+      }
+    }
+  ],
+  "metrics": {
+    "epoch_seconds": [
+      [
+        "epoch_seconds"
+      ]
+    ],
+    "circuits_per_second": [
+      [
+        "circuits_per_second"
+      ]
+    ],
+    "circuits": [
+      [
+        "epochs",
+        0,
+        "circuits"
+      ]
+    ],
+    "worker_utilization": [
+      [
+        "worker_utilization"
+      ]
+    ],
+    "execution_median_seconds": [
+      [
+        "timing_seconds",
+        "execution_median"
+      ]
+    ],
+    "round_trip_median_seconds": [
+      [
+        "timing_seconds",
+        "round_trip_median"
+      ]
+    ]
+  },
+  "comparisons": [
+    {
+      "name": "merlin_c1440_w2_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_w2_c1440",
+      "reference": "merlin_w1_c1440"
+    },
+    {
+      "name": "merlin_c1440_w4_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_w4_c1440",
+      "reference": "merlin_w1_c1440"
+    },
+    {
+      "name": "merlin_c2880_w2_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_w2_c2880",
+      "reference": "merlin_w1_c2880"
+    },
+    {
+      "name": "merlin_c2880_w4_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_w4_c2880",
+      "reference": "merlin_w1_c2880"
+    },
+    {
+      "name": "merlin_c4320_w2_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_w2_c4320",
+      "reference": "merlin_w1_c4320"
+    },
+    {
+      "name": "merlin_c4320_w4_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_w4_c4320",
+      "reference": "merlin_w1_c4320"
+    }
+  ],
+  "selection": null
+}

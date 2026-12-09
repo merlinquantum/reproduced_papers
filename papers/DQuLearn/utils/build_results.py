@@ -45,13 +45,20 @@ PAPER_CLOUD_5Q = {
     "reduction_4_vs_1": {1: 27.1, 2: 37.3, 3: 43.2},
     "reduction_4_vs_2": {1: 18.9, 2: 31.5, 3: 30.0},
     "bar_seconds": {1: (373, 338, 273), 2: (959, 877, 602), 3: (1738, 1410, 982)},
+    # Fig. 5b, 1, 2, 4 workers: text for 1 and 3 layers, bars measured for 2 layers.
+    "circuits_per_second": {
+        1: (3.8, 4.2, 5.2),
+        2: (2.98, 3.27, 4.77),
+        3: (2.4, 3.1, 4.4),
+    },
 }
-# DQuLearn Fig. 6 bars measured (single, multi) and text values.
+# DQuLearn Fig. 6 bars measured (single, multi): runtime in s ("bars") and circuits
+# per second ("cps_bars"); text values of the runtime reduction (%).
 PAPER_MULTI_TENANT = {
-    "5Q/1L": {"bars": (1058, 264), "text_reduction": 68.7},
-    "5Q/2L": {"bars": (2136, 2136), "text_reduction": None},
-    "7Q/1L": {"bars": (1479, 1455), "text_reduction": None},
-    "7Q/2L": {"bars": (3674, 3004), "text_reduction": 8.2},
+    "5Q/1L": {"cps_bars": (1.35, 5.46), "bars": (1058, 264), "text_reduction": 68.7},
+    "5Q/2L": {"cps_bars": (1.33, 1.33), "bars": (2136, 2136), "text_reduction": None},
+    "7Q/1L": {"cps_bars": (0.96, 0.98), "bars": (1479, 1455), "text_reduction": None},
+    "7Q/2L": {"cps_bars": (0.78, 0.95), "bars": (3674, 3004), "text_reduction": 8.2},
 }
 # DQuLearn Sec. IV-B (2 workers) and QuClassi's single-layer model (Fig. 9, measured).
 PAPER_ACCURACY = {
@@ -136,6 +143,9 @@ def worker_scaling(summaries: dict) -> tuple[dict, str]:
             key = f"{qubits}q/{family}/L{layers}"
             data["cells"][key] = {
                 "epoch_seconds": seconds,
+                "circuits_per_second": [
+                    _stat(summary, n, "circuits_per_second") for n in names
+                ],
                 "ratio_2_vs_1": ci2,
                 "ratio_4_vs_1": ci4,
             }
@@ -198,6 +208,7 @@ def multi_tenant(summaries: dict) -> tuple[dict, str]:
         "scope": RUNTIME_SCOPE,
         "paper": PAPER_MULTI_TENANT,
         "modes": {},
+        "circuits_per_second": {},
         "multi_vs_single": {},
     }
     lines = [
@@ -218,6 +229,10 @@ def multi_tenant(summaries: dict) -> tuple[dict, str]:
         data["modes"][name] = {
             j: _stat(summary, name, f"completion_{j.replace('/', '_')}") for j in jobs
         } | {"makespan": makespan}
+        data["circuits_per_second"][name] = {
+            j: _stat(summary, name, f"circuits_per_second_{j.replace('/', '_')}")
+            for j in jobs
+        }
         lines.append(
             f"| {label} | " + " | ".join(cells) + f" | {_pm(makespan, digits=1)} |"
         )
