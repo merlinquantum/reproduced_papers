@@ -1,0 +1,20 @@
+{
+  "sweep_id": "tune_sqnn",
+  "purpose": "Predeclared tuning (LOG.md Fair Baseline Plan) of the sQNN shared by Proposed, Quantum FL, Standalone and E4: lr x T_Local x beta on validation, E2 setting (alpha 100) with an ideal channel (every message decoded), 100 rounds.",
+  "metric": "final_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1000 images held out from the MNIST training pool)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {"kind": "argbest", "tie_break": [
+    {"path": "training.lr", "prefer": 0.01},
+    {"path": "training.local_epochs", "prefer": "min"},
+    {"path": "model.beta", "prefer": 1.6}]},
+  "fixed_overrides": {"channel.kind": "ideal"},
+  "groups": [
+    {"config": "configs/e2_proposed_original.json",
+     "grid": {"training.lr": [0.003, 0.01, 0.03], "training.local_epochs": [1, 5], "model.beta": [1.0, 1.6, 5.0]},
+     "seeds": [0, 1, 2]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "description": "E4 (added ablation, C5): pole fixed at the z-axis (the Fig. 1 QNN), angle-only training, SC/SD still sends the (fixed) pole as message 1; alpha=100, 20 dB.",
+  "model": {
+    "pole_trainable": false
+  },
+  "training": {
+    "local_training": "angle_only"
+  },
+  "federated": {
+    "method_label": "ablation_angle_only",
+    "scheme": "sc_sd"
+  }
+}

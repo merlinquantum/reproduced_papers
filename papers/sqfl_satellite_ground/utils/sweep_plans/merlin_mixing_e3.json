@@ -1,0 +1,86 @@
+{
+  "sweep_id": "merlin_mixing_e3",
+  "purpose": "Phase 4 MerLin ADAPTATION VARIANT (LOG.md amendment, pair_mixing_sqnn), same cells as merlin_e3 with the model swapped; FOCK; settings frozen by merlin_mixing_tune (lr 0.03, T_Local 5, beta 5.0). Run because merlin_mixing_e2 met the predeclared rule. Local CPU.",
+  "metric": "final_test_accuracy",
+  "direction": "maximize",
+  "split": "test (MNIST test split, classes 0-3, 4157 images)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean and sample std over seeds 0-4 (paired across methods and with the gate sQNN)",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e3_proposed_mixing.json",
+      "overrides": {
+        "training.lr": 0.03,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "literal"
+      },
+      "grid": {
+        "dataset.dirichlet_alpha": [
+          0.1,
+          0.5,
+          1.0,
+          10.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e3_quantum_fl_mixing.json",
+      "overrides": {
+        "training.lr": 0.03,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "literal"
+      },
+      "grid": {
+        "dataset.dirichlet_alpha": [
+          0.1,
+          0.5,
+          1.0,
+          10.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e3_standalone_mixing.json",
+      "overrides": {
+        "training.lr": 0.03,
+        "training.local_epochs": 5,
+        "model.beta": 5.0
+      },
+      "grid": {
+        "dataset.dirichlet_alpha": [
+          0.1,
+          0.5,
+          1.0,
+          10.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "sweep_id": "merlin_mixing_e1",
+  "purpose": "Phase 4 MerLin ADAPTATION VARIANT (LOG.md amendment, pair_mixing_sqnn), same cells as merlin_e1 with the model swapped; FOCK; settings frozen by merlin_mixing_tune (lr 0.03, T_Local 5, beta 5.0). Run because merlin_mixing_e2 met the predeclared rule. Local CPU.",
+  "metric": "final_test_accuracy",
+  "direction": "maximize",
+  "split": "test (MNIST test split, classes 0-3, 4157 images)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean and sample std over seeds 0-4 (paired across methods and with the gate sQNN)",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_proposed_mixing.json",
+      "overrides": {
+        "training.lr": 0.03,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "normalized"
+      },
+      "grid": {
+        "channel.avg_snr_db": [
+          10.0,
+          12.5,
+          15.0,
+          17.5,
+          20.0
+        ],
+        "channel.normalized_rate": [
+          2.0,
+          3.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e1_quantum_fl_mixing.json",
+      "overrides": {
+        "training.lr": 0.03,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "normalized"
+      },
+      "grid": {
+        "channel.avg_snr_db": [
+          10.0,
+          12.5,
+          15.0,
+          17.5,
+          20.0
+        ],
+        "channel.normalized_rate": [
+          2.0,
+          3.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e1_proposed_mixing.json",
+      "overrides": {
+        "training.lr": 0.03,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "normalized",
+        "channel.normalized_rate": 2.0,
+        "channel.power_split": "fixed",
+        "channel.power_split_value": 0.9
+      },
+      "grid": {
+        "channel.avg_snr_db": [
+          10.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e1_proposed_mixing.json",
+      "overrides": {
+        "training.lr": 0.03,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "normalized",
+        "channel.normalized_rate": 3.0,
+        "channel.power_split": "fixed",
+        "channel.power_split_value": 0.9
+      },
+      "grid": {
+        "channel.avg_snr_db": [
+          10.0,
+          12.5,
+          15.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "description": "E3 (Fig. 7): Standalone. Each device trains the sQNN on its own data only, no communication; accuracy is the mean over devices. alpha swept with --alpha.",
+  "federated": {
+    "method_label": "standalone",
+    "scheme": "standalone"
+  },
+  "dataset": {
+    "dirichlet_alpha": 0.1
+  },
+  "channel": {
+    "avg_snr_db": 20.0
+  }
+}

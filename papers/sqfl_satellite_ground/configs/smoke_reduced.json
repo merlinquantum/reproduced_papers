@@ -1,0 +1,14 @@
+{
+  "description": "Smoke run (reduced): Proposed SQFL for 2 rounds with 3 devices x 16 samples and 200 validation images. Checks the pipeline and logging only; not evidence.",
+  "dataset": {
+    "num_devices": 3,
+    "samples_per_device": 16,
+    "validation_size": 200
+  },
+  "training": {
+    "rounds": 2
+  },
+  "channel": {
+    "avg_snr_db": 10.0
+  }
+}

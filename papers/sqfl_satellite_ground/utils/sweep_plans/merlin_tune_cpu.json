@@ -1,0 +1,56 @@
+{
+  "sweep_id": "merlin_tune_cpu",
+  "purpose": "Phase 4 MerLin ADAPTATION: predeclared tuning of the dual-rail sQNN with the same grid, budget, metric and tie rule as tune_sqnn (LOG.md Phase 4 Adaptation Plan). Ideal channel, alpha 100, 100 rounds, validation split. Same plan as merlin_tune, run on the local CPU (amendment 2026-12-08): this sweep, not the GPU one, selects the settings for the local main sweeps.",
+  "metric": "final_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1000 images held out from the MNIST training pool)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {
+    "kind": "argbest",
+    "tie_break": [
+      {
+        "path": "training.lr",
+        "prefer": 0.01
+      },
+      {
+        "path": "training.local_epochs",
+        "prefer": "min"
+      },
+      {
+        "path": "model.beta",
+        "prefer": 1.6
+      }
+    ]
+  },
+  "fixed_overrides": {
+    "channel.kind": "ideal"
+  },
+  "groups": [
+    {
+      "config": "configs/e2_proposed_merlin.json",
+      "grid": {
+        "training.lr": [
+          0.003,
+          0.01,
+          0.03
+        ],
+        "training.local_epochs": [
+          1,
+          5
+        ],
+        "model.beta": [
+          1.0,
+          1.6,
+          5.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sweep_id": "merlin_mixing_tune",
+  "purpose": "Phase 4 MerLin ADAPTATION VARIANT (LOG.md amendment, pair_mixing_sqnn): predeclared tuning with the same grid, seeds, budget, metric and tie rule as merlin_tune_cpu. Ideal channel, alpha 100, 100 rounds, validation split, FOCK detection. Local CPU.",
+  "metric": "final_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1000 images held out from the MNIST training pool)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {
+    "kind": "argbest",
+    "tie_break": [
+      {
+        "path": "training.lr",
+        "prefer": 0.01
+      },
+      {
+        "path": "training.local_epochs",
+        "prefer": "min"
+      },
+      {
+        "path": "model.beta",
+        "prefer": 1.6
+      }
+    ]
+  },
+  "fixed_overrides": {
+    "channel.kind": "ideal"
+  },
+  "groups": [
+    {
+      "config": "configs/e2_proposed_mixing.json",
+      "grid": {
+        "training.lr": [
+          0.003,
+          0.01,
+          0.03
+        ],
+        "training.local_epochs": [
+          1,
+          5
+        ],
+        "model.beta": [
+          1.0,
+          1.6,
+          5.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

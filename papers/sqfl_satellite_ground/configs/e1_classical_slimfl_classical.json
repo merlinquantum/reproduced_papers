@@ -1,0 +1,22 @@
+{
+  "description": "E1 (Fig. 4): classical slimfl classical at alpha=100 (Fig. 4's alpha is not stated); SNR swept over {10, 12.5, 15, 17.5, 20} dB with --snr-db; channel variant set with --threshold-mode/--normalized-rate.",
+  "model": {
+    "kind": "slim_mlp",
+    "hidden_units": 4,
+    "narrow_hidden_units": 2,
+    "_comment": "Classical SlimFL stand-in (paper's model unspecified; [11] used MobileNet). 16 -> 4 ReLU -> 4 = 88 params; 0.5x width (2 hidden units, 46 params) is message 1, the rest (42) message 2. Matched to the sQNN's 82 within 10 %."
+  },
+  "training": {
+    "local_training": "slimmable_joint"
+  },
+  "federated": {
+    "method_label": "classical_slimfl",
+    "scheme": "sc_sd"
+  },
+  "dataset": {
+    "dirichlet_alpha": 100.0
+  },
+  "channel": {
+    "avg_snr_db": 10.0
+  }
+}
