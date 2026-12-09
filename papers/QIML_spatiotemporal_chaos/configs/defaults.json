@@ -1,0 +1,77 @@
+{
+  "description": "Lightweight runnable default (E1 KS, Q-Prior arm, V-code prior loss): 12 trajectories, small predictor, 2 epochs, 6-qubit QCBM. Smoke-scale only; not a paper result.",
+  "experiment": "e1_ks",
+  "seed": 0,
+  "dtype": "float32",
+  "outdir": "outdir",
+  "device": "cpu",
+  "dataset": {
+    "name": "kuramoto_sivashinsky",
+    "file": "ks/KS_data_traj0000-0299.npy",
+    "n_trajectories": 12,
+    "split_fractions": [0.6, 0.2, 0.2],
+    "split_seed": 1234,
+    "t_start": 200,
+    "t_end": 360,
+    "train_window": 40,
+    "space_stride": 1,
+    "batch_size": 64
+  },
+  "prior": {
+    "kind": "qcbm",
+    "n_bins": 64,
+    "n_qubits": 6,
+    "n_layers": 8,
+    "n_components": 64,
+    "fit_mode": "global",
+    "fit_epochs": 40,
+    "fit_lr": 0.002,
+    "samples_per_unit": 5000,
+    "max_units": 1,
+    "log_every": 20
+  },
+  "model": {
+    "hidden": 128,
+    "latent": 64,
+    "init_scale": 1.0
+  },
+  "loss": {
+    "prior_variant": "code",
+    "rollout_steps": 3,
+    "target_bins": 32,
+    "temperature": 1.0,
+    "detach_prior_input": false,
+    "soft_hist_bandwidth_bins": 1.0,
+    "soft_hist_max_values": null,
+    "mmd_bandwidth_bins": 2.0,
+    "peak_threshold": 0.02,
+    "lambda_kl": 1000.0,
+    "lambda_mmd": 1000.0,
+    "lambda_peak": 0.0,
+    "lambda_unitary": 0.0
+  },
+  "training": {
+    "epochs": 2,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler_step": 10,
+    "scheduler_gamma": 0.5,
+    "log_every_batches": 10,
+    "reachability_advances_loader": false
+  },
+  "evaluation": {
+    "horizon": 120,
+    "mse_first_steps": 100,
+    "tail_threshold": 4.0,
+    "autocorr_max_lag": 60,
+    "pdf_range": [-8.0, 8.0],
+    "pdf_bins": 160,
+    "max_trajectories": 3
+  },
+  "output": {
+    "save_checkpoint": false
+  },
+  "logging": {
+    "level": "info"
+  }
+}

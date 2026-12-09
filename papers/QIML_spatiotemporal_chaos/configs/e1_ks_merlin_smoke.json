@@ -1,0 +1,9 @@
+{
+  "description": "Smoke overlay for the Phase 4 photonic prior (9 modes, 3 photons, 84 outcomes pooled into 64 bins) on the lightweight defaults. Not evidence.",
+  "prior": {
+    "kind": "photonic",
+    "n_modes": 9,
+    "n_photons": 3,
+    "computation_space": "unbunched"
+  }
+}

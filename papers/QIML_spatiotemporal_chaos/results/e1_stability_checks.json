@@ -1,0 +1,250 @@
+{
+  "bound_factor": 2.0,
+  "runs": {
+    "A0_none/seed0": {
+      "run_dir": "outdir/sweeps/e1_main_20261105-121437/A0_none/seed0/run_20261105-121439",
+      "settings": {
+        "epochs": 30,
+        "scheduler_step": 10,
+        "lambda_unitary": 0.0,
+        "prior_kind": "none"
+      },
+      "training": {
+        "best_val_one_step_mse": 0.005333217809597651,
+        "best_epoch": 30,
+        "final_lr": 2.5e-05,
+        "val_change_last_epoch": -0.02474964884634656,
+        "train_seconds": 437.1702998330002
+      },
+      "one_step_test": {
+        "model": 0.005234825890511274,
+        "persistence": 0.008266008459031582,
+        "linear_extrapolation": 0.00020512515038717538
+      },
+      "rollout": {
+        "mse_first_100": 9.367809440082953,
+        "zero_field_mse_first_100": 1.7838516489607394,
+        "data_rms": 1.321528706601451,
+        "mean_rms_at_step": {
+          "1": 1.3357690492697856,
+          "25": 1.766946513241019,
+          "50": 2.623420812862007,
+          "100": 4.8960724147271435,
+          "500": 391.2744379935311
+        },
+        "fraction_bounded_at_500": 0.0
+      },
+      "dynamics": {
+        "koopman_spectral_radius": 1.1047449566241523,
+        "koopman_max_singular_value": 1.5544368195968528,
+        "jacobian_spectral_radius": [
+          1.1783882289739123,
+          1.5553045935517669,
+          1.1816739099529487,
+          1.42350400056899,
+          1.309759198031716
+        ]
+      },
+      "flags": {
+        "bounded": false,
+        "beats_zero_field": false
+      }
+    },
+    "D1_A0_e100/seed0": {
+      "run_dir": "outdir/sweeps/e1_gap_diag_20261109-103509/D1_A0_e100/seed0/run_20261109-103515",
+      "settings": {
+        "epochs": 100,
+        "scheduler_step": 10,
+        "lambda_unitary": 0.0,
+        "prior_kind": "none"
+      },
+      "training": {
+        "best_val_one_step_mse": 0.003005195548137029,
+        "best_epoch": 100,
+        "final_lr": 1.953125e-07,
+        "val_change_last_epoch": -0.00041080374274593545,
+        "train_seconds": 2821.9493916669744
+      },
+      "one_step_test": {
+        "model": 0.002945360727608204,
+        "persistence": 0.008266008459031582,
+        "linear_extrapolation": 0.00020512515038717538
+      },
+      "rollout": {
+        "mse_first_100": 5.5021142536621825,
+        "zero_field_mse_first_100": 1.7838516489607394,
+        "data_rms": 1.321528706601451,
+        "mean_rms_at_step": {
+          "1": 1.3379295481742581,
+          "25": 1.6769969051704665,
+          "50": 2.2298723281009183,
+          "100": 3.4017049666926806,
+          "500": 75.44599582904677
+        },
+        "fraction_bounded_at_500": 0.0
+      },
+      "dynamics": {
+        "koopman_spectral_radius": 1.1078937822988204,
+        "koopman_max_singular_value": 1.5765306604249856,
+        "jacobian_spectral_radius": [
+          1.0989015280965404,
+          1.2463524897219627,
+          1.2007796544101361,
+          1.1014688643029513,
+          1.0996027901450791
+        ]
+      },
+      "flags": {
+        "bounded": false,
+        "beats_zero_field": false
+      }
+    },
+    "U1_A0_long/seed0": {
+      "run_dir": "outdir/sweeps/e1_check_stability_20261208-161202/U1_A0_long/seed0/run_20261208-161230",
+      "settings": {
+        "epochs": 100,
+        "scheduler_step": 40,
+        "lambda_unitary": 0.0,
+        "prior_kind": "none"
+      },
+      "training": {
+        "best_val_one_step_mse": 0.0014053649672617515,
+        "best_epoch": 100,
+        "final_lr": 2.5e-05,
+        "val_change_last_epoch": -0.005977131191686191,
+        "train_seconds": 5488.30952025007
+      },
+      "one_step_test": {
+        "model": 0.0013717657420784235,
+        "persistence": 0.008266008459031582,
+        "linear_extrapolation": 0.00020512515038717538
+      },
+      "rollout": {
+        "mse_first_100": 2.692541224893065,
+        "zero_field_mse_first_100": 1.7838516489607394,
+        "data_rms": 1.321528706601451,
+        "mean_rms_at_step": {
+          "1": 1.336221214119169,
+          "25": 1.480413782751786,
+          "50": 1.6759093828407727,
+          "100": 1.875567114017852,
+          "500": 4.015753995851716
+        },
+        "fraction_bounded_at_500": 0.06666666666666667
+      },
+      "dynamics": {
+        "koopman_spectral_radius": 1.122576171963848,
+        "koopman_max_singular_value": 1.721722425765799,
+        "jacobian_spectral_radius": [
+          1.1075454769572946,
+          1.1475291976955937,
+          1.0922733945992933,
+          1.1265503558617538,
+          1.1877004407330491
+        ]
+      },
+      "flags": {
+        "bounded": false,
+        "beats_zero_field": false
+      }
+    },
+    "U2_A0_unitary/seed0": {
+      "run_dir": "outdir/sweeps/e1_check_stability_20261208-161202/U2_A0_unitary/seed0/run_20261208-180133",
+      "settings": {
+        "epochs": 30,
+        "scheduler_step": 10,
+        "lambda_unitary": 1.0,
+        "prior_kind": "none"
+      },
+      "training": {
+        "best_val_one_step_mse": 0.005505090986688932,
+        "best_epoch": 30,
+        "final_lr": 2.5e-05,
+        "val_change_last_epoch": -0.02227118124199945,
+        "train_seconds": 1817.9046124590095
+      },
+      "one_step_test": {
+        "model": 0.005391858518123627,
+        "persistence": 0.008266008459031582,
+        "linear_extrapolation": 0.00020512515038717538
+      },
+      "rollout": {
+        "mse_first_100": 11.378897171640416,
+        "zero_field_mse_first_100": 1.7838516489607394,
+        "data_rms": 1.321528706601451,
+        "mean_rms_at_step": {
+          "1": 1.3356397213135194,
+          "25": 1.7999136736101242,
+          "50": 2.777734101456804,
+          "100": 5.552589706313869,
+          "500": 1349.4389953786888
+        },
+        "fraction_bounded_at_500": 0.0
+      },
+      "dynamics": {
+        "koopman_spectral_radius": 1.0657432635254058,
+        "koopman_max_singular_value": 1.2795849378110153,
+        "jacobian_spectral_radius": [
+          1.2151998165713094,
+          1.1666577773235727,
+          1.4582396284940893,
+          1.2697127951577505,
+          1.1983399682410414
+        ]
+      },
+      "flags": {
+        "bounded": false,
+        "beats_zero_field": false
+      }
+    },
+    "U3_A0_long_unitary/seed0": {
+      "run_dir": "outdir/sweeps/e1_check_stability_20261208-161202/U3_A0_long_unitary/seed0/run_20261208-183553",
+      "settings": {
+        "epochs": 100,
+        "scheduler_step": 40,
+        "lambda_unitary": 1.0,
+        "prior_kind": "none"
+      },
+      "training": {
+        "best_val_one_step_mse": 0.0014399340897798538,
+        "best_epoch": 100,
+        "final_lr": 2.5e-05,
+        "val_change_last_epoch": -0.00938835388896464,
+        "train_seconds": 6185.250585749978
+      },
+      "one_step_test": {
+        "model": 0.0014083754504099488,
+        "persistence": 0.008266008459031582,
+        "linear_extrapolation": 0.00020512515038717538
+      },
+      "rollout": {
+        "mse_first_100": 2.684880214805679,
+        "zero_field_mse_first_100": 1.7838516489607394,
+        "data_rms": 1.321528706601451,
+        "mean_rms_at_step": {
+          "1": 1.3359285785774133,
+          "25": 1.487103986470254,
+          "50": 1.7027085791562018,
+          "100": 1.8584706725350688,
+          "500": 4.748515434194852
+        },
+        "fraction_bounded_at_500": 0.0
+      },
+      "dynamics": {
+        "koopman_spectral_radius": 1.0174360566929248,
+        "koopman_max_singular_value": 1.1216173365456368,
+        "jacobian_spectral_radius": [
+          1.105708442260952,
+          1.133955983923999,
+          1.1635805779585586,
+          1.2769442728977611,
+          1.137073550731182
+        ]
+      },
+      "flags": {
+        "bounded": false,
+        "beats_zero_field": false
+      }
+    }
+  }
+}
