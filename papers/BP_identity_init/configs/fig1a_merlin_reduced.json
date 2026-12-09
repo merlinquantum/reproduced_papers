@@ -1,0 +1,32 @@
+{
+  "description": "Reduced MerLin smoke run: 4 and 6 modes, 4 + 4 mesh columns, 20 trials, 1 repetition, UNBUNCHED. Not evidence.",
+  "experiment": {
+    "name": "merlin_gradient_variance"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "trials": 20,
+  "repetitions": 1,
+  "photonic": {
+    "input": "prepared_fock",
+    "num_modes": [
+      4,
+      6
+    ],
+    "num_blocks": 1,
+    "block_depth": 4,
+    "computation_space": "unbunched",
+    "preparation_theta": 0.7853981633974483,
+    "trial_chunk": 50
+  }
+}

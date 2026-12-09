@@ -1,0 +1,38 @@
+{
+  "description": "Reduced MerLin smoke run of the Fig. 1(b) adaptation: 4 and 6 modes, 4 + 4 columns, 20 trials, 1 repetition, 60 images. Not evidence.",
+  "experiment": {
+    "name": "merlin_gradient_variance"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "data": {
+    "dataset": "mnist",
+    "num_images": 60,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 20,
+  "repetitions": 1,
+  "photonic": {
+    "input": "mnist_amplitude",
+    "num_modes": [
+      4,
+      6
+    ],
+    "num_blocks": 1,
+    "block_depth": 4,
+    "computation_space": "unbunched",
+    "preparation_theta": null,
+    "trial_chunk": 20
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "description": "Phase 5 extension (not in the paper): energy minimization on a passive MZI mesh, 18 modes and 9 photons, H = ring of (n_2j - n_2j+1)(n_2j+2 - n_2j+3) over the mode pairs, prepared Fock input, M = 2 mirrored blocks of 18 + 18 columns, UNBUNCHED readout, Adam lr 0.001, 300 updates, 100 trials, 3 repetitions; identity blocks vs zeros vs random.",
+  "experiment": {
+    "name": "merlin_vqe"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "zeros",
+      "structure": "mirrored",
+      "init": "zeros"
+    },
+    {
+      "name": "random",
+      "structure": "mirrored",
+      "init": "random"
+    }
+  ],
+  "trials": 100,
+  "repetitions": 3,
+  "photonic": {
+    "input": "prepared_fock",
+    "num_modes": 18,
+    "num_blocks": 2,
+    "block_depth": 18,
+    "computation_space": "unbunched",
+    "preparation_theta": 0.7853981633974483,
+    "trial_chunk": 10
+  },
+  "training": {
+    "objective": "pair_ring_energy",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 300,
+    "eval_every": 10
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "description": "Lightweight default: 4-qubit Heisenberg VQE, one identity block (L=2), half-angle rotations, 8 trials, 5 Adam iterations. Smoke-sized; not a paper setting. Named configs overlay these keys.",
+  "seed": 1903,
+  "dtype": "float64",
+  "device": "cpu",
+  "outdir": "outdir",
+  "arm_filter": null,
+  "experiment": {
+    "name": "training"
+  },
+  "circuit": {
+    "num_qubits": 4,
+    "num_blocks": 1,
+    "block_depth": 2,
+    "angle_scale": 0.5,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "zeros",
+      "structure": "mirrored",
+      "init": "zeros"
+    }
+  ],
+  "input_state": {
+    "kind": "random_layers",
+    "num_layers": 2
+  },
+  "observable": {
+    "kind": "heisenberg_ring",
+    "coupling_j": 1.0,
+    "field_h": 1.0
+  },
+  "trials": 8,
+  "repetitions": 1,
+  "training": {
+    "objective": "energy",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 5,
+    "eval_every": 5
+  },
+  "logging": {
+    "level": "info"
+  }
+}

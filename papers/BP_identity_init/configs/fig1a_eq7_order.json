@@ -1,0 +1,66 @@
+{
+  "description": "E1 variant for ambiguity A1: as fig1a_original but with the literal operator order of Eq. 7 (the adjoint half of the block acts on the input first).",
+  "experiment": {
+    "name": "gradient_variance"
+  },
+  "circuit": {
+    "num_qubits": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "num_blocks": 1,
+    "block_depth": 60,
+    "angle_scale": 0.5,
+    "block_order": "adjoint_then_forward"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "input_state": {
+    "kind": "sqrt_hadamard"
+  },
+  "observable": {
+    "kind": "zz",
+    "qubits": [
+      0,
+      1
+    ]
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "reported_parameters": [
+    {
+      "name": "first_layer",
+      "layer": 0,
+      "qubit": 0
+    },
+    {
+      "name": "block_centre_before",
+      "layer": 59,
+      "qubit": 0
+    },
+    {
+      "name": "block_centre_after",
+      "layer": 60,
+      "qubit": 0
+    },
+    {
+      "name": "last_layer",
+      "layer": 119,
+      "qubit": 0
+    }
+  ]
+}

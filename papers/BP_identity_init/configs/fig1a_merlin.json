@@ -1,0 +1,37 @@
+{
+  "description": "MerLin photonic adaptation of Fig. 1(a) (not the paper's qubit experiment): gradient at initialization of a mirrored interferometer block (16 + 16 mesh columns) vs random phases, 4 to 16 modes with half as many photons, UNBUNCHED space (threshold detectors), 200 trials, 3 repetitions.",
+  "experiment": {
+    "name": "merlin_gradient_variance"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "trials": 200,
+  "repetitions": 3,
+  "photonic": {
+    "input": "prepared_fock",
+    "num_modes": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "num_blocks": 1,
+    "block_depth": 16,
+    "computation_space": "unbunched",
+    "preparation_theta": 0.7853981633974483,
+    "trial_chunk": 50
+  }
+}

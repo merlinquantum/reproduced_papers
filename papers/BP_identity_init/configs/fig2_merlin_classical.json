@@ -1,0 +1,27 @@
+{
+  "description": "Classical context for fig2_merlin (not in the paper): logistic regression on the same 700 images at 8x8 (64 unit-norm features), same protocol as fig2_merlin, plus a converged full-batch fit.",
+  "experiment": {
+    "name": "classical_baseline"
+  },
+  "circuit": {
+    "num_qubits": 6
+  },
+  "data": {
+    "dataset": "mnist",
+    "num_images": 700,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "training": {
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 600,
+    "eval_every": 50
+  },
+  "classical": {
+    "converged_steps": 2000,
+    "converged_lr": 0.01
+  }
+}

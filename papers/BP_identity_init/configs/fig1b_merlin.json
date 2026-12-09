@@ -1,0 +1,40 @@
+{
+  "description": "MerLin photonic adaptation of Fig. 1(b) (not the paper's qubit experiment): gradient at initialization with amplitude-encoded MNIST inputs on the collision-free states of m modes and m/2 photons, m = 4 to 10, mirrored block (16 + 16 columns) vs random phases, UNBUNCHED detection, 200 trials, 3 repetitions.",
+  "experiment": {
+    "name": "merlin_gradient_variance"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "data": {
+    "dataset": "mnist",
+    "num_images": 700,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "photonic": {
+    "input": "mnist_amplitude",
+    "num_modes": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "num_blocks": 1,
+    "block_depth": 16,
+    "computation_space": "unbunched",
+    "preparation_theta": null,
+    "trial_chunk": 25
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "description": "Reduced smoke run of the photonic energy minimization (Phase 5 extension, not in the paper): 6 modes, 3 photons, M = 2 blocks of 3 + 3 columns, 6 trials, 5 Adam updates. Not evidence.",
+  "experiment": {
+    "name": "merlin_vqe"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "zeros",
+      "structure": "mirrored",
+      "init": "zeros"
+    },
+    {
+      "name": "random",
+      "structure": "mirrored",
+      "init": "random"
+    }
+  ],
+  "trials": 6,
+  "repetitions": 1,
+  "photonic": {
+    "input": "prepared_fock",
+    "num_modes": 6,
+    "num_blocks": 2,
+    "block_depth": 3,
+    "computation_space": "unbunched",
+    "preparation_theta": 0.7853981633974483,
+    "trial_chunk": 6
+  },
+  "training": {
+    "objective": "pair_ring_energy",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 5,
+    "eval_every": 5
+  }
+}

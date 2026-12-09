@@ -1,0 +1,637 @@
+{
+  "image_gradient_runs": {
+    "unbunched": {
+      "run": "outdir/jobs_merlin_mzi/fig1b_merlin/run_20261203-131601",
+      "criteria": {
+        "random_ln_slope_per_mode": -0.655903273154564,
+        "criterion_random_slope_met": true,
+        "identity_reported_gate_at_largest_size": 1.0263385060513374e-32,
+        "random_reported_gate_at_largest_size": 0.002018087733800584,
+        "criterion_identity_above_random_met": false
+      },
+      "by_mode_count": {
+        "4": {
+          "identity_block": {
+            "reported_gate": 0.2936612138009869,
+            "reported_gate_std_across_repetitions": 0.0019746005898396584,
+            "map_median": 0.07239789171451552,
+            "map_max": 0.30657942282827594,
+            "fraction_nonzero": 0.9583333333333334
+          },
+          "random": {
+            "reported_gate": 0.10281774815294527,
+            "reported_gate_std_across_repetitions": 0.007102531375663136,
+            "map_median": 0.09959592132614112,
+            "map_max": 0.11556762446012658,
+            "fraction_nonzero": 0.9791666666666666
+          }
+        },
+        "6": {
+          "identity_block": {
+            "reported_gate": 0.005427279213372199,
+            "reported_gate_std_across_repetitions": 0.0008221885025196987,
+            "map_median": 0.0030376358227301088,
+            "map_max": 0.017122762544369757,
+            "fraction_nonzero": 0.95
+          },
+          "random": {
+            "reported_gate": 0.021225509427315825,
+            "reported_gate_std_across_repetitions": 0.0008052278353271293,
+            "map_median": 0.019142663490415955,
+            "map_max": 0.023042992163425622,
+            "fraction_nonzero": 0.98125
+          }
+        },
+        "8": {
+          "identity_block": {
+            "reported_gate": 0.003911683937341347,
+            "reported_gate_std_across_repetitions": 0.0006027276664388505,
+            "map_median": 0.0020788449004502034,
+            "map_max": 0.022268197472301174,
+            "fraction_nonzero": 0.9107142857142857
+          },
+          "random": {
+            "reported_gate": 0.005638178412591799,
+            "reported_gate_std_across_repetitions": 0.0004739364914084394,
+            "map_median": 0.004998870474812245,
+            "map_max": 0.006276630487768812,
+            "fraction_nonzero": 0.9821428571428571
+          }
+        },
+        "10": {
+          "identity_block": {
+            "reported_gate": 1.0263385060513374e-32,
+            "reported_gate_std_across_repetitions": 1.2940094873310597e-33,
+            "map_median": 0.0012352483445482545,
+            "map_max": 0.003875273351701689,
+            "fraction_nonzero": 0.8541666666666666
+          },
+          "random": {
+            "reported_gate": 0.002018087733800584,
+            "reported_gate_std_across_repetitions": 0.0003278352213753062,
+            "map_median": 0.001448027009052383,
+            "map_max": 0.0025227884826302376,
+            "fraction_nonzero": 0.9826388888888888
+          }
+        }
+      },
+      "hardware": {
+        "10": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "amplitude encoding of one MNIST image per trial: 128 pixels (bilinear resize), zero-padded to 252 amplitudes, unit norm; no preparation column",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": "superposition of the 252 collision-free states of 5 photons in 10 modes (assumed prepared)",
+          "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for UNBUNCHED detection; observable (n0-n1)(n2-n3)",
+          "number_of_blocks": 1,
+          "number_of_modes": 10,
+          "number_of_outputs": 2002,
+          "photon_number": 5,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 97.2913865763694
+        },
+        "4": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "amplitude encoding of one MNIST image per trial: 4 pixels (bilinear resize), zero-padded to 6 amplitudes, unit norm; no preparation column",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": "superposition of the 6 collision-free states of 2 photons in 4 modes (assumed prepared)",
+          "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for UNBUNCHED detection; observable (n0-n1)(n2-n3)",
+          "number_of_blocks": 1,
+          "number_of_modes": 4,
+          "number_of_outputs": 10,
+          "photon_number": 2,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 1.6098664700984955
+        },
+        "6": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "amplitude encoding of one MNIST image per trial: 16 pixels (bilinear resize), zero-padded to 20 amplitudes, unit norm; no preparation column",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": "superposition of the 20 collision-free states of 3 photons in 6 modes (assumed prepared)",
+          "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for UNBUNCHED detection; observable (n0-n1)(n2-n3)",
+          "number_of_blocks": 1,
+          "number_of_modes": 6,
+          "number_of_outputs": 56,
+          "photon_number": 3,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 1.7396525293588638
+        },
+        "8": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "amplitude encoding of one MNIST image per trial: 64 pixels (bilinear resize), zero-padded to 70 amplitudes, unit norm; no preparation column",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": "superposition of the 70 collision-free states of 4 photons in 8 modes (assumed prepared)",
+          "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for UNBUNCHED detection; observable (n0-n1)(n2-n3)",
+          "number_of_blocks": 1,
+          "number_of_modes": 8,
+          "number_of_outputs": 330,
+          "photon_number": 4,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 7.201417064294219
+        }
+      }
+    },
+    "fock": {
+      "run": "outdir/jobs_merlin_mzi/fig1b_merlin_fock/run_20261203-131601",
+      "criteria": {
+        "random_ln_slope_per_mode": -0.3689282383507283,
+        "criterion_random_slope_met": true,
+        "identity_reported_gate_at_largest_size": 4.945132601739153e-32,
+        "random_reported_gate_at_largest_size": 0.004173542901847653,
+        "criterion_identity_above_random_met": false
+      },
+      "by_mode_count": {
+        "4": {
+          "identity_block": {
+            "reported_gate": 0.2936612138009859,
+            "reported_gate_std_across_repetitions": 0.0019746005898396133,
+            "map_median": 0.07239789171451529,
+            "map_max": 0.3065794228282749,
+            "fraction_nonzero": 0.9583333333333334
+          },
+          "random": {
+            "reported_gate": 0.03854749808404002,
+            "reported_gate_std_across_repetitions": 0.004653083216791559,
+            "map_median": 0.03666401762474358,
+            "map_max": 0.04236376458684394,
+            "fraction_nonzero": 0.9791666666666666
+          }
+        },
+        "6": {
+          "identity_block": {
+            "reported_gate": 0.00542727921337217,
+            "reported_gate_std_across_repetitions": 0.0008221885025196961,
+            "map_median": 0.00303763582273009,
+            "map_max": 0.017122762544369664,
+            "fraction_nonzero": 0.95
+          },
+          "random": {
+            "reported_gate": 0.01302950513900511,
+            "reported_gate_std_across_repetitions": 0.0008979327705219683,
+            "map_median": 0.008942815347142152,
+            "map_max": 0.013476441812342926,
+            "fraction_nonzero": 0.975
+          }
+        },
+        "8": {
+          "identity_block": {
+            "reported_gate": 0.003911683937341314,
+            "reported_gate_std_across_repetitions": 0.0006027276664388459,
+            "map_median": 0.0020788449004501856,
+            "map_max": 0.022268197472300983,
+            "fraction_nonzero": 0.9107142857142857
+          },
+          "random": {
+            "reported_gate": 0.006411090372430805,
+            "reported_gate_std_across_repetitions": 0.000465453045383036,
+            "map_median": 0.002685180858149788,
+            "map_max": 0.006411090372430805,
+            "fraction_nonzero": 0.9553571428571429
+          }
+        },
+        "10": {
+          "identity_block": {
+            "reported_gate": 4.945132601739153e-32,
+            "reported_gate_std_across_repetitions": 2.54718889144238e-33,
+            "map_median": 0.001235248344548242,
+            "map_max": 0.0038752733517016485,
+            "fraction_nonzero": 0.8541666666666666
+          },
+          "random": {
+            "reported_gate": 0.004173542901847653,
+            "reported_gate_std_across_repetitions": 0.00043622154977113913,
+            "map_median": 0.0012181524796268653,
+            "map_max": 0.004173542901847653,
+            "fraction_nonzero": 0.9305555555555556
+          }
+        }
+      },
+      "hardware": {
+        "10": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "amplitude encoding of one MNIST image per trial: 128 pixels (bilinear resize), zero-padded to 252 amplitudes, unit norm; no preparation column",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": "superposition of the 252 collision-free states of 5 photons in 10 modes (assumed prepared)",
+          "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for FOCK detection; observable (n0-n1)(n2-n3)",
+          "number_of_blocks": 1,
+          "number_of_modes": 10,
+          "number_of_outputs": 2002,
+          "photon_number": 5,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 98.194663785398
+        },
+        "4": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "amplitude encoding of one MNIST image per trial: 4 pixels (bilinear resize), zero-padded to 6 amplitudes, unit norm; no preparation column",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": "superposition of the 6 collision-free states of 2 photons in 4 modes (assumed prepared)",
+          "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for FOCK detection; observable (n0-n1)(n2-n3)",
+          "number_of_blocks": 1,
+          "number_of_modes": 4,
+          "number_of_outputs": 10,
+          "photon_number": 2,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 1.6768906190991402
+        },
+        "6": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "amplitude encoding of one MNIST image per trial: 16 pixels (bilinear resize), zero-padded to 20 amplitudes, unit norm; no preparation column",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": "superposition of the 20 collision-free states of 3 photons in 6 modes (assumed prepared)",
+          "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for FOCK detection; observable (n0-n1)(n2-n3)",
+          "number_of_blocks": 1,
+          "number_of_modes": 6,
+          "number_of_outputs": 56,
+          "photon_number": 3,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 1.957549061626196
+        },
+        "8": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "amplitude encoding of one MNIST image per trial: 64 pixels (bilinear resize), zero-padded to 70 amplitudes, unit norm; no preparation column",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": "superposition of the 70 collision-free states of 4 photons in 8 modes (assumed prepared)",
+          "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for FOCK detection; observable (n0-n1)(n2-n3)",
+          "number_of_blocks": 1,
+          "number_of_modes": 8,
+          "number_of_outputs": 330,
+          "photon_number": 4,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 6.624323256313801
+        }
+      }
+    }
+  },
+  "training": {
+    "run": "outdir/fig2_merlin_mzi_merged",
+    "criteria": {
+      "largest_std_across_repetitions": 0.0019144130495436043,
+      "identity_minus_zeros": 0.031035714285714278,
+      "criterion_identity_beats_zeros_met": true,
+      "random_minus_identity": 0.011009523809523802,
+      "criterion_random_not_below_identity_met": true,
+      "identity_late_median_variance": 0.009293820708990097,
+      "random_first_update_median_variance": 0.00539240799844265,
+      "identity_first_update_median_variance": 0.002106360625475645,
+      "criterion_variance_above_random_level_met": true
+    },
+    "final_accuracy": {
+      "identity_block": {
+        "mean": 0.7657857142857143,
+        "std_across_repetitions": 0.0004663142498271706
+      },
+      "random": {
+        "mean": 0.7767952380952381,
+        "std_across_repetitions": 0.0019144130495436043
+      },
+      "zeros": {
+        "mean": 0.73475,
+        "std_across_repetitions": 0.0012786711852543317
+      }
+    },
+    "accuracy_curves": {
+      "identity_block": [
+        {
+          "iteration": 0,
+          "mean": 0.48285714285714304,
+          "std_across_repetitions": 0.0,
+          "std_across_trials": 1.669513551129383e-16
+        },
+        {
+          "iteration": 50,
+          "mean": 0.5109880952380953,
+          "std_across_repetitions": 0.0003779794713019061,
+          "std_across_trials": 0.021443875832748507
+        },
+        {
+          "iteration": 100,
+          "mean": 0.5848666666666666,
+          "std_across_repetitions": 0.001200543149943107,
+          "std_across_trials": 0.05116461743809225
+        },
+        {
+          "iteration": 150,
+          "mean": 0.6545166666666667,
+          "std_across_repetitions": 0.0027727557777731744,
+          "std_across_trials": 0.05438650460819098
+        },
+        {
+          "iteration": 200,
+          "mean": 0.6963333333333334,
+          "std_across_repetitions": 0.0027597466938215137,
+          "std_across_trials": 0.04743809863985452
+        },
+        {
+          "iteration": 250,
+          "mean": 0.7198404761904761,
+          "std_across_repetitions": 0.001923735854317919,
+          "std_across_trials": 0.04070035807971436
+        },
+        {
+          "iteration": 300,
+          "mean": 0.7345261904761906,
+          "std_across_repetitions": 0.0010304436224058495,
+          "std_across_trials": 0.03335063032217314
+        },
+        {
+          "iteration": 350,
+          "mean": 0.7430547619047619,
+          "std_across_repetitions": 0.00160038614954774,
+          "std_across_trials": 0.03079043258267858
+        },
+        {
+          "iteration": 400,
+          "mean": 0.7517285714285714,
+          "std_across_repetitions": 0.0018241110033057081,
+          "std_across_trials": 0.02899318148945591
+        },
+        {
+          "iteration": 450,
+          "mean": 0.7559785714285715,
+          "std_across_repetitions": 0.0024413180893946007,
+          "std_across_trials": 0.028138628519469636
+        },
+        {
+          "iteration": 500,
+          "mean": 0.7597499999999999,
+          "std_across_repetitions": 0.0021283077497276735,
+          "std_across_trials": 0.02789865213961171
+        },
+        {
+          "iteration": 550,
+          "mean": 0.7632476190476188,
+          "std_across_repetitions": 0.0015418463767292764,
+          "std_across_trials": 0.02686723951621843
+        },
+        {
+          "iteration": 600,
+          "mean": 0.7657857142857143,
+          "std_across_repetitions": 0.0004663142498271706,
+          "std_across_trials": 0.025856691786266473
+        }
+      ],
+      "random": [
+        {
+          "iteration": 0,
+          "mean": 0.4984785714285714,
+          "std_across_repetitions": 0.0008406144497099576,
+          "std_across_trials": 0.07451477630176635
+        },
+        {
+          "iteration": 50,
+          "mean": 0.6012238095238095,
+          "std_across_repetitions": 0.0027388259894439203,
+          "std_across_trials": 0.07396505984444518
+        },
+        {
+          "iteration": 100,
+          "mean": 0.6661,
+          "std_across_repetitions": 0.003374413529291673,
+          "std_across_trials": 0.06624051668304994
+        },
+        {
+          "iteration": 150,
+          "mean": 0.7025999999999999,
+          "std_across_repetitions": 0.004758883565408519,
+          "std_across_trials": 0.058683419293567296
+        },
+        {
+          "iteration": 200,
+          "mean": 0.7266,
+          "std_across_repetitions": 0.001376417018756936,
+          "std_across_trials": 0.05178754418297641
+        },
+        {
+          "iteration": 250,
+          "mean": 0.7415214285714287,
+          "std_across_repetitions": 0.0032685316764149855,
+          "std_across_trials": 0.04730710489784055
+        },
+        {
+          "iteration": 300,
+          "mean": 0.7518166666666666,
+          "std_across_repetitions": 0.0037520259077861167,
+          "std_across_trials": 0.04161517335915258
+        },
+        {
+          "iteration": 350,
+          "mean": 0.7556285714285714,
+          "std_across_repetitions": 0.0014853364904275624,
+          "std_across_trials": 0.042728328217774725
+        },
+        {
+          "iteration": 400,
+          "mean": 0.764252380952381,
+          "std_across_repetitions": 0.002223455156837497,
+          "std_across_trials": 0.037366073089755085
+        },
+        {
+          "iteration": 450,
+          "mean": 0.7683738095238096,
+          "std_across_repetitions": 0.0029599729575279596,
+          "std_across_trials": 0.03605362589186862
+        },
+        {
+          "iteration": 500,
+          "mean": 0.773042857142857,
+          "std_across_repetitions": 0.002106283117586191,
+          "std_across_trials": 0.03323734904471379
+        },
+        {
+          "iteration": 550,
+          "mean": 0.7756119047619047,
+          "std_across_repetitions": 0.0012724358414165666,
+          "std_across_trials": 0.031909710811522024
+        },
+        {
+          "iteration": 600,
+          "mean": 0.7767952380952381,
+          "std_across_repetitions": 0.0019144130495436043,
+          "std_across_trials": 0.03162380152979944
+        }
+      ],
+      "zeros": [
+        {
+          "iteration": 0,
+          "mean": 0.48285714285714304,
+          "std_across_repetitions": 0.0,
+          "std_across_trials": 1.669513551129383e-16
+        },
+        {
+          "iteration": 50,
+          "mean": 0.48339523809523804,
+          "std_across_repetitions": 0.00012013786487184095,
+          "std_across_trials": 0.0034580825578511484
+        },
+        {
+          "iteration": 100,
+          "mean": 0.501102380952381,
+          "std_across_repetitions": 0.00040407504747370324,
+          "std_across_trials": 0.008209396427343023
+        },
+        {
+          "iteration": 150,
+          "mean": 0.5423357142857143,
+          "std_across_repetitions": 0.0007144523615124703,
+          "std_across_trials": 0.021901876471648207
+        },
+        {
+          "iteration": 200,
+          "mean": 0.5988404761904763,
+          "std_across_repetitions": 0.002140835024744909,
+          "std_across_trials": 0.029068044933164658
+        },
+        {
+          "iteration": 250,
+          "mean": 0.6418047619047619,
+          "std_across_repetitions": 0.0016722254239428184,
+          "std_across_trials": 0.029497574422818067
+        },
+        {
+          "iteration": 300,
+          "mean": 0.6722666666666667,
+          "std_across_repetitions": 0.001276905450041151,
+          "std_across_trials": 0.02787530460625347
+        },
+        {
+          "iteration": 350,
+          "mean": 0.6916404761904761,
+          "std_across_repetitions": 0.0025332908159697437,
+          "std_across_trials": 0.024729757990849255
+        },
+        {
+          "iteration": 400,
+          "mean": 0.7055190476190476,
+          "std_across_repetitions": 0.002848524700704118,
+          "std_across_trials": 0.021733171293899668
+        },
+        {
+          "iteration": 450,
+          "mean": 0.7152333333333333,
+          "std_across_repetitions": 0.002086124660650283,
+          "std_across_trials": 0.019571776274798027
+        },
+        {
+          "iteration": 500,
+          "mean": 0.7225999999999999,
+          "std_across_repetitions": 0.0009547054964930535,
+          "std_across_trials": 0.01758945179916015
+        },
+        {
+          "iteration": 550,
+          "mean": 0.7290928571428571,
+          "std_across_repetitions": 0.0012035802599647861,
+          "std_across_trials": 0.015241949560920074
+        },
+        {
+          "iteration": 600,
+          "mean": 0.73475,
+          "std_across_repetitions": 0.0012786711852543317,
+          "std_across_trials": 0.015052789514613203
+        }
+      ]
+    },
+    "qubit_reference_final_accuracy": {
+      "identity_block": 0.8080761904761905,
+      "random": 0.8257,
+      "zeros": 0.6748761904761903
+    },
+    "classical_context": {
+      "matched_protocol_final_accuracy_mean": 0.7453952380952381,
+      "matched_protocol_final_accuracy_std_across_repetitions": 0.0028499094945250983,
+      "converged_train_accuracy": 0.8985714285714286,
+      "num_features": 64
+    },
+    "hardware": {
+      "block_depth_columns": 8,
+      "computation_space": "UNBUNCHED",
+      "detector_model": "threshold (click / no click)",
+      "encoding": "amplitude encoding of MNIST images: 64 pixels (bilinear resize), zero-padded to 70 amplitudes, unit norm",
+      "gradients": "exact, torch autograd through the simulation",
+      "input_state": "superposition of the 70 collision-free states of 4 photons in 8 modes (assumed prepared)",
+      "measurement_strategy": "MeasurementStrategy.amplitudes(ComputationSpace.FOCK) per input occupation through the layer's converter and simulation graph; probabilities for UNBUNCHED detection; observable (n0-n1)(n2-n3); P(even) = (E + 1) / 2",
+      "number_of_blocks": 2,
+      "number_of_modes": 8,
+      "number_of_outputs": 330,
+      "photon_number": 4,
+      "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+      "seeds": [
+        1903
+      ],
+      "shot_count": "n/a (analytic)",
+      "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+      "wall_clock_seconds": 499.0918461792171
+    }
+  }
+}

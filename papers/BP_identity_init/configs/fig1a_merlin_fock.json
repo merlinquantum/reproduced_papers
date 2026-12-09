@@ -1,0 +1,35 @@
+{
+  "description": "MerLin photonic adaptation of Fig. 1(a), FOCK space (photon-number-resolving detectors): as fig1a_merlin for 4 to 12 modes.",
+  "experiment": {
+    "name": "merlin_gradient_variance"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "trials": 200,
+  "repetitions": 3,
+  "photonic": {
+    "input": "prepared_fock",
+    "num_modes": [
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "num_blocks": 1,
+    "block_depth": 16,
+    "computation_space": "fock",
+    "preparation_theta": 0.7853981633974483,
+    "trial_chunk": 50
+  }
+}
