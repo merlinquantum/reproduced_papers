@@ -1,0 +1,4 @@
+{'restart': 0, 'round': 0, 'final_train_loss': 0.6936, 'train_accuracy': 0.5, 'validation_accuracy': 0.5, 'test_accuracy': 0.5}
+{'restart': 1, 'round': 0, 'final_train_loss': 0.694, 'train_accuracy': 0.5, 'validation_accuracy': 0.5, 'test_accuracy': 0.5}
+{'restart': 2, 'round': 0, 'final_train_loss': 0.6934, 'train_accuracy': 0.5, 'validation_accuracy': 0.5, 'test_accuracy': 0.5}
+validation-selected test error: 50.00 % (expect ~50; 1 s.e. ~0.6 pp)

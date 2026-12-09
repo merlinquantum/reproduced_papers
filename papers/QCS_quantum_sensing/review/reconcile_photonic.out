@@ -1,0 +1,14 @@
+4class_merlin_qcs_L64_S1_s0 {'bayes': np.float64(17.22690292656005), 'mc_se': 0.0, 'n_test': 12000, 'selected_param_sha': None, 'param_checksum': 2655.2245672429617}
+4class_merlin_qcs_L64_S1_s1 {'bayes': np.float64(17.127035198161835), 'mc_se': 0.0, 'n_test': 12000, 'selected_param_sha': None, 'param_checksum': 2555.1054305774705}
+4class_merlin_qcs_L64_S1_s2 {'bayes': np.float64(15.880598589316685), 'mc_se': 0.0, 'n_test': 12000, 'selected_param_sha': None, 'param_checksum': 2549.8058445680263}
+4class_merlin_qs_L1_S64_s0 {'bayes': np.float64(20.97), 'mc_se': np.float64(0.1661956226860383), 'n_test': 12000, 'param_checksum': 306.93642510277004}
+4class_merlin_qs_L1_S64_s1 {'bayes': np.float64(19.163333333333334), 'mc_se': np.float64(0.16068084250509812), 'n_test': 12000, 'param_checksum': 311.3579254360166}
+4class_merlin_qs_L1_S64_s2 {'bayes': np.float64(18.078333333333333), 'mc_se': np.float64(0.15710968552905016), 'n_test': 12000, 'param_checksum': 308.65271174803837}
+binary_merlin_qcs_L32_S1_s0 {'bayes': np.float64(13.328832375513356), 'mc_se': 0.0, 'n_test': 12000, 'selected_param_sha': None, 'param_checksum': 1387.2823697245228}
+binary_merlin_qcs_L32_S1_s1 {'bayes': np.float64(11.36343024121147), 'mc_se': 0.0, 'n_test': 12000, 'selected_param_sha': None, 'param_checksum': 1302.3578453606656}
+binary_merlin_qcs_L32_S1_s2 {'bayes': np.float64(12.616711717883843), 'mc_se': 0.0, 'n_test': 12000, 'selected_param_sha': None, 'param_checksum': 1316.6740336500852}
+binary_merlin_qs_L1_S32_s0 {'bayes': np.float64(29.098333333333333), 'mc_se': np.float64(0.18543284186624706), 'n_test': 12000, 'param_checksum': 191.0051404023925}
+binary_merlin_qs_L1_S32_s1 {'bayes': np.float64(29.25333333333333), 'mc_se': np.float64(0.18572272443180013), 'n_test': 12000, 'param_checksum': 192.31207656422512}
+binary_merlin_qs_L1_S32_s2 {'bayes': np.float64(29.151666666666664), 'mc_se': np.float64(0.18553288105805857), 'n_test': 12000, 'param_checksum': 234.1350426910477}
+binary {'qcs_mean': np.float64(12.43632477820289), 'qcs_std': np.float64(0.9950406893113454), 'qs_mean': np.float64(29.167777777777776), 'qs_std': np.float64(0.07874595815612226), 'gap_mean': np.float64(16.731452999574888), 'gap_seed_std': np.float64(1.073771351714046), 'gap_mc_se_of_mean': 0.1071347641299741, 'gap_se_of_mean_seed': np.float64(0.6199421789602128), 'rule_threshold_sum_std': np.float64(1.0737866474674675)}
+4class {'qcs_mean': np.float64(16.74484557134619), 'qcs_std': np.float64(0.750123673306066), 'qs_mean': np.float64(19.40388888888889), 'qs_std': np.float64(1.4607649568836383), 'gap_mean': np.float64(2.6590433175426984), 'gap_seed_std': np.float64(0.9422817274706411), 'gap_mc_se_of_mean': 0.09316817019370295, 'gap_se_of_mean_seed': np.float64(0.5440266090076402), 'rule_threshold_sum_std': np.float64(2.210888630189704)}

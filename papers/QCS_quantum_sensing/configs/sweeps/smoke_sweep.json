@@ -1,0 +1,34 @@
+{
+  "sweep_id": "smoke_sweep",
+  "purpose": "Infrastructure check of utils/run_sweep.py on the lightweight default (V5, not evidence).",
+  "seeds": [
+    0,
+    1
+  ],
+  "common_overrides": {},
+  "metric_declaration": "test_error_val_selected (%), minimize; validation-ranked top-k; mean and sample std over seeds",
+  "selection": {
+    "rule": "none",
+    "reason": "infrastructure check"
+  },
+  "candidates": [
+    {
+      "name": "L8_S8",
+      "base_config": "configs/defaults.json"
+    },
+    {
+      "name": "ramsey_N64",
+      "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+      "seeds": [
+        0
+      ],
+      "overrides": {
+        "bayes": {
+          "sensing_periods": [
+            64
+          ]
+        }
+      }
+    }
+  ]
+}

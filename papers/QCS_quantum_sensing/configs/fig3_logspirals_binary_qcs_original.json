@@ -1,0 +1,27 @@
+{
+  "description": "E4 / Fig. 3a-e: 2-qubit QSP sensor (qubit q senses theta_{q+1}), N = 2^5 with L = 32, S = 1. Sweep with --layers/--shots. 2-qubit QNN as in the authors' Fig. 3 notebook (cell 29): ent_gates = ent_prep = True; entanglers fixed at their random initialization, as the authors' detached QuTiP construction leaves them.",
+  "task": {
+    "name": "logspirals",
+    "num_samples_per_class": 6000
+  },
+  "model": {
+    "sensor": "qcs",
+    "num_qubits": 2,
+    "num_layers": 32,
+    "num_shots": 1,
+    "entangling_gates": true,
+    "entangling_preparation": true,
+    "entangler_trainable": false
+  },
+  "training": {
+    "num_models": 10,
+    "num_rounds": 5,
+    "epochs_per_round": 250,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 5
+  }
+}

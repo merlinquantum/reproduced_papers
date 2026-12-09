@@ -1,0 +1,699 @@
+{
+  "plan": {
+    "candidates": [
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "name": "R6_qcs_L64_S1",
+        "overrides": {
+          "task": {
+            "num_regions": 6
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "name": "R5_qcs_L64_S1",
+        "overrides": {
+          "task": {
+            "num_regions": 5
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "name": "R4_qcs_L64_S1",
+        "overrides": {
+          "task": {
+            "num_regions": 4
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "name": "R3_qcs_L64_S1",
+        "overrides": {
+          "task": {
+            "num_regions": 3
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "name": "R2_qcs_L64_S1",
+        "overrides": {
+          "task": {
+            "num_regions": 2
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "name": "R1_qcs_L64_S1",
+        "overrides": {
+          "task": {
+            "num_regions": 1
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+        "description": "analytic, deterministic: one evaluation",
+        "name": "R1_qs_ramsey_bayes",
+        "overrides": {
+          "bayes": {
+            "sensing_periods": [
+              64
+            ]
+          },
+          "task": {
+            "num_regions": 1
+          }
+        },
+        "seeds": [
+          0
+        ]
+      },
+      {
+        "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+        "description": "analytic, deterministic: one evaluation",
+        "name": "R2_qs_ramsey_bayes",
+        "overrides": {
+          "bayes": {
+            "sensing_periods": [
+              64
+            ]
+          },
+          "task": {
+            "num_regions": 2
+          }
+        },
+        "seeds": [
+          0
+        ]
+      },
+      {
+        "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+        "description": "analytic, deterministic: one evaluation",
+        "name": "R3_qs_ramsey_bayes",
+        "overrides": {
+          "bayes": {
+            "sensing_periods": [
+              64
+            ]
+          },
+          "task": {
+            "num_regions": 3
+          }
+        },
+        "seeds": [
+          0
+        ]
+      },
+      {
+        "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+        "description": "analytic, deterministic: one evaluation",
+        "name": "R4_qs_ramsey_bayes",
+        "overrides": {
+          "bayes": {
+            "sensing_periods": [
+              64
+            ]
+          },
+          "task": {
+            "num_regions": 4
+          }
+        },
+        "seeds": [
+          0
+        ]
+      },
+      {
+        "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+        "description": "analytic, deterministic: one evaluation",
+        "name": "R5_qs_ramsey_bayes",
+        "overrides": {
+          "bayes": {
+            "sensing_periods": [
+              64
+            ]
+          },
+          "task": {
+            "num_regions": 5
+          }
+        },
+        "seeds": [
+          0
+        ]
+      },
+      {
+        "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+        "description": "analytic, deterministic: one evaluation",
+        "name": "R6_qs_ramsey_bayes",
+        "overrides": {
+          "bayes": {
+            "sensing_periods": [
+              64
+            ]
+          },
+          "task": {
+            "num_regions": 6
+          }
+        },
+        "seeds": [
+          0
+        ]
+      }
+    ],
+    "common_overrides": {
+      "selection": {
+        "top_k": 3
+      },
+      "training": {
+        "epochs_per_round": 40,
+        "num_models": 3,
+        "num_rounds": 2
+      }
+    },
+    "metric_declaration": "Primary: bayes_error_val_selected for QCS and bayes_error_ramsey_N64 for QS (exact Bayes error %), minimize, mean and sample std over seeds 0,1,2 for QCS.",
+    "purpose": "E3 / Fig. 13, unequal regions: task complexity R = 1..6 at N = L = 64, S = 1. QCS trained with the reduced budget (3 x 2 x 40 epochs); QS = exact Bayes error of the analytic Ramsey sensor at N = 64.",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": {
+      "reason": "scaling sweep over task complexity R; no hyperparameter is chosen.",
+      "rule": "none"
+    },
+    "sweep_id": "e3_fig13_unequal_regions"
+  },
+  "summary": {
+    "sweep_id": "e3_fig13_unequal_regions",
+    "complete_sweep": true,
+    "label": "COMPLETE SWEEP",
+    "expected_runs": 24,
+    "successful_runs": 24,
+    "missing_runs": [],
+    "problems": [],
+    "code_commit": [
+      "bd0976559f98f9710419b79a9ce1d1f60205f4b5"
+    ],
+    "paper_code_sha256": "bc7d0bc7f6b6f63e41341a80edc27c8329fd9f67b6c8b73d35c01045d7082876",
+    "selected_candidates": [],
+    "selection_note": "scaling sweep over task complexity R; no hyperparameter is chosen.",
+    "candidates": {
+      "R6_qcs_L64_S1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 20.045405750360413,
+            "std": 1.0903794939690128,
+            "n": 3,
+            "values": [
+              18.829309209499204,
+              20.371037053618046,
+              20.93587098796398
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 20.045405750360413,
+            "std": 1.0903794939690128,
+            "n": 3,
+            "values": [
+              18.829309209499204,
+              20.371037053618046,
+              20.93587098796398
+            ]
+          },
+          "test_error_authors": {
+            "mean": 19.941666666666663,
+            "std": 0.9647050659126547,
+            "n": 3,
+            "values": [
+              18.88888888888888,
+              20.152777777777775,
+              20.78333333333333
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 19.941666666666663,
+            "std": 0.9647050659126547,
+            "n": 3,
+            "values": [
+              18.88888888888888,
+              20.152777777777775,
+              20.78333333333333
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 19.89444444444445,
+            "std": 1.2780766558667842,
+            "n": 3,
+            "values": [
+              18.422222222222217,
+              20.541666666666668,
+              20.719444444444456
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R5_qcs_L64_S1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 16.328688856897248,
+            "std": 1.0150678473358812,
+            "n": 3,
+            "values": [
+              15.703569532399506,
+              15.782597188686712,
+              17.49989984960553
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 16.325507192194646,
+            "std": 1.009561242145086,
+            "n": 3,
+            "values": [
+              15.703569532399506,
+              15.782597188686712,
+              17.490354855497714
+            ]
+          },
+          "test_error_authors": {
+            "mean": 16.103703703703705,
+            "std": 1.0611195946917016,
+            "n": 3,
+            "values": [
+              15.680555555555564,
+              15.319444444444441,
+              17.31111111111111
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 16.10462962962963,
+            "std": 1.0626999932813381,
+            "n": 3,
+            "values": [
+              15.680555555555564,
+              15.319444444444441,
+              17.313888888888883
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 16.257407407407403,
+            "std": 1.1027754454681977,
+            "n": 3,
+            "values": [
+              15.641666666666653,
+              15.600000000000003,
+              17.53055555555556
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R4_qcs_L64_S1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 14.185351645745774,
+            "std": 0.4042215999745844,
+            "n": 3,
+            "values": [
+              14.493786457146541,
+              13.727743275738371,
+              14.334525204352408
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 14.185351645745774,
+            "std": 0.4042215999745844,
+            "n": 3,
+            "values": [
+              14.493786457146541,
+              13.727743275738371,
+              14.334525204352408
+            ]
+          },
+          "test_error_authors": {
+            "mean": 14.306481481481482,
+            "std": 0.44816440894895304,
+            "n": 3,
+            "values": [
+              14.669444444444446,
+              13.805555555555548,
+              14.444444444444448
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 14.306481481481482,
+            "std": 0.44816440894895304,
+            "n": 3,
+            "values": [
+              14.669444444444446,
+              13.805555555555548,
+              14.444444444444448
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 14.40740740740741,
+            "std": 0.2906773344400981,
+            "n": 3,
+            "values": [
+              14.533333333333331,
+              14.075000000000005,
+              14.613888888888892
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R3_qcs_L64_S1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 12.742183874248587,
+            "std": 1.663237142761072,
+            "n": 3,
+            "values": [
+              10.86449947051275,
+              14.03043093159995,
+              13.331621220633064
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 12.742183874248587,
+            "std": 1.663237142761072,
+            "n": 3,
+            "values": [
+              10.86449947051275,
+              14.03043093159995,
+              13.331621220633064
+            ]
+          },
+          "test_error_authors": {
+            "mean": 12.850000000000001,
+            "std": 1.4599356277031648,
+            "n": 3,
+            "values": [
+              11.197222222222225,
+              13.963888888888887,
+              13.388888888888895
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 12.850000000000001,
+            "std": 1.4599356277031648,
+            "n": 3,
+            "values": [
+              11.197222222222225,
+              13.963888888888887,
+              13.388888888888895
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 12.58425925925926,
+            "std": 1.5748636363987365,
+            "n": 3,
+            "values": [
+              10.797222222222214,
+              13.769444444444446,
+              13.18611111111112
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R2_qcs_L64_S1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 7.382021509389009,
+            "std": 0.8611164364269813,
+            "n": 3,
+            "values": [
+              6.400388329913491,
+              7.7356566761887775,
+              8.01001952206476
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 7.382021509389009,
+            "std": 0.8611164364269813,
+            "n": 3,
+            "values": [
+              6.400388329913491,
+              7.7356566761887775,
+              8.01001952206476
+            ]
+          },
+          "test_error_authors": {
+            "mean": 7.2916666666666705,
+            "std": 0.8033062466618356,
+            "n": 3,
+            "values": [
+              6.377777777777782,
+              7.6111111111111125,
+              7.886111111111116
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 7.2916666666666705,
+            "std": 0.8033062466618356,
+            "n": 3,
+            "values": [
+              6.377777777777782,
+              7.6111111111111125,
+              7.886111111111116
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 7.544444444444438,
+            "std": 0.9345519491601318,
+            "n": 3,
+            "values": [
+              6.472222222222223,
+              7.974999999999987,
+              8.186111111111105
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R1_qcs_L64_S1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 3.5506729633349585,
+            "std": 0.6225429782096198,
+            "n": 3,
+            "values": [
+              3.8894135089082162,
+              2.832211721940529,
+              3.9303936591561284
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 3.5400706853996695,
+            "std": 0.6130410031520914,
+            "n": 3,
+            "values": [
+              3.8894135089082162,
+              2.832211721940529,
+              3.8985868253502622
+            ]
+          },
+          "test_error_authors": {
+            "mean": 3.5564814814814807,
+            "std": 0.6190540207917447,
+            "n": 3,
+            "values": [
+              3.916666666666657,
+              2.8416666666666757,
+              3.9111111111111097
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 3.559259259259255,
+            "std": 0.6214549667676347,
+            "n": 3,
+            "values": [
+              3.916666666666657,
+              2.8416666666666646,
+              3.919444444444442
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 3.5638888888888847,
+            "std": 0.5288512474933875,
+            "n": 3,
+            "values": [
+              3.7805555555555537,
+              2.9611111111111033,
+              3.949999999999998
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R1_qs_ramsey_bayes": {
+        "description": "analytic, deterministic: one evaluation",
+        "successful_runs": 1,
+        "expected_runs": 1,
+        "seeds": [
+          0
+        ],
+        "metrics": {
+          "bayes_error_ramsey_N64": {
+            "mean": 6.368358675577146,
+            "std": null,
+            "n": 1,
+            "values": [
+              6.368358675577146
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R2_qs_ramsey_bayes": {
+        "description": "analytic, deterministic: one evaluation",
+        "successful_runs": 1,
+        "expected_runs": 1,
+        "seeds": [
+          0
+        ],
+        "metrics": {
+          "bayes_error_ramsey_N64": {
+            "mean": 8.850149004047491,
+            "std": null,
+            "n": 1,
+            "values": [
+              8.850149004047491
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R3_qs_ramsey_bayes": {
+        "description": "analytic, deterministic: one evaluation",
+        "successful_runs": 1,
+        "expected_runs": 1,
+        "seeds": [
+          0
+        ],
+        "metrics": {
+          "bayes_error_ramsey_N64": {
+            "mean": 21.21697746357033,
+            "std": null,
+            "n": 1,
+            "values": [
+              21.21697746357033
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R4_qs_ramsey_bayes": {
+        "description": "analytic, deterministic: one evaluation",
+        "successful_runs": 1,
+        "expected_runs": 1,
+        "seeds": [
+          0
+        ],
+        "metrics": {
+          "bayes_error_ramsey_N64": {
+            "mean": 30.198963307124682,
+            "std": null,
+            "n": 1,
+            "values": [
+              30.198963307124682
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R5_qs_ramsey_bayes": {
+        "description": "analytic, deterministic: one evaluation",
+        "successful_runs": 1,
+        "expected_runs": 1,
+        "seeds": [
+          0
+        ],
+        "metrics": {
+          "bayes_error_ramsey_N64": {
+            "mean": 36.706005350895396,
+            "std": null,
+            "n": 1,
+            "values": [
+              36.706005350895396
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R6_qs_ramsey_bayes": {
+        "description": "analytic, deterministic: one evaluation",
+        "successful_runs": 1,
+        "expected_runs": 1,
+        "seeds": [
+          0
+        ],
+        "metrics": {
+          "bayes_error_ramsey_N64": {
+            "mean": 40.97219475343342,
+            "std": null,
+            "n": 1,
+            "values": [
+              40.97219475343342
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      }
+    }
+  }
+}

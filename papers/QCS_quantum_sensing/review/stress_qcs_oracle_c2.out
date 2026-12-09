@@ -1,0 +1,12 @@
+equal R=1: oracle best 2.46 % median 2.87 %
+equal R=2: oracle best 6.05 % median 8.48 %
+equal R=3: oracle best 9.62 % median 14.91 %
+equal R=4: oracle best 15.69 % median 16.05 %
+equal R=5: oracle best 16.45 % median 16.83 %
+equal R=6: oracle best 16.90 % median 17.12 %
+unequal R=1: oracle best 2.46 % median 2.87 %
+unequal R=2: oracle best 5.03 % median 5.53 %
+unequal R=3: oracle best 9.35 % median 11.26 %
+unequal R=4: oracle best 11.50 % median 12.74 %
+unequal R=5: oracle best 14.00 % median 16.89 %
+unequal R=6: oracle best 15.78 % median 17.55 %

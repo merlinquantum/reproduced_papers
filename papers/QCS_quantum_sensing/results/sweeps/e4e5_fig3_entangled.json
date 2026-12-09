@@ -1,0 +1,645 @@
+{
+  "plan": {
+    "candidates": [
+      {
+        "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+        "description": "authors' Fig. 3 QNN: entanglers fixed at random init (detached in the released code)",
+        "name": "4class_qcs_ent_fixed"
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+        "description": "entanglers trained (paper text: trainable computing operations)",
+        "name": "4class_qcs_ent_trained",
+        "overrides": {
+          "model": {
+            "entangler_trainable": true
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qcs_reduced.json",
+        "name": "binary_qcs_ent_fixed"
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qcs_reduced.json",
+        "name": "binary_qcs_ent_trained",
+        "overrides": {
+          "model": {
+            "entangler_trainable": true
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+        "description": "ablation: no entanglers (the Phase 2 model)",
+        "name": "4class_qcs_product",
+        "overrides": {
+          "model": {
+            "entangler_trainable": false,
+            "entangling_gates": false,
+            "entangling_preparation": false
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qcs_reduced.json",
+        "name": "binary_qcs_product",
+        "overrides": {
+          "model": {
+            "entangler_trainable": false,
+            "entangling_gates": false,
+            "entangling_preparation": false
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qs_original.json",
+        "name": "binary_qs_general_angle1"
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qs_angle2.json",
+        "name": "binary_qs_general_angle2"
+      },
+      {
+        "base_config": "configs/fig14_ramsey_qs_logspirals_binary_original.json",
+        "name": "binary_qs_ramsey"
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qs_original.json",
+        "name": "4class_qs_general_angle1"
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qs_angle2.json",
+        "name": "4class_qs_general_angle2"
+      },
+      {
+        "base_config": "configs/fig14_ramsey_qs_logspirals_binary_original.json",
+        "name": "4class_qs_ramsey",
+        "overrides": {
+          "model": {
+            "num_shots": 64
+          },
+          "task": {
+            "name": "logspirals_mc2",
+            "num_samples_per_class": 3000
+          }
+        }
+      }
+    ],
+    "common_overrides": {
+      "selection": {
+        "top_k": 3
+      },
+      "training": {
+        "epochs_per_round": 40,
+        "num_models": 3,
+        "num_rounds": 2
+      }
+    },
+    "metric_declaration": "Primary: test_error_val_selected (test error %, top-3 candidates ranked on validation accuracy), minimize, mean and sample std over seeds 0,1,2. Also reported: test_error_authors.",
+    "purpose": "E4/E5 (Fig. 3) and E18 (Fig. 14), second attempt after the gap diagnosis: the paper's 2-qubit QNN QCS has an entangling preparation unitary and an entangling unitary after every layer (authors' notebook cell 29, ent_gates = ent_prep = True), which the first sweep's product-state QCS lacked. Compares QCS with fixed (authors' code) and trained (paper text) entanglers, the product-state ablation, and the three QS baselines, all on the same code state and the same reduced budget (3 x 2 x 40 epochs).",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": {
+      "reason": "comparison sweep between sensors at equal N; no hyperparameter is chosen. Differences are called separated only when means differ by more than the sum of the two seed stds.",
+      "rule": "none"
+    },
+    "sweep_id": "e4e5_fig3_entangled"
+  },
+  "summary": {
+    "sweep_id": "e4e5_fig3_entangled",
+    "complete_sweep": true,
+    "label": "COMPLETE SWEEP",
+    "expected_runs": 36,
+    "successful_runs": 36,
+    "missing_runs": [],
+    "problems": [],
+    "code_commit": [
+      "bd0976559f98f9710419b79a9ce1d1f60205f4b5"
+    ],
+    "paper_code_sha256": "bc7d0bc7f6b6f63e41341a80edc27c8329fd9f67b6c8b73d35c01045d7082876",
+    "selected_candidates": [],
+    "selection_note": "comparison sweep between sensors at equal N; no hyperparameter is chosen. Differences are called separated only when means differ by more than the sum of the two seed stds.",
+    "candidates": {
+      "4class_qcs_ent_fixed": {
+        "description": "authors' Fig. 3 QNN: entanglers fixed at random init (detached in the released code)",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 9.328703703703704,
+            "std": 0.22488565910431368,
+            "n": 3,
+            "values": [
+              9.083333333333332,
+              9.524999999999995,
+              9.377777777777785
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 9.328703703703704,
+            "std": 0.22488565910431368,
+            "n": 3,
+            "values": [
+              9.083333333333332,
+              9.524999999999995,
+              9.377777777777785
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 9.6287037037037,
+            "std": 0.38069070322589915,
+            "n": 3,
+            "values": [
+              9.333333333333337,
+              9.494444444444438,
+              10.058333333333325
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qcs_ent_trained": {
+        "description": "entanglers trained (paper text: trainable computing operations)",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 11.933333333333332,
+            "std": 3.878270225019342,
+            "n": 3,
+            "values": [
+              8.750000000000002,
+              16.252777777777773,
+              10.797222222222224
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 11.933333333333332,
+            "std": 3.878270225019342,
+            "n": 3,
+            "values": [
+              8.750000000000002,
+              16.252777777777773,
+              10.797222222222224
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 12.316666666666668,
+            "std": 4.043425543206751,
+            "n": 3,
+            "values": [
+              8.72222222222222,
+              16.694444444444446,
+              11.53333333333334
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qcs_ent_fixed": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 11.828703703703702,
+            "std": 1.7812126828088661,
+            "n": 3,
+            "values": [
+              11.638888888888888,
+              10.150000000000004,
+              13.697222222222216
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 11.828703703703704,
+            "std": 1.7812126828088657,
+            "n": 3,
+            "values": [
+              11.638888888888898,
+              10.150000000000004,
+              13.697222222222216
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 12.230555555555553,
+            "std": 1.9380470155720944,
+            "n": 3,
+            "values": [
+              12.130555555555544,
+              10.344444444444445,
+              14.216666666666667
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qcs_ent_trained": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 6.178703703703699,
+            "std": 0.917681817241398,
+            "n": 3,
+            "values": [
+              5.763888888888891,
+              7.230555555555551,
+              5.541666666666655
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 6.205555555555549,
+            "std": 0.9638648732198699,
+            "n": 3,
+            "values": [
+              5.763888888888891,
+              7.311111111111101,
+              5.541666666666655
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 6.448148148148147,
+            "std": 0.9179340284892119,
+            "n": 3,
+            "values": [
+              6.127777777777776,
+              7.483333333333331,
+              5.733333333333334
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qcs_product": {
+        "description": "ablation: no entanglers (the Phase 2 model)",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 55.403703703703705,
+            "std": 0.7177013059825477,
+            "n": 3,
+            "values": [
+              54.8138888888889,
+              56.20277777777778,
+              55.194444444444436
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 55.458333333333336,
+            "std": 0.8093254697891242,
+            "n": 3,
+            "values": [
+              54.8138888888889,
+              56.366666666666674,
+              55.194444444444436
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 55.41851851851852,
+            "std": 0.6770620841869864,
+            "n": 3,
+            "values": [
+              55.047222222222224,
+              56.2,
+              55.008333333333326
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qcs_product": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 33.71574074074075,
+            "std": 0.4261362202269395,
+            "n": 3,
+            "values": [
+              33.81111111111112,
+              34.086111111111116,
+              33.25
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 33.830555555555556,
+            "std": 0.3573414350933365,
+            "n": 3,
+            "values": [
+              33.81111111111112,
+              34.19722222222222,
+              33.48333333333334
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 33.99722222222222,
+            "std": 0.5700944799323883,
+            "n": 3,
+            "values": [
+              34.49444444444444,
+              34.12222222222222,
+              33.375
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qs_general_angle1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 45.800000000000004,
+            "std": 0.6276302678220861,
+            "n": 3,
+            "values": [
+              46.47777777777778,
+              45.23888888888889,
+              45.68333333333333
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 45.80833333333334,
+            "std": 0.6213846048627985,
+            "n": 3,
+            "values": [
+              46.47777777777778,
+              45.25,
+              45.69722222222222
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 45.937037037037044,
+            "std": 0.6603072454821431,
+            "n": 3,
+            "values": [
+              46.647222222222226,
+              45.34166666666667,
+              45.82222222222222
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qs_general_angle2": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 38.208333333333336,
+            "std": 0.9696354475959345,
+            "n": 3,
+            "values": [
+              37.34166666666666,
+              39.25555555555555,
+              38.027777777777786
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 38.43425925925926,
+            "std": 0.7714041096672511,
+            "n": 3,
+            "values": [
+              37.724999999999994,
+              39.25555555555555,
+              38.32222222222222
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 38.875,
+            "std": 1.0385434660447324,
+            "n": 3,
+            "values": [
+              37.93333333333333,
+              39.988888888888894,
+              38.70277777777778
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qs_ramsey": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 37.800925925925924,
+            "std": 1.7937699397380453,
+            "n": 3,
+            "values": [
+              35.730555555555554,
+              38.78333333333334,
+              38.88888888888889
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 37.800925925925924,
+            "std": 1.7937699397380433,
+            "n": 3,
+            "values": [
+              35.730555555555554,
+              38.78333333333334,
+              38.888888888888886
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 37.91481481481481,
+            "std": 1.5396516694936218,
+            "n": 3,
+            "values": [
+              36.2361111111111,
+              39.261111111111106,
+              38.24722222222222
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qs_general_angle1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 47.29814814814815,
+            "std": 0.8223176245953585,
+            "n": 3,
+            "values": [
+              46.39722222222223,
+              47.48888888888888,
+              48.00833333333333
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 47.3287037037037,
+            "std": 0.8626166647405221,
+            "n": 3,
+            "values": [
+              46.397222222222226,
+              47.48888888888888,
+              48.1
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 48.18055555555555,
+            "std": 0.7556321448109544,
+            "n": 3,
+            "values": [
+              47.52777777777778,
+              48.00555555555556,
+              49.00833333333333
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qs_general_angle2": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 33.199074074074076,
+            "std": 1.2675810945559685,
+            "n": 3,
+            "values": [
+              34.01666666666666,
+              31.738888888888894,
+              33.84166666666667
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 33.30925925925926,
+            "std": 1.3622028879058037,
+            "n": 3,
+            "values": [
+              34.01666666666666,
+              31.738888888888894,
+              34.17222222222222
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 33.60740740740741,
+            "std": 1.3059524613383546,
+            "n": 3,
+            "values": [
+              34.397222222222226,
+              32.10000000000001,
+              34.324999999999996
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qs_ramsey": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 28.79351851851852,
+            "std": 0.8759929697934564,
+            "n": 3,
+            "values": [
+              28.616666666666678,
+              29.74444444444444,
+              28.019444444444453
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 28.79351851851852,
+            "std": 0.8759929697934564,
+            "n": 3,
+            "values": [
+              28.616666666666678,
+              29.74444444444444,
+              28.019444444444453
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 29.351851851851848,
+            "std": 1.0493764070253317,
+            "n": 3,
+            "values": [
+              28.955555555555545,
+              30.541666666666657,
+              28.55833333333333
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      }
+    }
+  }
+}

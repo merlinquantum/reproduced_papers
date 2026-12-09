@@ -1,0 +1,31 @@
+{
+  "description": "E3 / Fig. 13: unequal regions, N = L = 64, S = 1. Sweep R = 1..6 with --regions.",
+  "task": {
+    "name": "interval_1d",
+    "num_regions": 6,
+    "num_samples_per_class": 6000,
+    "start_spacing": 0.05,
+    "permutation_index": 0,
+    "equal_spacing": false
+  },
+  "model": {
+    "sensor": "qcs",
+    "num_qubits": 1,
+    "num_layers": 64,
+    "num_shots": 1
+  },
+  "training": {
+    "num_models": 10,
+    "num_rounds": 6,
+    "epochs_per_round": 250,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 5
+  },
+  "bayes": {
+    "grid_points": 4001
+  }
+}
