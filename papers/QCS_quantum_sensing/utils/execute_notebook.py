@@ -84,7 +84,8 @@ def main() -> int:
         "error_outputs": errors,
         "executed_notebook_sha256": hashlib.sha256(NOTEBOOK.read_bytes()).hexdigest(),
         "python": sys.version.split()[0],
-        "interpreter": sys.executable,
+        # Only the executable name: a full path would record the local user and folder.
+        "interpreter": Path(sys.executable).name,
         "platform": platform.platform(),
         "packages": {
             name: metadata.version(name)

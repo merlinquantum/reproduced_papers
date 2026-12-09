@@ -1,13 +1,20 @@
 # QCS_quantum_sensing (arXiv:2507.15845) reproduction dependencies.
-# Versions verified in Phase 2: torch 2.12.1,
-# numpy 2.5.4 (np.trapezoid needs numpy >= 2.0), scipy 1.18.1, matplotlib 3.11.2,
-# pytest 9.1.1, merlinquantum 0.4.2 (its merlin.__version__ string reads 0.4.1),
-# perceval-quandela 1.3.1.
-torch>=2.2
-numpy>=2.0
-scipy>=1.11
-matplotlib
-pytest
+# The recorded runs used Python 3.12 with numpy 2.5.4 and scipy 1.18.1, which
+# need Python >= 3.12; on Python 3.11 (CI) the newest compatible releases are
+# installed instead. np.trapezoid needs numpy >= 2.0.
+torch==2.12.1
+numpy==2.5.4; python_version >= "3.12"
+numpy==2.4.6; python_version < "3.12"
+scipy==1.18.1; python_version >= "3.12"
+scipy==1.17.1; python_version < "3.12"
+matplotlib==3.11.2
+pytest==9.1.1
 # The shared runtime (runtime_lib/runtime.py) imports merlin and perceval on every run.
-merlinquantum
-perceval-quandela
+# merlinquantum 0.4.2 reports merlin.__version__ == "0.4.1".
+merlinquantum==0.4.2
+perceval-quandela==1.3.1
+# notebook.ipynb and utils/execute_notebook.py
+pandas==3.0.6
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0
