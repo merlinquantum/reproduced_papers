@@ -1,5 +1,5 @@
 {
-  "description": "E4 entangled-probe QS with the paper's sensing convention (angle factor 2, same as the QSP sensor). Fairness check for the angle-convention discrepancy in LOG.md.",
+  "description": "E4 entangled-probe QS with the paper's sensing convention (angle factor 2, same as the QSP sensor). Fairness check for the angle-convention discrepancy described in the README.",
   "task": {
     "name": "logspirals",
     "num_samples_per_class": 6000

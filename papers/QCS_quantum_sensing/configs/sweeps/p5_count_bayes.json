@@ -1,6 +1,6 @@
 {
   "sweep_id": "p5_count_bayes",
-  "purpose": "Phase 5 control B-C34 (LOG.md, Phase 5 Comparison Plan): replace the MLP read-out of the saved Fig. 3 QS and QCS models by the plug-in Bayes-optimal classifier on the S-shot counts; evaluation only, no training.",
+  "purpose": "Phase 5 control B-C34 (Phase 5 Comparison Plan): replace the MLP read-out of the saved Fig. 3 QS and QCS models by the plug-in Bayes-optimal classifier on the S-shot counts; evaluation only, no training.",
   "seeds": [
     0,
     1,

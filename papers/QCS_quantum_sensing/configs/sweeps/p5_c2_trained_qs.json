@@ -1,6 +1,6 @@
 {
   "sweep_id": "p5_c2_trained_qs",
-  "purpose": "Phase 5 control B-C2 (LOG.md, Phase 5 Comparison Plan; Phase 1 plan item (b)): trained L = 1 QS at N = 64 across task complexity R, same budget as the E2/E3 QCS.",
+  "purpose": "Phase 5 control B-C2 (Phase 5 Comparison Plan; Phase 1 plan item (b)): trained L = 1 QS at N = 64 across task complexity R, same budget as the E2/E3 QCS.",
   "seeds": [
     0,
     1,

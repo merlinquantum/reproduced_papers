@@ -1,6 +1,6 @@
 # INSIGHTS — Quantum Computational Sensing (arXiv:2507.15845)
 
-Durable lessons from reproducing the static-signal qubit experiments (Figs. 2, 3, 12–14) and their MerLin adaptation. Evidence and numbers are in `README.md`, `LOG.md` and `results/`.
+Durable lessons from reproducing the static-signal qubit experiments (Figs. 2, 3, 12–14) and their MerLin adaptation. Evidence and numbers are in `README.md` and `results/`.
 
 ## Scientific results worth remembering
 

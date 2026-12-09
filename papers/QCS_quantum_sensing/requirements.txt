@@ -1,5 +1,5 @@
 # QCS_quantum_sensing (arXiv:2507.15845) reproduction dependencies.
-# Versions verified in Phase 2 (LOG.md, Dependency Additions): torch 2.12.1,
+# Versions verified in Phase 2: torch 2.12.1,
 # numpy 2.5.4 (np.trapezoid needs numpy >= 2.0), scipy 1.18.1, matplotlib 3.11.2,
 # pytest 9.1.1, merlinquantum 0.4.2 (its merlin.__version__ string reads 0.4.1),
 # perceval-quandela 1.3.1.

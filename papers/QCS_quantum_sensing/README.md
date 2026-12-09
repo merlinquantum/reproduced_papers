@@ -40,7 +40,7 @@ The advantage is claimed to grow with task complexity (Figs. 12–13). Models ar
 | C10: the QS post-processor is not the bottleneck; Ramsey QS is no better than entangled QS | App. G, Fig. 14 | **UNRESOLVED**. Our width-10 MLP recipe is 4–5 pp above the Bayes rule; a width-64 MLP reaches it within 0.2 pp. The n_ReLU sweep was not run (the paper's "saturates at n_ReLU = 2" detail is a provisional reading) |
 | C5–C9, C11, C12: MEG, bosonic, hybrid, multivariable QSP, training-shot study, classical-polynomial analysis, Gaussian approximation | Figs. 4–7, 10, 15, 20–21, Tables I, V–VII | **Not implemented** (planned increment 2) |
 
-Deviations, documented in `LOG.md` under "Phase 2" and "Phase 3":
+Deviations:
 - **Training budget.** 3 restarts × 2 warm-started rounds × 40 epochs, top-3 selection, 3 seeds, instead of the paper's 10 restarts × 5–6 rounds × 250 epochs, top-5. The paper budget is about 17–21 CPU-hours per configuration on this laptop. The `_original` configs keep the paper budget as runnable but unrun references.
 - **Simulator.** Pure-PyTorch state-vector simulation instead of QuTiP, validated against dense `scipy.linalg.expm` circuits in `tests/test_physics.py`.
 - **Selection.** An extra validation split gives leakage-free model selection, which is the primary statistic. The authors' test-ranked selection is also reported; it differs by at most 0.31 pp.
@@ -53,8 +53,7 @@ Deviations, documented in `LOG.md` under "Phase 2" and "Phase 3":
 
 ```text
 papers/QCS_quantum_sensing/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
-|-- ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md  # MerLin API feedback (Phase 4)
+|-- README.md, INSIGHTS.md
 |-- cli.json                     # paper-specific CLI schema
 |-- requirements.txt
 |-- notebook.ipynb               # scientific walkthrough: live checks + durable results (Phase 7)
@@ -156,21 +155,19 @@ Each run writes `config_snapshot.json`, `run.log`, `run_status.json`, `metrics.j
 **External resources** come from Zenodo record 15692099 (revision 4, CC-BY-4.0). They sit in `data/QCS_quantum_sensing/zenodo_15692099/`, which is git-ignored:
 - `archives/`: `Classical.zip`, `BosonicSensors.zip`, `HybridSensors.zip`, `QubitSensorsStatic.zip`, `README_GEN.txt`. All are MD5-checked against Zenodo.
 - `extracted/<archive>/`: unpacked code, task generators and author result arrays.
-- `extracted/QubitSensorsTimeVarying/MEG_nB_10_nCh_35.npy`: the preprocessed MEG input. Shape (4, 35, 10, 540), subject 1. Fetched by HTTP range requests; not yet used.
+- `extracted/QubitSensorsTimeVarying/MEG_nB_10_nCh_35.npy`: the preprocessed MEG input. Shape (4, 35, 10, 540), subject 1. Not used by the reproduced experiments, and not fetched by the commands below.
 - Not downloaded:
   - the 4.5 GB `QubitSensorsTimeVarying/data.zip` (authors' MEG training histories). It is not an input and needed explicit approval.
   - the raw Yeom et al. `.mat` files.
 - Untrusted pickles in the archives (`*.p`, `*_states.npy`) are never loaded.
 
-Re-acquisition, from the repository root (full log in `LOG.md`, "Data Acquisition Log"):
+The reproduced experiments need none of these archives; they are reference material (the authors' code and result arrays). To fetch them, from the repository root:
 
 ```bash
 D=data/QCS_quantum_sensing/zenodo_15692099
+mkdir -p $D/archives
 for f in README_GEN.txt Classical.zip BosonicSensors.zip HybridSensors.zip QubitSensorsStatic.zip; do
-  curl -sSL -o $D/archives/$f "https://zenodo.org/api/records/15692099/files/$f/content"; done
-U="https://zenodo.org/api/records/15692099/files/QubitSensorsTimeVarying.zip/content"
-python -I $D/acquisition/list_remote_zip.py "$U" 4529522688 > $D/acquisition/QubitSensorsTimeVarying_listing.tsv
-python -I $D/acquisition/extract_remote_members.py "$U" $D/acquisition/QubitSensorsTimeVarying_listing.tsv $D/extracted
+  curl -sSfL -o $D/archives/$f "https://zenodo.org/api/records/15692099/files/$f/content"; done
 ```
 
 ## Results Obtained and Comparison with the Paper
@@ -248,7 +245,7 @@ The comparison axis is **classification error at an equal sensing budget N = L �
 
 The paper's baselines are conventional quantum sensors. A purely classical model on the noise-free signal is only an upper bound, not a competitor, because the task is defined by quantum sampling noise at fixed N.
 
-Two controls were planned in Phase 1 and run in Phase 5. The plan, ledger, commands and the 64-row and 52-pair table are in `LOG.md` ("Phase 5") and [results/phase5_comparison.md](results/phase5_comparison.md).
+Two controls were planned in Phase 1 and run in Phase 5. The 64-row and 52-pair table is in [results/phase5_comparison.md](results/phase5_comparison.md), and each control's sweep record is in `results/sweeps/`.
 
 - **B-C2: trained single-sensing-use QS** (L = 1, S = 64, trainable rotations, exact Bayes read-out) at every R, with the same budget as the QCS. Training did not reach the Bayes-optimal bias (41.00 % vs 40.30 % from a bias scan at R = 6 unequal).
 - **B-C34: plug-in Bayes read-out on shot counts.** For each saved validation-selected Fig. 3 model, the MLP is replaced by the plug-in Bayes classifier on the multinomial outcome counts. The class likelihoods average over the training inputs, and the exact expected error over shot noise is reported. It is applied to both QS and QCS.
@@ -274,7 +271,7 @@ Two controls were planned in Phase 1 and run in Phase 5. The plan, ledger, comma
 
 ## Additional Baseline Stress Tests (post-hoc review)
 
-These checks come from an adversarial review run after Phases 1–8. They are **not part of the paper reproduction**: they add baselines and bounds the paper does not report, and none of their numbers replace a reproduction value above. Scripts, outputs and the full argument are in [review/ADVERSARIAL_REVIEW.md](review/ADVERSARIAL_REVIEW.md), corrected and superseded where they differ by [review/RECONCILIATION.md](review/RECONCILIATION.md). No original result was changed (`review/snapshot_before_review.sha256`).
+These checks come from an adversarial review run after Phases 1–8. They are **not part of the paper reproduction**: they add baselines and bounds the paper does not report, and none of their numbers replace a reproduction value above. The scripts and their outputs are in `review/` (`check_*`, `stress_*` and `reconcile_*`, each `.py` with its `.out` and, where written, `.json`). No reproduction result was changed by the review.
 
 **Independent implementation checks.** No discrepancy was found in these checks: a separately written dense-matrix simulator (agreement ≤ 2.4e-15 at small sizes and random parameters), random paper-frame circuits (Eq. B1–B3) fitted to 6e-10, autograd vs finite differences (3e-9), and the 1D Bayes error against full-record enumeration, quadrature and Monte Carlo. Scope: small instances; the dense reference shares the reviewer's reading of the gate conventions.
 
@@ -299,7 +296,7 @@ These checks come from an adversarial review run after Phases 1–8. They are **
 
 ## Photonic Assessment and MerLin Extension
 
-Status: **`PARTIAL_MERLIN_TRANSLATION`**. This is an **adaptation**, not part of the reproduction. The assessment, the mappings considered and the plan are in `LOG.md`, "Phase 4".
+Status: **`PARTIAL_MERLIN_TRANSLATION`**. This is an **adaptation**, not part of the reproduction.
 
 - **Mapping (M3).** 2 photons in 4 modes, input |1,0,1,0⟩.
   - The signal phase 2u_x (mode 0) and 2u_y (mode 2) is applied L times by phase shifters between L + 1 trainable universal 4-mode meshes (`CircuitBuilder.add_entangling_layer`).
@@ -324,7 +321,7 @@ Status: **`PARTIAL_MERLIN_TRANSLATION`**. This is an **adaptation**, not part of
 - The photonic QS is stronger than the qubit QS. Both photons can sense the same mode, and detection resolves 10 outcomes.
 - **Plug-in Bayes read-out on both sides (post-hoc review stress test).** Binary: QCS 12.44 ± 1.00 % vs QS 29.17 ± 0.08 %, a 16.7 pp gap. 4-class: QCS 16.74 ± 0.75 % vs QS 19.40 ± 1.46 %, a **preliminary** 2.66 pp gap (run-to-run s.e. 0.95 pp, n = 3 per system, descriptive interval about [−0.4, 5.7] pp; QS by Monte Carlo, 60 000 draws per run). The photonic QS output contains a 4u harmonic, so it is a two-photon probe rather than a qubit Ramsey sensor: this is an analogous comparison, not a reproduction of the qubit result.
 - MerLin results are compared only pairwise, not ranked against the qubit sensors.
-- MerLin API notes, collected for the MerLin team in `ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md` (not sent):
+- MerLin API notes (pinned by tests in `tests/test_merlin_sensor.py`):
   - `add_angle_encoding(scale=...)` is ignored for single-mode encodings;
   - `add_entangling_layer(seed=...)` does not seed the mesh phases;
   - the installed `merlinquantum` 0.4.2 reports `merlin.__version__ == "0.4.1"`.

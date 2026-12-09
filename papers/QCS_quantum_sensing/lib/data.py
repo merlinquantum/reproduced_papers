@@ -8,7 +8,7 @@ sweep reads identical arrays. ``data_root`` comes from ``cfg["data_root"]`` (set
 
 # TODO: the MEG task (Fig. 4) reads
 # ``<data_root>/QCS_quantum_sensing/zenodo_15692099/extracted/QubitSensorsTimeVarying/MEG_nB_10_nCh_35.npy``;
-# it is part of the second implementation increment (see LOG.md, Session Handoff).
+# it is part of the second implementation increment.
 """
 
 from __future__ import annotations

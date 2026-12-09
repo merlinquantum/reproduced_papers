@@ -8,8 +8,8 @@ Usage::
 
 Reads each sweep's ``summary.json`` (aggregates computed by
 ``utils/summarize_sweep.py``) and every run's ``run_status.json`` and
-``config_snapshot.json``. It applies the protocol frozen in ``LOG.md``
-(``## Phase 5 Comparison Plan``):
+``config_snapshot.json``. It applies the Phase 5 comparison protocol, fixed before
+the runs:
 
 * metric: error %, minimized; mean and sample std over seeds;
 * separation: A beats B when ``mean_B - mean_A > std_A + std_B``, otherwise the

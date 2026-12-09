@@ -18,7 +18,7 @@ their own ``run.log``; the coordinator alone writes ``sweep.log`` and
 A run is ``COMPLETED`` only when its ``run_status.json`` says ``COMPLETED`` and its
 ``metrics.json`` is readable. Failed runs are not retried automatically: each
 planned run gets one attempt per sweep launch, and a relaunch is a separate,
-recorded attempt (LOG.md sweep ledger).
+recorded attempt.
 """
 
 from __future__ import annotations
