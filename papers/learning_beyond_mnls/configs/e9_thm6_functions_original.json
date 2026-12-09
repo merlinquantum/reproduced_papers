@@ -1,0 +1,59 @@
+{
+  "description": "E9 (Thm. 6): random-coefficient Fourier functions; norm, variance and sup |f| (lower bound). Paper setting.",
+  "experiment": {
+    "name": "e9_thm6_functions"
+  },
+  "params": {
+    "e9_thm6_functions": {
+      "grid": [
+        {
+          "d": 1,
+          "L": 4
+        },
+        {
+          "d": 1,
+          "L": 8
+        },
+        {
+          "d": 2,
+          "L": 4
+        },
+        {
+          "d": 2,
+          "L": 8
+        },
+        {
+          "d": 3,
+          "L": 4
+        },
+        {
+          "d": 3,
+          "L": 8
+        },
+        {
+          "d": 4,
+          "L": 4
+        },
+        {
+          "d": 4,
+          "L": 8
+        }
+      ],
+      "c_list": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "n_draws": 100,
+      "delta": 0.05,
+      "grid_size_by_d": {
+        "1": 1024,
+        "2": 128,
+        "3": 64,
+        "4": 32
+      },
+      "n_refine": 5,
+      "n_mc": 10000
+    }
+  }
+}

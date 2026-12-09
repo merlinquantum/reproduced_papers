@@ -1,0 +1,11 @@
+# learning_beyond_mnls dependencies
+# merlinquantum (with perceval-quandela) is imported by the shared runtime_lib.
+merlinquantum
+numpy
+scipy
+torch
+matplotlib
+pytest
+nbclient
+nbformat
+ipykernel

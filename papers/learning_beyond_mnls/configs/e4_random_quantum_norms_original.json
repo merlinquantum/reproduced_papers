@@ -1,0 +1,56 @@
+{
+  "description": "E4 (Thms. 4, 10, 11): Haar-random simple quantum Fourier models, exact coefficients, ||beta_Q||^2 under each p counting. Paper setting.",
+  "experiment": {
+    "name": "e4_random_quantum_norms"
+  },
+  "params": {
+    "e4_random_quantum_norms": {
+      "cases": [
+        {
+          "encoding": "ternary",
+          "n_list": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "observables": [
+            "Z0",
+            "X0"
+          ],
+          "n_samples": 1000
+        },
+        {
+          "encoding": "ternary",
+          "n_list": [
+            9,
+            10
+          ],
+          "observables": [
+            "Z0",
+            "X0"
+          ],
+          "n_samples": 200
+        },
+        {
+          "encoding": "golomb",
+          "n_list": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "observables": [
+            "Z0",
+            "X0"
+          ],
+          "n_samples": 1000
+        }
+      ]
+    }
+  }
+}

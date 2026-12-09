@@ -1,0 +1,28 @@
+{
+  "description": "E3 (Thms. 3, 9, Lemma 8): lambda_min(K), s^2 and ||beta_MNLS|| over an (M, p) grid spanning p from below to well above M^2. Paper setting.",
+  "experiment": {
+    "name": "e3_kernel_concentration"
+  },
+  "params": {
+    "e3_kernel_concentration": {
+      "M_list": [
+        5,
+        10,
+        20,
+        40
+      ],
+      "p_list": [
+        10,
+        30,
+        100,
+        300,
+        1000,
+        3000,
+        10000,
+        30000
+      ],
+      "n_draws": 200,
+      "target": "dense"
+    }
+  }
+}

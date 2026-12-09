@@ -1,0 +1,19 @@
+{
+  "description": "Tiny smoke version of e3_kernel_concentration (code path check only, not evidence).",
+  "experiment": {
+    "name": "e3_kernel_concentration"
+  },
+  "params": {
+    "e3_kernel_concentration": {
+      "M_list": [
+        5
+      ],
+      "p_list": [
+        10,
+        100
+      ],
+      "n_draws": 10,
+      "target": "dense"
+    }
+  }
+}

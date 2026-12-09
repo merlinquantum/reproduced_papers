@@ -1,0 +1,26 @@
+{
+  "description": "Tiny smoke version of e5_reuploading_norms (code path check only, not evidence).",
+  "experiment": {
+    "name": "e5_reuploading_norms"
+  },
+  "params": {
+    "e5_reuploading_norms": {
+      "encodings": [
+        "pauli",
+        "ternary"
+      ],
+      "n_list": {
+        "pauli": [
+          2,
+          3
+        ],
+        "ternary": [
+          2,
+          3
+        ]
+      },
+      "n_samples": 10,
+      "observable": "Z0"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+| Exp | Claim | Result | Records | Scope | Run |
+|---|---|---|---:|---|---|
+| E1 | C1 Thm. 7: GD/KRR from zero init converge to beta_MNLS | GD/momentum/KRR: max rel. distance 4.1e-10 over 60 fits; Adam (control): median 0.74 | 80 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-144224` |
+| E2 | C2 Thm. 1: ||f_RF - f_MNLS|| decays as D^-1/2 | log-log slopes -0.521, -0.523, -0.683, -0.681, -0.512, -0.508; 95% CI contains -1/2 in 5/6 groups | 5400 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-133030` |
+| E3 | C3 Thm. 2 / Lemma 8: kernel concentration and ||beta_MNLS|| = O(M) | Lemma 8 s^2 within CI in 28/32 groups; Rademacher ||beta|| <= sqrt(2M) given lambda_min > 1/2: min fraction 1.00 | 6400 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-144009` |
+| E4 | C4 Thms. 4/10/11: E||beta_Q||^2 = p/(N+1) | p_full/(N+1) inside the 95% CI in 28/28 (encoding, observable, n) groups | 24800 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-132522` |
+| E5 | C5 Thms. 5/14/15: re-uploading E||beta||^2 ~ p/N | p/(N+1) inside CI in 14/14; H5 formula inside CI in 11/14 | 7000 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-133220` |
+| E6 | C6 Prop. 1: ||beta|| = sqrt(p (2 E f^2 - E[f]^2)) | exact f, K=100000: max mean rel. error 0.0018, max |bias| 0.0003; finite shots: relative error up to 14.3% (positive bias, grows ~ 2^n / S) | 4800 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-133338` |
+| E7 | C7 Sec. V A: Var_x f = ||beta||^2 / p, decays exponentially in n | Var decay base per qubit: golomb 0.524, ternary 0.510 | 1400 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-133827` |
+| E8 | C8 Sec. IV E / App. I: DLP model identities | max expansion error 1.1e-15 over n = [3, 4, 5, 6, 7, 8] | 6 | synthetic-data; paper setting; deterministic (exact identities) | `outdir/run_20261207-143755` |
+| E9 | C9 Thm. 6: norm ~ (2/3) p sigma^2, Var bound, |f| <= 1 w.h.p. | item 1 mean inside CI 24/24; item 2 100%; item 3 c=0.5: min P(sup<=1) 1.00; c=1.0: min P(sup<=1) 0.74; c=2.0: min P(sup<=1) 0.00 | 2400 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-150249` |
+| E10 | C10 Thm. 8 / Cor. 1: E34 and E35 | E34 100%, E35 100% of 30; c = 400 | 30 | synthetic-data; paper setting; multi-seed | `outdir/run_20261207-145136` |
+| E11 | C11 (extension): trained VQCs leave the MNLS | interpolating fits 39/360; far-from-MNLS rule holds in 4/4 eligible configs; closer to beta* than MNLS in 1/39; VQC test MSE worse than MNLS (> 2 SE) in 4/4 | 360 | synthetic-data; partial RED-tier run (extension, reduced grid, lr not tuned) | `outdir/run_20261207-163420` |

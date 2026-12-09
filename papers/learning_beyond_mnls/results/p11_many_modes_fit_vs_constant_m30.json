@@ -1,0 +1,17 @@
+{
+  "source": "outdir/run_20261208-182044/run.log",
+  "fits": [
+    {
+      "encoding": "golomb",
+      "n_photons": 2,
+      "n_modes": 30,
+      "repetition": 0,
+      "init": "uniform",
+      "M": 20,
+      "train_mse": 0.00012,
+      "label_variance": 0.00011710433499706406,
+      "label_mean_square": 0.00012384231521122337,
+      "ratio_to_variance": 1.0247272229760627
+    }
+  ]
+}

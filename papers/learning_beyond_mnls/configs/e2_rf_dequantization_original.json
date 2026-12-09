@@ -1,0 +1,35 @@
+{
+  "description": "E2 (Thm. 1, Eq. 16): min-norm RF regression vs exact f_MNLS, error vs D, uniform and importance q. Paper setting.",
+  "experiment": {
+    "name": "e2_rf_dequantization"
+  },
+  "params": {
+    "e2_rf_dequantization": {
+      "p": 2000,
+      "M_list": [
+        10,
+        20,
+        40
+      ],
+      "D_list": [
+        10,
+        30,
+        100,
+        300,
+        1000,
+        3000,
+        10000,
+        30000,
+        100000
+      ],
+      "n_data_seeds": 10,
+      "n_rf_draws": 10,
+      "q_modes": [
+        "uniform",
+        "importance"
+      ],
+      "n_test_mc": 10000,
+      "target": "dense"
+    }
+  }
+}
