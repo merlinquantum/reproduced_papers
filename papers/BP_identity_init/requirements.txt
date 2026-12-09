@@ -1,10 +1,10 @@
 # Dependencies of the BP_identity_init reproduction.
-torch            # statevector simulator, Adam
-torchvision      # MNIST loader (Figs. 1b and 2)
-numpy            # result arrays (.npz), summaries
-matplotlib       # utils/plot_results.py
-merlinquantum    # imported by the shared runtime (runtime_lib)
-perceval-quandela  # imported by the shared runtime (runtime_lib)
-jupyter          # notebook.ipynb
-pytest           # tests
-ruff             # lint and format
+torch==2.12.1  # statevector simulator, Adam
+torchvision==0.27.1  # MNIST loader (Figs. 1b and 2)
+numpy==2.4.6  # result arrays (.npz), summaries
+matplotlib==3.11.2  # utils/plot_results.py
+merlinquantum==0.4.2  # imported by the shared runtime (runtime_lib)
+perceval-quandela==1.3.2  # imported by the shared runtime (runtime_lib)
+jupyter==1.1.1  # notebook.ipynb
+pytest==9.2.0  # tests
+ruff==0.17.6  # lint and format
