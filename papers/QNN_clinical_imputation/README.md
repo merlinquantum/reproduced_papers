@@ -1,8 +1,6 @@
 # Scalable On-Hardware Training of Quantum Neural Networks and Application to Clinical Data Imputation - Reproduction
 
-**Status:** reproduction complete in simulation (10 seeds for every AUC
-result); nothing was run on quantum hardware.
-
+**Summary** 
 - The four-term shift rule and the Table I circuit counts are reproduced.
 - The simultaneous ("parallel") shift is exact for the last Butterfly layer
   only, with per-qubit readout.
@@ -37,7 +35,9 @@ per parameter; training proceeds layer by layer. Inputs are loaded with
 The application is a hybrid imputer for MIMIC-III clinical data with 30% MCAR
 missingness, scored by the AUC of a downstream survival classifier at 8, 16
 and 32 qubits, including on-hardware training at 16 qubits on IonQ Forte
-Enterprise. Main claims: the parallel shift gives all gradients of a layer
+Enterprise. 
+
+Main claims: the parallel shift gives all gradients of a layer
 from four circuits (Eq. 6-7, Table I); the hybrid imputer matches the best
 classical imputers and an equal-width classical network (Table II, Fig. 4,
 Fig. 6); hardware training shows no degradation (Fig. 5).
@@ -143,22 +143,6 @@ the same seed share folds, masks and the MissForest base, so they are paired.
   The paper's pipeline reference (Kazdaghli et al., arXiv:2303.17893) uses
   this table; that the paper itself does is inferred.
 
-Licence status (checked 2026-12-09):
-
-- The Zenodo record is typed "software" and tagged **CC-BY-4.0**. The
-  `LICENSE` file inside the archive is a BSD-3-Clause-style software licence.
-  Neither states terms for the MIMIC-derived table; the archive only says the
-  table was produced from MIMIC-III with MIMIC-Extract.
-- MIMIC-III v1.4 is distributed under the **PhysioNet Credentialed Health
-  Data License 1.5.0**, which requires credentialing and a data use agreement
-  and states that the licensee "will not share access to PhysioNet restricted
-  data with anyone else". The licence text does not say whether a derived
-  per-stay summary table is covered.
-- The two do not settle each other, and no statement from PhysioNet about
-  this Zenodo release was found. Anyone reusing this reproduction should
-  obtain the table themselves and decide on that basis; the conservative
-  route is PhysioNet credentialed access. Do not redistribute the table
-  through this repository.
 
 ## Results Obtained and Comparison with the Paper
 
