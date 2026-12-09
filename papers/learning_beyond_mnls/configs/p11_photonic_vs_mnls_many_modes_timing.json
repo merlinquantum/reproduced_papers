@@ -1,5 +1,5 @@
 {
-  "description": "Timing probe for p11_photonic_vs_mnls_many_modes (not evidence): the largest case (2 photons, 30 modes, Golomb), one repetition, one init, 200 Adam steps, small test set; measures per-step and Thm. 8 constant cost. Readout mean_n0 (single-photon interference, see LOG.md 'Root cause'); superseded by the parity_n0 configs (Amendment 2026-12-08T19:36Z).",
+  "description": "Timing probe for p11_photonic_vs_mnls_many_modes (not evidence): the largest case (2 photons, 30 modes, Golomb), one repetition, one init, 200 Adam steps, small test set; measures per-step and Thm. 8 constant cost. Readout mean_n0 (single-photon interference, see the README, 'Superseded: single-photon readout'); superseded by the parity_n0 configs.",
   "experiment": {
     "name": "p11_photonic_vs_mnls"
   },

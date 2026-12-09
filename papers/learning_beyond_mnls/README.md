@@ -1,8 +1,8 @@
 # When Quantum and Classical Models Disagree: Learning Beyond Minimum Norm Least Square - Reproduction
 
-Status: complete through Phase 7 (theorem checks E1-E10, extension E11, MerLin photonic adaptation P5/P11,
-fair comparison, documentation, executed notebook `notebook.ipynb`), each phase audited. `LOG.md` is the
-working log and the source of every number below.
+Status: complete: theorem checks E1-E10, extension E11, MerLin photonic adaptation P5/P11, fair
+comparison and an executed walkthrough notebook `notebook.ipynb`. Every number below comes from the run
+summaries in `results/`.
 
 ## Reference and Attribution
 
@@ -27,7 +27,7 @@ discrete-log example, and a concentration discussion (Thm 6).
 ## Reproduction Scope, Claims, and Deviations
 
 The paper has no numerical experiments, so the reproduction checks its theorems numerically
-in the paper's own setting, against pass rules fixed before any run (`LOG.md`, Fair Baseline Plan):
+in the paper's own setting, against pass rules fixed before any run (listed below the table):
 
 | ID | Paper result | Check |
 |---|---|---|
@@ -43,7 +43,20 @@ in the paper's own setting, against pass rules fixed before any run (`LOG.md`, F
 | E10 | Thm. 8, Cor. 1 | sup-distance vs norm-gap inequalities |
 | E11 | **extension** | do trained VQCs leave the MNLS? Baselines: MNLS, RF, ridge-CV, RBF-CV |
 
-Deviations and conventions fixed in code (details in `LOG.md`, Phase 2 Implementation):
+Pass rules, fixed before any run:
+- Exact identities (Prop. 1, Lemma 8 E[s^2], the discrete-log expansion, the Thm. 7 limit): relative error
+  <= 1e-8 when deterministic, within 3 Monte Carlo standard errors when sampled.
+- Expectations (Thms. 10, 11, 14 / Eq. H5, Thm. 6 item 1): the analytic value lies in the 95% CI of the
+  sample mean.
+- Scaling laws (Thms. 1, 3, 4, 5, 9): the fitted exponent or base is reported with a 95% CI; a law counts as
+  contradicted only if the CI excludes it.
+- Inequalities (Thm. 8 / Cor. 1, Thm. 6 items 2 and 3): the fraction of instances that satisfy them, with
+  sup norms computed as lower bounds.
+- C11 (E11 and P11): a configuration is "far from MNLS" if the median of
+  ||beta_Q - beta_MNLS|| / ||beta_MNLS|| over seeds exceeds 0.1 and the 5-seed range excludes 0.05, on
+  interpolating fits only (train MSE <= 1e-8); a test-MSE difference counts only beyond 2 SE.
+
+Deviations and conventions fixed in code (details in the `lib/` docstrings):
 - Ternary encoding generator H = sum_k 3^k Z_k / 2, Golomb generator diag(ruler) (the paper's
   factors 1/2 would give non-integer frequencies).
 - Golomb rulers: optimal for N <= 16, Erdos-Turan construction for N = 32, 64.
@@ -131,9 +144,9 @@ the distributions that the theorems define:
 - iid U[-sigma, sigma] coefficients for Thm. 6.
 
 This is the paper's own setting, not a substitute dataset. Generation is deterministic
-given the config `seed`; rerunning a config regenerates its data. The full specification
-(shapes, sizes, seeding, required tests) is in `LOG.md` under "Synthetic Data
-Specification".
+given the config `seed`; rerunning a config regenerates its data. The generators are in
+`lib/data.py` and `lib/quantum.py`, the keyed seeding in `lib/seeding.py`, and their required
+properties are tested in `tests/test_data.py` and `tests/test_quantum.py`.
 
 `data/learning_beyond_mnls/sources/` holds only the paper PDF, which is not committed.
 
@@ -146,7 +159,7 @@ All runs ran on the remote machine reproduced-papers-2 (E11 on its CPU), seed 42
 **synthetic-data, paper setting, multi-seed** (the theorems' own distributions). E11 is a **partial RED-tier
 run** (extension, reduced grid, lr not tuned). The paper reports no numerical values, so "paper value" is
 the analytic statement. Run directories and the generated table: `results/phase3_summary.md`
-(`utils/summarize_results.py`); full analysis in `LOG.md` (Phase 3 Experiment Runs).
+(`utils/summarize_results.py`).
 
 "Paper value" is the paper's analytic statement, since the paper reports no numbers. Delta is the measured
 value minus the analytic one where a single number exists. Every run uses base seed 42 with keyed
@@ -182,8 +195,9 @@ the optimisation dynamics and parameterisation, not quantumness as such.
 
 ## Photonic Assessment and MerLin Extension
 
-**Status: `PARTIAL_MERLIN_TRANSLATION`** (an adaptation, not part of the paper). Full assessment, plan and
-amendments: `LOG.md`, sections "Photonic Assessment", "Phase 4 Adaptation Plan" and the amendments after it.
+**Status: `PARTIAL_MERLIN_TRANSLATION`** (an adaptation, not part of the paper). The decision rules R1
+(norm law), R2 (concentration) and R3 (the C11 rule above, applied to the photonic fits) were fixed before
+the photonic runs.
 
 **The model.** The photonic counterpart of the paper's re-uploading model (Eq. 18) is the photonic Fourier
 model of Gan et al. (2022):
@@ -269,7 +283,7 @@ adaptation, synthetic data, reduced-scope validation, lr not tuned. Generated ta
   single-mode cases with a constant feature. There ||phi(x)||^2 = (p+1)/p, so the Cauchy-Schwarz bound
   carries an extra factor sqrt((p+1)/p) = 1.155 (p = 3) or 1.118 (p = 4). Two misses lie within that
   factor. The third exceeds it by 0.4%, which is plausibly an effect of interpolation not being exact; that
-  is not verified. This explanation was found post hoc (`LOG.md`, "P11 parity").
+  is not verified. This explanation was found post hoc.
 - **Fit quality.** Only 1/50 fits is worse than predicting the label mean. On identical data, the parity
   fit has a lower train MSE than the superseded single-photon-readout fit in 49/50 pairs
   (`utils/p11_paired_readout_comparison.py`, `results/p11_paired_parity_vs_mean_n0.json`).
@@ -280,8 +294,8 @@ but it covers 12 fits. More steps or a tuned lr would be needed for whole groups
 
 ### Superseded: single-photon readout O = (2 n_0 - n)/n
 
-The first P5/P11 runs read O = (2 n_0 - n)/n. They are kept for the record; amendment and root cause are
-in `LOG.md` ("Root cause" and Amendment 19:36Z).
+The first P5/P11 runs read O = (2 n_0 - n)/n. They are kept for the record; the readout was replaced by
+parity once the root cause below was found.
 
 - **Root cause (verified).** For a Fock input, <n_0> = sum_i s_i |V_0i|^2. The readout is therefore
   single-photon interference:
@@ -299,7 +313,7 @@ in `LOG.md` ("Root cause" and Amendment 19:36Z).
 - **P11** (`outdir/run_20261208-152734/`, `results/p11_photonic_vs_mnls.png`): 0/50 fits interpolate. In 3 of
   the 5 cases every fit is worse than the constant predictor (`results/p11_fit_vs_constant.json`). This is
   explained by the readout above, not by the lr.
-- **Exploratory many-modes run** (Golomb, 2 photons, m = 10, 20, 30, M = 20; Amendments 16:10Z and 18:20Z). It
+- **Exploratory many-modes run** (Golomb, 2 photons, m = 10, 20, 30, M = 20). It
   was stopped by user decision after 6 of 9 fits and is not a validated run. 0/6 fits interpolate, with train
   MSE 0.44-1.03 times the label variance (`results/p11_many_modes_fit_vs_constant_*.json`).
 
@@ -328,16 +342,15 @@ measurement strategy (`mode_expectations(FOCK)`, reading <n_0>).
 
 **Machines.** Two remote machines were used overall. Both have an NVIDIA L4 GPU and driver 580.126.20.
 - **reproduced-papers-2:** every E1-E11 run, both P5 runs, and the P11 smoke run.
-- **reproduced-papers-1:** both P11 runs. It was used because rp-2 was occupied (`LOG.md`, Amendments
-  15:01Z and 15:26Z).
+- **reproduced-papers-1:** both P11 runs. It was used because rp-2 was occupied.
 
 The photonic metrics are exact float64 CPU simulations, so they do not depend on the machine. Only the
 wall-clock times are not comparable across machines.
 
 ## Fair Baselines
 
-The paper makes no empirical comparative claim, so the comparison is per claim. The protocol was frozen in
-`LOG.md` ("Phase 5 Comparison Plan — 2026-12-09T09:05Z") before the table was generated. Table:
+The paper makes no empirical comparative claim, so the comparison is per claim. The protocol (baselines,
+matching criterion and the decision rules above) was fixed before the table was generated. Table:
 `results/phase5_comparison.md`, produced by
 
 ```bash
@@ -385,7 +398,7 @@ photonic fitting (rp-1 CPU). B1-B4 are closed-form or small-CV solves on M <= 40
 - Photonic adaptation (Phase 4): simulated, lossless, perfect PNR detection; Fock dimension N <= 126, so
   the P5 scaling fits span less than two decades.
 - The first Phase 4 readout was single-photon interference. It was replaced by parity before the current
-  runs (`LOG.md`, Amendment 19:36Z). The superseded results are kept and labelled.
+  runs. The superseded results are kept and labelled.
 - P5 parity: R1 is not evaluable, because the 2-design control fell below its own validity threshold (9/12).
   The photonic-vs-control comparison is post hoc.
 - P11 parity: only 12/50 fits interpolate and no group does so in every repetition. The predeclared C11 rule

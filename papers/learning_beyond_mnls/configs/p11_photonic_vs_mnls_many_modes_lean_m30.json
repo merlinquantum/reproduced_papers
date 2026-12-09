@@ -1,5 +1,5 @@
 {
-  "description": "EXPLORATORY many-modes run, LEAN variant (Amendment 2026-12-08T18:20Z, user decision after the timing probe): 2 photons, Golomb encoding, m in [30], M = 20, 3 repetitions, uniform init only, Adam lr 0.01, <= 5000 steps. The full protocol is kept in p11_photonic_vs_mnls_many_modes.json (reference, not run). Readout mean_n0 (single-photon interference, see LOG.md 'Root cause'); superseded by the parity_n0 configs (Amendment 2026-12-08T19:36Z).",
+  "description": "EXPLORATORY many-modes run, LEAN variant (Amendment 2026-12-08T18:20Z, user decision after the timing probe): 2 photons, Golomb encoding, m in [30], M = 20, 3 repetitions, uniform init only, Adam lr 0.01, <= 5000 steps. The full protocol is kept in p11_photonic_vs_mnls_many_modes.json (reference, not run). Readout mean_n0 (single-photon interference, see the README, 'Superseded: single-photon readout'); superseded by the parity_n0 configs.",
   "experiment": {
     "name": "p11_photonic_vs_mnls"
   },

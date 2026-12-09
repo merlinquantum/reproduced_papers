@@ -1,5 +1,5 @@
 {
-  "description": "Phase 4 PHOTONIC ADAPTATION, EXPLORATORY follow-up to P11 (Amendment 2026-12-08T16:10Z, user-directed after P11 showed no interpolation): 2 photons in m = 10, 20, 30 modes with the Golomb (Sidon) phase-shifter encoding, trainable MZI meshes, PNR readout; M = 20 training points, so features >> M and phases >> M. Same rule R3, baselines and training settings as P11. Readout mean_n0 (single-photon interference, see LOG.md 'Root cause'); superseded by the parity_n0 configs (Amendment 2026-12-08T19:36Z).",
+  "description": "Phase 4 PHOTONIC ADAPTATION, EXPLORATORY follow-up to P11 (Amendment 2026-12-08T16:10Z, user-directed after P11 showed no interpolation): 2 photons in m = 10, 20, 30 modes with the Golomb (Sidon) phase-shifter encoding, trainable MZI meshes, PNR readout; M = 20 training points, so features >> M and phases >> M. Same rule R3, baselines and training settings as P11. Readout mean_n0 (single-photon interference, see the README, 'Superseded: single-photon readout'); superseded by the parity_n0 configs.",
   "experiment": {
     "name": "p11_photonic_vs_mnls"
   },

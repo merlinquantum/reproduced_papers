@@ -210,7 +210,7 @@ def _present_positive_frequencies(model):
 
 
 def test_mean_n0_readout_is_single_photon_and_parity_is_not():
-    """Regression for LOG.md "Root cause": <n_0> of a Fock input only carries the
+    """Regression for the superseded readout (README): <n_0> of a Fock input only carries the
     single-photon differences |w_k - w_l| and f <= 2/n - 1; parity of n_0 reaches
     the full Fock spectrum {lambda(s) - lambda(t)}."""
     encoding, n, m = "exponential", 3, 4

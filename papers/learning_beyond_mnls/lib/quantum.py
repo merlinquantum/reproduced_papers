@@ -1,6 +1,6 @@
 """Exact simulation of the paper's quantum Fourier models (signal models S2-S4).
 
-Conventions (fixed here, recorded in LOG.md):
+Conventions (fixed here; deviations from the paper are listed in the README):
 
 * Qubit k is bit ``n - 1 - k`` of the basis index (qubit 0 is the most
   significant bit), so ``Z_0 = Z (x) I (x) ... (x) I``.
@@ -236,7 +236,7 @@ def norm_summary(
     """Weight norms of a scalar Fourier model under the candidate p countings.
 
     The paper's Thms. 4, 10, 11 state E||beta_Q||^2 = p/(N+1) but count p
-    differently for the two encodings (LOG.md, Paper Analysis). We report:
+    differently for the two encodings. We report:
 
     * ``norm_sq_complex``: complex basis phi_omega = p^-1/2 e^{i omega x} over the
       full spectrum (negative, zero and positive frequencies with multiplicity
@@ -364,7 +364,7 @@ def smallest_primitive_root(q: int) -> int:
 def dlp_permutation(n: int) -> dict:
     """U_DLP : |i> -> |log_g(i) + 1> as a permutation of {0, ..., 2^n - 1}.
 
-    The paper defines the map on Z_q^* only. Assumption (LOG.md): q is the
+    The paper defines the map on Z_q^* only. Assumption (ours): q is the
     largest prime <= N = 2^n, g its smallest primitive root, and the map is the
     identity on indices outside [1, q - 1]. log_g(i) lies in [0, q - 2], so
     log_g(i) + 1 lies in [1, q - 1] and the map is a bijection.

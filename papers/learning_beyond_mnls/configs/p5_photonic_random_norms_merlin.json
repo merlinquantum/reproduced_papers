@@ -1,5 +1,5 @@
 {
-  "description": "Phase 4 PHOTONIC ADAPTATION (MerLin), analogue of E5/E7: Haar interferometers on U(m) with phase-shifter encoding and PNR readout of O = (2 n_0 - n)/n (arm photonic), against Haar unitaries on U(N) on the same Fock space (arm unitary_2design, the paper's assumption). LOG.md, Phase 4 Adaptation Plan. Readout mean_n0 (single-photon interference, see LOG.md 'Root cause'); superseded by the parity_n0 configs (Amendment 2026-12-08T19:36Z).",
+  "description": "Phase 4 PHOTONIC ADAPTATION (MerLin), analogue of E5/E7: Haar interferometers on U(m) with phase-shifter encoding and PNR readout of O = (2 n_0 - n)/n (arm photonic), against Haar unitaries on U(N) on the same Fock space (arm unitary_2design, the paper's assumption). Readout mean_n0 (single-photon interference, see the README, 'Superseded: single-photon readout'); superseded by the parity_n0 configs.",
   "experiment": {
     "name": "p5_photonic_random_norms"
   },

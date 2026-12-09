@@ -1,4 +1,4 @@
-"""Generator tests for S1 and S5 (LOG.md, Required generator tests)."""
+"""Required generator properties of the synthetic signal models S1 and S5."""
 
 from __future__ import annotations
 

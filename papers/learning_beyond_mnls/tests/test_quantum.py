@@ -1,4 +1,4 @@
-"""Tests for the quantum signal models S2-S4 (LOG.md, Required generator tests)."""
+"""Required properties of the quantum signal models S2-S4."""
 
 from __future__ import annotations
 

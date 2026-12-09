@@ -1,4 +1,4 @@
-"""Phase 4 photonic experiments P5 and P11 (MerLin adaptation; LOG.md, Phase 4 Adaptation Plan).
+"""Phase 4 photonic experiments P5 and P11 (MerLin adaptation; README, Photonic Assessment).
 
 * P5 (analogue of E5/E7): random photonic Fourier models with Haar interferometers
   on U(m) (arm ``photonic``, simulated by MerLin), against Haar unitaries on U(N)
@@ -49,7 +49,7 @@ def photonic_spectrum(encoding: str, n_photons: int, n_modes: int):
 
     The exponential encoding's spectrum has gaps for m >= 4 (occupations must sum to
     n), so the P11 feature map uses the model's own positive spectrum, which the
-    paper's Eq. 15 allows for any frequency set (Amendment 2026-12-08T12:55Z, LOG.md).
+    paper's Eq. 15 allows for any frequency set.
     """
     eigenvalues = photonic_merlin.encoding_eigenvalues(encoding, n_photons, n_modes)
     frequencies, multiplicity = quantum.spectrum_multiplicity(eigenvalues.astype(float))
@@ -204,7 +204,7 @@ def run_p5(params: dict, seed: int, device: str):
         "groups": summary,
         "concentration": concentration,
         "readout": readout,
-        "decision_rules": "LOG.md, Phase 4 Adaptation Plan, R1 and R2",
+        "decision_rules": "README, Photonic Assessment: R1 and R2",
         "adaptation": "photonic (MerLin), not part of the original paper",
     }, records
 
@@ -316,7 +316,7 @@ def run_p11(params: dict, seed: int, device: str):
 
 
 def _p11_summary(records, baselines, repetitions) -> dict:
-    """Rule R3 on interpolating fits only (LOG.md, Phase 4 Adaptation Plan)."""
+    """Rule R3 on interpolating fits only (README, Photonic Assessment)."""
     mnls = {
         (b["encoding"], b["n_photons"], b["n_modes"], b["repetition"]): b
         for b in baselines

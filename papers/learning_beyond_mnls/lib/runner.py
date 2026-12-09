@@ -134,7 +134,7 @@ def train_and_evaluate(cfg: dict, run_dir: Path) -> None:
         "completed_at": None,
         "code": git_state(REPO_ROOT),
         "dataset": {
-            "name": "synthetic (paper's own distributions, LOG.md Synthetic Data Specification S1-S5)",
+            "name": "synthetic (paper's own distributions, signal models S1-S5; README, Data)",
             "splits": "generated per grid point from keyed seed streams; train/test where applicable",
             "preprocessing": "none",
             "subset": "none",

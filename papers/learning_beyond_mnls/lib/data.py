@@ -1,4 +1,4 @@
-"""Synthetic data for the reproduction (LOG.md, Synthetic Data Specification).
+"""Synthetic data for the reproduction: the paper's own distributions (README, Data).
 
 The paper has no dataset. Every experiment uses the distributions its theorems
 state, so this module generates data on the fly and never writes it to disk.

@@ -10,8 +10,7 @@ qubit, then a CNOT ladder 0->1->...->n-1]. The model is linear in the Fourier
 features of the encoding's spectrum, and its weight vector beta_Q(theta) is
 read off exactly with ``quantum.fourier_coefficients``.
 
-Gradients: autograd through the exact statevector simulation (LOG.md, gradient
-method). The paper trains nothing, so there is no paper gradient method to match.
+Gradients: autograd through the exact statevector simulation. The paper trains nothing, so there is no paper gradient method to match.
 """
 
 from __future__ import annotations

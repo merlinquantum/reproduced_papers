@@ -1,10 +1,10 @@
-"""Experiments E1-E11 (LOG.md, Experiment Inventory).
+"""Experiments E1-E11 (README, Reproduction Scope).
 
 Each ``run_eX(params, seed, device)`` returns ``(summary, records)``:
 ``summary`` goes into ``metrics.json`` and ``records`` (one dict per draw or fit)
 into ``records.json``. Analytic reference values from the paper are stored
 next to the measured ones; pass/fail verdicts are drawn in Phase 3 under the
-pass rules fixed in LOG.md (Fair Baseline Plan).
+pass rules fixed before any run (README, Reproduction Scope).
 
 Every required parameter is read with ``params[key]`` so that a missing key
 fails clearly (AGENTS.md).
@@ -290,7 +290,7 @@ def run_e3(params: dict, seed: int, device: str):
                 beta_mnls = linear_models.mnls_weights(Phi, y)
                 # Worst case allowed by ||y||_inf <= 1 (Thm. 3): Rademacher labels on the same inputs.
                 # The S1 target is rescaled to sup |f*| <= 1, so its labels are only O(p^-1/2) and
-                # would not probe the O(M) bound (amendment 2026-12-07, LOG.md).
+                # would not probe the O(M) bound.
                 y_pm = stream(seed, "data", "e3", M, p, draw, "rademacher").choice(
                     [-1.0, 1.0], size=M
                 )
@@ -380,7 +380,7 @@ def _simple_model_draw(encoding, n, observable_name, rng):
 
 
 def _paper_norm_predictions(summary_row: dict, N: int) -> dict:
-    """p/(N+1) for each candidate p counting (LOG.md, Paper Analysis)."""
+    """p/(N+1) for each candidate p counting (see ``quantum.norm_summary``)."""
     return {
         "p_full_over_N_plus_1": summary_row["spectrum_size_full"] / (N + 1),
         "p_pos_over_N_plus_1": summary_row["spectrum_size_positive"] / (N + 1),
@@ -831,7 +831,7 @@ def thm8_constant(rng, omegas, include_constant, n_point_sets):
     smallest c found is used. Candidates: ``n_point_sets`` random sets and, for
     d = 1, the equispaced design x_k = 2 pi k / (P + 1), k = 1..P, on which
     Fourier features are well conditioned (random sets of exactly P points are
-    nearly singular; amendment 2026-12-07, LOG.md).
+    nearly singular).
 
     Returns
     -------
@@ -1045,7 +1045,7 @@ def classical_baselines(
     omegas: np.ndarray,
     include_constant: bool,
 ) -> tuple[dict, float]:
-    """Baselines B1-B4 (LOG.md, Fair Baseline Plan) and the Thm. 8 constant on one dataset.
+    """Baselines B1-B4 (README, Fair Baselines) and the Thm. 8 constant on one dataset.
 
     ``stream_key`` identifies the case in the keyed seed streams; E11 passes
     ``(encoding, n, repetition)`` so its streams are unchanged by this refactor.
@@ -1240,7 +1240,7 @@ def run_e11(params: dict, seed: int, device: str):
                                 f"{encoding} n={n} rep={rep} depth={depth} init={init} lr={lr}",
                             )
                             candidates.append((fit["train_mse"], lr, fit, model))
-                        # lr chosen on the final training loss only (LOG.md, Fair Baseline Plan).
+                        # lr chosen on the final training loss only, never on test data.
                         _, lr, fit, model = min(candidates, key=lambda item: item[0])
                         record = {
                             **base,

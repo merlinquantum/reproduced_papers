@@ -40,7 +40,7 @@ def main() -> None:
     parser.add_argument("--name", default="p5_photonic_norms", help="output file stem")
     args = parser.parse_args()
     run_path, metrics, _ = load_run(args.run_dir)
-    # Runs before the readout key existed used the mean photon number (LOG.md, "Root cause").
+    # Runs before the readout key existed used the mean photon number (README, superseded readout).
     observable = READOUT_LABELS[metrics.get("readout", "mean_n0")]
     series = defaultdict(list)
     for key, group in metrics["groups"].items():

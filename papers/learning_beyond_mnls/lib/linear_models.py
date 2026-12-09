@@ -191,7 +191,7 @@ def rf_sampling_distribution(
     """Sampling distribution q over frequencies for RF regression.
 
     ``"uniform"``: q_j = 1/p. ``"importance"``: q_j proportional to
-    |beta_cos,j| + |beta_sin,j| of beta_MNLS (LOG.md, S1 RF features).
+    |beta_cos,j| + |beta_sin,j| of beta_MNLS.
     """
     if mode == "uniform":
         return np.full(n_frequencies, 1.0 / n_frequencies)

@@ -1,5 +1,5 @@
 {
-  "description": "Phase 4 PHOTONIC ADAPTATION (MerLin), analogue of the E11 extension: trainable MZI meshes U2(theta) S(x) U1(theta) with phase-shifter encoding and PNR readout, trained with Adam (lr 0.01, as E11) on the same S1 overparameterised Fourier data; compared with beta_MNLS and baselines B1-B4. LOG.md, Phase 4 Adaptation Plan. Readout mean_n0 (single-photon interference, see LOG.md 'Root cause'); superseded by the parity_n0 configs (Amendment 2026-12-08T19:36Z).",
+  "description": "Phase 4 PHOTONIC ADAPTATION (MerLin), analogue of the E11 extension: trainable MZI meshes U2(theta) S(x) U1(theta) with phase-shifter encoding and PNR readout, trained with Adam (lr 0.01, as E11) on the same S1 overparameterised Fourier data; compared with beta_MNLS and baselines B1-B4. Readout mean_n0 (single-photon interference, see the README, 'Superseded: single-photon readout'); superseded by the parity_n0 configs.",
   "experiment": {
     "name": "p11_photonic_vs_mnls"
   },

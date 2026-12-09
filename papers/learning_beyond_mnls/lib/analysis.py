@@ -1,7 +1,7 @@
 """Statistics and numerical helpers shared by the experiments.
 
-* Confidence intervals for means and log-log slopes (pass rules in LOG.md,
-  Fair Baseline Plan).
+* Confidence intervals for means and log-log slopes (pass rules in the README,
+  Reproduction Scope).
 * Sup-norm estimates of Fourier series in the S1 basis: exact values on a
   regular grid by inverse FFT, refined by local optimisation from the best grid
   points. The result is a lower bound on the true sup and is flagged as such.

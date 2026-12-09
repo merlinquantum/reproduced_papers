@@ -2,8 +2,8 @@
 
 Usage: ``python utils/plot_e11_vqc_vs_mnls.py <E11 run dir>``
 
-Only interpolating fits (train MSE <= 1e-8) are plotted, because the E11 scope amendment
-in LOG.md (2026-12-07T15:00Z) applies the "far from MNLS" rule to those fits only.
+Only interpolating fits (train MSE <= 1e-8) are plotted, because the "far from MNLS" rule
+(README, Reproduction Scope) applies to those fits only.
 """
 
 import argparse

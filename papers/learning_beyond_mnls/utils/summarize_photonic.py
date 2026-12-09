@@ -5,7 +5,7 @@ Usage::
     python utils/summarize_photonic.py --p5 <P5 run dir> [--p11 <P11 run dir>] [--name <stem>]
 
 Writes ``results/<stem>.json`` and ``results/<stem>.md`` (default stem ``phase4_summary``). The rules
-are those of ``LOG.md``, Phase 4 Adaptation Plan; quantities marked ``post_hoc`` were
+are R1-R3 of the README (Photonic Assessment); quantities marked ``post_hoc`` were
 added after seeing the P5 results and are labelled as such everywhere.
 """
 

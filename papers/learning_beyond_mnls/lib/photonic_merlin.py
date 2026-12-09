@@ -17,10 +17,10 @@ Model (the photonic counterpart of the paper's re-uploading model, Eq. 18; Gan e
   - ``"parity_n0"``: O = (-1)^{n_0}, the photon-number parity of mode 0, computed
     from the Fock outcome probabilities. It is nonlinear in n_0, so multiphoton
     interference enters f and its spectrum is the full {lambda(s) - lambda(t)}
-    (Amendment 2026-12-08T19:36Z, LOG.md).
+    (the readout of the current P5/P11 runs).
   - ``"mean_n0"``: O = (2 n_0 - n) / n, the readout of the first P5/P11 runs. For a
     Fock input <n_0> = sum_i s_i |V_0i|^2, so f is single-photon interference: its
-    spectrum is only {w_k - w_l} and f <= 2/n - 1 (LOG.md, "Root cause"). Kept to
+    spectrum is only {w_k - w_l} and f <= 2/n - 1 (README, superseded readout). Kept to
     reproduce those runs.
 
 The encoding eigenvalues lambda(s) are integers, so f is a Fourier series on
@@ -86,7 +86,7 @@ def encoding_weights(encoding: str, n_photons: int, n_modes: int) -> np.ndarray:
     * ``golomb``: w_k = mark k of a Golomb ruler with m marks on all m modes (the
       paper's Golomb encoding, ``quantum.golomb_ruler``). A Golomb ruler is a Sidon
       set (pairwise sums distinct), so for n = 2 every Fock state has its own
-      eigenvalue, while W grows only like m^2 (Amendment 2026-12-08T16:10Z, LOG.md).
+      eigenvalue, while W grows only like m^2.
     """
     if encoding == "photon_number":
         return np.array([1], dtype=np.int64)

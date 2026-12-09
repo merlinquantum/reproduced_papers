@@ -3,8 +3,7 @@
 Every random draw in this reproduction comes from a stream keyed by
 ``(seed, purpose, experiment, grid point, repetition, ...)``. Keys are hashed
 into a ``numpy.random.SeedSequence`` spawn key, so adding a grid point or a
-repetition never changes the draws of existing ones (LOG.md, Synthetic Data
-Specification, Seeding).
+repetition never changes the draws of existing ones.
 """
 
 from __future__ import annotations
