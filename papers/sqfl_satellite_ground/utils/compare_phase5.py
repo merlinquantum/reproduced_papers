@@ -3,7 +3,7 @@
 Reads only structured sweep artifacts (``sweep_status.json`` and each run's
 ``metrics.json``) and writes ``phase5_comparison.json`` and
 ``phase5_comparison.md`` into ``--results-dir``. The protocol (families, tie
-rule, matching) is the one frozen in LOG.md, "Phase 5 Comparison Plan".
+rule, matching) is the one frozen in the Phase 5 comparison plan before the runs.
 
 Usage, from the repository root::
 
@@ -35,7 +35,7 @@ SEEDS = (0, 1, 2, 3, 4)
 TIE_TOLERANCE = 0.005
 HOLM_ALPHA = 0.05
 # The laptop slept between these instants; runs spanning them carry the pause
-# in their wall-clock and are excluded from timing (LOG.md, runtime correction).
+# in their wall-clock and are excluded from timing.
 SLEEP_PAUSE = (
     datetime(2026, 12, 8, 18, 12, tzinfo=timezone.utc),
     datetime(2026, 12, 9, 8, 0, tzinfo=timezone.utc),

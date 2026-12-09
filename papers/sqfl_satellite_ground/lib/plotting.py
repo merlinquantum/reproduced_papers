@@ -4,7 +4,7 @@ Every figure is built from structured sweep artifacts only: the sweep's
 ``summary.json`` for seed-level final accuracies, and each run's
 ``metrics.json`` (located through ``runs/<run>/overlay_config.json``) for
 learning curves and decode rates. Paper values are digitised readings of the
-published figures (recorded in ``LOG.md``) and are drawn as dashed reference
+published figures and are drawn as dashed reference
 lines, never mixed with our data.
 """
 
@@ -24,7 +24,7 @@ RESULT_LABEL = (
     "inferred-protocol (MNIST 0-3 at 4x4, inferred channel), 5 seeds, mean ± std"
 )
 
-# Readings of the published figures (accuracy in %), from LOG.md "Paper values".
+# Readings of the published figures (accuracy in %).
 PAPER_FIG4 = {
     "snr_db": [10.0, 12.5, 15.0, 17.5, 20.0],
     "Proposed": [53.9, 59.3, 59.4, 60.0, 62.0],

@@ -105,7 +105,7 @@ def encode_features(
     ``4x4_ryzxy`` encoder gives wire ``q`` the pixels ``q, q + Q, q + 2Q, ...``,
     i.e. image column ``q`` on a 4x4 image, gate ``r`` for image row ``r``).
     It applies the same RX/RY gate sequence to the strided features. Every
-    result before 2026-12-09 uses ``"row"`` (LOG.md, "Encoder layout check").
+    result before 2026-12-09 uses ``"row"``.
 
     Parameters
     ----------

@@ -1,7 +1,7 @@
 """Pair-mixing variant of the MerLin dual-rail sQNN (Phase 4 amendment).
 
 An ADAPTATION, not the paper's model, and a variant of ``lib.models_merlin``
-(LOG.md, Phase 4 amendment adding this variant). It keeps the qubit-to-pair
+(added by a Phase 4 plan amendment). It keeps the qubit-to-pair
 mapping, the photon number, the parameter groups and their sizes (pole 2,
 angle 80), and changes three things, borrowed from the photonic model of
 ``papers/slimqfl_pole_angle``:

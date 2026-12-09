@@ -1,6 +1,6 @@
 """Photonic (MerLin) adaptation of the sQNN. An adaptation, not the paper's model.
 
-Mapping (LOG.md, Phase 4 Photonic Assessment and Adaptation Plan):
+Mapping (README, Photonic Assessment and MerLin Extension):
 
 - qubit ``q`` is the dual-rail mode pair ``(2q, 2q+1)``; 4 photons in 8 modes,
   input ``|1,0,1,0,1,0,1,0>``;

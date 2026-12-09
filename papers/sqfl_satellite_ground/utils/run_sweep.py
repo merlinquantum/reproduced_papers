@@ -21,7 +21,7 @@ and ``runs/<key>/`` (overlay config, console output, the run directory).
 
 A sweep directory is never reused: a second launch of the same plan fails.
 Each planned run gets one attempt here; a failed run leaves the sweep
-``PARTIAL`` and must be relaunched deliberately (see LOG.md retry policy).
+``PARTIAL`` and must be relaunched deliberately.
 """
 
 from __future__ import annotations

@@ -27,7 +27,7 @@ def test_literal_threshold_uses_stated_constants():
 
 
 def test_free_space_gain_is_tiny_at_600_km():
-    # Documents LOG.md gap 5: about 1.6e-17 at 20 GHz and 600 km with Gs = Gn = 2.
+    # Documents the channel-scale gap: about 1.6e-17 at 20 GHz and 600 km with Gs = Gn = 2.
     assert 1.0e-17 < free_space_gain(CHANNEL) < 2.5e-17
 
 

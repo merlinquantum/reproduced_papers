@@ -1,6 +1,6 @@
 {
   "sweep_id": "tune_sqnn",
-  "purpose": "Predeclared tuning (LOG.md Fair Baseline Plan) of the sQNN shared by Proposed, Quantum FL, Standalone and E4: lr x T_Local x beta on validation, E2 setting (alpha 100) with an ideal channel (every message decoded), 100 rounds.",
+  "purpose": "Predeclared tuning (Fair Baseline Plan) of the sQNN shared by Proposed, Quantum FL, Standalone and E4: lr x T_Local x beta on validation, E2 setting (alpha 100) with an ideal channel (every message decoded), 100 rounds.",
   "metric": "final_validation_accuracy",
   "direction": "maximize",
   "split": "validation (1000 images held out from the MNIST training pool)",

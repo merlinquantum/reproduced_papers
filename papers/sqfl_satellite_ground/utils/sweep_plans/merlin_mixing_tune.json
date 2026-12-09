@@ -1,6 +1,6 @@
 {
   "sweep_id": "merlin_mixing_tune",
-  "purpose": "Phase 4 MerLin ADAPTATION VARIANT (LOG.md amendment, pair_mixing_sqnn): predeclared tuning with the same grid, seeds, budget, metric and tie rule as merlin_tune_cpu. Ideal channel, alpha 100, 100 rounds, validation split, FOCK detection. Local CPU.",
+  "purpose": "Phase 4 MerLin ADAPTATION VARIANT (Phase 4 amendment, pair_mixing_sqnn): predeclared tuning with the same grid, seeds, budget, metric and tie rule as merlin_tune_cpu. Ideal channel, alpha 100, 100 rounds, validation split, FOCK detection. Local CPU.",
   "metric": "final_validation_accuracy",
   "direction": "maximize",
   "split": "validation (1000 images held out from the MNIST training pool)",

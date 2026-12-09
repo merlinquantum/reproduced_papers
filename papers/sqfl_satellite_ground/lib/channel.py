@@ -6,7 +6,7 @@ Paper Sec. III-C/D: device ``n`` superposes message 1 (pole) with power
 then message 2 after cancelling message 1 (Eq. 17). Message ``i`` counts only
 if it and every earlier message clear the rate threshold (Eq. 20).
 
-Channel scale (LOG.md gaps 5-6): with the stated constants, the paper's SNR
+Channel scale: with the stated constants, the paper's SNR
 ``gamma_bar = P / sigma^2`` (Eq. 22) cannot be a pre-path-loss SNR, since the
 free-space gain at 600 km is about 1.6e-17 and nothing would decode. We read
 ``gamma_bar`` as the mean *received* SNR, so device ``n`` sees
@@ -39,7 +39,7 @@ def db_to_linear(value_db: float) -> float:
 def free_space_gain(channel_cfg: dict) -> float:
     """Return ``Gs Gn (c / (4 pi fc d))^2`` at ``d = h`` (Eq. 15 without fading).
 
-    Reported for documentation only (LOG.md gap 5); the simulation uses the
+    Reported for documentation only; the simulation uses the
     mean received SNR directly.
     """
     wavelength_ratio = SPEED_OF_LIGHT / (

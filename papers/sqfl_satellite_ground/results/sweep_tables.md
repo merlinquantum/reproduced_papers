@@ -266,7 +266,7 @@ Sweep `encoder_layout_check`: COMPLETE SWEEP (10/10 runs). Metric `final_test_ac
 
 ### `merlin_tune`
 
-- Purpose: Phase 4 MerLin ADAPTATION: predeclared tuning of the dual-rail sQNN with the same grid, budget, metric and tie rule as tune_sqnn (LOG.md Phase 4 Adaptation Plan). Ideal channel, alpha 100, 100 rounds, validation split. Runs on gpu-reproduced-papers-2 with --device cuda:0.
+- Purpose: Phase 4 MerLin ADAPTATION: predeclared tuning of the dual-rail sQNN with the same grid, budget, metric and tie rule as tune_sqnn (LOG.md Phase 4 Adaptation Plan). Ideal channel, alpha 100, 100 rounds, validation split. Runs on remote machine B with --device cuda:0.
 - Window: 2026-12-08T13:46:45Z to 2026-12-08T17:46:16Z, 8 worker(s); run statuses ['COMPLETED']; code fingerprint unchanged from start to end.
 
 Sweep `merlin_tune`: COMPLETE SWEEP (54/54 runs). Metric `final_validation_accuracy` (maximize, validation (1000 images held out from the MNIST training pool), final round (100)), mean over seeds 0-2, tie tolerance 0.005.

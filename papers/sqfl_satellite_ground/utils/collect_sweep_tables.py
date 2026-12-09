@@ -4,7 +4,7 @@ Sweep directories under ``outdir/`` are disposable runtime output. This script
 copies each sweep's generated ``summary.md`` (every candidate, run counts,
 selection and ties, written by ``utils/run_sweep.py``) together with its
 purpose, timing and code-fingerprint check into ``results/sweep_tables.md``,
-so README and LOG.md can link to a durable artifact.
+so the README can link to a durable artifact.
 
 Usage, from the repository root::
 

@@ -149,8 +149,8 @@ class SlimmableMLP:
     """Classical SlimFL stand-in: a two-width MLP ``F -> H (ReLU) -> C``.
 
     The paper's Classical SlimFL model is not specified (SlimFL [11] used
-    MobileNet), so this parameter-matched model is our definition (LOG.md Fair
-    Baseline Plan). Groups, in transmission order:
+    MobileNet), so this parameter-matched model is our definition (fair-baseline
+    plan, README). Groups, in transmission order:
 
     - ``narrow``: the 0.5x-width sub-network, hidden units ``0..h-1``
       (first-layer rows and biases, their output-layer columns) plus the output

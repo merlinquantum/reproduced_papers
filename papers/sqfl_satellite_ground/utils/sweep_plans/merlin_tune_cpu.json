@@ -1,6 +1,6 @@
 {
   "sweep_id": "merlin_tune_cpu",
-  "purpose": "Phase 4 MerLin ADAPTATION: predeclared tuning of the dual-rail sQNN with the same grid, budget, metric and tie rule as tune_sqnn (LOG.md Phase 4 Adaptation Plan). Ideal channel, alpha 100, 100 rounds, validation split. Same plan as merlin_tune, run on the local CPU (amendment 2026-12-08): this sweep, not the GPU one, selects the settings for the local main sweeps.",
+  "purpose": "Phase 4 MerLin ADAPTATION: predeclared tuning of the dual-rail sQNN with the same grid, budget, metric and tie rule as tune_sqnn (Phase 4 Adaptation Plan). Ideal channel, alpha 100, 100 rounds, validation split. Same plan as merlin_tune, run on the local CPU (amendment 2026-12-08): this sweep, not the GPU one, selects the settings for the local main sweeps.",
   "metric": "final_validation_accuracy",
   "direction": "maximize",
   "split": "validation (1000 images held out from the MNIST training pool)",

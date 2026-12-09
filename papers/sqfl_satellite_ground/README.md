@@ -4,8 +4,7 @@ Status: reproduction (Phase 3), MerLin photonic adaptation (Phase 4), fair
 comparison (Phase 5), documentation (Phase 6) and the walkthrough notebook
 (Phase 7, `notebook.ipynb`) done. Every result here is an `inferred-protocol` simulation: the paper
 does not name its dataset or classical model, so absolute accuracies are not
-comparable with the paper's. Working log: `LOG.md`; reusable lessons:
-`INSIGHTS.md`.
+comparable with the paper's. Reusable lessons: `INSIGHTS.md`.
 
 ## Reference and Attribution
 
@@ -15,8 +14,7 @@ comparable with the paper's. Working log: `LOG.md`; reusable lessons:
 - Authors: Soohyun Park, Soyi Jung, Joongheon Kim.
 - DOI: https://doi.org/10.1109/ACCESS.2024.3392429
 - Original repository: none found (searched 2026-12-07: paper text, web
-  search, GitHub repository and code search; see `LOG.md`, Available
-  Resources). The paper used torchquantum 0.1.2; this reproduction uses its own
+  search, GitHub repository and code search). The paper used torchquantum 0.1.2; this reproduction uses its own
   torch statevector simulator.
 - Lineage papers used to fill gaps: SlimQFL (arXiv 2207.10221), QM2ARL
   (arXiv 2208.11510), SlimFL (arXiv 2203.14094).
@@ -62,7 +60,7 @@ runs read from figures, with no error bars.
   is mapped to a 4-photon, 8-mode MerLin circuit that keeps the 2-parameter
   pole group (message 1), the 80-parameter angle group (message 2) and the
   pole-to-angle training order. Two circuits: the planned `dual_rail_sqnn` and
-  a `pair_mixing_sqnn` variant added by a LOG.md amendment after the first
+  a `pair_mixing_sqnn` variant added by a plan amendment after the first
   photonic results. Simulation only. E1 is run at u'=2 and u'=3 only, and E4 is
   not run (reduced scope).
 - **Claims tested:** C1, C2, C3 and C5; C4 has no metric in the paper and is
@@ -72,7 +70,7 @@ runs read from figures, with no error bars.
 
 ```text
 papers/sqfl_satellite_ground/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
+|-- README.md, INSIGHTS.md
 |-- cli.json, requirements.txt, notebook.ipynb (claim-by-claim walkthrough; about 3 min on CPU)
 |-- configs/        defaults, e1_*/e2_*/e3_*/e4_* per method; suffix _original (gate sQNN),
 |                   _classical, _merlin (dual-rail photonic), _mixing (pair-mixing photonic); smoke_*
@@ -171,7 +169,7 @@ JUPYTER_PATH=../../.venv/share/jupyter ../../.venv/bin/jupyter-execute --inplace
   `--outdir`, `--data-root`, `--log-level`).
 - Channel: `literal` uses the stated W, u and N; `normalized` uses
   `log2(1 + SINR) >= u'` (parent-paper convention). The paper's constants give
-  almost no outage at its SNRs (`LOG.md`, Paper Analysis Notes, gaps 5-6), so results are reported per
+  almost no outage at its SNRs (see `lib/channel.py`), so results are reported per
   variant.
 
 ## Data
@@ -186,13 +184,20 @@ result is labelled accordingly.
 - Acquisition (from the repository root):
 
   ```bash
-  mkdir -p data/sqfl_satellite_ground/mnist/raw
-  cp -n data/qfl_entangled_superposition/mnist/raw/*.gz data/sqfl_satellite_ground/mnist/raw/
+  D=data/sqfl_satellite_ground/mnist/raw; mkdir -p "$D"
+  for f in train-images-idx3-ubyte train-labels-idx1-ubyte t10k-images-idx3-ubyte t10k-labels-idx1-ubyte; do
+    curl -fsSL -o "$D/$f.gz" "https://ossci-datasets.s3.amazonaws.com/mnist/$f.gz"
+  done
+  (cd "$D" && md5sum -c - <<'EOF'
+  f68b3c2dcbeaaa9fbdd348bbdeb94873  train-images-idx3-ubyte.gz
+  d53e105ee54ea40749a09fcbcd1e9432  train-labels-idx1-ubyte.gz
+  9fb629c4189551a2d022fa330f9573f3  t10k-images-idx3-ubyte.gz
+  ec29112dd5afa0611ce80d1b7f02629c  t10k-labels-idx1-ubyte.gz
+  EOF
+  )
   ```
 
-  Without an in-repo copy, download the same files with
-  `torchvision.datasets.MNIST(..., download=True)` and check the MD5 sums listed
-  in `LOG.md` (Data Acquisition Log).
+  These are the files and MD5 sums torchvision uses for `torchvision.datasets.MNIST`.
 - Verified: MD5 sums equal the torchvision values; 60,000 train and 10,000 test
   images of 28x28; classes 0-3 give 24,754 train and 4,157 test images.
 - License: MNIST (LeCun, Cortes, Burges) has no formal license file; cite
@@ -221,8 +226,8 @@ artifacts; every sweep is a COMPLETE SWEEP that passed `validate_logging.py`.
 | E4 (added), pole-to-angle vs joint | C5 | n/a (no experiment in the paper) | -0.07 pts (p 0.58) | n/a | n/a | n/a | No clear separation | 5 | Ablation added by this reproduction |
 
 Metric agreement: **not reproduced.** Absolute accuracies are about 10-25 points
-above the paper's (+9.7 to +25.4 in the table). The likeliest cause is a different, easier dataset (see the
-gap diagnosis in LOG.md). Every sweep, with every candidate, run counts,
+above the paper's (+9.7 to +25.4 in the table). The likeliest cause is a different, easier dataset: a linear model
+reaches 89 % on it (gap diagnosis sweeps in `results/sweep_tables.md`). Every sweep, with every candidate, run counts,
 selection rule and ties, is listed in
 [`results/sweep_tables.md`](results/sweep_tables.md).
 
@@ -267,7 +272,8 @@ layout was not retuned. Select it with `model.encoder_layout` /
 | Quantum FL | u' = 3 | 81.9 ± 1.4 | 82.2 ± 1.1 | 82.3 ± 0.6 | 82.4 ± 0.6 | 82.4 ± 0.5 |
 | Proposed, fixed lambda 0.9 (diagnostic) | u' = 3 | 69.4 ± 4.7 | 80.6 ± 1.0 | 80.6 ± 1.6 | - | - |
 
-The full table, which also covers u' = 1 and both classical schemes, is in LOG.md (Sweep `e1_main`).
+The full table, which also covers u' = 1 and both classical schemes, is in
+[`results/sweep_tables.md`](results/sweep_tables.md) (sweep `e1_main`).
 
 ![Fig. 4 analogue](results/fig4_accuracy_vs_snr.png) ![Decode rates](results/fig4_decode_rates.png)
 
@@ -284,7 +290,8 @@ The full table, which also covers u' = 1 and both classical schemes, is in LOG.m
 | Standalone | paper | 24.7 | 25.2 | 43.0 | 58.3 |
 | Standalone | reproduced | 39.9 ± 4.3 | 58.4 ± 5.6 | 65.1 ± 4.2 | 76.7 ± 0.7 |
 
-Results under the normalized u' = 2 threshold are in LOG.md; the conclusions are the same.
+Results under the normalized u' = 2 threshold are in
+[`results/sweep_tables.md`](results/sweep_tables.md) (sweep `e3_main`); the conclusions are the same.
 
 ![Fig. 7 analogue](results/fig7_accuracy_vs_alpha.png)
 
@@ -300,7 +307,7 @@ All p-values are from paired t-tests, Holm-adjusted within each experiment famil
 | C5: pole-to-angle training helps | **No clear separation** | Pole-to-angle, joint and angle-only training land within 0.003 of each other (n.s.) |
 | C4: efficiency | Not tested | The paper defines no metric |
 
-Metric agreement: **not reproduced.** Absolute accuracies are about 10-25 points above the paper's (+9.7 to +25.4 in the summary table above). The likeliest cause is a different, easier dataset: the paper does not name its data, and a linear model reaches 89 % on ours. See the gap diagnosis in LOG.md.
+Metric agreement: **not reproduced.** Absolute accuracies are about 10-25 points above the paper's (+9.7 to +25.4 in the summary table above). The likeliest cause is a different, easier dataset: the paper does not name its data, and a linear model reaches 89 % on ours. The gap diagnosis sweeps are in `results/sweep_tables.md`.
 
 ## Fair Baselines
 
@@ -407,8 +414,7 @@ What this shows:
 Hardware assumptions: ideal lossless simulation (MerLin 0.4.1, Perceval
 1.3.1), indistinguishable photons, analytic probabilities (no shots), exact
 autograd gradients, local CPU. Every result is simulated; nothing was run on
-photonic hardware. Per-sweep wall-clock and the full field list: `LOG.md`,
-Hardware-aware reporting.
+photonic hardware. Per-run wall-clock: `results/phase5_comparison.md`.
 
 | Field | `dual_rail_sqnn` (primary) | `pair_mixing_sqnn` (variant) |
 |---|---|---|
