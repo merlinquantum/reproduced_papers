@@ -122,8 +122,13 @@ id-based matching (4,913 molecules after the 9-heavy-atom filter):
 ```bash
 python papers/MOLGAN-QRL/utils/preprocess.py sdf-subset data/MOLGAN-QRL/qm9/gdb9.sdf \
     data/MOLGAN-QRL/qm9/qm9_sample.smi --ids data/MOLGAN-QRL/qm9/qm9_id.smi \
-    --outdir data/MOLGAN-QRL/qm9
+    --outdir data/MOLGAN-QRL/qm9/sdf_subset
+mv data/MOLGAN-QRL/qm9/sdf_subset/qm9_sample.sparsedataset data/MOLGAN-QRL/qm9/gdb9_sample.sparsedataset
 ```
+
+The script names its output after the `.smi` list, so keep `--outdir` away
+from `data/MOLGAN-QRL/qm9/` itself: there it would overwrite the authors'
+`qm9_sample.sparsedataset`.
 
 The official repository carries no license file; QM9/gdb9 is distributed by
 DeepChem for research use and the SA/NP models come from ORGAN (Guimaraes
