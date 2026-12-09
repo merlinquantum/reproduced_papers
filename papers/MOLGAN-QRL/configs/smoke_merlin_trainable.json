@@ -1,0 +1,9 @@
+{
+  "description": "Smoke run of the Phase 5 trained MerLin mesh: one epoch of MolGAN-QRL with the photonic reward and vqc_trainable=true on a 5% subset of the QM9 5k sample, small evaluation set.",
+  "framework": "molgan_qrl",
+  "reward_backend": "merlin",
+  "vqc_trainable": true,
+  "data_subset": 0.05,
+  "epochs": 1,
+  "n_eval_samples": 64
+}

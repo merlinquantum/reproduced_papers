@@ -1,0 +1,8 @@
+{
+  "description": "Smoke run of the Phase 5 classical random-projection control: one epoch of MolGAN-QRL with the classical_random reward backend on a 5% subset of the QM9 5k sample, small evaluation set.",
+  "framework": "molgan_qrl",
+  "reward_backend": "classical_random",
+  "data_subset": 0.05,
+  "epochs": 1,
+  "n_eval_samples": 64
+}

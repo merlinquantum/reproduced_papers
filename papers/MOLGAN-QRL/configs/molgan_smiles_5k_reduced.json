@@ -1,0 +1,5 @@
+{
+  "description": "Exp3 reduced: classical MolGAN, QM9 SMILES 5k, 50 epochs (25% of paper epochs) for multi-seed statistics.",
+  "framework": "molgan",
+  "epochs": 50
+}

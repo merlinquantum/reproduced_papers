@@ -1,0 +1,7 @@
+{
+  "description": "Exp4 reduced, Phase 4 MerLin adaptation: MolGAN-QRL with the photonic (MerLin) reward module, QM9 SMILES 5k, 50 epochs, matching the native qrl_smiles_5k_reduced runs for the seeds 1/2/3 comparison.",
+  "framework": "molgan_qrl",
+  "reward_backend": "merlin",
+  "epochs": 50,
+  "vqc_trainable": false
+}
