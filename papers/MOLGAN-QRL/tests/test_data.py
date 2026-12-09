@@ -20,7 +20,7 @@ def cfg():
 
 @pytest.mark.skipif(
     not (REPO_ROOT / "data/MOLGAN-QRL/qm9/qm9_sample.sparsedataset").exists(),
-    reason="QM9 sample sparse dataset not acquired yet",
+    reason="QM9 not downloaded (see the README, Data)",
 )
 def test_build_dataloader_returns_verified_batch(cfg):
     data = build_dataloader(cfg, split="train")

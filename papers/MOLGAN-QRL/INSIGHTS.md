@@ -1,7 +1,7 @@
 # INSIGHTS — MolGAN-QRL reproduction
 
-Durable observations reusable beyond this reproduction. Provenance:
-`LOG.md` (Phases 1–5); run artifacts under `outdir/`.
+Durable observations reusable beyond this reproduction. Evidence: the README
+and the run artifacts under `results/runs/`.
 
 ## Hybrid-QML mechanism findings
 

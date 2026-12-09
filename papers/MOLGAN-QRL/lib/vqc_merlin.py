@@ -17,7 +17,7 @@ the scientific role of the quantum reward network R^psi unchanged:
   code — the photonic parameters are frozen and only the linear readout
   learns; ``trainable=True`` lets gradients reach the MZI mesh.
 
-Photonic assumptions (see LOG.md, Phase 4 Adaptation Plan): 4 photons in 9
+Photonic assumptions (README, Hardware-Aware Settings): 4 photons in 9
 modes, deterministic input state ``[0, 1, 0, 1, 0, 1, 0, 1, 0]`` (photons
 spread across modes so the trainable mesh lies in the photon light-cone),
 UNBUNCHED space, analytic simulation (shots=0), no postselection, no noise

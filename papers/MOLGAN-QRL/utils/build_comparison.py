@@ -44,8 +44,8 @@ def load_run(run_dir: str) -> dict:
         # Recombined NVU under one shared convention for all systems: the
         # runtime nvu rule changed mid-reproduction (appears-once ->
         # distinct-valid), so older runs' metrics.json NVU is not comparable
-        # with newer runs'. uniqueness x n_generated matches the LOG.md
-        # Phase 3 convention for the pre-change runs.
+        # with newer runs'. uniqueness x n_generated matches the Phase 3
+        # convention for the pre-change runs.
         "nvu_recomputed": metrics["uniqueness_percent"]
         * metrics.get("n_generated", metrics.get("n_valid_molecules", 0))
         / 100.0,

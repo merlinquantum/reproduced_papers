@@ -1,8 +1,8 @@
 # MOLGAN-QRL — Reproduction
 
-Status: native reproduction, photonic adaptation, and fair mechanism
-comparison complete (Phases 0-5, all audits PASS); notebook and handoff
-pending. Authoritative workflow state: `LOG.md`.
+Status: native reproduction, photonic MerLin adaptation and mechanism
+baselines complete. `notebook.ipynb` walks through the evidence from the run
+artifacts committed under `results/runs/`.
 
 ## Reference and Attribution
 
@@ -14,8 +14,8 @@ pending. Authoritative workflow state: `LOG.md`.
 - Open-access full text: https://jcheminf.biomedcentral.com/articles/10.1186/s13321-025-01148-4
   (also on PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12952149/)
 - Original repository: https://github.com/Ihebhergli22/MolGAN-QRL
-  (found via the paper's data-availability statement; snapshot at commit
-  a0cc3c00 in `data/MOLGAN-QRL/sources/repo_snapshot`)
+  (found via the paper's data-availability statement; the QM9 files below
+  are taken from its commit a0cc3c00)
 - License and attribution notes: open-access article; attribution to the
   authors and journal required.
 
@@ -41,14 +41,15 @@ including a parameter-matched classical random-projection control (Phase 5).
 An earlier prototype from PR #111 jumped directly to a photonic reward
 module; the workflow restart recorded that code as a starting point for
 Phase 2, not as completed evidence, and its PCA-based mapping was rejected
-in favor of a faithful 9-feature mirror (see Phase 4 sections in `LOG.md`).
+in favor of a faithful 9-feature mirror.
 Key deviations and omissions are listed under Limitations.
 
 ## Project Layout
 
 Standard repository layout (see the repository `AGENTS.md`): `configs/`,
-`lib/`, `tests/`, `utils/`, `models/`, `outdir/` (generated), `LOG.md`
-(workflow state).
+`lib/`, `tests/`, `utils/`, `models/`, `results/` (figures, tables and, under
+`results/runs/`, the run artifacts the notebook reads) and `outdir/`
+(generated runs).
 
 ## Install and How to Run
 
@@ -58,12 +59,26 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+Every run needs the QM9 files (see Data). Quick smoke run, 1 epoch, a few
+seconds on CPU:
+
 ```bash
 # From the repo root
-python implementation.py --paper MOLGAN-QRL --help
+python implementation.py --paper MOLGAN-QRL
+python implementation.py --paper MOLGAN-QRL --config configs/smoke_merlin.json
 
 # From inside papers/MOLGAN-QRL
-python ../../implementation.py --help
+python ../../implementation.py
+```
+
+Paper-accurate runs (200 epochs; on the H100 machine's CPU about 17 min for
+MolGAN and about 5 h for MolGAN-QRL with the PennyLane reward; the SDF configs
+need the preprocessed SDF subset, see Data):
+
+```bash
+python implementation.py --paper MOLGAN-QRL --config configs/molgan_smiles_5k_original.json
+python implementation.py --paper MOLGAN-QRL --config configs/qrl_smiles_5k_original.json
+python implementation.py --paper MOLGAN-QRL --config configs/qrl_sdf_5k_original.json
 ```
 
 See `cli.json` for the authoritative list of paper-specific flags.
@@ -83,11 +98,36 @@ reward substrate (`pennylane` | `merlin` | `classical_random`); see
 ## Data
 
 QM9 (133,885 molecules), both SMILES and SDF (gdb9) formats, plus the
-paper's 5k subsets and the SA/NP scoring models, acquired to
-`data/MOLGAN-QRL/qm9/` from the official repository
-(https://github.com/Ihebhergli22/MolGAN-QRL), DeepChem's dataset server, and
-the ORGAN repository, as detailed in `LOG.md` (Data Acquisition Log).
-Acquisition commands are recorded there.
+paper's 5k subsets and the SA/NP scoring models, read from
+`data/MOLGAN-QRL/qm9/` under the repository root (`--data-root` or `DATA_DIR`
+to change it). None of it is committed. Download it from the repo root:
+
+```bash
+D=data/MOLGAN-QRL/qm9; mkdir -p "$D" && cd "$D"
+# QM9 SMILES files and the authors' 5k sparse dataset (official repository, commit a0cc3c00)
+B=https://raw.githubusercontent.com/Ihebhergli22/MolGAN-QRL/a0cc3c006cb275c51a0d12c1d61e0da3f5e92dae/data
+for f in qm9.smi qm9_5k.smi qm9_id.smi qm9_sample.smi qm9_sample.sparsedataset; do curl -sSfLO "$B/$f"; done
+# SA and NP scoring models (ORGAN repository), used by the reward
+for f in NP_score.pkl.gz SA_score.pkl.gz; do curl -sSfLO "https://github.com/gablg1/ORGAN/raw/master/organ/$f"; done
+# QM9 in SDF form (DeepChem), only for the SDF configs
+curl -sSfL https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/gdb9.tar.gz | tar xz
+cd -
+```
+
+The SMILES configs, the defaults, the tests and the notebook need only the
+first two downloads (about 39 MB). The SDF configs (`*_sdf_5k_original.json`)
+also need the 5k SDF subset, built from `gdb9.sdf` with the official
+id-based matching (4,913 molecules after the 9-heavy-atom filter):
+
+```bash
+python papers/MOLGAN-QRL/utils/preprocess.py sdf-subset data/MOLGAN-QRL/qm9/gdb9.sdf \
+    data/MOLGAN-QRL/qm9/qm9_sample.smi --ids data/MOLGAN-QRL/qm9/qm9_id.smi \
+    --outdir data/MOLGAN-QRL/qm9
+```
+
+The official repository carries no license file; QM9/gdb9 is distributed by
+DeepChem for research use and the SA/NP models come from ORGAN (Guimaraes
+et al.). Cite them when using the data.
 
 ## Results Obtained and Comparison with the Paper
 
@@ -114,8 +154,7 @@ Reduced 3-seed pairs (50 epochs, partial / V2 evidence, mean ± std):
 | MolGAN | 51.6 ± 50.1 | 1.35 ± 2.00 | 6.7 ± 9.9 |
 | MolGAN-QRL | 64.4 ± 55.9 | 1.21 ± 1.93 | 6.0 ± 9.5 |
 
-Interpretation (details and provenance in `LOG.md`, figure in
-`results/figure_results_comparison.png`):
+Interpretation (figure in `results/figure_results_comparison.png`):
 
 - Training is seed-unstable for **both** frameworks (validity swings 0-100%
   across seeds); the paper's single-run fold-factors (up to 16x) are not
@@ -125,7 +164,7 @@ Interpretation (details and provenance in `LOG.md`, figure in
   validity match of 67.62% vs the paper's 67.61%), but no effect separates
   from the seed variance at 3 seeds.
 - E5-E8 (130k), the stabilized variants of Table 3, and QGAN-HG were not
-  reproduced (scope decision; see LOG.md limitations).
+  reproduced (scope decision; see Limitations).
 
 Per-item agreement table (val% / uniq% / NVU; originals single seed 42,
 preliminary; delta = ours − paper on validity):
@@ -174,10 +213,10 @@ identical (seed 2 collapses to zero in both, seed 3 lands on the same
 As in the native reproduction, 3-seed statistics cannot separate the
 substrates; the shared seed instability dominates. Wall-clock: the batched
 photonic simulation is ~3x faster than the PennyLane per-sample VQC loop
-(~24-25 min vs ~74 min per seed on the same H100 machine). Hardware details,
-exact commands, and run provenance: `LOG.md` (Phase 4 sections). The trained
-mesh (`vqc_trainable: true`) is implemented and tested but not yet executed;
-it is part of the Phase 5 mechanism baselines.
+(~24-25 min vs ~74 min per seed on the same H100 machine). Hardware details
+are under Hardware-Aware Settings; the per-seed runs are in `results/runs/`.
+The trained mesh (`vqc_trainable: true`) was run as one of the Phase 5
+mechanism baselines below.
 
 ## Mechanism Baselines and Fair Comparison (Phase 5)
 
@@ -187,8 +226,7 @@ tests is whether its quantum reward is distinguishable from a classical
 random projection — the released code even detaches the VQC weights, so the
 "quantum" reward is a frozen random feature map plus a trained linear
 readout. Phase 5 ran the pre-declared mechanism controls (seeds 1/2/3, 50
-epochs, identical protocol; comparison protocol frozen in `LOG.md` before
-any run):
+epochs, identical protocol; comparison protocol fixed before any run):
 
 | Reward system | validity % | uniqueness % | NVU (recomputed) | QED | Wall-clock/run |
 |---|---|---|---|---|---|
@@ -221,8 +259,8 @@ scale**:
 Table and figure generated programmatically from the run artifacts:
 `results/comparison_phase5.md` (via `utils/build_comparison.py`) and
 `results/figure_phase5_mechanism_comparison.png` (via
-`utils/plot_mechanism_comparison.py`). Full provenance, commensurability
-notes, and trajectory analysis: `LOG.md` (Phase 5 sections).
+`utils/plot_mechanism_comparison.py`); the per-seed runs behind them are in
+`results/runs/`.
 
 ## Fair Baselines
 
@@ -234,7 +272,7 @@ were pre-declared in the Phase 1 Fair Baseline Plan and executed in Phase 5
 under a protocol frozen before any run (matching criterion, seeds 1/2/3,
 zero tuning budget, tie tolerance = the observed seed-spread band). Full
 table and verdicts: see "Mechanism Baselines and Fair Comparison (Phase 5)"
-above and `LOG.md#Phase 5 Comparison Plan`.
+above.
 
 ## Hardware-Aware Settings (MerLin)
 
@@ -259,8 +297,7 @@ backend, CPU) — simulated only, no hardware or noise model, no QPU claim:
 
 Gradients are exact autograd through the analytic simulation; with
 `vqc_trainable=false` the 144 photonic mesh parameters are frozen (mirroring
-the released detached-VQC code), with `true` they train. Full detail:
-`LOG.md#Hardware-aware report`.
+the released detached-VQC code), with `true` they train.
 
 ## Limitations
 
@@ -288,8 +325,8 @@ the released detached-VQC code), with `true` they train. Full detail:
   simulation; shared GPU machine); C6 is reported with that caveat.
 - The paper's NVU definition had to be inferred ("distinct valid
   molecules"); run-time counting rules changed mid-reproduction, so
-  cross-phase NVU comparisons use the recomputed convention documented in
-  `LOG.md`.
+  cross-phase NVU comparisons use one recomputed convention (uniqueness x
+  generated samples, see `utils/build_comparison.py`).
 
 ## Tests
 
@@ -301,9 +338,8 @@ Run from the repo root:
 python -m pytest papers/MOLGAN-QRL/tests -q
 ```
 
-All 35 pass on the paper venv (Python 3.12.3, torch 2.7.1+cu126,
-merlinquantum 0.4.2, perceval-quandela 1.3.1); `ruff check papers/MOLGAN-QRL`
-is clean.
+All 35 pass with the pinned `requirements.txt` on Python 3.11 and 3.12.
+Tests that read QM9 skip when it is not downloaded.
 
 ## Citation and License
 
