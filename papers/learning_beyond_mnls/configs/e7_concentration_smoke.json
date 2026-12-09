@@ -1,0 +1,23 @@
+{
+  "description": "Tiny smoke version of e7_concentration (code path check only, not evidence).",
+  "experiment": {
+    "name": "e7_concentration"
+  },
+  "params": {
+    "e7_concentration": {
+      "cases": [
+        {
+          "encoding": "ternary",
+          "n_list": [
+            2,
+            3,
+            4
+          ],
+          "n_samples": 5
+        }
+      ],
+      "observable": "Z0",
+      "n_mc": 1000
+    }
+  }
+}

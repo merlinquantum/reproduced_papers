@@ -1,0 +1,34 @@
+{
+  "description": "Tiny smoke version of p5_photonic_random_norms (code path check only, not evidence).",
+  "experiment": {
+    "name": "p5_photonic_random_norms"
+  },
+  "params": {
+    "p5_photonic_random_norms": {
+      "readout": "parity_n0",
+      "encodings": [
+        "photon_number",
+        "exponential"
+      ],
+      "configs": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "arms": [
+        "photonic",
+        "unitary_2design"
+      ],
+      "n_samples": 3
+    }
+  }
+}

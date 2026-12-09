@@ -1,0 +1,37 @@
+{
+  "description": "Tiny smoke version of e4_random_quantum_norms (code path check only, not evidence).",
+  "experiment": {
+    "name": "e4_random_quantum_norms"
+  },
+  "params": {
+    "e4_random_quantum_norms": {
+      "cases": [
+        {
+          "encoding": "ternary",
+          "n_list": [
+            2,
+            3,
+            4
+          ],
+          "observables": [
+            "Z0",
+            "X0"
+          ],
+          "n_samples": 20
+        },
+        {
+          "encoding": "golomb",
+          "n_list": [
+            2,
+            3,
+            4
+          ],
+          "observables": [
+            "Z0"
+          ],
+          "n_samples": 20
+        }
+      ]
+    }
+  }
+}

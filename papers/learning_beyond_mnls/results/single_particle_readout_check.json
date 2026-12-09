@@ -1,0 +1,77 @@
+{
+  "seed": 1,
+  "cases": [
+    {
+      "encoding": "photon_number",
+      "n_photons": 3,
+      "n_modes": 4,
+      "max_abs_fock_minus_single_particle": 1.4432899320127035e-15,
+      "f_max_on_grid": -0.400828414210174,
+      "upper_bound_2_over_n_minus_1": -0.33333333333333337,
+      "positive_frequencies_present": 1,
+      "present_subset_of_single_photon_differences": true,
+      "single_photon_difference_frequencies": 1,
+      "fock_spectrum_frequencies_used_as_features": 3
+    },
+    {
+      "encoding": "photon_number",
+      "n_photons": 4,
+      "n_modes": 5,
+      "max_abs_fock_minus_single_particle": 1.887379141862766e-15,
+      "f_max_on_grid": -0.5892163749870956,
+      "upper_bound_2_over_n_minus_1": -0.5,
+      "positive_frequencies_present": 1,
+      "present_subset_of_single_photon_differences": true,
+      "single_photon_difference_frequencies": 1,
+      "fock_spectrum_frequencies_used_as_features": 4
+    },
+    {
+      "encoding": "exponential",
+      "n_photons": 2,
+      "n_modes": 3,
+      "max_abs_fock_minus_single_particle": 5.134781488891349e-16,
+      "f_max_on_grid": -0.05092914985418229,
+      "upper_bound_2_over_n_minus_1": 0.0,
+      "positive_frequencies_present": 3,
+      "present_subset_of_single_photon_differences": true,
+      "single_photon_difference_frequencies": 3,
+      "fock_spectrum_frequencies_used_as_features": 6
+    },
+    {
+      "encoding": "exponential",
+      "n_photons": 2,
+      "n_modes": 4,
+      "max_abs_fock_minus_single_particle": 5.551115123125783e-16,
+      "f_max_on_grid": -0.1081705712277967,
+      "upper_bound_2_over_n_minus_1": 0.0,
+      "positive_frequencies_present": 6,
+      "present_subset_of_single_photon_differences": true,
+      "single_photon_difference_frequencies": 6,
+      "fock_spectrum_frequencies_used_as_features": 17
+    },
+    {
+      "encoding": "exponential",
+      "n_photons": 3,
+      "n_modes": 4,
+      "max_abs_fock_minus_single_particle": 3.941291737419306e-15,
+      "f_max_on_grid": -0.3341864599111346,
+      "upper_bound_2_over_n_minus_1": -0.33333333333333337,
+      "positive_frequencies_present": 6,
+      "present_subset_of_single_photon_differences": true,
+      "single_photon_difference_frequencies": 6,
+      "fock_spectrum_frequencies_used_as_features": 45
+    },
+    {
+      "encoding": "golomb",
+      "n_photons": 2,
+      "n_modes": 6,
+      "max_abs_fock_minus_single_particle": 7.993605777301127e-15,
+      "f_max_on_grid": -0.2452615712494081,
+      "upper_bound_2_over_n_minus_1": 0.0,
+      "positive_frequencies_present": 15,
+      "present_subset_of_single_photon_differences": true,
+      "single_photon_difference_frequencies": 15,
+      "fock_spectrum_frequencies_used_as_features": 79
+    }
+  ]
+}

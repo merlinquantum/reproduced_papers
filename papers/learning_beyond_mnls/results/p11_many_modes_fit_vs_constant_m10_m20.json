@@ -1,0 +1,65 @@
+{
+  "source": "outdir/run_20261208-182115/run.log",
+  "fits": [
+    {
+      "encoding": "golomb",
+      "n_photons": 2,
+      "n_modes": 10,
+      "repetition": 0,
+      "init": "uniform",
+      "M": 20,
+      "train_mse": 0.0002735,
+      "label_variance": 0.0006158270632450442,
+      "label_mean_square": 0.0006887615394877806,
+      "ratio_to_variance": 0.4441181888935131
+    },
+    {
+      "encoding": "golomb",
+      "n_photons": 2,
+      "n_modes": 10,
+      "repetition": 1,
+      "init": "uniform",
+      "M": 20,
+      "train_mse": 0.001132,
+      "label_variance": 0.0011322771201371564,
+      "label_mean_square": 0.001166754160456612,
+      "ratio_to_variance": 0.9997552541403266
+    },
+    {
+      "encoding": "golomb",
+      "n_photons": 2,
+      "n_modes": 10,
+      "repetition": 2,
+      "init": "uniform",
+      "M": 20,
+      "train_mse": 0.0008894,
+      "label_variance": 0.0008677414565251694,
+      "label_mean_square": 0.0009092516492024557,
+      "ratio_to_variance": 1.0249596735432709
+    },
+    {
+      "encoding": "golomb",
+      "n_photons": 2,
+      "n_modes": 20,
+      "repetition": 0,
+      "init": "uniform",
+      "M": 20,
+      "train_mse": 0.000172,
+      "label_variance": 0.00023098801656417324,
+      "label_mean_square": 0.00023647285561124743,
+      "ratio_to_variance": 0.7446273731356746
+    },
+    {
+      "encoding": "golomb",
+      "n_photons": 2,
+      "n_modes": 20,
+      "repetition": 1,
+      "init": "uniform",
+      "M": 20,
+      "train_mse": 0.0001904,
+      "label_variance": 0.00020654066640383648,
+      "label_mean_square": 0.00020787891554547547,
+      "ratio_to_variance": 0.9218523563186457
+    }
+  ]
+}

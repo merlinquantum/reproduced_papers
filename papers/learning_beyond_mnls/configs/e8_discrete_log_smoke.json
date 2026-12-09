@@ -1,0 +1,15 @@
+{
+  "description": "Tiny smoke version of e8_discrete_log (code path check only, not evidence).",
+  "experiment": {
+    "name": "e8_discrete_log"
+  },
+  "params": {
+    "e8_discrete_log": {
+      "n_list": [
+        3,
+        4
+      ],
+      "n_uniform": 500
+    }
+  }
+}

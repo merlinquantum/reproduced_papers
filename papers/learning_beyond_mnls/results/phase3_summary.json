@@ -1,0 +1,127 @@
+{
+  "e1": {
+    "claim": "C1 Thm. 7: GD/KRR from zero init converge to beta_MNLS",
+    "result": "GD/momentum/KRR: max rel. distance 4.1e-10 over 60 fits; Adam (control): median 0.74",
+    "n": 80,
+    "experiment": "e1_mnls_convergence",
+    "run": "outdir/run_20261207-144224",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e2": {
+    "claim": "C2 Thm. 1: ||f_RF - f_MNLS|| decays as D^-1/2",
+    "result": "log-log slopes -0.521, -0.523, -0.683, -0.681, -0.512, -0.508; 95% CI contains -1/2 in 5/6 groups",
+    "n": 5400,
+    "experiment": "e2_rf_dequantization",
+    "run": "outdir/run_20261207-133030",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e3": {
+    "claim": "C3 Thm. 2 / Lemma 8: kernel concentration and ||beta_MNLS|| = O(M)",
+    "result": "Lemma 8 s^2 within CI in 28/32 groups; Rademacher ||beta|| <= sqrt(2M) given lambda_min > 1/2: min fraction 1.00",
+    "n": 6400,
+    "experiment": "e3_kernel_concentration",
+    "run": "outdir/run_20261207-144009",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e4": {
+    "claim": "C4 Thms. 4/10/11: E||beta_Q||^2 = p/(N+1)",
+    "result": "p_full/(N+1) inside the 95% CI in 28/28 (encoding, observable, n) groups",
+    "n": 24800,
+    "experiment": "e4_random_quantum_norms",
+    "run": "outdir/run_20261207-132522",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e5": {
+    "claim": "C5 Thms. 5/14/15: re-uploading E||beta||^2 ~ p/N",
+    "result": "p/(N+1) inside CI in 14/14; H5 formula inside CI in 11/14",
+    "n": 7000,
+    "experiment": "e5_reuploading_norms",
+    "run": "outdir/run_20261207-133220",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e6": {
+    "claim": "C6 Prop. 1: ||beta|| = sqrt(p (2 E f^2 - E[f]^2))",
+    "result": "exact f, K=100000: max mean rel. error 0.0018, max |bias| 0.0003; finite shots: relative error up to 14.3% (positive bias, grows ~ 2^n / S)",
+    "n": 4800,
+    "experiment": "e6_norm_estimator",
+    "run": "outdir/run_20261207-133338",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e7": {
+    "claim": "C7 Sec. V A: Var_x f = ||beta||^2 / p, decays exponentially in n",
+    "result": "Var decay base per qubit: golomb 0.524, ternary 0.510",
+    "n": 1400,
+    "experiment": "e7_concentration",
+    "run": "outdir/run_20261207-133827",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e8": {
+    "claim": "C8 Sec. IV E / App. I: DLP model identities",
+    "result": "max expansion error 1.1e-15 over n = [3, 4, 5, 6, 7, 8]",
+    "n": 6,
+    "experiment": "e8_discrete_log",
+    "run": "outdir/run_20261207-143755",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; deterministic (exact identities)"
+  },
+  "e9": {
+    "claim": "C9 Thm. 6: norm ~ (2/3) p sigma^2, Var bound, |f| <= 1 w.h.p.",
+    "result": "item 1 mean inside CI 24/24; item 2 100%; item 3 c=0.5: min P(sup<=1) 1.00; c=1.0: min P(sup<=1) 0.74; c=2.0: min P(sup<=1) 0.00",
+    "n": 2400,
+    "experiment": "e9_thm6_functions",
+    "run": "outdir/run_20261207-150249",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e10": {
+    "claim": "C10 Thm. 8 / Cor. 1: E34 and E35",
+    "result": "E34 100%, E35 100% of 30; c = 400",
+    "n": 30,
+    "experiment": "e10_lipschitz",
+    "run": "outdir/run_20261207-145136",
+    "seed": 42,
+    "scope": "synthetic-data; paper setting; multi-seed"
+  },
+  "e11": {
+    "claim": "C11 (extension): trained VQCs leave the MNLS",
+    "result": "interpolating fits 39/360; far-from-MNLS rule holds in 4/4 eligible configs; closer to beta* than MNLS in 1/39; VQC test MSE worse than MNLS (> 2 SE) in 4/4",
+    "n": 360,
+    "eligible_configs": {
+      "ternary,2,4,small,adam": {
+        "median_rel_distance": 1.1538954236519006,
+        "test_mse_diff_mean": 0.05429817117325779,
+        "test_mse_diff_se": 0.018366818861404018,
+        "exceeds_2se": true
+      },
+      "ternary,2,4,uniform,adam": {
+        "median_rel_distance": 1.4594153103285499,
+        "test_mse_diff_mean": 0.07018086712895018,
+        "test_mse_diff_se": 0.01229866623267313,
+        "exceeds_2se": true
+      },
+      "ternary,3,4,small,adam": {
+        "median_rel_distance": 1.529722014757829,
+        "test_mse_diff_mean": 0.03475379501678065,
+        "test_mse_diff_se": 0.005292956103076239,
+        "exceeds_2se": true
+      },
+      "ternary,3,4,uniform,adam": {
+        "median_rel_distance": 2.339206728087636,
+        "test_mse_diff_mean": 0.07480607894980593,
+        "test_mse_diff_se": 0.02261370939467294,
+        "exceeds_2se": true
+      }
+    },
+    "experiment": "e11_vqc_vs_mnls",
+    "run": "outdir/run_20261207-163420",
+    "seed": 42,
+    "scope": "synthetic-data; partial RED-tier run (extension, reduced grid, lr not tuned)"
+  }
+}

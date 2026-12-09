@@ -1,0 +1,12 @@
+{
+  "description": "When Quantum and Classical Models Disagree: Learning Beyond Minimum Norm Least Square (arXiv:2411.04940) reproduction runner",
+  "arguments": [
+    {
+      "flags": ["--experiment"],
+      "help": "Override experiment.name: one of e1_mnls_convergence, e2_rf_dequantization, e3_kernel_concentration, e4_random_quantum_norms, e5_reuploading_norms, e6_norm_estimator, e7_concentration, e8_discrete_log, e9_thm6_functions, e10_lipschitz, e11_vqc_vs_mnls, or the Phase 4 photonic adaptations p5_photonic_random_norms, p11_photonic_vs_mnls. Its parameters are read from params.<name>, so pair it with the matching --config.",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "experiment.name"}
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "description": "Tiny smoke version of e2_rf_dequantization (code path check only, not evidence).",
+  "experiment": {
+    "name": "e2_rf_dequantization"
+  },
+  "params": {
+    "e2_rf_dequantization": {
+      "p": 50,
+      "M_list": [
+        5
+      ],
+      "D_list": [
+        10,
+        100,
+        1000
+      ],
+      "n_data_seeds": 2,
+      "n_rf_draws": 2,
+      "q_modes": [
+        "uniform",
+        "importance"
+      ],
+      "n_test_mc": 1000,
+      "target": "dense"
+    }
+  }
+}
