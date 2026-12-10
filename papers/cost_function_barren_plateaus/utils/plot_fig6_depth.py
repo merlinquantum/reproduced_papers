@@ -7,7 +7,7 @@ and ``results/``:
   L (Fig. 6 main panel); right, cumulative shots to reach each threshold vs L
   (Fig. 6 inset). The csv has one row per (L, threshold) with the per-seed
   statistics (seeds that cross only; non-crossing seeds are counted, not
-  imputed) and the crossing of the seed-averaged curve (R12 in LOG.md);
+  imputed) and the crossing of the seed-averaged curve;
 - ``e4_fig6_depth_fits.csv``: log-linear fit of median shots vs L.
 
 Paper values for the inset are read from the figure at the two ends only

@@ -1,8 +1,8 @@
 """Write a figure and its data table to several destinations (run dir and ``results/``).
 
 Every curated figure carries a result-scope label (``paper-accurate``,
-``preliminary``, ``partial``, ...) in its title, following the scientific
-validity policy recorded in LOG.md.
+``preliminary``, ``partial``, ...) in its title, following the repository's
+result-scope labelling convention.
 """
 
 from __future__ import annotations

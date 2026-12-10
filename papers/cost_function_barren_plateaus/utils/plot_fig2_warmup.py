@@ -155,7 +155,7 @@ def plot_landscape(landscape_path: Path):
     figure.legend(handles=handles, loc="lower center", ncol=len(handles), fontsize=8)
     figure.suptitle(
         "E1 / Fig. 2 landscape slice (first half of angles = θ1, rest = θ2; "
-        "R14 in LOG.md), single seed: 200 uniform random points",
+        "declared choice), single seed: 200 uniform random points",
         fontsize=9,
     )
     return figure

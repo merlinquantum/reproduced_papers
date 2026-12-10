@@ -1,6 +1,6 @@
 {
   "sweep_name": "p3_photonic_depth_merlin",
-  "description": "P3 (Phase 4 MerLin adaptation, Fig. 6 analogue): local-cost training at n = 6 photons vs mesh depth d = 2..12 (12 = m, universal), 9 seeds per depth. Evaluation sweep, no selection; see the LOG.md amendment 'Phase 4 reopened: P3'.",
+  "description": "P3 (Phase 4 MerLin adaptation, Fig. 6 analogue): local-cost training at n = 6 photons vs mesh depth d = 2..12 (12 = m, universal), 9 seeds per depth. Evaluation sweep, no selection.",
   "base_config": "configs/p3_photonic_depth_merlin.json",
   "grid": {
     "photonic_training.depth": [

@@ -3,10 +3,10 @@
 This module is the photonic counterpart of the paper's alternating layered
 ansatz with a global cost ``C_G = 1 - |<0|V|0>|^2`` and a local cost
 ``C_L = 1 - (1/n) sum_j <0|V^dag (|0><0|_j x 1) V|0>`` (Eqs. 6-7). It is an
-adaptation, not part of the original reproduction (see LOG.md, "Phase 4
-photonic assessment").
+adaptation, not part of the original reproduction (README, "Photonic
+Assessment and MerLin Extension").
 
-Mapping (LOG.md mapping A):
+Mapping:
 
 - n photons in ``m = 2n`` optical modes, input and target occupation
   ``[1, 0, 1, 0, ...]`` (photons on the even modes).

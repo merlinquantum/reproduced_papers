@@ -1,6 +1,6 @@
 {
   "sweep_name": "p2_photonic_training_merlin",
-  "description": "P2 (Phase 4 MerLin adaptation): global vs local photonic-cost training for n = 3..8 photons on the depth-2 mesh, 5 seeds each; paired seeds share the initial phases across costs. Evaluation sweep (no selection); see LOG.md Phase 4 Adaptation Plan.",
+  "description": "P2 (Phase 4 MerLin adaptation): global vs local photonic-cost training for n = 3..8 photons on the depth-2 mesh, 5 seeds each; paired seeds share the initial phases across costs. Evaluation sweep (no selection).",
   "base_config": "configs/p2_photonic_training_merlin.json",
   "grid": {
     "photonic_training.n_photons": [

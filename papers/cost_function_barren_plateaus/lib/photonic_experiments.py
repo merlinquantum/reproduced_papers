@@ -1,4 +1,4 @@
-"""Phase 4 MerLin adaptation experiments P1 and P2 (see LOG.md, Phase 4 Adaptation Plan).
+"""Phase 4 MerLin adaptation experiments P1 and P2 (README, Photonic Assessment and MerLin Extension).
 
 - ``photonic_variance`` (P1): exact gradient variances of the global and local
   photonic costs over random phases, vs photon number and mesh depth; the

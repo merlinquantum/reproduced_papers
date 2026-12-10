@@ -1,6 +1,6 @@
 """Phase 5: global-vs-local comparison table, built from run and sweep artifacts.
 
-Applies the decision rules frozen in LOG.md "Phase 5 Comparison Plan" to the
+Applies the decision rules predeclared for the Phase 5 comparison (README) to the
 validated Phase 3 (qubit) and Phase 4 (MerLin adaptation) evidence. It reuses
 the per-experiment aggregation functions of ``utils/plot_*.py`` so every value
 is recomputed at full precision from ``metrics.json`` / ``run_status.json``,

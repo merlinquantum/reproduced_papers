@@ -64,7 +64,7 @@ def landscape_slice(n_qubits: int, theta_1: np.ndarray, theta_2: np.ndarray):
 
     With this slice ``C_G = 1 - cos^n(theta_1/2) cos^n(theta_2/2)`` narrows
     with n while ``C_L`` is n-independent, which is what Fig. 2 shows
-    (reproducibility note R14 in LOG.md).
+    (a declared choice: the paper does not state how angles map to the slice).
 
     Returns
     -------

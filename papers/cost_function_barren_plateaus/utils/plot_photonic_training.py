@@ -10,7 +10,7 @@ sweep directory and ``results/``:
   reasons, and the median cumulative shots to reach exact cost <= 0.1 over the
   runs that crossed (non-crossing runs are counted, not imputed);
 - ``<name>_checks.json``: the predeclared P2 criteria of the Phase 4 adaptation
-  plan (LOG.md): Fisher exact test of the trained fraction pooled over
+  plan: Fisher exact test of the trained fraction pooled over
   n >= ``--pooled-min-photons``, and the log10 slope per photon of the median
   shots to reach C <= 0.1.
 

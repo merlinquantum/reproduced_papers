@@ -15,5 +15,5 @@
     "inner_solver": "cobyla",
     "inner_step": 1.0
   },
-  "_comment_optimizer": "inner_solver/inner_step selected by sweep S1 (configs/sweeps/e3_tuning.json, outdir/sweeps/e3_tuning_20261208-154009, utils/select_tuning.py); see LOG.md."
+  "_comment_optimizer": "inner_solver/inner_step selected by sweep S1 (configs/sweeps/e3_tuning.json, outdir/sweeps/e3_tuning_20261208-154009, utils/select_tuning.py)."
 }

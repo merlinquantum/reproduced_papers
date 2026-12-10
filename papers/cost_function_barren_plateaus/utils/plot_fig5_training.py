@@ -206,7 +206,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     scope = (
         f"paper-accurate settings, {expected_seeds} seeds per point; optimizer "
-        f"details are predeclared substitutes (LOG.md); {coverage}"
+        f"details are predeclared substitutes; {coverage}"
     )
     logging.info("COVERAGE | %s | not_completed=%s", coverage, sweep["not_completed"])
     rows = run_rows(sweep)

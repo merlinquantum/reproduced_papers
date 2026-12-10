@@ -1,4 +1,4 @@
-"""Experiment implementations E1-E7 (see LOG.md, Experiment Inventory).
+"""Experiment implementations E1-E7 (experiment table in README.md).
 
 Every function has the signature ``run_<name>(cfg, context) -> ExperimentResult``
 and reads only its own config section, failing on missing keys. Gradient
@@ -805,7 +805,7 @@ EXPERIMENTS: dict[str, Callable[[dict, RunContext], ExperimentResult]] = {
     "autoencoder_variance": run_autoencoder_variance,
     "faithfulness": run_faithfulness,
     "autoencoder_training": run_autoencoder_training,
-    # Phase 4 MerLin adaptation (photonic analogue; see LOG.md "Phase 4 Adaptation Plan").
+    # Phase 4 MerLin adaptation (photonic analogue; README "Photonic Assessment and MerLin Extension").
     "photonic_variance": _merlin_adaptation("photonic_variance"),
     "photonic_training": _merlin_adaptation("photonic_training"),
 }

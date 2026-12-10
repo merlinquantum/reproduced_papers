@@ -8,7 +8,7 @@ Paper-described procedure (explicit):
   a factor 3/2 whenever the optimization "reaches a plateau", up to 1e5 shots
   per evaluation, or until a termination condition on C is met.
 
-Unspecified in the paper, chosen here and recorded in LOG.md (R3-R6):
+Unspecified in the paper, chosen here (README, implementation choices):
 - inner solver (scipy COBYLA, Nelder-Mead or Powell) and its evaluation budget
   and initial step;
 - ``A`` is the Q factor of a P x d Gaussian matrix, redrawn every iteration;

@@ -14,14 +14,9 @@
 >   (Phase 7, 2026-12-10). It runs reduced experiments live (about
 >   2.5 min on CPU) and loads the full results from `results/`.
 > - Final handoff audit (Phase 8, 2026-12-10): READY FOR HANDOFF.
-> - Durable lessons: [INSIGHTS.md](INSIGHTS.md). Feedback for the MerLin team:
->   [ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md](ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md).
-> - The working log (`LOG.md`), workflow feedback (`FEEDBACK.md`), the
->   Confluence draft (`CONFLUENCE.md`) and the source list (`VISITED_URLS.md`)
->   are local working notes. As for the other papers in this
->   repository, they are excluded by `.gitignore`. References to `LOG.md` below point to that
->   log, which is available from the author on request. Every result in
->   this README is reproducible from `configs/`, `utils/` and `results/`.
+> - Durable lessons: [INSIGHTS.md](INSIGHTS.md).
+> - Every result in this README is reproducible from `configs/`, `utils/`
+>   and `results/`.
 
 ## Reference and Attribution
 
@@ -31,7 +26,7 @@
 - arXiv: https://arxiv.org/abs/2001.00550
 - DOI: https://doi.org/10.1038/s41467-021-21728-w
 - Original repository: none found (paper, journal page, Zenodo, Hugging Face
-  and GitHub searched in Phase 1; see LOG.md).
+  and GitHub searched in Phase 1).
 - License and attribution notes: the paper is published open access in Nature
   Communications. This folder contains an independent re-implementation; cite
   the original paper when using these results.
@@ -57,9 +52,7 @@ The paper illustrates the result with a quantum autoencoder simulated up to
 
 ## Reproduction Scope, Claims, and Deviations
 
-Claims tested (full inventory with confounders in
-`LOG.md`; P = primary, S = secondary,
-I = interpretation):
+Claims tested (P = primary, S = secondary, I = interpretation):
 
 | ID | Claim | Tested by |
 | --- | --- | --- |
@@ -75,7 +68,7 @@ I = interpretation):
 | C10 (I) | Random initialization gives `C_G' ≈ 1` | E3, E5 |
 | C11 (I) | The contrast extends to the non-2-design RY–CZ ansatz | E7 |
 
-Experiments (IDs as in `LOG.md`):
+Experiments:
 
 | ID | Paper | What is computed | Config |
 | --- | --- | --- | --- |
@@ -87,8 +80,7 @@ Experiments (IDs as in `LOG.md`):
 | E6 (extension) | Thms 1–2, Prop. 2, Supp. Note 5 | Sampled gradient mean and variance on the alternating layered ansatz with Haar 2-qubit blocks (m = 2) vs n and L, against `F_n(L,l)` and `G_n(L,l)` and the exact single-layer formula | `configs/e6_haar_variance_original.json` (+ `_last_layer`, `_deep`) |
 | E7 (extension) | Fig. 5 mechanism | Exact gradient variance of `C_G'` and `C_L'` on the RY–CZ autoencoder ansatz vs n_B | `configs/e7_autoencoder_variance_original.json` |
 
-Implementation choices and deviations (details and rationale in LOG.md,
-"Strategy and Key Decisions" and the reproducibility table R1–R16):
+Implementation choices and deviations:
 
 - Simulation is exact. A numpy statevector is used up to 12 qubits and an
   exact matrix product state (MPS) above. The circuits have only
@@ -124,8 +116,7 @@ Implementation choices and deviations (details and rationale in LOG.md,
 
 ```text
 papers/cost_function_barren_plateaus/
-|-- README.md, INSIGHTS.md   (LOG.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md: local, git-ignored)
-|-- ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md   MerLin feedback to forward
+|-- README.md, INSIGHTS.md
 |-- requirements.txt, cli.json, notebook.ipynb
 |-- implementation.py        thin wrapper around the repository runtime
 |-- configs/                 defaults, *_original (qubit), *_merlin (photonic), smoke, sweeps/
@@ -252,13 +243,13 @@ python $P/utils/plot_faithfulness.py --run-dirs <E5 run dirs>                # r
 python $P/utils/plot_theorems_haar_variance.py --name e6_haar_variance_first_layer --run-dirs <E6 run dirs>
 python $P/utils/plot_autoencoder_variance.py --run-dirs <E7 run dirs>        # results/e7_*
 python $P/utils/seed_fit_statistics.py --name <e6_...|e7_...> --run-dirs <run dirs>   # *_seed_fits.csv
-python $P/utils/build_comparison_table.py --e6-first ... --p3 <sweep>   # results/phase5_* (full command in LOG.md)
+python $P/utils/build_comparison_table.py     --e6-first <3 runs> --e6-last <3 runs> --e6-deep <3 runs> --e7 <3 runs>     --e3 <sweep> --e4 <sweep> --p1-fock <3 runs> --p1-unbunched <3 runs>     --p2 <sweep> --p3 <sweep>                                               # results/phase5_*
 ```
 
   Several seeds of one single-run experiment must be launched with distinct
   `--outdir` values (run-directory names have 1 s resolution). `--outdir` is
-  resolved relative to the paper folder. The exact run directories behind
-  each curated file are listed in `LOG.md` ("Curated artifacts").
+  resolved relative to the paper folder. The raw run directories are not
+  committed; the curated tables and figures in `results/` are.
 
 ## Configuration
 
@@ -330,8 +321,8 @@ follow the repository policy: **paper-accurate** means the paper's settings
 with several seeds. For E3 and E4 the optimizer's unstated details (inner
 solver, plateau rule, stopping rule) are predeclared substitutes, so their
 absolute iteration and shot counts are not the authors'. Paper values are
-read from the figures (no source data is published). Full per-point tables,
-commands and run directories are in `LOG.md` (Phase 3 sections).
+read from the figures (no source data is published). Full per-point tables
+are in `results/` (one CSV per figure).
 
 ### Summary against the paper
 
@@ -367,7 +358,7 @@ a point value exists. Seeds are per data point.
 | P3 `p3_photonic_depth_merlin` | MerLin Fig. 6 analogue (no selection) | 54/54 | COMPLETE | [results/p3_photonic_depth.csv](results/p3_photonic_depth.csv), [per run](results/p3_photonic_depth_runs.csv) |
 
 S1 is the only sweep that selects a candidate. Its rule was declared before
-launch (LOG.md, "Sweep plan S1"):
+launch:
 - **Metric:** exact final cost of each run's own training cost, at the final
   iterate, on the only split (`train`). Lower is better.
 - **Aggregation:** mean over 3 seeds (101–103), then mean over the two
@@ -393,8 +384,8 @@ launch (LOG.md, "Sweep plan S1"):
 - **Uncertainty:** the lead exceeds seed variability. The selected
   candidate's worst run (1.43e-2) is below the runner-up's mean.
 - **Caveat:** the selection holds at n_B = 10 only. The fixed step is the
-  suspected cause of the Fig. 5 local-cost gap at large n_B (LOG.md, "Gap
-  diagnosis").
+  suspected cause of the Fig. 5 local-cost gap at large n_B (see the gap
+  diagnosis under Fig. 5 below).
 
 ### Gradient variance: the theorems (E1, E6, E7)
 
@@ -402,7 +393,7 @@ launch (LOG.md, "Sweep plan S1"):
 | --- | --- | --- | --- |
 | Warm-up `Var ∂C_L`, n = 2…40 | `1/(8n²)` | ratio to closed form 0.997–1.001 at every n | quantitatively reproduced |
 | Warm-up `Var ∂C_G`, n ≤ 12 | `(1/8)(3/8)^{n−1}` | ratio 0.999–1.066 | quantitatively reproduced |
-| Warm-up `Var ∂C_G`, n ≥ 16 | same | Monte-Carlo estimator unreliable: exact relative SE 0.40 (n = 16) to 1.2e3 (n = 40) | not testable by sampling (diagnosed in LOG.md) |
+| Warm-up `Var ∂C_G`, n ≥ 16 | same | Monte-Carlo estimator unreliable: exact relative SE 0.40 (n = 16) to 1.2e3 (n = 40) | not testable by sampling (relative SE from `lib/estimator_error.py`) |
 | Thm 1: `Var ∂C_G ≤ F_n(L,l)`, Haar-block ALA, n = 4…40, L = 1…4 | bound, decays as 6^{−n/2} (log10 slope −0.389) | 176/176 points below the bound; log10 slope −0.539 ± 0.019 to −0.562 ± 0.007 per qubit | supported |
 | Thm 2: `Var ∂C_L ≥ G_n(L,l)` | bound, Ω(1/poly n) at L = O(log n) | 176/176 points above the bound; power law n^(−2.00 ± 0.02) at L = 1 to n^(−2.31 ± 0.01) at L = 4 | supported |
 | Deep circuits (L = n) | barren plateau for both costs | log10 slope −0.594 (global), −0.265 (local) per qubit; both exponential | supported |
@@ -467,8 +458,8 @@ Comparison with the paper (one representative run per panel):
     in parameter space, so the iterations needed grow as about √P. With a
     3000-iteration cap at n_B = 100 (3 seeds), all runs pass 1e-2 by
     iteration about 1060–1200. They then stop at 3–7e-3 under the
-    substituted plateau rule at the 1e5-shot cap. Details are in LOG.md
-    ("Gap diagnosis").
+    substituted plateau rule at the 1e5-shot cap
+    ([results/e3_gap_diagnosis_nb100.csv](results/e3_gap_diagnosis_nb100.csv)).
 - Some runs at small n_B, for both costs, stall in one structural local
   minimum: C_G' ≈ 0.34 and C_L' ≈ 1/(3 n_B), where the weight-1/3 input
   state is left uncompressed. These count as not trained.
@@ -531,7 +522,7 @@ quantum vs classical advantage.
   run, by decision.
 - **How the table is built:** it is generated by
   `utils/build_comparison_table.py` from the 342 validated run artifacts
-  (command in `LOG.md`, "Phase 5 comparison results"). Full table:
+  (command under Install and How to Run). Full table:
   [results/phase5_comparison.md](results/phase5_comparison.md).
 
 | Claim | Experiment | Global cost | Local cost | Decision |
@@ -586,9 +577,7 @@ None of this is a quantum or photonic advantage claim.
 
 Status: **`PARTIAL_MERLIN_TRANSLATION`**. The scope is a reduced-scope
 validation in simulation only, and it is labelled as an adaptation, not part
-of the original reproduction. The reasoning, the mappings considered and the
-predeclared criteria are in `LOG.md`, under "Phase 4 photonic
-assessment" and "Phase 4 Adaptation Plan".
+of the original reproduction.
 
 The scientific role preserved is the paper's central contrast. A cost built
 from a global observable has exponentially vanishing gradients, even on a
@@ -723,8 +712,8 @@ optimizer settings. 54/54 runs completed.
   variance falls only about ×6 (P1). Depth hurts optimisation more than the
   variance alone predicts.
 - Hardware-aware fields (space, detector, photons, modes, input state,
-  shots, wall clock, seeds) are tabulated in `LOG.md`, under
-  "Phase 4 hardware-aware report"; P3 shares P2's settings.
+  shots, wall clock, seeds) are tabulated in
+  [Hardware-Aware Settings](#hardware-aware-settings); P3 shares P2's settings.
 
 ### MerLin summary against the paper and the qubit reproduction
 
@@ -818,8 +807,7 @@ All MerLin results are **simulated** with MerLin 0.4.2 (Perceval 1.3.1, torch
   - MerLin issues found: `UNBUNCHED` silently returns 1.0 (float64) or
     0.0 (float32) when the postselection event has probability 0 (the HOM
     case), and `merlin.__version__` reports 0.4.1 for the 0.4.2
-    distribution. See
-    [ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md](ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md).
+    distribution.
 
 ## Tests
 

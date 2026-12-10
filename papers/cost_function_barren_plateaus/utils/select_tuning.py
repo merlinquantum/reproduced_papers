@@ -1,4 +1,4 @@
-"""Apply the predeclared selection rule of the E3 tuning sweep (sweep plan S1 in LOG.md).
+"""Apply the predeclared selection rule of the E3 tuning sweep (sweep S1; rule in README).
 
 Rule (declared in ``configs/sweeps/e3_tuning.json`` before launch):
 

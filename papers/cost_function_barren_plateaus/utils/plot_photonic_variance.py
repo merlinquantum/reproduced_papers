@@ -9,7 +9,7 @@ the seed (one computation space), and writes to the first run directory and
 - ``<name>_fits.csv``: exponential and power-law fits of the seed-mean variance
   per (depth rule, cost, parameter), over reliable points only;
 - ``<name>_checks.json``: the predeclared P1 criteria of the Phase 4 adaptation
-  plan (LOG.md), the depth-1 closed-form comparison (amendment 13:05), the
+  plan, the depth-1 closed-form comparison, the
   zero-mean z-score counts and the faithfulness violation total.
 
 Reliability: a seed-mean point is excluded from the fits when its relative

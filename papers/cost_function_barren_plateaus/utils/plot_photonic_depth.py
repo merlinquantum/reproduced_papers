@@ -10,8 +10,7 @@ sweep directory and ``results/``:
   counted, not imputed), the crossing of the seed-averaged curve (R12) and the
   number of trapped seeds;
 - ``<name>_runs.csv``: one row per run (final cost, trap flag, crossings);
-- ``<name>_checks.json``: the predeclared depth-trend verdicts of the LOG.md
-  amendment "Phase 4 reopened: P3".
+- ``<name>_checks.json``: the predeclared P3 depth-trend verdicts.
 
 Usage (repo root)::
 
