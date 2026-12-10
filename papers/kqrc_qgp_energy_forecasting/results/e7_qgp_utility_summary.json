@@ -1,0 +1,201 @@
+{
+  "name": "e7_qgp_utility",
+  "experiment": "qgp_utility",
+  "scope_label": "substitute-data (GoiEner), simulator; paper values are on the E.ON data",
+  "decision_rule": "paired over customer x realization units, stochastic models seed-averaged per unit; difference counts if |mean diff| > 2 SE; improvement 1 - a/b with paired bootstrap 95% CI (10000 resamples, seed 0)",
+  "sources": [
+    {
+      "run_dir": "outdir/run_20261209-134928",
+      "suffix": "",
+      "run_id": "run_20261209-134928",
+      "code": {
+        "commit": "2db9efccbd422cc1732348d30191560ef9b11abd",
+        "dirty": true
+      },
+      "dataset_fingerprint": "337ef9dac98989e1f418a616c277d39e9ddc884b414b58a874a00f76107ff195",
+      "seed": 42,
+      "device": "cpu",
+      "wall_clock_seconds": 86.14129950199276
+    }
+  ],
+  "paper_values": {
+    "hardware tier shares low / medium / high (Table I)": [
+      0.49,
+      0.31,
+      0.2
+    ]
+  },
+  "comparisons": {
+    "utility": {
+      "models": {
+        "qgp": {
+          "mean": 0.18551337162456083,
+          "se": 0.01814285551481628,
+          "n_units": 100
+        },
+        "gp_rbf": {
+          "mean": 0.17630033545874194,
+          "se": 0.017280892420287235,
+          "n_units": 100
+        },
+        "gp_lmc": {
+          "mean": 0.16836277315127174,
+          "se": 0.015260904745550613,
+          "n_units": 100
+        },
+        "persistence": {
+          "mean": 0.20431199999999997,
+          "se": 0.028817785237942938,
+          "n_units": 100
+        }
+      },
+      "mse": {
+        "qgp": {
+          "mean": 0.10009242933678573,
+          "se": 0.02033240442537051,
+          "n_units": 100
+        },
+        "gp_rbf": {
+          "mean": 0.09400600256462494,
+          "se": 0.019970454032432007,
+          "n_units": 100
+        },
+        "gp_lmc": {
+          "mean": 0.08430095694666213,
+          "se": 0.01688585261810735,
+          "n_units": 100
+        },
+        "persistence": {
+          "mean": 0.15487123199999997,
+          "se": 0.050074940983573665,
+          "n_units": 100
+        }
+      },
+      "per_horizon_mae": {
+        "qgp": [
+          0.11955563371821101,
+          0.17390167560577932,
+          0.19008707875663525,
+          0.19361834397291422,
+          0.2504041260692642
+        ],
+        "gp_rbf": [
+          0.09876680145992783,
+          0.15546925555089844,
+          0.17835703785562143,
+          0.18868327517753436,
+          0.26022530724972764
+        ],
+        "gp_lmc": [
+          0.1025985714285714,
+          0.1539238216335296,
+          0.17500389958296453,
+          0.17894025595058996,
+          0.23134731716070311
+        ],
+        "persistence": [
+          0.13428000000000004,
+          0.18555,
+          0.2003300000000001,
+          0.21990999999999997,
+          0.2814900000000001
+        ]
+      },
+      "paired": {
+        "qgp vs gp_rbf": {
+          "n_units": 100,
+          "mean_a": 0.18551337162456083,
+          "mean_b": 0.17630033545874194,
+          "mean_diff": 0.009213036165818884,
+          "se_diff": 0.003974472999759121,
+          "verdict_2se": "b better",
+          "improvement": -0.05225762130200229,
+          "improvement_ci95": [
+            -0.09764439495955579,
+            -0.00885230227321271
+          ]
+        },
+        "qgp vs gp_lmc": {
+          "n_units": 100,
+          "mean_a": 0.18551337162456083,
+          "mean_b": 0.16836277315127174,
+          "mean_diff": 0.017150598473289088,
+          "se_diff": 0.010457679577707765,
+          "verdict_2se": "tie",
+          "improvement": -0.1018669278978881,
+          "improvement_ci95": [
+            -0.23208455418208615,
+            0.016474406100407155
+          ]
+        },
+        "qgp vs persistence": {
+          "n_units": 100,
+          "mean_a": 0.18551337162456083,
+          "mean_b": 0.20431199999999997,
+          "mean_diff": -0.018798628375439178,
+          "se_diff": 0.02112037670732512,
+          "verdict_2se": "tie",
+          "improvement": 0.09200941880770164,
+          "improvement_ci95": [
+            -0.11774497740766612,
+            0.25072627404266223
+          ]
+        }
+      }
+    }
+  },
+  "seed_level": {
+    "qgp": {
+      "utility": {
+        "per_seed_mean_mae": {
+          "0": 0.18551337162456083
+        },
+        "mean": 0.18551337162456083,
+        "sd_across_seeds": null
+      },
+      "all": {
+        "per_seed_mean_mae": {
+          "0": 0.18551337162456083
+        },
+        "mean": 0.18551337162456083,
+        "sd_across_seeds": null
+      }
+    }
+  },
+  "qgp_fits": {
+    "qgp": {
+      "n_fits": 1,
+      "theta_grad_max_abs_max": 2.6645352591003757e-15,
+      "iterations_to_99pct_nll_decrease_median": 49.0,
+      "selected_lr_counts": {
+        "0.05": 1
+      }
+    }
+  },
+  "tiers": {
+    "gp_lmc": {
+      "high_share": 0.14,
+      "low_share": 0.63,
+      "medium_share": 0.23,
+      "n": 100
+    },
+    "gp_rbf": {
+      "high_share": 0.11,
+      "low_share": 0.59,
+      "medium_share": 0.3,
+      "n": 100
+    },
+    "persistence": {
+      "high_share": 0.15,
+      "low_share": 0.58,
+      "medium_share": 0.27,
+      "n": 100
+    },
+    "qgp": {
+      "high_share": 0.12,
+      "low_share": 0.56,
+      "medium_share": 0.32,
+      "n": 100
+    }
+  }
+}
