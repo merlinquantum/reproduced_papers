@@ -1,0 +1,32 @@
+{
+  "description": "P2 (Phase 4 MerLin adaptation, photonic analogue of Fig. 5): finite-shot training of the global or local photonic cost on the depth-2 mesh with the Phase 3 variable-shot subspace optimizer (settings selected by sweep S1). n_photons, cost and seed are set per candidate by configs/sweeps/p2_photonic_training_merlin.json.",
+  "experiment": "photonic_training",
+  "plot": false,
+  "photonic_training": {
+    "n_photons": 4,
+    "depth": 2,
+    "cost": "local",
+    "computation_space": "fock"
+  },
+  "optimizer": {
+    "subspace_dim": 10,
+    "inner_solver": "cobyla",
+    "inner_max_evals": 40,
+    "inner_step": 1.0,
+    "initial_shots": 10,
+    "shot_growth": 1.5,
+    "max_shots": 100000,
+    "patience": 11,
+    "max_iterations": 1000,
+    "target_exact_cost": 0.001
+  },
+  "training_report": {
+    "cost_thresholds": [
+      0.1,
+      0.05,
+      0.01,
+      0.001
+    ]
+  },
+  "_comment_optimizer": "Identical to the Phase 3 selected optimizer (S1: COBYLA, inner step 1.0) so the photonic training contrast is not confounded by optimizer changes."
+}

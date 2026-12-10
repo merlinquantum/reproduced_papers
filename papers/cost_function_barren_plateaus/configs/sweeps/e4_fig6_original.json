@@ -1,0 +1,10 @@
+{
+  "sweep_name": "e4_fig6_original",
+  "description": "E4 (Fig. 6): local-cost training at n_B = 10 for L = 2..20, 9 seeds per depth (the paper's 9 instances).",
+  "base_config": "configs/e4_autoencoder_fig6_original.json",
+  "grid": {
+    "autoencoder.layers": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+  },
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "fixed": {}
+}

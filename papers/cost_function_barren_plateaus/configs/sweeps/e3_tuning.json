@@ -1,0 +1,21 @@
+{
+  "sweep_name": "e3_tuning",
+  "description": "Predeclared tuning of the unspecified optimizer details (R3: inner solver, initial inner step) on n_B = 10 only, both costs, tuning seeds disjoint from evaluation seeds. Patience is fixed at 11 (calibrated from Fig. 5, see LOG.md).",
+  "base_config": "configs/e3_autoencoder_fig5_original.json",
+  "grid": {
+    "optimizer.inner_solver": ["cobyla", "nelder-mead", "powell"],
+    "optimizer.inner_step": [0.1, 0.3, 1.0],
+    "autoencoder.cost": ["global", "local"]
+  },
+  "seeds": [101, 102, 103],
+  "fixed": {"autoencoder.n_b": 10, "optimizer.max_iterations": 400, "plot": false},
+  "selection_rule": {
+    "metric": "final_exact_costs[cost] (each run's own training cost, exact)",
+    "aggregation": "mean over 3 seeds, then mean over the two costs, per (inner_solver, inner_step)",
+    "direction": "minimize",
+    "split": "train (the only split; the task has no held-out data)",
+    "checkpoint": "final iterate",
+    "tie_tolerance": "relative 10% of the lowest aggregate",
+    "tie_handling": "among tied candidates prefer the lower total cumulative shots (mean over all 6 runs)"
+  }
+}
