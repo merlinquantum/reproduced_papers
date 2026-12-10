@@ -1,0 +1,7 @@
+torch
+numpy
+pytest
+scipy
+matplotlib
+merlinquantum==0.4.2
+perceval-quandela==1.3.1

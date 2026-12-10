@@ -1,0 +1,13 @@
+{
+  "description": "E1 (Fig. 4): proposed original at alpha=100 (Fig. 4's alpha is not stated); SNR swept over {10, 12.5, 15, 17.5, 20} dB with --snr-db; channel variant set with --threshold-mode/--normalized-rate.",
+  "federated": {
+    "method_label": "proposed_sqfl",
+    "scheme": "sc_sd"
+  },
+  "dataset": {
+    "dirichlet_alpha": 100.0
+  },
+  "channel": {
+    "avg_snr_db": 10.0
+  }
+}

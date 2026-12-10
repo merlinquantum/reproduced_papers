@@ -1,0 +1,78 @@
+{
+  "description": "Satellite-ground SQFL with slimmable QNNs (Park, Jung, Kim, IEEE Access 2024)",
+  "arguments": [
+    {
+      "flags": ["--rounds"],
+      "help": "Override number of federated communication rounds",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.rounds"}
+    },
+    {
+      "flags": ["--lr"],
+      "help": "Override the initial Adam learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.lr"}
+    },
+    {
+      "flags": ["--local-epochs"],
+      "help": "Override T_Local, local passes over the device data per training phase",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.local_epochs"}
+    },
+    {
+      "flags": ["--encoder-layout"],
+      "help": "Pixel-to-qubit assignment of the gate sQNN encoder: row (default) or column (torchquantum 4x4_ryzxy)",
+      "type": "str",
+      "choices": ["row", "column"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.encoder_layout"}
+    },
+    {
+      "flags": ["--beta"],
+      "help": "Override the softmax temperature beta of Eq. 12 (quantum models only)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.beta"}
+    },
+    {
+      "flags": ["--snr-db"],
+      "help": "Override the mean received SNR in dB (paper grid: 10, 12.5, 15, 17.5, 20)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "channel.avg_snr_db"}
+    },
+    {
+      "flags": ["--channel-kind"],
+      "help": "Override the channel: rayleigh (fading, decoding thresholds) or ideal (every message decoded)",
+      "type": "str",
+      "choices": ["rayleigh", "ideal"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "channel.kind"}
+    },
+    {
+      "flags": ["--threshold-mode"],
+      "help": "Override the decoding threshold: literal (stated W, N, u) or normalized (log2(1+SINR) >= normalized rate)",
+      "type": "str",
+      "choices": ["literal", "normalized"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "channel.threshold_mode"}
+    },
+    {
+      "flags": ["--normalized-rate"],
+      "help": "Override the normalized rate threshold u' in bit/s/Hz (used with --threshold-mode normalized)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "channel.normalized_rate"}
+    },
+    {
+      "flags": ["--alpha"],
+      "help": "Override the Dirichlet non-IID coefficient (paper: 0.1, 0.5, 1, 10, 100)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "dataset.dirichlet_alpha"}
+    }
+  ]
+}

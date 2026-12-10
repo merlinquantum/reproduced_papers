@@ -1,0 +1,123 @@
+{
+  "sweep_id": "merlin_e1",
+  "purpose": "Phase 4 MerLin ADAPTATION, E1 (Fig. 4): Proposed and Quantum FL dual-rail sQNN, alpha 100, normalized u' {2,3} x SNR {10..20} dB (min_expected_failures power split, as e1_main), plus Proposed with fixed lambda 0.9 in the four Phase 3 collapse cells (as diag_power_split). Unbunched. Settings frozen by merlin_tune_cpu. Local CPU.",
+  "metric": "final_test_accuracy",
+  "direction": "maximize",
+  "split": "test (MNIST test split, classes 0-3, 4157 images)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean and sample std over seeds 0-4 (paired across methods and with the gate sQNN)",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_proposed_merlin.json",
+      "overrides": {
+        "training.lr": 0.01,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "normalized"
+      },
+      "grid": {
+        "channel.avg_snr_db": [
+          10.0,
+          12.5,
+          15.0,
+          17.5,
+          20.0
+        ],
+        "channel.normalized_rate": [
+          2.0,
+          3.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e1_quantum_fl_merlin.json",
+      "overrides": {
+        "training.lr": 0.01,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "normalized"
+      },
+      "grid": {
+        "channel.avg_snr_db": [
+          10.0,
+          12.5,
+          15.0,
+          17.5,
+          20.0
+        ],
+        "channel.normalized_rate": [
+          2.0,
+          3.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e1_proposed_merlin.json",
+      "overrides": {
+        "training.lr": 0.01,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "normalized",
+        "channel.normalized_rate": 2.0,
+        "channel.power_split": "fixed",
+        "channel.power_split_value": 0.9
+      },
+      "grid": {
+        "channel.avg_snr_db": [
+          10.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e1_proposed_merlin.json",
+      "overrides": {
+        "training.lr": 0.01,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "normalized",
+        "channel.normalized_rate": 3.0,
+        "channel.power_split": "fixed",
+        "channel.power_split_value": 0.9
+      },
+      "grid": {
+        "channel.avg_snr_db": [
+          10.0,
+          12.5,
+          15.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

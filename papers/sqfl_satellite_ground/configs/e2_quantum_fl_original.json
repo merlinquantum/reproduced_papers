@@ -1,0 +1,13 @@
+{
+  "description": "E2 (Fig. 5): quantum fl original at alpha=100, 20 dB, 100 rounds.",
+  "federated": {
+    "method_label": "quantum_fl",
+    "scheme": "single_message"
+  },
+  "dataset": {
+    "dirichlet_alpha": 100.0
+  },
+  "channel": {
+    "avg_snr_db": 20.0
+  }
+}

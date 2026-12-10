@@ -1,0 +1,26 @@
+{
+  "description": "Smoke run of the MerLin adaptation: reduced rounds, Proposed SC/SD.",
+  "dataset": {
+    "num_devices": 3,
+    "samples_per_device": 16,
+    "validation_size": 200
+  },
+  "training": {
+    "rounds": 2
+  },
+  "channel": {
+    "avg_snr_db": 10.0
+  },
+  "model": {
+    "kind": "dual_rail_sqnn",
+    "_comment_kind": "MerLin ADAPTATION (Phase 4), not the paper's model: dual-rail sQNN, 4 photons in 8 modes, 2 pole + 80 angle phases (lib/models_merlin.py).",
+    "encoding_scale": 3.141592653589793,
+    "_comment_encoding_scale": "Pixel x in [0, 1] -> phase pi * x, the gate model's rotation scale.",
+    "computation_space": "unbunched",
+    "_comment_computation_space": "unbunched: threshold detection with collision-free postselection (default); fock: photon-number-resolving ablation."
+  },
+  "federated": {
+    "method_label": "proposed_sqfl",
+    "scheme": "sc_sd"
+  }
+}

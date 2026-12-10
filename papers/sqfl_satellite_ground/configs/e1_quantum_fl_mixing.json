@@ -1,0 +1,35 @@
+{
+  "description": "E1 (Fig. 4) MerLin pair-mixing variant: Quantum FL at alpha=100; SNR and threshold set by the sweep.",
+  "federated": {
+    "method_label": "quantum_fl",
+    "scheme": "single_message"
+  },
+  "dataset": {
+    "dirichlet_alpha": 100.0
+  },
+  "channel": {
+    "avg_snr_db": 20.0
+  },
+  "model": {
+    "kind": "pair_mixing_sqnn",
+    "_comment_kind": "MerLin ADAPTATION variant (Phase 4 amendment), not the paper's model: dual-rail sQNN with trainable inter-pair MZIs, two-mode encoding and a BS.Ry pole; 4 photons in 8 modes, 2 pole + 80 angle phases (lib/models_merlin_mixing.py).",
+    "angle_blocks": [
+      "intra",
+      "cross",
+      "intra",
+      "cross",
+      "intra",
+      "cross",
+      "intra",
+      "cross",
+      "intra",
+      "intra",
+      "intra"
+    ],
+    "_comment_angle_blocks": "7 intra blocks (4 MZIs, 8 phases) + 4 cross blocks (3 MZIs, 6 phases) = 80 angle phases, the size of message 2 in the gate sQNN.",
+    "encoding_scale": 3.141592653589793,
+    "_comment_encoding_scale": "Pixel x in [0, 1] -> phase pi * x, the gate model's rotation scale.",
+    "computation_space": "fock",
+    "_comment_computation_space": "fock: photon-number-resolving detection, no postselection (variant default)."
+  }
+}
