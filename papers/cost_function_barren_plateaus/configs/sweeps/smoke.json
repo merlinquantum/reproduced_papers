@@ -1,0 +1,8 @@
+{
+  "sweep_name": "smoke",
+  "description": "Smoke sweep: 2 candidates x 1 seed of the tiny training config, to validate sweep logging.",
+  "base_config": "configs/smoke_training.json",
+  "grid": {"autoencoder.cost": ["global", "local"]},
+  "seeds": [1],
+  "fixed": {}
+}

@@ -1,0 +1,19 @@
+{
+  "description": "E4 (Fig. 6) base config: local cost C_L', n_B = 10, depth L set per candidate (2..20) by configs/sweeps/e4_fig6_original.json; 9 seeds per depth (the paper's 9 instances).",
+  "experiment": "autoencoder_training",
+  "plot": true,
+  "autoencoder": {
+    "n_b": 10,
+    "layers": 2,
+    "cost": "local",
+    "backend": "statevector",
+    "statevector_max_qubits": 12
+  },
+  "optimizer": {
+    "max_iterations": 1000,
+    "target_exact_cost": 0.01,
+    "inner_solver": "cobyla",
+    "inner_step": 1.0
+  },
+  "_comment_optimizer": "inner_solver/inner_step selected by sweep S1 (configs/sweeps/e3_tuning.json, outdir/sweeps/e3_tuning_20261208-154009, utils/select_tuning.py)."
+}

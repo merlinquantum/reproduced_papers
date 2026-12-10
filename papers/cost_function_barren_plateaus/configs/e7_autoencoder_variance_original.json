@@ -1,0 +1,14 @@
+{
+  "description": "E7 (EXT, mechanism behind Fig. 5): exact gradient variance of C_G' and C_L' on the L = 2 RY-CZ autoencoder ansatz vs n_B, at random initialization.",
+  "experiment": "autoencoder_variance",
+  "seed": 7,
+  "plot": true,
+  "autoencoder": {"backend": "auto", "statevector_max_qubits": 12},
+  "autoencoder_variance": {
+    "n_b": [4, 6, 8, 10, 15, 20, 25, 30, 40, 50, 70, 100],
+    "layers": 2,
+    "parameters": ["first", "middle", "last"],
+    "samples": 1000,
+    "bootstrap": 1000
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "description": "Smoke run for the Phase 4 MerLin adaptation: P1 at 2-3 photons, depths 1 and m, 40 random circuits (seconds). Use --experiment photonic_training for the training smoke (3 photons, 5 iterations).",
+  "experiment": "photonic_variance",
+  "plot": false,
+  "photonic_variance": {
+    "n_photons": [
+      2,
+      3
+    ],
+    "depths": [
+      1,
+      "m"
+    ],
+    "computation_space": "fock",
+    "samples": 40,
+    "batch_size": 20,
+    "bootstrap": 50
+  },
+  "photonic_training": {
+    "n_photons": 3,
+    "depth": 2,
+    "cost": "local",
+    "computation_space": "fock"
+  },
+  "optimizer": {
+    "inner_solver": "cobyla",
+    "inner_step": 1.0,
+    "max_iterations": 5
+  }
+}

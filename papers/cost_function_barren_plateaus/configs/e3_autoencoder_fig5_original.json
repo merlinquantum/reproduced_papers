@@ -1,0 +1,19 @@
+{
+  "description": "E3 (Fig. 5) base config for one training run: L = 2 RY-CZ ansatz, n_A = 1, variable-shot subspace search (10 -> x1.5 -> 1e5 shots). n_B, cost and seed are set per candidate by configs/sweeps/e3_fig5_original.json.",
+  "experiment": "autoencoder_training",
+  "plot": true,
+  "autoencoder": {
+    "n_b": 10,
+    "layers": 2,
+    "cost": "local",
+    "backend": "auto",
+    "statevector_max_qubits": 12
+  },
+  "optimizer": {
+    "max_iterations": 1000,
+    "target_exact_cost": 0.001,
+    "inner_solver": "cobyla",
+    "inner_step": 1.0
+  },
+  "_comment_optimizer": "inner_solver/inner_step selected by sweep S1 (configs/sweeps/e3_tuning.json, outdir/sweeps/e3_tuning_20261208-154009, utils/select_tuning.py)."
+}

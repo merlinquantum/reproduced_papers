@@ -1,0 +1,73 @@
+{
+  "description": "Cerezo et al. 2021 (arXiv:2001.00550). Lightweight defaults: a fast warm-up run (E1). Every experiment section is listed with small values; named configs overlay the paper-scale settings.",
+  "experiment": "warmup_variance",
+  "seed": 42,
+  "dtype": "float64",
+  "device": "cpu",
+  "outdir": "outdir",
+  "plot": false,
+  "logging": {"level": "info"},
+
+  "warmup": {
+    "n_qubits": [2, 4, 6],
+    "samples": 2000,
+    "bootstrap": 200,
+    "landscape": {"n_qubits": [4, 24], "grid_points": 41, "random_points": 200}
+  },
+  "narrow_gorge": {
+    "n_qubits": [2, 4],
+    "global_deltas": [0.5],
+    "local_deltas": [0.75],
+    "samples": 2000,
+    "chunk_size": 2000
+  },
+  "haar_variance": {
+    "n_qubits": [4, 6],
+    "layers": [1],
+    "layers_per_qubit": null,
+    "target_layer": "first",
+    "target_position": "middle",
+    "samples": 200,
+    "bootstrap": 200,
+    "backend": "auto",
+    "statevector_max_qubits": 12
+  },
+  "autoencoder": {
+    "n_a": 1,
+    "n_b": 4,
+    "layers": 2,
+    "cost": "local",
+    "backend": "auto",
+    "statevector_max_qubits": 12,
+    "init_low": 0.0,
+    "init_high": 6.283185307179586
+  },
+  "autoencoder_variance": {
+    "n_b": [4, 6],
+    "layers": 2,
+    "parameters": ["middle"],
+    "samples": 50,
+    "bootstrap": 200
+  },
+  "faithfulness": {
+    "n_b": [4],
+    "layers": 2,
+    "samples": 20,
+    "tolerance": 1e-12
+  },
+  "optimizer": {
+    "subspace_dim": 10,
+    "inner_solver": "cobyla",
+    "inner_max_evals": 40,
+    "inner_step": 0.3,
+    "initial_shots": 10,
+    "shot_growth": 1.5,
+    "max_shots": 100000,
+    "patience": 11,
+    "max_iterations": 30,
+    "target_exact_cost": 0.001
+  },
+  "training_report": {
+    "cost_thresholds": [0.05, 0.02, 0.01, 0.001]
+  }
+}

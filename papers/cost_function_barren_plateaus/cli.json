@@ -1,0 +1,72 @@
+{
+  "description": "Cost Function Dependent Barren Plateaus in Shallow Parametrized Quantum Circuits (Cerezo, Sone, Volkoff, Cincio, Coles 2021). Global flags (--config, --outdir, --seed, --dtype, --device, --log-level, --data-root) are added by the shared runtime.",
+  "arguments": [
+    {
+      "flags": ["--experiment"],
+      "help": "Experiment to run (experiment)",
+      "type": "str",
+      "choices": ["warmup_variance", "narrow_gorge", "haar_variance", "autoencoder_variance", "faithfulness", "autoencoder_training", "photonic_variance", "photonic_training"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "experiment"}
+    },
+    {
+      "flags": ["--n-b"],
+      "help": "Number of autoencoder trash qubits n_B (autoencoder.n_b)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "autoencoder.n_b"}
+    },
+    {
+      "flags": ["--layers"],
+      "help": "Number of RY-CZ ansatz layers L for training (autoencoder.layers)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "autoencoder.layers"}
+    },
+    {
+      "flags": ["--cost"],
+      "help": "Training cost: global C_G' or local C_L' (autoencoder.cost)",
+      "type": "str",
+      "choices": ["global", "local"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "autoencoder.cost"}
+    },
+    {
+      "flags": ["--max-iterations"],
+      "help": "Optimizer iteration cap (optimizer.max_iterations)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "optimizer.max_iterations"}
+    },
+    {
+      "flags": ["--inner-solver"],
+      "help": "Inner derivative-free solver of the subspace search (optimizer.inner_solver)",
+      "type": "str",
+      "choices": ["cobyla", "nelder-mead", "powell"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "optimizer.inner_solver"}
+    },
+    {
+      "flags": ["--n-photons"],
+      "help": "Photon number of the MerLin training adaptation (photonic_training.n_photons)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "photonic_training.n_photons"}
+    },
+    {
+      "flags": ["--photonic-cost"],
+      "help": "Cost trained by the MerLin adaptation: global or local (photonic_training.cost)",
+      "type": "str",
+      "choices": ["global", "local"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "photonic_training.cost"}
+    },
+    {
+      "flags": ["--plot"],
+      "help": "Write per-run figures (plot)",
+      "type": "bool",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "plot"}
+    }
+  ]
+}
