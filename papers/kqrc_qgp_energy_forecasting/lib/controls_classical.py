@@ -1,9 +1,9 @@
-"""Classical controls for the C1 fair comparison (Phase 5; LOG.md "Phase 5 Comparison Plan").
+"""Classical controls for the C1 fair comparison (Phase 5).
 
 Not part of the paper. Two controls for KQRC-RM:
 
 * ``StochasticBinaryReservoir`` (SBR): a generic, randomly wired, input-driven stochastic binary
-  reservoir. KQRC-RM is provably a Markov chain over measured bits (LOG.md structural finding 1).
+  reservoir. KQRC-RM is provably a Markov chain over measured bits (see ``lib/kqrc.py``).
   SBR keeps that structure (n binary units per customer, Bernoulli updates conditioned on the
   previous bits and the input, chain coupling between streams, shot-averaged unit marginals) but
   replaces the circuit-derived transition law with random classical weights. If SBR matches

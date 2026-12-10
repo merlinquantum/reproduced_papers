@@ -1,6 +1,6 @@
 """Photonic (MerLin) adaptation of the QGP projected kernel (PQGP).
 
-This is an ADAPTATION, not part of the paper reproduction (LOG.md, Phase 4 plan).
+This is an ADAPTATION, not part of the paper reproduction.
 
 QGP (Sec. II C, Fig. 2) uses one qubit per customer, a re-uploading feature map with
 nearest-neighbour entanglers, a trainable local RY(theta) layer and the kernel

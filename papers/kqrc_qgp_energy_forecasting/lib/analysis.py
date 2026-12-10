@@ -1,6 +1,6 @@
 """Paired statistics over run records, implementing the predeclared decision rules.
 
-The Fair Baseline Plan (LOG.md) fixes two rules:
+The fair-baseline plan, fixed before any result, sets two rules:
 
 * the unit of comparison is a (customer x realization) pair. Stochastic models are
   first averaged over their model seeds within each pair;

@@ -1,8 +1,8 @@
 """Photonic (MerLin) adaptation of KQRC-RM: a measured-feedforward Fock-space reservoir.
 
-This is an ADAPTATION, not part of the paper reproduction (LOG.md, Phase 4 plan).
+This is an ADAPTATION, not part of the paper reproduction.
 
-KQRC-RM's memory between timesteps is the measured outcome (LOG.md structural finding 1),
+KQRC-RM's memory between timesteps is the measured outcome (see ``lib/kqrc.py``),
 so the photonic counterpart carries its memory the same way. Per customer stream:
 
 * m modes and a fixed n-photon input state with photons spread over the modes;

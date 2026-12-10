@@ -30,7 +30,7 @@ Simulation:
   the reference for tests and for an exact-probability control.
 
 Features (Eq. 9-10): per-stream ancilla marginals. The paper tracks N_b basis-state
-probabilities without saying which; declared choice (LOG.md): the n single-ancilla
+probabilities without saying which; declared choice: the n single-ancilla
 probabilities P(m_{s,i} = 1) per stream.
 """
 

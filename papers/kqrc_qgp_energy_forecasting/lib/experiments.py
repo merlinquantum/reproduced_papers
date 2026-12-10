@@ -2,7 +2,7 @@
 
 Each experiment is ``fn(cfg, seed, device, data) -> (summary, records)``; records hold one
 row per (unit, window, model, seed) with predictions and targets in kWh. The forecast
-protocol (LOG.md, Phase 2 "Forecast protocol") is shared by every model of a comparison:
+protocol (declared before any result) is shared by every model of a comparison:
 same customers, windows, train-window min-max scaling, horizons and selection budget.
 
 * E3/E2 ``kqrc_benchmark``: KQRC-RM vs ESN-KRR (per customer and joint), RBF-KRR and
@@ -550,9 +550,9 @@ def _gp_multistep(fit, scaled, window, params, seed_key, label):
 
     ``fit(X, Y, seed_key, label) -> (predict_one, info)`` fits one GP on training pairs.
 
-    * ``"recursive"`` (default, LOG.md Phase 2 protocol): one GP x_t -> x_{t+1}, rolled
+    * ``"recursive"`` (default, declared protocol): one GP x_t -> x_{t+1}, rolled
       out by feeding each mean prediction back.
-    * ``"direct"`` (ambiguity variant, LOG.md Phase 3): one GP x_t -> x_{t+h} per horizon h,
+    * ``"direct"`` (ambiguity variant): one GP x_t -> x_{t+h} per horizon h,
       each evaluated at the origin. The paper does not say how it forecasts 5 hours.
     """
     strategy = params.get("strategy", "recursive")
@@ -968,7 +968,7 @@ def model_complexity(K: np.ndarray, y: np.ndarray, reg: float) -> float:
 
 
 def kernel_diagnostics(cfg, seed, device, data):
-    """E1: g_CQ and kappa as functions of N (declared training-set construction, LOG.md)."""
+    """E1: g_CQ and kappa as functions of N (declared training-set construction)."""
     params = cfg["params"]["kernel_diagnostics"]
     columns = _customer_columns(data, cfg, [params["triplet"]], data_mod.KQRC_TRIPLETS)[
         params["triplet"]

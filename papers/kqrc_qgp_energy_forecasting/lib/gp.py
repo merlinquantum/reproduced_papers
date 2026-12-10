@@ -7,7 +7,7 @@ Independent-output GP (QGP and the classical shared-kernel control B2):
     log p(Y|X) = -1/2 sum_d y_d^T (K + s^2 I)^-1 y_d - D/2 log det(K + s^2 I) - ND/2 log 2pi,
 
 with every hyperparameter fitted by Adam on the negative log marginal likelihood
-(autograd; LOG.md "Gradient method").
+(autograd).
 
 LMC GP (the paper's classical multi-output baseline B1): K((x,d),(x',d')) = B[d,d'] k(x,x'),
 B = W W^T + diag(kappa) with rank-Q W, an RBF k, and a shared noise; fitted the same way.

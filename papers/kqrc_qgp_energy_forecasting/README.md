@@ -70,7 +70,7 @@ The paper frames itself as a feasibility study.
 **Not reproduced:** every `ibm_marrakesh` hardware result (C2, the hardware parts of C4, E9), because
 there was no access.
 
-**Deviations and declared choices** (all fixed before any result; details in `LOG.md`):
+**Deviations and declared choices** (all fixed before any result):
 
 | Item | Paper | This reproduction |
 |---|---|---|
@@ -182,8 +182,8 @@ Named configs:
 ## Data
 
 - **Original data: not obtained.** The E.ON Smart Meter data (hourly, 103 households, winter 2017/18) is
-  not public. No copy was found on Zenodo, Hugging Face or an author repository (searched 2026-12-09; see
-  `LOG.md`, Data Acquisition Log). Every result therefore uses the substitute below and is labelled
+  not public. No copy was found on Zenodo, Hugging Face or an author repository (searched 2026-12-09).
+  Every result therefore uses the substitute below and is labelled
   `substitute-data`.
 - **Substitute: GoiEner smart meters** (Spanish electricity retailer, real hourly household kWh, covering
   the paper's calendar window).
@@ -200,14 +200,19 @@ Named configs:
     - The paper's "15 most correlated" customers are chosen greedily by Pearson correlation on hours up to
       2018-01-01 (before every forecast window).
     - The paper's groups and triplets use the paper's index sets on that order.
-- **Re-acquisition** (about 0.8 GB):
+- **Re-acquisition**, from the repository root (downloads about 0.8 GB; keeps about 0.3 GB):
 
   ```bash
-  curl -L -o imp-pre.tzst https://zenodo.org/api/records/7362094/files/imp-pre.tzst/content   # MD5 77d549a1dd9fec438505930750e712db
-  curl -L -o metadata.csv https://zenodo.org/api/records/7362094/files/metadata.csv/content
-  pip install zstandard
-  python papers/kqrc_qgp_energy_forecasting/utils/select_goiener_subset.py imp-pre.tzst metadata.csv data/kqrc_qgp_energy_forecasting/goiener_smart_meters/imp_csv 500
-  cd data/kqrc_qgp_energy_forecasting/goiener_smart_meters && sha256sum -c SHA256SUMS.txt
+  D=data/kqrc_qgp_energy_forecasting/goiener_smart_meters; mkdir -p "$D/source"
+  curl -fL -o "$D/source/imp-pre.tzst" https://zenodo.org/api/records/7362094/files/imp-pre.tzst/content
+  curl -fL -o "$D/source/metadata.csv" https://zenodo.org/api/records/7362094/files/metadata.csv/content
+  echo "77d549a1dd9fec438505930750e712db  $D/source/imp-pre.tzst" | md5sum -c
+  pip install zstandard   # only needed by the selection script
+  python papers/kqrc_qgp_energy_forecasting/utils/select_goiener_subset.py "$D/source/imp-pre.tzst" "$D/source/metadata.csv" "$D/imp_csv" 500
+  # The script writes subset_manifest.json and SHA256SUMS.txt next to imp_csv/.
+  # This hash confirms the same 500 customers as the recorded runs:
+  echo "fde9e9e1c9ea1eac1c71b7e6405c7a3e0faf84798802272b6d428e1c97e34ff6  $D/SHA256SUMS.txt" | sha256sum -c
+  (cd "$D" && sha256sum -c --quiet SHA256SUMS.txt) && rm "$D/source/imp-pre.tzst"
   ```
 
 - **If the E.ON data is ever provided,** place it in `data/kqrc_qgp_energy_forecasting/eon_smart_meter/`.
@@ -258,7 +263,7 @@ Figures: `results/e3_kqrc_benchmark.png`, `results/e4_kqrc_scaling.png`, `result
 ## Fair Baselines
 
 The advantage axis for both claims is forecast accuracy (MAE, 5-hour horizon, simulator). The comparison
-protocol was frozen before the controls ran (`LOG.md`, "Phase 5 Comparison Plan").
+protocol was frozen before the controls ran.
 - **Matched for every model:** customers, windows, scaling and training-only hyperparameter selection.
 - **Matched for every C1 reservoir:** the same RBF-KRR readout, grid and LOO.
 - **Matched for the stochastic control:** the same state size (15 units per customer), shots (4096) and a

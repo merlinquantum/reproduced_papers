@@ -2,8 +2,7 @@
 
 The paper's KQRC-RM readout is RBF kernel ridge regression (Eqs. 11-13, Fig. 1):
 beta = (K + lambda I)^-1 y, y_hat = k_test^T beta. The paper gives neither gamma,
-lambda nor the window length L, and no multi-step strategy. Declared choices
-(LOG.md, Phase 2 "Forecast protocol"):
+lambda nor the window length L, and no multi-step strategy. Declared choices:
 
 * direct forecasting: one regressor per horizon h = 1..H maps the feature vector at
   hour t to the target at t + h; training pairs use only hours inside the training

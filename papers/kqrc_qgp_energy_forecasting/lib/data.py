@@ -6,7 +6,7 @@ households, a subset of the 15 most correlated customers (indices 1-15), QGP gro
 KQRC-RM triplets defined by those indices, and rolling windows of 15 training hours
 followed by a 5-hour forecast (5 realizations). The E.ON data is not public, so the
 same construction is applied to the GoiEner substitute with the declared rules below
-(LOG.md, Phase 2 "Data rules"):
+(fixed before any result; README, Data):
 
 * window: hours ending 2017-12-01 01:00 .. 2018-02-01 00:00 (1488 h, none imputed);
 * exclusion: customers whose mean consumption in the window is below
@@ -150,7 +150,7 @@ def load_smart_meter(cfg: dict) -> SmartMeterData:
     manifest_path = root / "subset_manifest.json"
     if not manifest_path.exists():
         raise FileNotFoundError(
-            f"{manifest_path} not found; acquire the data first (LOG.md, Data Acquisition Log)"
+            f"{manifest_path} not found; acquire the data first (README, Data section)"
         )
     ranked = json.loads(manifest_path.read_text(encoding="utf-8"))[
         "selected_users_in_rank_order"
