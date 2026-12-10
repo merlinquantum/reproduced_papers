@@ -1,0 +1,14 @@
+{
+  "description": "Gate-level Qiskit QCNNFS circuits (conv with QAE, pooling, FC, Fig. 2 QRAM loader) against the analytic model, on 3 MNIST 4x4 images with a random kernel.",
+  "experiment": "circuit_correctness",
+  "variant": "original",
+  "circuit_check": {
+    "num_images": 3,
+    "conv_strides": [1, 2],
+    "pool_strides": [1, 2],
+    "qae_bits": 4,
+    "feature_bits": 6,
+    "qram_angle_bits": 4,
+    "tolerance": 1e-9
+  }
+}

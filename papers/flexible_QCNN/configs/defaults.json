@@ -1,0 +1,117 @@
+{
+  "description": "Lightweight runnable default: QCNNFS on Table III settings with one seed, few epochs and a small quantum grid. Named configs overlay this file.",
+  "experiment": "table3_stride_accuracy",
+  "variant": "original",
+  "seed": 0,
+  "seeds": [
+    0
+  ],
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "dataset": {
+    "name": "mnist",
+    "pairs": [
+      [
+        6,
+        9
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "image_size": 4,
+    "antialias": true,
+    "val_fraction": 0.1,
+    "split_seed": 0,
+    "test_subset_size": 128,
+    "drop_zero_images": false
+  },
+  "model": {
+    "name": "qcnnfs",
+    "kernel_size": 2,
+    "pool_size": 2,
+    "stride_settings": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "conv_stride": null,
+    "pool_stride": null,
+    "baseline_activation": "leaky_relu"
+  },
+  "training": {
+    "epochs": 5,
+    "batch_size": 64,
+    "lr_grid": [
+      0.01
+    ],
+    "lr": null
+  },
+  "quantum": {
+    "qae_bits_grid": [
+      null,
+      4
+    ],
+    "shots_grid": [
+      null
+    ]
+  },
+  "evaluation": {
+    "splits": [
+      "test_subset"
+    ]
+  },
+  "fig6": {
+    "activations": [
+      "none"
+    ]
+  },
+  "circuit_check": {
+    "num_images": 1,
+    "conv_strides": [
+      1,
+      2
+    ],
+    "pool_strides": [
+      1,
+      2
+    ],
+    "qae_bits": 3,
+    "feature_bits": 5,
+    "qram_angle_bits": 4,
+    "tolerance": 1e-09
+  },
+  "resource_audit": {
+    "image_sides": [
+      4,
+      8
+    ],
+    "kernel_sizes": [
+      2
+    ],
+    "strides": [
+      1,
+      2
+    ],
+    "pool_size": 2,
+    "pool_strides": [
+      1,
+      2
+    ],
+    "feature_bits": 6
+  },
+  "logging": {
+    "level": "info"
+  }
+}

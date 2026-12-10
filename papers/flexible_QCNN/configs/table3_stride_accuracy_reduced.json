@@ -1,0 +1,10 @@
+{
+  "description": "Smoke run for wiring checks only: one pair, one stride setting, one seed, two epochs. Not a reproduction result.",
+  "experiment": "table3_stride_accuracy",
+  "variant": "original",
+  "seeds": [0],
+  "dataset": {"pairs": [[6, 9]]},
+  "model": {"stride_settings": [[2, 1]]},
+  "training": {"epochs": 2, "batch_size": 256, "lr_grid": [0.01]},
+  "quantum": {"qae_bits_grid": [null, 3], "shots_grid": [null, 100]}
+}

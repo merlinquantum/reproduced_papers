@@ -1,0 +1,30 @@
+{
+  "description": "Added classical baselines for Table III (not in the paper): logistic regression on the 16 normalised pixels (B2), LeakyReLU (slope 0.01) CPNN with biases at each stride (B3; plain ReLU dies at initialisation on these inputs, see LOG.md), majority class (B4). Same data, splits, seeds and tuning budget as table3_stride_accuracy_original.",
+  "experiment": "table3_stride_accuracy",
+  "variant": "classical",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "training": {
+    "epochs": 150,
+    "batch_size": 64,
+    "lr_grid": [
+      0.001,
+      0.01,
+      0.1
+    ]
+  },
+  "evaluation": {
+    "splits": [
+      "test_subset",
+      "test"
+    ]
+  },
+  "model": {
+    "baseline_activation": "leaky_relu"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "description": "Flexible-stride QCNN reproduction runner (arXiv 2412.00645)",
+  "arguments": [
+    {
+      "flags": ["--experiment"],
+      "help": "Experiment to run (overrides the config)",
+      "type": "str",
+      "choices": ["circuit_correctness", "table3_stride_accuracy", "fig6_cpnn_vs_ccnn", "resource_audit"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "experiment"}
+    },
+    {
+      "flags": ["--variant"],
+      "help": "Experiment variant: original (QCNNFS) or classical (added baselines)",
+      "type": "str",
+      "choices": ["original", "classical"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "variant"}
+    },
+    {
+      "flags": ["--epochs"],
+      "help": "Override number of training epochs",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.epochs"}
+    },
+    {
+      "flags": ["--batch-size"],
+      "help": "Override the training batch size",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.batch_size"}
+    },
+    {
+      "flags": ["--lr"],
+      "help": "Use this single learning rate instead of training.lr_grid",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.lr"}
+    },
+    {
+      "flags": ["--stride"],
+      "help": "Convolution stride s; must be given with --pool-stride and replaces model.stride_settings",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.conv_stride"}
+    },
+    {
+      "flags": ["--pool-stride"],
+      "help": "Pooling stride s'; must be given with --stride",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.pool_stride"}
+    },
+    {
+      "flags": ["--kernel-size"],
+      "help": "Override the convolution window size N",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.kernel_size"}
+    }
+  ]
+}

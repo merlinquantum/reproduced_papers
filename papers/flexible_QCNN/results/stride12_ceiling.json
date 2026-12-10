@@ -1,0 +1,22 @@
+{
+  "6-9_antialias=True": {
+    "stride_1_2_ceiling_train": 0.8075842696629213,
+    "stride_1_2_ceiling_test": 0.8042704626334519,
+    "logistic_16_pixels_test": 0.9928825622775801
+  },
+  "3-6_antialias=True": {
+    "stride_1_2_ceiling_train": 0.966801918111398,
+    "stride_1_2_ceiling_test": 0.9705284552845529,
+    "logistic_16_pixels_test": 0.9913617886178862
+  },
+  "6-9_antialias=False": {
+    "stride_1_2_ceiling_train": 0.7852304797742239,
+    "stride_1_2_ceiling_test": 0.7773815588385125,
+    "logistic_16_pixels_test": 0.9271523178807947
+  },
+  "3-6_antialias=False": {
+    "stride_1_2_ceiling_train": 0.8619038678182501,
+    "stride_1_2_ceiling_test": 0.8763579927573719,
+    "logistic_16_pixels_test": 0.9461976202793585
+  }
+}
