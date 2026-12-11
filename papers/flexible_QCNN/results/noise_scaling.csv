@@ -1,0 +1,57 @@
+pair,sigma,rule,family,parameters,size,mean
+3-6,0.0,mean,photonic_qcnn,16,"k=2,p=4",0.9134
+3-6,0.1,mean,photonic_qcnn,16,"k=2,p=4",0.9067
+3-6,0.2,mean,photonic_qcnn,24,"k=3,p=4",0.8526
+3-6,0.3,mean,photonic_qcnn,36,"k=4,p=4",0.8161
+3-6,0.4,mean,photonic_qcnn,60,"k=2,p=2",0.8155
+3-6,0.5,mean,photonic_qcnn,116,"k=6,p=2",0.8012
+3-6,0.6,mean,photonic_qcnn,not reached,,
+3-6,0.0,mean,cnn,25,"k=2,c=1",0.9919
+3-6,0.1,mean,cnn,25,"k=2,c=1",0.9736
+3-6,0.2,mean,cnn,25,"k=2,c=1",0.9343
+3-6,0.3,mean,cnn,25,"k=2,c=1",0.8806
+3-6,0.4,mean,cnn,25,"k=2,c=1",0.8386
+3-6,0.5,mean,cnn,30,"k=3,c=1",0.8096
+3-6,0.6,mean,cnn,226,"k=3,c=8",0.8040
+3-6,0.0,lower_t_bound,photonic_qcnn,16,"k=2,p=4",0.9134
+3-6,0.1,lower_t_bound,photonic_qcnn,16,"k=2,p=4",0.9067
+3-6,0.2,lower_t_bound,photonic_qcnn,24,"k=3,p=4",0.8526
+3-6,0.3,lower_t_bound,photonic_qcnn,60,"k=2,p=2",0.8701
+3-6,0.4,lower_t_bound,photonic_qcnn,68,"k=3,p=2",0.8235
+3-6,0.5,lower_t_bound,photonic_qcnn,not reached,,
+3-6,0.6,lower_t_bound,photonic_qcnn,not reached,,
+3-6,0.0,lower_t_bound,cnn,25,"k=2,c=1",0.9919
+3-6,0.1,lower_t_bound,cnn,25,"k=2,c=1",0.9736
+3-6,0.2,lower_t_bound,cnn,25,"k=2,c=1",0.9343
+3-6,0.3,lower_t_bound,cnn,25,"k=2,c=1",0.8806
+3-6,0.4,lower_t_bound,cnn,25,"k=2,c=1",0.8386
+3-6,0.5,lower_t_bound,cnn,58,"k=3,c=2",0.8237
+3-6,0.6,lower_t_bound,cnn,not reached,,
+6-9,0.0,mean,photonic_qcnn,16,"k=2,p=4",0.8892
+6-9,0.1,mean,photonic_qcnn,16,"k=2,p=4",0.8776
+6-9,0.2,mean,photonic_qcnn,16,"k=2,p=4",0.8012
+6-9,0.3,mean,photonic_qcnn,36,"k=4,p=4",0.8058
+6-9,0.4,mean,photonic_qcnn,80,"k=4,p=2",0.8161
+6-9,0.5,mean,photonic_qcnn,not reached,,
+6-9,0.6,mean,photonic_qcnn,not reached,,
+6-9,0.0,mean,cnn,25,"k=2,c=1",0.9905
+6-9,0.1,mean,cnn,25,"k=2,c=1",0.9646
+6-9,0.2,mean,cnn,25,"k=2,c=1",0.9149
+6-9,0.3,mean,cnn,25,"k=2,c=1",0.8539
+6-9,0.4,mean,cnn,25,"k=2,c=1",0.8021
+6-9,0.5,mean,cnn,114,"k=3,c=4",0.8016
+6-9,0.6,mean,cnn,not reached,,
+6-9,0.0,lower_t_bound,photonic_qcnn,24,"k=3,p=4",0.9480
+6-9,0.1,lower_t_bound,photonic_qcnn,16,"k=2,p=4",0.8776
+6-9,0.2,lower_t_bound,photonic_qcnn,24,"k=3,p=4",0.8822
+6-9,0.3,lower_t_bound,photonic_qcnn,68,"k=3,p=2",0.8424
+6-9,0.4,lower_t_bound,photonic_qcnn,168,"k=8,p=2",0.8343
+6-9,0.5,lower_t_bound,photonic_qcnn,not reached,,
+6-9,0.6,lower_t_bound,photonic_qcnn,not reached,,
+6-9,0.0,lower_t_bound,cnn,25,"k=2,c=1",0.9905
+6-9,0.1,lower_t_bound,cnn,25,"k=2,c=1",0.9646
+6-9,0.2,lower_t_bound,cnn,25,"k=2,c=1",0.9149
+6-9,0.3,lower_t_bound,cnn,25,"k=2,c=1",0.8539
+6-9,0.4,lower_t_bound,cnn,48,"k=2,c=2",0.8202
+6-9,0.5,lower_t_bound,cnn,not reached,,
+6-9,0.6,lower_t_bound,cnn,not reached,,

@@ -69,6 +69,34 @@ Updates and deviations (details in `LOG.md`, Strategy and Key Decisions):
   plan amendment in `LOG.md`.
 - Simulated on CPU with Qiskit 2.6 / Aer 0.18; no QPU.
 
+### Photonic adaptation (MerLin, Phase 4) — an adaptation, not the paper's method
+
+Translation status: **`PARTIAL_MERLIN_TRANSLATION`**. QCNNFS's gate-level
+machinery (QRAM loading, Draper-adder stride arithmetic, amplitude
+estimation) has no photonic counterpart and is not translated. Instead,
+`lib/photonic_qcnn.py` implements a photonic QCNN that plays the same role:
+- the image is amplitude-encoded in two photons, one in a d-mode X
+  register (row) and one in a d-mode Y register (column);
+- a k-mode MZI interferometer filter slides across each register at a
+  stride (shared weights);
+- pooling by measuring photons and re-injecting them reduces d to d/p;
+- a universal interferometer acts on the remaining 2d/p modes;
+- threshold detection with two-click postselection gives the class scores.
+
+It is a port of user-supplied photonic QCNN code (the arXiv 2504.20989 layer
+family) to the installed MerLin API. A test checks that it reproduces that
+code to 1e-6 when the code is available locally.
+
+Two experiments:
+
+| Experiment | What runs |
+|---|---|
+| `photonic_stride_accuracy` (`merlin`) | The Table III task (4×4, pairs 6/9 and 3/6) at photonic conv stride 1 and 2 with pooling 2, same data, seeds and training protocol as Table III. Photonic pooling stride equals its window, so the paper's pool-stride-1 settings have no counterpart. |
+| `noise_size_scaling` (`merlin`, `classical`) | Extension requested for this adaptation, not in the paper. On 8×8 pairs, fresh Gaussian noise N(0, σ²) is added to every pixel each time an image is used (train and test), for σ in {0, 0.1, …, 0.6}. For each σ, the smallest photonic QCNN (16–168 MZI phases) and the smallest classical CNN (25–226 weights) reaching 80 % mean test accuracy are found. |
+
+Not translated: the circuit-correctness and runtime claims (C1, C4) and the
+classical-only Fig. 6.
+
 ## Install and How to Run
 
 ```bash
@@ -89,6 +117,13 @@ python implementation.py --paper flexible_QCNN --config configs/table3_stride_ac
 python implementation.py --paper flexible_QCNN --config configs/circuit_correctness_original.json
 python implementation.py --paper flexible_QCNN --config configs/resource_audit_original.json
 
+# Phase 4 photonic adaptation (MerLin). Each shard is one sweep; start parallel
+# shards at least 3 s apart (run directories are named by the second).
+python implementation.py --paper flexible_QCNN --config configs/noise_size_scaling_reduced.json   # smoke
+python implementation.py --paper flexible_QCNN --config configs/photonic_stride_accuracy_merlin.json --shard 0/2
+python implementation.py --paper flexible_QCNN --config configs/noise_size_scaling_merlin.json --shard 0/6
+python implementation.py --paper flexible_QCNN --config configs/noise_size_scaling_classical.json --shard 0/2
+
 # From inside papers/flexible_QCNN
 python ../../implementation.py --config configs/table3_stride_accuracy_reduced.json
 ```
@@ -101,8 +136,9 @@ python implementation.py --paper flexible_QCNN --config configs/table3_stride_ac
 python implementation.py --paper flexible_QCNN --config configs/fig6_cpnn_vs_ccnn_classical.json
 ```
 
-Paper-specific flags: `--experiment`, `--variant` (`original` or
-`classical`), `--epochs`, `--batch-size`, `--lr` (one learning rate instead
+Paper-specific flags: `--experiment`, `--variant` (`original`,
+`classical` or `merlin`), `--shard i/n` (run every n-th planned candidate,
+for parallel sweeps), `--epochs`, `--batch-size`, `--lr` (one learning rate instead
 of the grid), `--stride` and `--pool-stride` (given together; replace the
 stride settings), `--kernel-size`. The shared runtime adds `--config`,
 `--outdir`, `--seed`, `--dtype`, `--device`, `--data-root` and `--log-level`.
@@ -130,6 +166,19 @@ python utils/diagnose_stride12_ceiling.py                        # stride-(1,2) 
 
 They write figures, tables and JSON summaries to `results/`.
 
+Phase 4 helpers (from the repository root; `D=papers/flexible_QCNN/outdir`):
+
+```bash
+python papers/flexible_QCNN/utils/merge_shards.py --sweeps $D/<shard 1> $D/<shard 2> ... --out $D/merged_<name>
+python papers/flexible_QCNN/utils/report_photonic_stride.py --merged $D/merged_photonic_stride \
+    --table3 papers/flexible_QCNN/results/table3_summary.csv --out papers/flexible_QCNN/results
+python papers/flexible_QCNN/utils/plot_noise_scaling.py --merlin $D/merged_noise_merlin \
+    --classical $D/merged_noise_classical --out papers/flexible_QCNN/results
+```
+
+`merge_shards.py` rebuilds the planned candidate list from the config and
+prints `COMPLETE SWEEP` only when the shards cover it exactly.
+
 ## Configuration
 
 - `configs/defaults.json`: lightweight runnable default (Table III, one seed,
@@ -141,6 +190,12 @@ They write figures, tables and JSON summaries to `results/`.
   stride, two epochs). Not a result.
 - `configs/fig6_cpnn_vs_ccnn_classical.json`: Fig. 6 re-creation.
 - `configs/circuit_correctness_original.json`: gate-level circuit checks.
+- `configs/photonic_stride_accuracy_merlin.json`: Phase 4 photonic QCNN on
+  the Table III task (`stride_settings` entries are [conv stride, pool size]).
+- `configs/noise_size_scaling_merlin.json`, `configs/noise_size_scaling_classical.json`:
+  Phase 4 noise study (`noise.sigmas`, `model.kernel_sizes`,
+  `model.pool_sizes` or `model.channels`).
+- `configs/noise_size_scaling_reduced.json`: Phase 4 smoke run. Not a result.
 - `configs/resource_audit_original.json`: M in {4, 8, 16}, N in {2, 3},
   s in {1, 2, 3}.
 
@@ -229,6 +284,50 @@ set-up).
 
 ![Fig. 6 re-creation](results/fig6_losses.png)
 
+### Photonic adaptation (MerLin, simulated) — Phase 4
+
+These are MerLin simulations of the photonic adaptation, not results of the
+paper's method. Raw runs are listed in `LOG.md` (Phase 4 Sweep Execution
+Ledger): 986 of 986 planned runs completed on commit `8a1f786`.
+
+**Table III task, photonic QCNN** (`results/photonic_stride.md`). Each cell is
+the 5-seed mean ± 95 % t-interval on the 128-image subsets:
+
+| Pair | Photonic conv s=1, pool 2 | Photonic conv s=2, pool 2 | Exact QCNNFS (1,2) | Paper (1,2) |
+|---|---|---|---|---|
+| 6/9 | 90.8 ± 4.0 | 95.6 ± 5.1 | 81.3 | 88.28 |
+| 3/6 | 92.7 ± 6.1 | 96.9 ± 2.7 | 96.1 | 89.84 |
+
+- **Accuracy is preserved.** Both pairs meet the declared tolerance: within
+  5 pp of exact QCNNFS at the matching (1,2) geometry, or above it. On 6/9
+  the photonic model is above, because its convolution does not shrink the
+  register.
+- **Stride.** Conv stride 2 beats stride 1 on every seed for both pairs (full
+  test set: +3.8 ± 4.4 pp and +3.9 ± 3.4 pp). So the best photonic stride does
+  not depend on the task, unlike the paper's Table III ranking.
+- **Hardware model.** 2 photons, 8 modes, threshold detectors, two-click
+  postselection with acceptance 0.30–0.92, analytic simulation, no losses.
+
+**Smallest model reaching 80 % under pixel noise** (8×8 pairs, 3 seeds;
+`results/noise_scaling.csv`). The question came from an earlier internal
+study, which suggested that the smallest photonic QCNN grows more slowly with
+noise than the smallest classical model. The declared test **contradicts** it
+on both pairs:
+- the photonic smallest size grows ×5 (6/9) and ×7 (3/6) up to the
+  largest σ both families reach;
+- the classical CNN's grows ×1.0 and ×1.2;
+- the photonic family stops reaching 80 % at a lower σ;
+- at every σ its best accuracy is below the best CNN's and below logistic
+  regression's.
+
+Up to σ = 0.4 the classical CNN is at the bottom of its size ladder
+(25 weights), so its true minimum there may be smaller. The robust findings
+above do not depend on that floor.
+
+![Smallest model vs pixel noise](results/noise_scaling_min_size.png)
+
+![Accuracy vs size per noise level](results/noise_scaling_accuracy.png)
+
 Table views of the figures: `results/table3_summary.csv`,
 `results/fig6_summary.csv`.
 
@@ -249,6 +348,16 @@ Table views of the figures: `results/table3_summary.csv`,
 - Gate-level circuits are simulated only at M = 4. Wall-clock speed-up
   (claim C4) cannot be tested by classical simulation.
 - Only arXiv v1 was used; the J. Phys. A version was not accessed.
+- Photonic adaptation (Phase 4):
+  - simulation only;
+  - ideal photons, detectors and feedforward;
+  - an amplitude-encoded two-photon input whose preparation is assumed, as
+    the paper assumes QRAM;
+  - parameter counts treat an MZI phase and a classical weight as equal,
+    which is not a hardware cost;
+  - the noise study uses one fixed training budget (20 epochs, 2 learning
+    rates), 3 seeds and the paper's binary pairs. It does not cover the
+    earlier internal study's 10-class setting.
 
 ## Tests
 
@@ -260,7 +369,17 @@ pytest -q -m "not slow"   # skip the gate-level circuit run
 
 The tests cover the CLI, the data loader, the analytic QCNNFS (including
 exact QCNNFS = linear CPNN decision), the circuits against the paper's
-equations, and end-to-end runs of all four experiments.
+equations, and end-to-end runs of all four experiments. `tests/test_photonic_qcnn.py`
+covers the Phase 4 photonic model:
+- shapes, normalisation and parameter counts;
+- gradients reaching every phase, and seeded initialisation;
+- unitarity and trace preservation;
+- the `UNBUNCHED` threshold-detector outcomes;
+- the noise wrapper, and the sweep and shard plans.
+
+It also compares the model with the user-supplied photonic QCNN code, and
+skips that comparison when the code is not extracted under
+`data/flexible_QCNN/sources/`.
 
 ## Citation and License
 

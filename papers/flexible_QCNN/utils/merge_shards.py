@@ -1,6 +1,6 @@
 """Merge the shards of one sharded sweep and check coverage against the plan.
 
-Every shard of a ``noise_size_scaling`` sweep is launched from the same config
+Every shard of a ``noise_size_scaling`` or ``photonic_stride_accuracy`` sweep is launched from the same config
 with a different ``--shard i/n``. This script rebuilds the full planned
 candidate list from the first shard's ``config_snapshot.json`` (shard removed),
 reads every shard's ``sweep_status.json`` and candidate ``metrics.json``, and
@@ -31,6 +31,15 @@ for import_root in (PROJECT_DIR.parents[1], PROJECT_DIR):
         sys.path.insert(0, str(import_root))
 
 from lib.runner import _summarize, candidate_run_id, expand_candidates  # noqa: E402
+
+# Metric checked for finiteness and summarised, and the grouping keys, per experiment.
+_METRIC_AND_KEYS = {
+    "noise_size_scaling": (
+        "test_accuracy",
+        ("pair", "model", "size", "parameters", "sigma"),
+    ),
+    "photonic_stride_accuracy": ("accuracy", ("pair", "stride", "model", "split")),
+}
 
 
 def merge(sweep_dirs: list[Path]) -> dict:
@@ -66,17 +75,17 @@ def merge(sweep_dirs: list[Path]) -> dict:
                 duplicates.append(entry["run_id"])
             completed[entry["run_id"]] = sweep_dir / entry["metrics_path"]
 
+    metric, keys = _METRIC_AND_KEYS[snapshot["experiment"]]
     records, non_finite = [], []
     for run_id, metrics_path in sorted(completed.items()):
         for record in json.loads(metrics_path.read_text())["records"]:
-            if not math.isfinite(record["test_accuracy"]):
+            if not math.isfinite(record[metric]):
                 non_finite.append(run_id)
             records.append({**record, "run_id": run_id})
 
     missing = sorted(planned - set(completed))
     unplanned = sorted(set(completed) - planned)
     complete = not (missing or unplanned or duplicates or non_finite)
-    keys = ("pair", "model", "size", "parameters", "sigma")
     return {
         "experiment": snapshot["experiment"],
         "variant": snapshot["variant"],
@@ -89,7 +98,7 @@ def merge(sweep_dirs: list[Path]) -> dict:
         "not_completed": not_completed,
         "non_finite": non_finite,
         "shards": shards,
-        "summary": _summarize(records, keys, "test_accuracy"),
+        "summary": _summarize(records, keys, metric),
         "records": records,
     }
 

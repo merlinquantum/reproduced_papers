@@ -1,0 +1,148 @@
+{
+  "scope": "MerLin adaptation (simulated photonic QCNN); not the paper's QCNNFS",
+  "tolerance_pp": 5.0,
+  "rows": [
+    {
+      "pair": "3-6",
+      "conv_stride_pool": "1-2",
+      "split": "test_subset",
+      "mean_pct": 92.65625,
+      "ci95_half_pct": 6.081215511002169,
+      "n": 5,
+      "values_pct": [
+        88.28125,
+        87.5,
+        97.65625,
+        97.65625,
+        92.1875
+      ]
+    },
+    {
+      "pair": "3-6",
+      "conv_stride_pool": "1-2",
+      "split": "test",
+      "mean_pct": 93.09959349593497,
+      "ci95_half_pct": 3.850566644148995,
+      "n": 5,
+      "values_pct": [
+        89.9390243902439,
+        89.58333333333334,
+        95.78252032520325,
+        94.41056910569105,
+        95.78252032520325
+      ]
+    },
+    {
+      "pair": "3-6",
+      "conv_stride_pool": "2-2",
+      "split": "test_subset",
+      "mean_pct": 96.875,
+      "ci95_half_pct": 2.743715728390884,
+      "n": 5,
+      "values_pct": [
+        98.4375,
+        94.53125,
+        97.65625,
+        99.21875,
+        94.53125
+      ]
+    },
+    {
+      "pair": "3-6",
+      "conv_stride_pool": "2-2",
+      "split": "test",
+      "mean_pct": 97.01219512195122,
+      "ci95_half_pct": 0.6025268628184169,
+      "n": 5,
+      "values_pct": [
+        96.59552845528455,
+        96.79878048780488,
+        97.5609756097561,
+        96.59552845528455,
+        97.51016260162602
+      ]
+    },
+    {
+      "pair": "6-9",
+      "conv_stride_pool": "1-2",
+      "split": "test_subset",
+      "mean_pct": 90.78125,
+      "ci95_half_pct": 3.9641707703229994,
+      "n": 5,
+      "values_pct": [
+        89.0625,
+        95.3125,
+        88.28125,
+        88.28125,
+        92.96875
+      ]
+    },
+    {
+      "pair": "6-9",
+      "conv_stride_pool": "1-2",
+      "split": "test",
+      "mean_pct": 92.089476359939,
+      "ci95_half_pct": 3.940269466910889,
+      "n": 5,
+      "values_pct": [
+        89.01881037112354,
+        95.62785968479919,
+        93.39095068632435,
+        88.45958312150482,
+        93.95017793594306
+      ]
+    },
+    {
+      "pair": "6-9",
+      "conv_stride_pool": "2-2",
+      "split": "test_subset",
+      "mean_pct": 95.625,
+      "ci95_half_pct": 5.06845322499124,
+      "n": 5,
+      "values_pct": [
+        99.21875,
+        96.875,
+        89.0625,
+        94.53125,
+        98.4375
+      ]
+    },
+    {
+      "pair": "6-9",
+      "conv_stride_pool": "2-2",
+      "split": "test",
+      "mean_pct": 95.89222165734623,
+      "ci95_half_pct": 1.5669696183111568,
+      "n": 5,
+      "values_pct": [
+        96.39044229791561,
+        96.5429588205389,
+        93.6451448906965,
+        96.28876461616676,
+        96.59379766141332
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "pair": "3-6",
+      "photonic_stride1_pct": 92.65625,
+      "phase3_exact_qcnnfs_1_2_pct": 96.09375,
+      "paper_1_2_pct": 89.84,
+      "difference_pp": -3.4375,
+      "preserved": true,
+      "photonic_stride2_pct": 96.875,
+      "best_photonic_conv_stride": 2
+    },
+    {
+      "pair": "6-9",
+      "photonic_stride1_pct": 90.78125,
+      "phase3_exact_qcnnfs_1_2_pct": 81.25,
+      "paper_1_2_pct": 88.28,
+      "difference_pp": 9.53125,
+      "preserved": true,
+      "photonic_stride2_pct": 95.625,
+      "best_photonic_conv_stride": 2
+    }
+  ]
+}
