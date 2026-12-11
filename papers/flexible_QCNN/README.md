@@ -176,6 +176,13 @@ python papers/flexible_QCNN/utils/report_photonic_stride.py --merged $D/merged_p
 `merge_shards.py` rebuilds the planned candidate list from the config and
 prints `COMPLETE SWEEP` only when the shards cover it exactly.
 
+Phase 5 comparison (reads the sweeps above; runs nothing new):
+
+```bash
+python papers/flexible_QCNN/utils/report_comparison.py --qcnnfs $D/<table3 original> \
+    --classical $D/<table3 classical> --photonic $D/merged_photonic_stride --out papers/flexible_QCNN/results
+```
+
 ## Configuration
 
 - `configs/defaults.json`: lightweight runnable default (Table III, one seed,
@@ -300,6 +307,37 @@ the 5-seed mean ± 95 % t-interval on the 128-image subsets:
   not depend on the task, unlike the paper's Table III ranking.
 - **Hardware model.** 2 photons, 8 modes, threshold detectors, two-click
   postselection with acceptance 0.30–0.92, analytic simulation, no losses.
+
+### Fair comparison with classical baselines — Phase 5
+
+The paper reports no baseline for Table III. The baselines planned before
+any run (linear CPNN, LeakyReLU CPNN, logistic regression, majority class)
+were trained under exactly the same data, splits, budget and selection rule.
+The decision rule was fixed before the comparison was computed: paired by
+seed, a win needs a 95 % interval excluding 0 and at least 1 pp. Full test
+pair, 5 seeds (`results/comparison.md`):
+
+| System | Params | 6/9 best stride | 3/6 best stride |
+|---|---|---|---|
+| Exact QCNNFS (= linear CPNN) | 6-12 | 97.9 (2,1) | 98.2 (1,1) |
+| QCNNFS at the paper's QAE precision (t = 2) | 6-12 | 50.3 | 49.9 |
+| LeakyReLU CPNN | 9-15 | 97.9 (2,1) | 98.6 (1,1) |
+| Logistic regression | 34 | 98.9 | 99.2 |
+| Photonic QCNN (MerLin, simulated) | 16 | 95.9 (conv s=2) | 97.0 (conv s=2) |
+| Majority class | 0 | 51.3 | 51.3 |
+
+- Exact QCNNFS ties a LeakyReLU CPNN of similar size in 4 of 6 stride
+  cells and loses in the other 2. It loses to logistic regression by
+  1-19 pp in 5 of 6 cells. At the paper's stated precision it is at chance.
+- The stride effect (C3) is real but belongs to the CPNN architecture: the
+  classical LeakyReLU CPNN shows the same ordering.
+- The photonic adaptation ties or loses to classical models of similar size,
+  loses to logistic regression by 2-7 pp, and is about 30× slower per run in
+  simulation (indicative timings, same CPU).
+- **No quantum or photonic accuracy advantage is supported.** The runtime
+  claim (C4) cannot be tested without fault-tolerant hardware with QRAM.
+
+![Phase 5 comparison](results/comparison.png)
 
 Table views of the figures: `results/table3_summary.csv`,
 `results/fig6_summary.csv`.
