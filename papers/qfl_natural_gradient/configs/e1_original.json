@@ -1,0 +1,7 @@
+{
+    "description": "E1: binary MNIST {2,5} (11379 train / 1924 test), 6 IID clients, 200 global steps, paper-style protocol with inferred circuit and learning rate",
+    "dataset": {
+        "name": "mnist_binary_2_5",
+        "classes": [2, 5]
+    }
+}

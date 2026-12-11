@@ -1,0 +1,11 @@
+{
+    "description": "MerLin photonic ADAPTATION (not the original reproduction) of E1: 8 modes, 4 photons, UNBUNCHED, exact full-QGT natural gradient, binary MNIST {2,5}",
+    "dataset": {"name": "mnist_binary_2_5", "classes": [2, 5]},
+    "model": {
+        "backend": "merlin",
+        "n_modes": 8,
+        "n_photons": 4,
+        "encoding_scale": 3.141592653589793
+    },
+    "natural_gradient": {"metric_scale": 1.0, "damping": 0.001, "metric_batch_size": 128}
+}

@@ -1,0 +1,264 @@
+{
+  "label": "extension, advantage evidence, simulated, E1 only",
+  "pooled_0_14": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "summary": {
+      "merlin/fqngd": {
+        "test_accuracy_mean": 96.25779625779624,
+        "test_accuracy_std": 0.4619643668043455,
+        "seeds_reaching_0.2": 15,
+        "median_updates_to_0.2": 25.0
+      },
+      "merlin/sgd": {
+        "test_accuracy_mean": 93.34372834372834,
+        "test_accuracy_std": 1.3592482854909018,
+        "seeds_reaching_0.2": 0,
+        "median_updates_to_0.2": null
+      },
+      "merlin/adagrad": {
+        "test_accuracy_mean": 95.60637560637562,
+        "test_accuracy_std": 0.546485926894222,
+        "seeds_reaching_0.2": 13,
+        "median_updates_to_0.2": 107.0
+      },
+      "merlin/adam": {
+        "test_accuracy_mean": 95.75190575190575,
+        "test_accuracy_std": 0.6119785830894702,
+        "seeds_reaching_0.2": 15,
+        "median_updates_to_0.2": 40.0
+      },
+      "classical/sgd": {
+        "test_accuracy_mean": 95.95287595287596,
+        "test_accuracy_std": 0.04333728626989932,
+        "seeds_reaching_0.2": 15,
+        "median_updates_to_0.2": 53.0
+      },
+      "classical/adagrad": {
+        "test_accuracy_mean": 95.89743589743588,
+        "test_accuracy_std": 0.053679602858036295,
+        "seeds_reaching_0.2": 15,
+        "median_updates_to_0.2": 42.0
+      },
+      "classical/adam": {
+        "test_accuracy_mean": 96.84684684684684,
+        "test_accuracy_std": 0.4597312933448348,
+        "seeds_reaching_0.2": 15,
+        "median_updates_to_0.2": 21.0
+      }
+    },
+    "fqngd_vs": {
+      "merlin/sgd": {
+        "accuracy": {
+          "n": 15,
+          "mean_diff": 2.914067914067914,
+          "std_diff": 1.5063118010386194,
+          "paired_t_p": 2.9115394851973764e-06,
+          "wilcoxon_p": 0.0001220703125,
+          "supported": true
+        },
+        "convergence": {
+          "evaluable": false,
+          "fqngd_seeds_reaching": 15,
+          "baseline_seeds_reaching": 0,
+          "supported": true
+        }
+      },
+      "merlin/adagrad": {
+        "accuracy": {
+          "n": 15,
+          "mean_diff": 0.6514206514206496,
+          "std_diff": 0.6520943462825322,
+          "paired_t_p": 0.0017026422514928464,
+          "wilcoxon_p": 0.005367054968450905,
+          "supported": true
+        },
+        "convergence": {
+          "evaluable": false,
+          "fqngd_seeds_reaching": 15,
+          "baseline_seeds_reaching": 13,
+          "supported": false
+        }
+      },
+      "merlin/adam": {
+        "accuracy": {
+          "n": 15,
+          "mean_diff": 0.5058905058905054,
+          "std_diff": 0.47370538739110885,
+          "paired_t_p": 0.0010084725377741241,
+          "wilcoxon_p": 0.00376522217388881,
+          "supported": true
+        },
+        "convergence": {
+          "n": 15,
+          "mean_diff": -13.6,
+          "std_diff": 10.154520457130692,
+          "paired_t_p": 0.00013779792050296058,
+          "wilcoxon_p": 0.0013230752014215497,
+          "supported": true
+        }
+      },
+      "classical/adam": {
+        "accuracy": {
+          "n": 15,
+          "mean_diff": -0.5890505890505912,
+          "std_diff": 0.5869357611671261,
+          "paired_t_p": 0.0016434756274202632,
+          "wilcoxon_p": 0.004120508671038675,
+          "supported": false
+        },
+        "convergence": {
+          "n": 15,
+          "mean_diff": 4.866666666666666,
+          "std_diff": 10.453069724567355,
+          "paired_t_p": 0.09292242630130196,
+          "wilcoxon_p": 0.06827092810560811,
+          "supported": false
+        }
+      }
+    }
+  },
+  "replication_5_14": {
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "summary": {
+      "merlin/fqngd": {
+        "test_accuracy_mean": 96.23180873180874,
+        "test_accuracy_std": 0.4802812292317795,
+        "seeds_reaching_0.2": 10,
+        "median_updates_to_0.2": 25.5
+      },
+      "merlin/sgd": {
+        "test_accuracy_mean": 93.25363825363824,
+        "test_accuracy_std": 1.1049504342185217,
+        "seeds_reaching_0.2": 0,
+        "median_updates_to_0.2": null
+      },
+      "merlin/adagrad": {
+        "test_accuracy_mean": 95.6081081081081,
+        "test_accuracy_std": 0.48956587494611153,
+        "seeds_reaching_0.2": 8,
+        "median_updates_to_0.2": 110.0
+      },
+      "merlin/adam": {
+        "test_accuracy_mean": 95.74324324324326,
+        "test_accuracy_std": 0.6571870301532506,
+        "seeds_reaching_0.2": 10,
+        "median_updates_to_0.2": 38.5
+      },
+      "classical/sgd": {
+        "test_accuracy_mean": 95.94594594594594,
+        "test_accuracy_std": 0.04243745223117401,
+        "seeds_reaching_0.2": 10,
+        "median_updates_to_0.2": 52.5
+      },
+      "classical/adagrad": {
+        "test_accuracy_mean": 95.89916839916839,
+        "test_accuracy_std": 0.06222551973689398,
+        "seeds_reaching_0.2": 10,
+        "median_updates_to_0.2": 42.0
+      },
+      "classical/adam": {
+        "test_accuracy_mean": 96.86070686070687,
+        "test_accuracy_std": 0.5550498623190481,
+        "seeds_reaching_0.2": 10,
+        "median_updates_to_0.2": 20.0
+      }
+    },
+    "fqngd_vs": {
+      "merlin/sgd": {
+        "accuracy": {
+          "n": 10,
+          "mean_diff": 2.9781704781704774,
+          "std_diff": 1.3406586041165307,
+          "paired_t_p": 6.154437557457981e-05,
+          "wilcoxon_p": 0.001953125,
+          "supported": true
+        },
+        "convergence": {
+          "evaluable": false,
+          "fqngd_seeds_reaching": 10,
+          "baseline_seeds_reaching": 0,
+          "supported": true
+        }
+      },
+      "merlin/adagrad": {
+        "accuracy": {
+          "n": 10,
+          "mean_diff": 0.6237006237006227,
+          "std_diff": 0.643129285976108,
+          "paired_t_p": 0.01342440044336363,
+          "wilcoxon_p": 0.02734375,
+          "supported": true
+        },
+        "convergence": {
+          "evaluable": false,
+          "fqngd_seeds_reaching": 10,
+          "baseline_seeds_reaching": 8,
+          "supported": false
+        }
+      },
+      "merlin/adam": {
+        "accuracy": {
+          "n": 10,
+          "mean_diff": 0.4885654885654887,
+          "std_diff": 0.5244646459734448,
+          "paired_t_p": 0.016331433367252,
+          "wilcoxon_p": 0.01953125,
+          "supported": false
+        },
+        "convergence": {
+          "n": 10,
+          "mean_diff": -12.8,
+          "std_diff": 8.929352346801716,
+          "paired_t_p": 0.0014199882571103437,
+          "wilcoxon_p": 0.001953125,
+          "supported": true
+        }
+      },
+      "classical/adam": {
+        "accuracy": {
+          "n": 10,
+          "mean_diff": -0.6288981288981305,
+          "std_diff": 0.6585557910712895,
+          "paired_t_p": 0.014482449532022927,
+          "wilcoxon_p": 0.015625,
+          "supported": false
+        },
+        "convergence": {
+          "n": 10,
+          "mean_diff": 7.6,
+          "std_diff": 10.458383134011575,
+          "paired_t_p": 0.04715384590708784,
+          "wilcoxon_p": 0.037109375,
+          "supported": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "scope": "MerLin photonic ADAPTATION (8 modes, 4 photons, UNBUNCHED), simulator only, reduced scope (E1), preliminary (5 paired seeds)",
+  "optimizers": {
+    "sgd": {
+      "lr": 0.1,
+      "test_accuracy_percent": {
+        "mean": 93.52390852390852,
+        "std": 1.9127242831788946
+      },
+      "train_cost_final": {
+        "mean": 0.23682383779649108,
+        "std": 0.033194629562180764
+      },
+      "steps_to_cost_target": {
+        "0.05": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.1": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.2": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.3": {
+          "reached": 5,
+          "median_steps_of_reached": 71.0
+        }
+      },
+      "resources": {
+        "bytes_per_round": 5376,
+        "clients": 6,
+        "gradient_circuits_per_client_step": 224,
+        "metric_circuits_per_client_step": 0,
+        "parameters": 112
+      },
+      "paper_test_accuracy_percent": 98.48,
+      "gap_to_paper_points": 4.956091476091487
+    },
+    "adagrad": {
+      "lr": 0.1,
+      "test_accuracy_percent": {
+        "mean": 95.60291060291061,
+        "std": 0.7113180364708109
+      },
+      "train_cost_final": {
+        "mean": 0.17668272971258991,
+        "std": 0.006059058320419823
+      },
+      "steps_to_cost_target": {
+        "0.05": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.1": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.2": {
+          "reached": 5,
+          "median_steps_of_reached": 93.0
+        },
+        "0.3": {
+          "reached": 5,
+          "median_steps_of_reached": 9.0
+        }
+      },
+      "resources": {
+        "bytes_per_round": 5376,
+        "clients": 6,
+        "gradient_circuits_per_client_step": 224,
+        "metric_circuits_per_client_step": 0,
+        "parameters": 112
+      },
+      "paper_test_accuracy_percent": 98.81,
+      "gap_to_paper_points": 3.2070893970893906
+    },
+    "adam": {
+      "lr": 0.1,
+      "test_accuracy_percent": {
+        "mean": 95.76923076923077,
+        "std": 0.5817956473578267
+      },
+      "train_cost_final": {
+        "mean": 0.14983753601825262,
+        "std": 0.006158418184738027
+      },
+      "steps_to_cost_target": {
+        "0.05": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.1": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.2": {
+          "reached": 5,
+          "median_steps_of_reached": 40.0
+        },
+        "0.3": {
+          "reached": 5,
+          "median_steps_of_reached": 9.0
+        }
+      },
+      "resources": {
+        "bytes_per_round": 5376,
+        "clients": 6,
+        "gradient_circuits_per_client_step": 224,
+        "metric_circuits_per_client_step": 0,
+        "parameters": 112
+      },
+      "paper_test_accuracy_percent": 98.87,
+      "gap_to_paper_points": 3.100769230769231
+    },
+    "fqngd": {
+      "lr": 0.3,
+      "test_accuracy_percent": {
+        "mean": 96.30977130977132,
+        "std": 0.47208685354950475
+      },
+      "train_cost_final": {
+        "mean": 0.13656491515904884,
+        "std": 0.0036194470067298368
+      },
+      "steps_to_cost_target": {
+        "0.05": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.1": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.2": {
+          "reached": 5,
+          "median_steps_of_reached": 25.0
+        },
+        "0.3": {
+          "reached": 5,
+          "median_steps_of_reached": 5.0
+        }
+      },
+      "resources": {
+        "bytes_per_round": 5376,
+        "clients": 6,
+        "gradient_circuits_per_client_step": 224,
+        "metric_circuits_per_client_step": null,
+        "parameters": 112
+      },
+      "paper_test_accuracy_percent": 99.32,
+      "gap_to_paper_points": 3.010228690228672
+    }
+  },
+  "paired_vs_fqngd": {
+    "sgd": {
+      "mean_diff_points_fqngd_minus_baseline": 2.785862785862787,
+      "std_diff": 1.9663474890271853,
+      "paired_t_p": 0.033922928303604834,
+      "wilcoxon_p_exact_n5": 0.125,
+      "n_pairs": 5,
+      "fqngd_wins": 4
+    },
+    "adagrad": {
+      "mean_diff_points_fqngd_minus_baseline": 0.7068607068607037,
+      "std_diff": 0.7428978741936508,
+      "paired_t_p": 0.10047896009960565,
+      "wilcoxon_p_exact_n5": 0.125,
+      "n_pairs": 5,
+      "fqngd_wins": 4
+    },
+    "adam": {
+      "mean_diff_points_fqngd_minus_baseline": 0.5405405405405389,
+      "std_diff": 0.4052721141292679,
+      "paired_t_p": 0.040642088720497856,
+      "wilcoxon_p_exact_n5": 0.0625,
+      "n_pairs": 5,
+      "fqngd_wins": 5
+    }
+  }
+}

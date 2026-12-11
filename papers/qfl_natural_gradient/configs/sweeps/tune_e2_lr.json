@@ -1,0 +1,66 @@
+{
+  "sweep_id": "tune_e2_lr",
+  "purpose": "Equal-budget learning-rate tuning of fqngd, sgd, adagrad, adam on mnist_ternary_1_3_7 (validation selection)",
+  "fixed": {
+    "dtype": "float32",
+    "dataset.validation_fraction": 0.1,
+    "dataset.max_train_samples": null,
+    "dataset.max_test_samples": null,
+    "federated.num_clients": 6,
+    "training.steps": 200,
+    "training.eval_every": 20,
+    "dataset.classes": [
+      1,
+      3,
+      7
+    ],
+    "dataset.name": "mnist_ternary_1_3_7"
+  },
+  "grid": {
+    "training.optimizer": [
+      "fqngd",
+      "sgd",
+      "adagrad",
+      "adam"
+    ],
+    "training.lr": [
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0
+    ]
+  },
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "workers": 3,
+  "max_attempts": 2,
+  "report_metrics": [
+    "final.validation.accuracy",
+    "final.validation.cost",
+    "final.train.accuracy",
+    "final.train.cost",
+    "final.test.accuracy",
+    "final.test.cost"
+  ],
+  "selection": {
+    "metric": "final.validation.accuracy",
+    "direction": "maximize",
+    "tie_tolerance": 0.002,
+    "tie_breaker": {
+      "metric": "final.validation.cost",
+      "direction": "minimize"
+    },
+    "group_by": [
+      "optimizer"
+    ],
+    "candidate_axis": "lr",
+    "note": "Selection uses validation only; test metrics are reported for sensitivity and never used for selection."
+  }
+}

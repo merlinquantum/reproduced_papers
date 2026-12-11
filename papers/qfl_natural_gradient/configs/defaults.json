@@ -1,0 +1,55 @@
+{
+  "description": "E1 defaults: binary MNIST {2,5}, 6 IID clients, FQNGD, inferred protocol (arXiv:2209.00564v1)",
+  "seed": 42,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "dataset": {
+    "name": "mnist_binary_2_5",
+    "classes": [
+      2,
+      5
+    ],
+    "validation_fraction": 0.0,
+    "max_train_samples": null,
+    "max_test_samples": null,
+    "batch_size": 256,
+    "reduction": {
+      "method": "pca",
+      "num_features": 8
+    }
+  },
+  "model": {
+    "num_qubits": 8,
+    "num_layers": 4,
+    "readout_scale": 3.0,
+    "init": "uniform_2pi",
+    "init_scale": 0.1,
+    "backend": "gate"
+  },
+  "federated": {
+    "num_clients": 6,
+    "partition": "iid",
+    "local_batch_size": null
+  },
+  "training": {
+    "optimizer": "fqngd",
+    "lr": 0.05,
+    "steps": 200,
+    "eval_every": 10,
+    "cost_targets": [
+      0.3,
+      0.2,
+      0.1,
+      0.05
+    ]
+  },
+  "natural_gradient": {
+    "metric_scale": 0.25,
+    "damping": 0.001
+  },
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "sweep_id": "merlin_tune_e1_lr",
+  "purpose": "MerLin adaptation (8 modes, 4 photons, UNBUNCHED): equal-budget learning-rate tuning of fqngd, sgd, adagrad, adam on binary {2,5} (validation selection)",
+  "fixed": {
+    "dtype": "float64",
+    "dataset.validation_fraction": 0.1,
+    "dataset.max_train_samples": null,
+    "dataset.max_test_samples": null,
+    "federated.num_clients": 6,
+    "training.steps": 200,
+    "training.eval_every": 20,
+    "dataset.classes": [
+      2,
+      5
+    ],
+    "dataset.name": "mnist_binary_2_5",
+    "model.backend": "merlin",
+    "model.n_modes": 8,
+    "model.n_photons": 4,
+    "model.encoding_scale": 3.141592653589793,
+    "natural_gradient.metric_scale": 1.0,
+    "natural_gradient.damping": 0.001,
+    "natural_gradient.metric_batch_size": 128
+  },
+  "grid": {
+    "training.optimizer": [
+      "fqngd",
+      "sgd",
+      "adagrad",
+      "adam"
+    ],
+    "training.lr": [
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0
+    ]
+  },
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "workers": 4,
+  "max_attempts": 2,
+  "report_metrics": [
+    "final.validation.accuracy",
+    "final.validation.cost",
+    "final.train.accuracy",
+    "final.train.cost",
+    "final.test.accuracy",
+    "final.test.cost"
+  ],
+  "selection": {
+    "metric": "final.validation.accuracy",
+    "direction": "maximize",
+    "tie_tolerance": 0.002,
+    "tie_breaker": {
+      "metric": "final.validation.cost",
+      "direction": "minimize"
+    },
+    "group_by": [
+      "optimizer"
+    ],
+    "candidate_axis": "lr",
+    "note": "Selection uses validation only; test metrics are reported for sensitivity and never used for selection."
+  }
+}
