@@ -15,9 +15,7 @@ Phase 4 MerLin adaptation (LOG.md, "Phase 4 Adaptation Plan"):
 
 * ``photonic_stride_accuracy`` (variant ``merlin``): the photonic QCNN of
   ``lib/photonic_qcnn.py`` on the Table III task at conv strides 1 and 2.
-* ``noise_size_scaling`` (variants ``merlin`` and ``classical``): accuracy of
-  a size ladder of photonic QCNNs or classical CNNs under fresh Gaussian pixel
-  noise, to find the smallest model reaching the target accuracy per sigma.
+
   ``sweep.shard`` ("i/n") runs every n-th planned candidate so shards can run
   in parallel; ``utils/merge_shards.py`` recombines them.
 
@@ -55,10 +53,8 @@ from .experiment_logging import (
     write_json,
 )
 from .models import (
-    ChannelConvPoolNet,
     ConvConvNet,
     ConvPoolNet,
-    GaussianPixelNoise,
     LogisticRegression,
     count_parameters,
     evaluate,
@@ -88,7 +84,6 @@ EXPERIMENTS = (
     "fig6_cpnn_vs_ccnn",
     "resource_audit",
     "photonic_stride_accuracy",
-    "noise_size_scaling",
 )
 # Table III of arXiv 2412.00645 v1: accuracy (%) on 128 MNIST test images.
 PAPER_TABLE3 = {
@@ -141,13 +136,11 @@ def _pair_cfg(cfg: dict, pair) -> dict:
     return pair_cfg
 
 
-def _load_pair(
-    cfg: dict, pair, seed: int, device, splits, normalize: bool = True
-) -> dict:
+def _load_pair(cfg: dict, pair, seed: int, device, splits) -> dict:
     pair_cfg = _pair_cfg(cfg, pair)
     data = {}
     for split in splits:
-        x, y = load_split(pair_cfg, split, seed, normalize=normalize)
+        x, y = load_split(pair_cfg, split, seed)
         data[split] = (x.to(device), y.to(device))
     return data
 
@@ -205,7 +198,6 @@ SWEEP_EXPERIMENTS = (
     "table3_stride_accuracy",
     "fig6_cpnn_vs_ccnn",
     "photonic_stride_accuracy",
-    "noise_size_scaling",
 )
 
 
@@ -283,41 +275,9 @@ def expand_candidates(cfg: dict) -> list[dict]:
                             "stride": list(stride),
                         }
                     )
-    elif experiment == "noise_size_scaling":
-        variant = _require(cfg, "variant")
-        sizes = _noise_scaling_sizes(cfg, variant)
-        for pair in pairs:
-            for sigma in _require(cfg, "noise.sigmas"):
-                for seed in seeds:
-                    for size in sizes:
-                        candidates.append(
-                            {"pair": list(pair), "seed": seed, "sigma": sigma, **size}
-                        )
     else:
         raise ValueError(f"{experiment!r} is not a sweep experiment")
     return candidates
-
-
-def _noise_scaling_sizes(cfg: dict, variant: str) -> list[dict]:
-    """The model-size ladder of one noise_size_scaling variant, in config order."""
-    if variant == "merlin":
-        return [
-            {"model": "photonic_qcnn", "kernel": kernel, "pool": pool}
-            for pool in _require(cfg, "model.pool_sizes")
-            for kernel in _require(cfg, "model.kernel_sizes")
-        ]
-    if variant == "classical":
-        sizes = [
-            {"model": "cnn", "kernel": kernel, "channels": channels}
-            for kernel in _require(cfg, "model.kernel_sizes")
-            for channels in _require(cfg, "model.channels")
-        ]
-        if _require(cfg, "model.include_logistic"):
-            sizes.append({"model": "logistic"})
-        return sizes
-    raise ValueError(
-        f"noise_size_scaling variant must be merlin or classical, got {variant!r}"
-    )
 
 
 def shard_candidates(candidates: list[dict], shard: str | None) -> list[dict]:
@@ -350,11 +310,6 @@ def candidate_run_id(candidate: dict) -> str:
         parts.append(f"stride{_stride_key(candidate['stride'])}")
     if "activation" in candidate:
         parts.append(f"act-{candidate['activation']}")
-    for key, prefix in (("kernel", "k"), ("pool", "p"), ("channels", "c")):
-        if key in candidate:
-            parts.append(f"{prefix}{candidate[key]}")
-    if "sigma" in candidate:
-        parts.append(f"sigma{candidate['sigma']:g}")
     return "_".join(parts)
 
 
@@ -723,136 +678,6 @@ def run_photonic_stride_candidate(
     }
 
 
-def _noise_seed(kind: str, pair, sigma: float, seed: int) -> int:
-    # Shared across model sizes for one (pair, sigma, seed): every size sees the
-    # same noise stream, so the size comparison is paired. crc32 is stable
-    # across processes, unlike Python's salted hash().
-    return zlib.crc32(f"{kind}|{_pair_key(pair)}|{sigma:g}|{seed}".encode())
-
-
-def run_noise_scaling_candidate(
-    cfg: dict, candidate: dict, status: dict, run_dir: Path, on_epoch=None
-) -> dict:
-    """Train one model of the size ladder under fresh pixel noise (Phase 4, P2).
-
-    Images are loaded on the [0, 1] pixel scale; ``GaussianPixelNoise`` adds a
-    new noise draw at every forward pass (training, validation, test) and then
-    Frobenius-normalises. The test noise stream is reseeded to a value shared
-    by all sizes for the same (pair, sigma, seed).
-    """
-    dtype = cfg["dtype"].torch
-    device = torch.device(cfg["device"])
-    pair, seed, sigma = candidate["pair"], candidate["seed"], candidate["sigma"]
-    model_name = candidate["model"]
-    image_side = _require(cfg, "dataset.image_size")
-    epochs = _require(cfg, "training.epochs")
-    batch_size = _require(cfg, "training.batch_size")
-    learning_rates = _learning_rates(cfg)
-    splits = ["train", "val", "test"]
-    status["dataset"] = _dataset_status(cfg, splits)
-    status["dataset"]["noise"] = (
-        f"fresh N(0, sigma^2) per pixel per forward pass on the [0, 1] scale, "
-        f"before Frobenius normalisation; sigma={sigma:g}"
-    )
-
-    data = _load_pair(cfg, pair, seed, device, splits, normalize=False)
-    data = {split: (x.to(dtype), y) for split, (x, y) in data.items()}
-    logger.info(
-        "DATASET_READY | pair=%s | seed=%d | sigma=%g | train=%d | val=%d | test=%d",
-        _pair_key(pair),
-        seed,
-        sigma,
-        *(data[s][0].shape[0] for s in splits),
-    )
-
-    if model_name == "photonic_qcnn":
-        kernel, pool = candidate["kernel"], candidate["pool"]
-        stride = _require(cfg, "model.conv_stride")
-
-        def core():
-            return PhotonicQCNN(image_side, kernel, stride, pool, 2)
-
-        size_label = f"k={kernel} | p={pool}"
-    elif model_name == "cnn":
-        kernel, channels = candidate["kernel"], candidate["channels"]
-        activation = _require(cfg, "model.activation")
-
-        def core():
-            return ChannelConvPoolNet(image_side, kernel, channels, 2, activation).to(
-                dtype
-            )
-
-        size_label = f"k={kernel} | c={channels}"
-    elif model_name == "logistic":
-
-        def core():
-            return LogisticRegression(image_side, 2).to(dtype)
-
-        size_label = "logistic"
-    else:
-        raise ValueError(f"Unknown noise_size_scaling model {model_name!r}")
-
-    train_noise_seed = _noise_seed("train", pair, sigma, seed)
-
-    def build():
-        return GaussianPixelNoise(core(), sigma, train_noise_seed).to(device)
-
-    tag = (
-        f"model={model_name} | {size_label} | pair={_pair_key(pair)} | "
-        f"sigma={sigma:g} | seed={seed}"
-    )
-    logger.info(
-        "TRAINING_STARTED | %s | epochs=%d | optimizer=adam | lrs=%s",
-        tag,
-        epochs,
-        learning_rates,
-    )
-    best, lr_candidates = train_with_lr_selection(
-        build,
-        data["train"],
-        data["val"],
-        learning_rates,
-        epochs,
-        batch_size,
-        seed,
-        tag,
-        on_epoch,
-    )
-    logger.info("EVALUATION_STARTED | %s | split=test", tag)
-    best.model.reseed(_noise_seed("test", pair, sigma, seed))
-    test_loss, test_accuracy = evaluate(best.model, *data["test"])
-    record = {
-        "pair": _pair_key(pair),
-        "model": model_name,
-        "size": size_label.replace(" | ", ","),
-        "kernel": candidate.get("kernel", "n/a"),
-        "pool": candidate.get("pool", "n/a"),
-        "channels": candidate.get("channels", "n/a"),
-        "sigma": sigma,
-        "seed": seed,
-        "split": "test",
-        "parameters": count_parameters(best.model),
-        "selected_lr": best.learning_rate,
-        "final_val_accuracy": best.val_accuracy[-1],
-        "test_loss": test_loss,
-        "test_accuracy": test_accuracy,
-    }
-    hardware = None
-    if model_name == "photonic_qcnn":
-        record["mean_acceptance"] = best.model.model.last_acceptance
-        hardware = _photonic_hardware_record(best.model.model)
-    records: list[dict] = []
-    _log_evaluation(records, **record)
-    return {
-        "experiment": "noise_size_scaling",
-        "candidate": candidate,
-        "selected_lr": best.learning_rate,
-        "lr_candidates": lr_candidates,
-        "hardware": hardware,
-        "records": records,
-    }
-
-
 def _write_csv(path: Path, header: list[str], rows: list[list]) -> None:
     with path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
@@ -896,10 +721,6 @@ def aggregate_sweep(cfg: dict, candidate_metrics: list[dict], sweep_dir: Path) -
         summary["summary"] = _summarize(
             records, ("pair", "stride", "model", "split"), "accuracy"
         ) + _summarize(records, ("pair", "stride", "model", "split"), "mean_acceptance")
-    elif experiment == "noise_size_scaling":
-        summary["shard"] = cfg.get("sweep", {}).get("shard")
-        keys = ("pair", "model", "size", "parameters", "sigma")
-        summary["summary"] = _summarize(records, keys, "test_accuracy")
     else:
         loss_rows = [
             row for metrics in candidate_metrics for row in metrics["loss_rows"]
@@ -1171,7 +992,6 @@ _CANDIDATE_RUNNERS = {
     "table3_stride_accuracy": run_table3_candidate,
     "fig6_cpnn_vs_ccnn": run_fig6_candidate,
     "photonic_stride_accuracy": run_photonic_stride_candidate,
-    "noise_size_scaling": run_noise_scaling_candidate,
 }
 
 
@@ -1202,12 +1022,6 @@ _SELECTION = {
         "checkpoint": "final_epoch",
     },
     "photonic_stride_accuracy": {
-        "name": "val_accuracy_over_lr_grid",
-        "direction": "maximize",
-        "split": "val",
-        "checkpoint": "final_epoch",
-    },
-    "noise_size_scaling": {
         "name": "val_accuracy_over_lr_grid",
         "direction": "maximize",
         "split": "val",

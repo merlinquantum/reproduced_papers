@@ -1,7 +1,7 @@
 """Merge the shards of one sharded sweep and check coverage against the plan.
 
-Every shard of a ``noise_size_scaling`` or ``photonic_stride_accuracy`` sweep is launched from the same config
-with a different ``--shard i/n``. This script rebuilds the full planned
+Every shard of a ``photonic_stride_accuracy`` sweep is launched from the same
+config with a different ``--shard i/n``. This script rebuilds the full planned
 candidate list from the first shard's ``config_snapshot.json`` (shard removed),
 reads every shard's ``sweep_status.json`` and candidate ``metrics.json``, and
 declares ``COMPLETE SWEEP`` only when the completed run IDs equal the planned
@@ -12,7 +12,7 @@ Usage (from the repository root)::
 
     python papers/flexible_QCNN/utils/merge_shards.py \
         --sweeps papers/flexible_QCNN/outdir/run_A papers/flexible_QCNN/outdir/run_B ... \
-        --out papers/flexible_QCNN/outdir/merged_noise_merlin
+        --out papers/flexible_QCNN/outdir/merged_photonic_stride
 """
 
 from __future__ import annotations
@@ -34,10 +34,6 @@ from lib.runner import _summarize, candidate_run_id, expand_candidates  # noqa: 
 
 # Metric checked for finiteness and summarised, and the grouping keys, per experiment.
 _METRIC_AND_KEYS = {
-    "noise_size_scaling": (
-        "test_accuracy",
-        ("pair", "model", "size", "parameters", "sigma"),
-    ),
     "photonic_stride_accuracy": ("accuracy", ("pair", "stride", "model", "split")),
 }
 

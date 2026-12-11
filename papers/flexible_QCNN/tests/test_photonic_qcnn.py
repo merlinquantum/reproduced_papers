@@ -1,4 +1,4 @@
-"""Tests for the Phase 4 photonic QCNN adaptation and the noise-study plumbing."""
+"""Tests for the Phase 4 photonic QCNN adaptation and its sweep plumbing."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from pathlib import Path
 import pytest
 import torch
 from common import PROJECT_DIR, load_project_defaults
-from lib.models import ChannelConvPoolNet, GaussianPixelNoise, count_parameters
+from lib.models import count_parameters
 from lib.photonic_qcnn import (
     OneHotEncoder,
     PhotonicQCNN,
@@ -107,47 +107,16 @@ def test_dense_uses_unbunched_space_and_threshold_outcomes():
     assert all(sum(key) == 2 and max(key) == 1 for key in keys)
 
 
-def test_gaussian_pixel_noise_fresh_and_reproducible():
-    images = _random_images(4, 4)
-    model = GaussianPixelNoise(torch.nn.Identity(), sigma=0.3, seed=11)
-    first, second = model(images), model(images)
-    assert not torch.allclose(first, second)
-    model.reseed(11)
-    assert torch.allclose(model(images), first)
-    clean = GaussianPixelNoise(torch.nn.Identity(), sigma=0.0, seed=0)(images)
-    assert torch.allclose(clean.flatten(1).norm(dim=1), torch.ones(4))
-    assert count_parameters(model) == 0
-
-
-@pytest.mark.parametrize("kernel,per_channel", [(2, 23), (3, 28)])
-def test_classical_cnn_parameter_formula(kernel, per_channel):
-    for channels in (1, 4):
-        model = ChannelConvPoolNet(8, kernel, channels, 2, "leaky_relu")
-        assert count_parameters(model) == per_channel * channels + 2
-
-
-def test_noise_configs_expand_to_the_planned_grid_and_shards_partition_it():
-    merlin_cfg = _overlay("noise_size_scaling_merlin.json")
-    classical_cfg = _overlay("noise_size_scaling_classical.json")
-    n_cells = len(merlin_cfg["noise"]["sigmas"]) * 2 * 3
-    merlin_plan = expand_candidates(merlin_cfg)
-    classical_plan = expand_candidates(classical_cfg)
-    assert len(merlin_plan) == 10 * n_cells
-    assert len(classical_plan) == 13 * n_cells
-    for plan in (merlin_plan, classical_plan):
-        ids = [candidate_run_id(c) for c in plan]
-        assert len(set(ids)) == len(ids)
-        shards = [shard_candidates(plan, f"{i}/6") for i in range(6)]
-        merged = sorted(candidate_run_id(c) for shard in shards for c in shard)
-        assert merged == sorted(ids)
-    with pytest.raises(ValueError):
-        shard_candidates(merlin_plan, "6/6")
-
-
-def test_photonic_stride_config_candidates():
+def test_photonic_stride_config_candidates_and_shards_partition_them():
     plan = expand_candidates(_overlay("photonic_stride_accuracy_merlin.json"))
     assert len(plan) == 20
     assert {tuple(c["stride"]) for c in plan} == {(1, 2), (2, 2)}
+    ids = [candidate_run_id(c) for c in plan]
+    assert len(set(ids)) == len(ids)
+    shards = [shard_candidates(plan, f"{i}/3") for i in range(3)]
+    assert sorted(candidate_run_id(c) for shard in shards for c in shard) == sorted(ids)
+    with pytest.raises(ValueError):
+        shard_candidates(plan, "3/3")
 
 
 @pytest.mark.skipif(
