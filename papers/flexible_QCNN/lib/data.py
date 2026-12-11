@@ -159,7 +159,9 @@ def _pair_selection(
     return indices, targets
 
 
-def load_split(cfg: dict, split: str, seed: int) -> tuple[torch.Tensor, torch.Tensor]:
+def load_split(
+    cfg: dict, split: str, seed: int, normalize: bool = True
+) -> tuple[torch.Tensor, torch.Tensor]:
     """Load one split of the 4x4 digit-pair task as tensors.
 
     Parameters
@@ -172,12 +174,18 @@ def load_split(cfg: dict, split: str, seed: int) -> tuple[torch.Tensor, torch.Te
         One of ``train``, ``val``, ``test`` or ``test_subset``.
     seed : int
         Seed for ``test_subset`` sampling. Ignored for the other splits.
+    normalize : bool
+        If True, divide each image by its Frobenius norm (Eq. 2). If False,
+        return pixels on the [0, 1] scale (resized values divided by 255), so
+        that pixel noise can be added before normalisation (Phase 4 noise
+        study). Default value is True.
 
     Returns
     -------
     tuple of torch.Tensor
-        Images ``(n, 1, M, M)`` with unit Frobenius norm, and integer targets
-        ``(n,)`` where 1 means ``classes[1]``.
+        Images ``(n, 1, M, M)``, unit Frobenius norm or [0, 1] pixels per
+        ``normalize``, and integer targets ``(n,)`` where 1 means
+        ``classes[1]``.
 
     Raises
     ------
@@ -231,7 +239,8 @@ def load_split(cfg: dict, split: str, seed: int) -> tuple[torch.Tensor, torch.Te
             np.random.default_rng(seed).choice(len(indices), size, replace=False)
         )
 
-    x = frobenius_normalize(resized[chosen])
+    selected = resized[chosen]
+    x = frobenius_normalize(selected) if normalize else selected / 255.0
     y = torch.as_tensor(targets[chosen])
     return x, y
 

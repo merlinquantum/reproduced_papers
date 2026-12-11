@@ -5,15 +5,15 @@
       "flags": ["--experiment"],
       "help": "Experiment to run (overrides the config)",
       "type": "str",
-      "choices": ["circuit_correctness", "table3_stride_accuracy", "fig6_cpnn_vs_ccnn", "resource_audit"],
+      "choices": ["circuit_correctness", "table3_stride_accuracy", "fig6_cpnn_vs_ccnn", "resource_audit", "photonic_stride_accuracy", "noise_size_scaling"],
       "default": null,
       "apply": {"kind": "config_path", "path": "experiment"}
     },
     {
       "flags": ["--variant"],
-      "help": "Experiment variant: original (QCNNFS) or classical (added baselines)",
+      "help": "Experiment variant: original (QCNNFS), classical (added baselines) or merlin (Phase 4 photonic adaptation)",
       "type": "str",
-      "choices": ["original", "classical"],
+      "choices": ["original", "classical", "merlin"],
       "default": null,
       "apply": {"kind": "config_path", "path": "variant"}
     },
@@ -58,6 +58,13 @@
       "type": "int",
       "default": null,
       "apply": {"kind": "config_path", "path": "model.kernel_size"}
+    },
+    {
+      "flags": ["--shard"],
+      "help": "Run only shard 'i/n' of a sweep: every n-th planned candidate, starting at index i (Phase 4 noise_size_scaling)",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "sweep.shard"}
     }
   ]
 }

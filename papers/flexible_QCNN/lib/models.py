@@ -145,6 +145,96 @@ class ConvConvNet(nn.Module):
         return self.fc(features.flatten(1))
 
 
+class ChannelConvPoolNet(nn.Module):
+    """Multi-channel conv -> activation -> average pool -> FC (Phase 4 classical family).
+
+    The classical size ladder of the Phase 4 noise study: one convolution
+    with ``channels`` filters of ``kernel_size`` (stride 1, bias), the
+    activation, a 2x2 average pool with stride 2 (floor), and a linear layer
+    with bias. Parameters: ``c (k^2 + 1) + c q^2 K + K`` with ``q`` the pooled
+    side and ``K`` the number of classes.
+
+    Parameters
+    ----------
+    image_side : int
+        Input side M.
+    kernel_size : int
+        Convolution window k.
+    channels : int
+        Number of convolution filters c (the width knob).
+    num_classes : int
+        K, the number of outputs.
+    activation : str
+        ``"none"``, ``"relu"`` or ``"leaky_relu"``.
+    """
+
+    POOL = 2
+
+    def __init__(
+        self,
+        image_side: int,
+        kernel_size: int,
+        channels: int,
+        num_classes: int,
+        activation: str,
+    ):
+        super().__init__()
+        conv_side = output_side(image_side, kernel_size, 1)
+        pooled_side = output_side(conv_side, self.POOL, self.POOL)
+        self.conv = nn.Conv2d(1, channels, kernel_size, stride=1, bias=True)
+        self.activation = _activation(activation)
+        self.fc = nn.Linear(channels * pooled_side**2, num_classes, bias=True)
+
+    def forward(self, images: torch.Tensor) -> torch.Tensor:
+        features = self.activation(self.conv(images))
+        pooled = F.avg_pool2d(features, self.POOL, stride=self.POOL)
+        return self.fc(pooled.flatten(1))
+
+
+class GaussianPixelNoise(nn.Module):
+    """Add fresh Gaussian pixel noise on every forward pass, then normalise.
+
+    Wraps a classifier for the Phase 4 noise study. Every call draws a new
+    ``N(0, sigma^2)`` value per pixel from the wrapper's own generator (in
+    training and in evaluation), adds it to the [0, 1]-scale pixels, divides
+    each image by its Frobenius norm, and calls the wrapped model. So an image
+    seen twice is seen with two different noise draws. ``reseed`` fixes the
+    stream, for example before the test evaluation, so test numbers are
+    reproducible. The wrapper has no parameters.
+
+    Parameters
+    ----------
+    model : torch.nn.Module
+        Classifier taking ``(batch, 1, M, M)`` normalised images.
+    sigma : float
+        Noise standard deviation in [0, 1] pixel units.
+    seed : int
+        Initial seed of the noise generator.
+    """
+
+    def __init__(self, model: nn.Module, sigma: float, seed: int):
+        super().__init__()
+        if sigma < 0:
+            raise ValueError(f"sigma must be non-negative, got {sigma}")
+        self.model = model
+        self.sigma = float(sigma)
+        self.generator = torch.Generator()
+        self.reseed(seed)
+
+    def reseed(self, seed: int) -> None:
+        """Restart the noise stream from ``seed``."""
+        self.generator.manual_seed(int(seed))
+
+    def forward(self, images: torch.Tensor) -> torch.Tensor:
+        if self.sigma > 0:
+            noise = torch.randn(
+                images.shape, generator=self.generator, dtype=images.dtype
+            ).to(images.device)
+            images = images + self.sigma * noise
+        norms = images.flatten(1).norm(dim=1).clamp_min(1e-12)
+        return self.model(images / norms.view(-1, 1, 1, 1))
+
+
 class LogisticRegression(nn.Module):
     """Multinomial logistic regression on the flattened normalised pixels (B2)."""
 

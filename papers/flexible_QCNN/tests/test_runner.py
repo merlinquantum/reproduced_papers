@@ -105,3 +105,42 @@ def test_resource_audit_run(tmp_path):
 def test_circuit_correctness_run(tmp_path):
     metrics = _completed_run(_run(tmp_path, "--experiment", "circuit_correctness"))
     assert metrics["all_passed"], metrics["checks"]
+
+
+def test_photonic_stride_sweep_shard(tmp_path):
+    summary = _completed_sweep(
+        _run(
+            tmp_path,
+            "--config",
+            "configs/photonic_stride_accuracy_merlin.json",
+            "--epochs",
+            "1",
+            "--lr",
+            "0.01",
+            "--shard",
+            "0/10",
+        )
+    )
+    assert {r["model"] for r in summary["records"]} == {"photonic_qcnn"}
+    assert {r["split"] for r in summary["records"]} == {"test_subset", "test"}
+    assert summary["hardware"][0]["photons"] == 2
+
+
+def test_noise_scaling_reduced_sweep(tmp_path):
+    summary = _completed_sweep(
+        _run(
+            tmp_path,
+            "--config",
+            "configs/noise_size_scaling_reduced.json",
+            "--epochs",
+            "1",
+        )
+    )
+    records = summary["records"]
+    assert {(r["sigma"], r["parameters"]) for r in records} == {
+        (0.0, 16),
+        (0.0, 60),
+        (0.2, 16),
+        (0.2, 60),
+    }
+    assert all(0 < r["mean_acceptance"] <= 1 for r in records)
