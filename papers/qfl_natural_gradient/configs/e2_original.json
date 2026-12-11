@@ -1,0 +1,7 @@
+{
+    "description": "E2: ternary MNIST {1,3,7} (19138 train / 3173 test), 6 IID clients, 200 global steps, paper-style protocol with inferred circuit and learning rate",
+    "dataset": {
+        "name": "mnist_ternary_1_3_7",
+        "classes": [1, 3, 7]
+    }
+}

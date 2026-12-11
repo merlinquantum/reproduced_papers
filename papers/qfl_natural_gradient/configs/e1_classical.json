@@ -1,0 +1,4 @@
+{
+    "description": "Parameter-matched classical control (Phase 5): MLP 8-9-2 (101 parameters) on the same PCA-8 features, binary MNIST {2,5}, 6 IID clients; sgd/adagrad/adam only (not part of the paper)",
+    "model": {"backend": "classical", "hidden_units": 9, "readout_scale": 1.0, "init": "glorot", "init_scale": 1.0}
+}

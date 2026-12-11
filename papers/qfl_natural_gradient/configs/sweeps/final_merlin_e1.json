@@ -1,0 +1,59 @@
+{
+  "sweep_id": "final_merlin_e1",
+  "purpose": "Final comparison on mnist_binary_2_5 (merlin_e1): each optimizer at its validation-selected lr, 5 paired seeds",
+  "fixed": {
+    "dtype": "float64",
+    "dataset.name": "mnist_binary_2_5",
+    "dataset.classes": [
+      2,
+      5
+    ],
+    "dataset.validation_fraction": 0.0,
+    "dataset.max_train_samples": null,
+    "dataset.max_test_samples": null,
+    "federated.num_clients": 6,
+    "training.steps": 200,
+    "training.eval_every": 5,
+    "model.backend": "merlin",
+    "model.n_modes": 8,
+    "model.n_photons": 4,
+    "model.encoding_scale": 3.141592653589793,
+    "natural_gradient.metric_scale": 1.0,
+    "natural_gradient.damping": 0.001,
+    "natural_gradient.metric_batch_size": 128
+  },
+  "candidates": [
+    {
+      "training.optimizer": "fqngd",
+      "training.lr": 0.3
+    },
+    {
+      "training.optimizer": "sgd",
+      "training.lr": 0.1
+    },
+    {
+      "training.optimizer": "adagrad",
+      "training.lr": 0.1
+    },
+    {
+      "training.optimizer": "adam",
+      "training.lr": 0.1
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 4,
+  "max_attempts": 2,
+  "report_metrics": [
+    "final.test.accuracy",
+    "final.test.cost",
+    "final.train.accuracy",
+    "final.train.cost"
+  ],
+  "selection": null
+}

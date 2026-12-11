@@ -1,0 +1,183 @@
+{
+  "scope": "inferred-protocol, preliminary (5 paired seeds, one inferred circuit)",
+  "optimizers": {
+    "sgd": {
+      "lr": 1.0,
+      "test_accuracy_percent": {
+        "mean": 95.55625590923415,
+        "std": 0.28798718692872743
+      },
+      "train_cost_final": {
+        "mean": 0.2344810827882926,
+        "std": 0.01244272303762039
+      },
+      "steps_to_cost_target": {
+        "0.05": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.1": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.2": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.3": {
+          "reached": 5,
+          "median_steps_of_reached": 33.0
+        }
+      },
+      "resources": {
+        "bytes_per_round": 4608,
+        "clients": 6,
+        "gradient_circuits_per_client_step": 192,
+        "metric_circuits_per_client_step": 0,
+        "parameters": 96
+      },
+      "paper_test_accuracy_percent": 97.86,
+      "gap_to_paper_points": 2.3037440907658464
+    },
+    "adagrad": {
+      "lr": 0.3,
+      "test_accuracy_percent": {
+        "mean": 95.74535140245825,
+        "std": 0.21375133889458658
+      },
+      "train_cost_final": {
+        "mean": 0.23836564040007122,
+        "std": 0.011442568474389977
+      },
+      "steps_to_cost_target": {
+        "0.05": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.1": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.2": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.3": {
+          "reached": 5,
+          "median_steps_of_reached": 23.0
+        }
+      },
+      "resources": {
+        "bytes_per_round": 4608,
+        "clients": 6,
+        "gradient_circuits_per_client_step": 192,
+        "metric_circuits_per_client_step": 0,
+        "parameters": 96
+      },
+      "paper_test_accuracy_percent": 98.63,
+      "gap_to_paper_points": 2.884648597541741
+    },
+    "adam": {
+      "lr": 0.3,
+      "test_accuracy_percent": {
+        "mean": 95.80838323353294,
+        "std": 0.1929947796078762
+      },
+      "train_cost_final": {
+        "mean": 0.23294291201772976,
+        "std": 0.016268112647531457
+      },
+      "steps_to_cost_target": {
+        "0.05": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.1": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.2": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.3": {
+          "reached": 5,
+          "median_steps_of_reached": 23.0
+        }
+      },
+      "resources": {
+        "bytes_per_round": 4608,
+        "clients": 6,
+        "gradient_circuits_per_client_step": 192,
+        "metric_circuits_per_client_step": 0,
+        "parameters": 96
+      },
+      "paper_test_accuracy_percent": 98.71,
+      "gap_to_paper_points": 2.9016167664670576
+    },
+    "fqngd": {
+      "lr": 0.3,
+      "test_accuracy_percent": {
+        "mean": 95.50583044437441,
+        "std": 0.5219667415561137
+      },
+      "train_cost_final": {
+        "mean": 0.24434093691012318,
+        "std": 0.020759383825655404
+      },
+      "steps_to_cost_target": {
+        "0.05": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.1": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.2": {
+          "reached": 0,
+          "median_steps_of_reached": null
+        },
+        "0.3": {
+          "reached": 5,
+          "median_steps_of_reached": 39.0
+        }
+      },
+      "resources": {
+        "bytes_per_round": 4608,
+        "clients": 6,
+        "gradient_circuits_per_client_step": 192,
+        "metric_circuits_per_client_step": 12,
+        "parameters": 96
+      },
+      "paper_test_accuracy_percent": 99.12,
+      "gap_to_paper_points": 3.614169555625594
+    }
+  },
+  "paired_vs_fqngd": {
+    "sgd": {
+      "mean_diff_points_fqngd_minus_baseline": -0.05042546485975095,
+      "std_diff": 0.5569496303191879,
+      "paired_t_p": 0.8494447922226652,
+      "wilcoxon_p_exact_n5": 0.8125,
+      "n_pairs": 5,
+      "fqngd_wins": 3
+    },
+    "adagrad": {
+      "mean_diff_points_fqngd_minus_baseline": -0.23952095808382695,
+      "std_diff": 0.6914135059768767,
+      "paired_t_p": 0.48180323052043544,
+      "wilcoxon_p_exact_n5": 0.625,
+      "n_pairs": 5,
+      "fqngd_wins": 2
+    },
+    "adam": {
+      "mean_diff_points_fqngd_minus_baseline": -0.30255278915852557,
+      "std_diff": 0.6768955440864525,
+      "paired_t_p": 0.37413376375158297,
+      "wilcoxon_p_exact_n5": 0.5,
+      "n_pairs": 5,
+      "fqngd_wins": 2
+    }
+  }
+}

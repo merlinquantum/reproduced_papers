@@ -1,0 +1,40 @@
+{
+  "description": "FQNGD reproduction (arXiv:2209.00564v1): federated quantum natural gradient vs SGD, Adagrad, Adam",
+  "arguments": [
+    {
+      "flags": ["--optimizer"],
+      "help": "Server-side optimizer: fqngd, sgd, adagrad or adam",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.optimizer"}
+    },
+    {
+      "flags": ["--lr"],
+      "help": "Override learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.lr"}
+    },
+    {
+      "flags": ["--steps"],
+      "help": "Override number of global optimization steps",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.steps"}
+    },
+    {
+      "flags": ["--num-clients"],
+      "help": "Override number of federated clients (1 = centralized control)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "federated.num_clients"}
+    },
+    {
+      "flags": ["--validation-fraction"],
+      "help": "Fraction of the training pool held out for validation (used by lr tuning)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "dataset.validation_fraction"}
+    }
+  ]
+}

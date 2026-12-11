@@ -1,0 +1,46 @@
+{
+  "fqngd": {
+    "selected_lr": 0.3,
+    "tied_lrs": [
+      0.3
+    ],
+    "mean_validation_accuracy": 0.9599442702890979
+  },
+  "sgd": {
+    "selected_lr": 1.0,
+    "tied_lrs": [
+      1.0
+    ],
+    "mean_validation_accuracy": 0.9541971438523164
+  },
+  "adagrad": {
+    "selected_lr": 0.3,
+    "tied_lrs": [
+      0.3,
+      1.0
+    ],
+    "mean_validation_accuracy": 0.9594218042493905
+  },
+  "adam": {
+    "selected_lr": 0.3,
+    "tied_lrs": [
+      0.3,
+      1.0
+    ],
+    "mean_validation_accuracy": 0.9604667363288053
+  },
+  "_grid_edge_warnings": [],
+  "_source": [
+    "outdir/sweeps/tune_e2_lr/summary.json"
+  ],
+  "_pooled_lr_grid": [
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ]
+}

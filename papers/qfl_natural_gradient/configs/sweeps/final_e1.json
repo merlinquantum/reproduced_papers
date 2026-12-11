@@ -1,0 +1,52 @@
+{
+  "sweep_id": "final_e1",
+  "purpose": "Final comparison on mnist_binary_2_5: each optimizer at its validation-selected lr, 5 paired seeds",
+  "fixed": {
+    "dtype": "float32",
+    "dataset.name": "mnist_binary_2_5",
+    "dataset.classes": [
+      2,
+      5
+    ],
+    "dataset.validation_fraction": 0.0,
+    "dataset.max_train_samples": null,
+    "dataset.max_test_samples": null,
+    "federated.num_clients": 6,
+    "training.steps": 200,
+    "training.eval_every": 5
+  },
+  "candidates": [
+    {
+      "training.optimizer": "fqngd",
+      "training.lr": 0.1
+    },
+    {
+      "training.optimizer": "sgd",
+      "training.lr": 0.3
+    },
+    {
+      "training.optimizer": "adagrad",
+      "training.lr": 3.0
+    },
+    {
+      "training.optimizer": "adam",
+      "training.lr": 1.0
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 4,
+  "max_attempts": 2,
+  "report_metrics": [
+    "final.test.accuracy",
+    "final.test.cost",
+    "final.train.accuracy",
+    "final.train.cost"
+  ],
+  "selection": null
+}
