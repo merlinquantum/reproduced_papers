@@ -1,0 +1,45 @@
+{
+  "fqngd": {
+    "selected_lr": 0.3,
+    "tied_lrs": [
+      0.3
+    ],
+    "mean_validation_accuracy": 0.9736379613356766
+  },
+  "sgd": {
+    "selected_lr": 0.1,
+    "tied_lrs": [
+      0.1
+    ],
+    "mean_validation_accuracy": 0.9393673110720563
+  },
+  "adagrad": {
+    "selected_lr": 0.1,
+    "tied_lrs": [
+      0.1
+    ],
+    "mean_validation_accuracy": 0.9575278265963679
+  },
+  "adam": {
+    "selected_lr": 0.1,
+    "tied_lrs": [
+      0.03,
+      0.1,
+      0.3
+    ],
+    "mean_validation_accuracy": 0.963386057410662
+  },
+  "_grid_edge_warnings": [],
+  "_source": [
+    "outdir/sweeps/merlin_tune_e1_lr/summary.json"
+  ],
+  "_pooled_lr_grid": [
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+  ]
+}

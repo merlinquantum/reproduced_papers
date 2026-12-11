@@ -1,0 +1,8 @@
+{
+    "description": "Smoke run of the MerLin adaptation (NOT a result): 600 training samples, 3 steps, 3 clients",
+    "dataset": {"name": "mnist_binary_2_5", "classes": [2, 5], "max_train_samples": 600, "max_test_samples": 300},
+    "model": {"backend": "merlin", "n_modes": 8, "n_photons": 4, "encoding_scale": 3.141592653589793},
+    "federated": {"num_clients": 3},
+    "training": {"steps": 3, "eval_every": 1},
+    "natural_gradient": {"metric_scale": 1.0, "damping": 0.001, "metric_batch_size": 64}
+}

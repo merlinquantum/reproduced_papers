@@ -1,0 +1,9 @@
+{
+    "description": "Reduced smoke run (NOT a reproduction): 600 training samples, 5 global steps, 3 clients",
+    "dataset": {
+        "max_train_samples": 600,
+        "max_test_samples": 300
+    },
+    "federated": {"num_clients": 3},
+    "training": {"steps": 5, "eval_every": 1}
+}
