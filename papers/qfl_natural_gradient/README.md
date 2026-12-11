@@ -72,7 +72,8 @@ papers/qfl_natural_gradient/
 |-- utils/              # run_sweep.py, sweep_summary.py, make_final_plan.py,
 |                       # plot_final_comparison.py, compare_fair.py, feature_ceiling.py,
 |                       # merlin_api_check.py (reproduces the MerLin feedback items),
-|                       # extension_seeds.py (15-seed MerLin extension analysis)
+|                       # extension_seeds.py (15-seed MerLin extension analysis),
+|                       # export_per_seed.py (writes results/per_seed_e1.csv for the notebook)
 |-- tests/              # 29 tests: data, circuit, metric, MerLin QGT, classical control, CLI, smoke runs
 |-- results/            # curated figures, statistics, selections, full sweep tables (results/sweeps/)
 `-- outdir/             # raw runs and sweeps (disposable, git-ignored)
@@ -344,6 +345,10 @@ These settings apply to all 104 MerLin runs (84 tuning, 20 final).
 - **Scope of extra work:** the controls and the MerLin adaptation cover E1 only. The MerLin results are simulator-only, and E2 needs a trainable photonic readout. The classical control is one architecture at one capacity point.
 - **Wall-clock:** these are CPU simulation costs, not hardware latencies. One centralized run per optimizer overlapped a host sleep and was excluded from its timing mean only.
 - **Untested claims:** C4 (theory) and C5 (privacy).
+
+## Notebook
+
+`notebook.ipynb` walks through the claim, protocol, mathematics, four known-answer checks, a live reduced run (about 40 s on a CPU), the headline result, the fair-baseline comparison, controls, robustness and the photonic extension, and ends with a claim-level verdict. It runs from this folder with the repository environment and needs the MNIST archives in `data/qfl_natural_gradient/mnist/raw/` (see Data). The live cell trains on 1200 images for 60 updates and is **not** a reproduction; every headline number is loaded from durable records (`results/per_seed_e1.csv`, `statistics_e2.json`, `comparison_e1.json`, `extension_merlin_seeds.json`, `results/sweeps/*_summary.csv`). Regenerate the per-seed table with `python utils/export_per_seed.py` (it needs the raw `outdir/sweeps/`).
 
 ## Tests
 
