@@ -1,5 +1,8 @@
 {
   "description": "E3 (Fig. 7) MerLin adaptation: Standalone (no communication); alpha set by the sweep.",
+  "training": {
+    "rounds": 100
+  },
   "federated": {
     "method_label": "standalone",
     "scheme": "standalone"

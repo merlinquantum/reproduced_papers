@@ -4,6 +4,7 @@
     "pole_trainable": false
   },
   "training": {
+    "rounds": 100,
     "local_training": "angle_only"
   },
   "federated": {

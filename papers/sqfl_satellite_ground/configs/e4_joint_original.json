@@ -1,6 +1,7 @@
 {
   "description": "E4 (added ablation, C5): same sQNN and SC/SD, pole and angle trained jointly instead of pole-to-angle; alpha=100, 20 dB.",
   "training": {
+    "rounds": 100,
     "local_training": "joint"
   },
   "federated": {

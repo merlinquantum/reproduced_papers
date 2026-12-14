@@ -1,5 +1,8 @@
 {
   "description": "E2 (Fig. 5) MerLin adaptation: Proposed (SC/SD) at alpha=100, 20 dB.",
+  "training": {
+    "rounds": 100
+  },
   "federated": {
     "method_label": "proposed_sqfl",
     "scheme": "sc_sd"

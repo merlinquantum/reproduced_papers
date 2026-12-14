@@ -1,5 +1,8 @@
 {
   "description": "E3 (Fig. 7) MerLin pair-mixing variant: Standalone (no communication); alpha set by the sweep.",
+  "training": {
+    "rounds": 100
+  },
   "federated": {
     "method_label": "standalone",
     "scheme": "standalone"

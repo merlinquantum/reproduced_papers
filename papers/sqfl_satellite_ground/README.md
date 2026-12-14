@@ -93,6 +93,7 @@ pip install -r papers/sqfl_satellite_ground/requirements.txt
 
 # From the repository root
 python implementation.py --paper sqfl_satellite_ground --help
+# Default config: E2 Proposed for 2 rounds (seconds; pipeline check, not evidence)
 python implementation.py --paper sqfl_satellite_ground
 
 # One experiment (method config), e.g. E2 Proposed and Quantum FL
@@ -134,9 +135,11 @@ python papers/sqfl_satellite_ground/utils/collect_sweep_tables.py --sweeps-dir p
 
 Walkthrough notebook: start Jupyter from `papers/sqfl_satellite_ground` with
 the `.venv` kernel and run `notebook.ipynb` top to bottom (about 3 min on CPU).
-It runs the sanity checks and a 40-round live run that must equal the stored
-runs value for value. Every other number is recomputed from the stored sweeps in
-`outdir/sweeps/`, so these must be present. Headless execution:
+It runs the sanity checks, three 40-round live training runs and a photonic
+forward pass. Every other number is read from the committed files in
+`results/` (`phase5_comparison.json`, `paired_statistics.json`,
+`diag_power_split.json`, `sweep_tables.md` and the figures), so the notebook
+does not need the raw sweep directories. Headless execution:
 
 ```bash
 cd papers/sqfl_satellite_ground
@@ -145,9 +148,11 @@ JUPYTER_PATH=../../.venv/share/jupyter ../../.venv/bin/jupyter-execute --inplace
 
 ## Configuration
 
-- `configs/defaults.json`: E2 Proposed (alpha 100, 20 dB). Paper-stated values
-  (Adam, lr 0.01, 80 angle + 2 pole parameters, 100 rounds, 10 devices,
-  satellite constants) plus the Phase-1 choices, each with a `_comment_*` key.
+- `configs/defaults.json`: E2 Proposed (alpha 100, 20 dB) for 2 rounds, so a
+  bare run is a quick pipeline check. Paper-stated values (Adam, lr 0.01, 80
+  angle + 2 pole parameters, 10 devices, satellite constants) plus the Phase-1
+  choices, each with a `_comment_*` key. Every experiment config (`e1_*` to
+  `e4_*`) sets `training.rounds` to the paper's 100.
 - Experiment configs, one per experiment and method: `e1_*` (Fig. 4, SNR via
   `--snr-db`), `e2_*` (Fig. 5), `e3_*` (Fig. 7, alpha via `--alpha`, includes
   `e3_standalone_original`), `e4_joint_original` and `e4_angle_only_original`

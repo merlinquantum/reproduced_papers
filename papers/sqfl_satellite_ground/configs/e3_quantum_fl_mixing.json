@@ -1,5 +1,8 @@
 {
   "description": "E3 (Fig. 7) MerLin pair-mixing variant: Quantum FL, 20 dB; alpha set by the sweep.",
+  "training": {
+    "rounds": 100
+  },
   "federated": {
     "method_label": "quantum_fl",
     "scheme": "single_message"

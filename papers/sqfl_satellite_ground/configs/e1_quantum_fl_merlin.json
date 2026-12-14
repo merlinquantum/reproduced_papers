@@ -1,5 +1,8 @@
 {
   "description": "E1 (Fig. 4) MerLin adaptation: Quantum FL at alpha=100; SNR and threshold set by the sweep.",
+  "training": {
+    "rounds": 100
+  },
   "federated": {
     "method_label": "quantum_fl",
     "scheme": "single_message"

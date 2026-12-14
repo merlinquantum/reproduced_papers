@@ -1,5 +1,8 @@
 {
   "description": "E2 (Fig. 5): quantum fl original at alpha=100, 20 dB, 100 rounds.",
+  "training": {
+    "rounds": 100
+  },
   "federated": {
     "method_label": "quantum_fl",
     "scheme": "single_message"

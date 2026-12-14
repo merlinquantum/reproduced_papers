@@ -1,5 +1,5 @@
 {
-  "description": "E2 Proposed (SQFL) at alpha=100, 20 dB (paper Fig. 5). Paper-stated values: Adam lr 0.01, 80 angle + 2 pole parameters, satellite constants (Sec. IV-A), 100 rounds and 10 devices (Figs. 5-6). Every other value is a reproduction choice, documented in the README.",
+  "description": "Smoke default: E2 Proposed (SQFL) at alpha=100, 20 dB for 2 rounds, so a bare run finishes in seconds. The paper-setting experiments in configs/e*_*.json set training.rounds back to 100. Paper-stated values: Adam lr 0.01, 80 angle + 2 pole parameters, satellite constants (Sec. IV-A), 100 rounds and 10 devices (Figs. 5-6). Every other value is a reproduction choice, documented in the README.",
   "seed": 0,
   "dtype": "float32",
   "outdir": "outdir",
@@ -44,7 +44,8 @@
     "_comment_encoder_layout": "Pixel-to-qubit assignment (sqnn only). row: qubit q reads image row q (every result before 2026-12-09). column: torchquantum's 4x4_ryzxy stride, qubit q reads image column q. See the README, Encoder layout check."
   },
   "training": {
-    "rounds": 100,
+    "rounds": 2,
+    "_comment_rounds": "2 here (smoke). Every experiment config sets 100, the paper's schedule.",
     "local_epochs": 1,
     "_comment_local_epochs": "T_Local of Algorithm 1 in passes over the local data, per phase. Not stated; chosen from {1, 5} in Phase 3.",
     "lr": 0.01,

@@ -5,6 +5,7 @@
     "_comment": "Softmax regression 16 -> 4 (68 params), simplest classical control."
   },
   "training": {
+    "rounds": 100,
     "local_training": "joint"
   },
   "federated": {
