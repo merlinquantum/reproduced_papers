@@ -1,6 +1,6 @@
 """Diagnose the HMM baseline: best-of-10 Fig. 7 values under Baum-Welch caps.
 
-Phase 3 gap diagnosis (LOG.md). Every HMM run stores the train and test
+Phase 3 gap diagnosis. Every HMM run stores the train and test
 evaluation after every EM iteration in ``metrics.json``, so the value the
 baseline would have reached with a smaller iteration cap K is read from the
 history (a run that stopped earlier keeps its final value). No run is

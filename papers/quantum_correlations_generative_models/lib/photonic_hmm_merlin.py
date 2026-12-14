@@ -4,7 +4,7 @@ This is an **adaptation**, not the paper's model. It keeps the scientific
 role of the basis-enhanced 2-gram model of Fig. 6a (p12), a coherent quantum
 memory of dimension h whose hidden paths interfere with complex amplitudes
 and that emits one symbol per site by measuring an ancilla, in a form that
-linear optics can implement (LOG.md, Photonic Translation Assessment, M3).
+linear optics can implement (mapping M3 of the README's photonic section).
 
 Optical layout (modes 0..h-1 hidden, modes h..h+M-1 data):
 

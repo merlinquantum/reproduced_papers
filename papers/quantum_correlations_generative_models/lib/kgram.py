@@ -5,8 +5,8 @@
 0..k-1, so the first k - 1 sites use the lower-order tables. Each table is
 estimated by counting over every position of the training rows where that
 context length applies, with add-alpha smoothing. k = 1 is the i.i.d.
-marginal, k = 2 a first-order Markov chain (LOG.md, Phase 5 Comparison Plan,
-amendment 3).
+marginal, k = 2 a first-order Markov chain (control B5 of the Phase 5
+fair comparison).
 """
 
 from __future__ import annotations

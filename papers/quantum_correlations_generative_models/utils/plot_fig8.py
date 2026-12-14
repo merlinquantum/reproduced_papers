@@ -4,7 +4,7 @@ Reads ``summary.json`` of every passed sweep (a dataset present in several
 sweeps is taken from the last one passed) and draws, for Promoters and SPECT:
 the gap n x (best HMM train NLL - best basis-enhanced train NLL) in bits per
 sequence (dashed, this work), the 5-sigma Wilks threshold with the
-paper-inferred df = h^2 - 1 (solid; LOG.md R7), and the paper's gap and
+paper-inferred df = h^2 - 1 (solid), and the paper's gap and
 threshold read from Fig. 8 (open markers and dotted line). Above the solid
 line the null hypothesis "the basis-enhanced optimum reduces to an HMM" is
 rejected at 5 sigma.

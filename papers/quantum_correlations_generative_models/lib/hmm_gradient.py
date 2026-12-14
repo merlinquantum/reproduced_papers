@@ -3,8 +3,8 @@
 Same model class as the Baum-Welch HMM (``lib/hmm.py``), parameterised by
 softmax logits so it can be trained by the same minibatch protocol as the
 basis-enhanced model (batch 8, the paper's epochs, momentum 0.5). It
-separates the model class from the training algorithm (LOG.md, Fair Baseline
-Plan B2 and Phase 5 Comparison Plan).
+separates the model class from the training algorithm (control B2 of the Phase 5
+fair comparison).
 """
 
 from __future__ import annotations

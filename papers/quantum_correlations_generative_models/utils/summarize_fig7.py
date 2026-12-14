@@ -11,15 +11,15 @@ Per (dataset, model, h) cell over the 10 trials (seeds):
   test value is not selected on test;
 - ``min_test``: the lowest final test value over trials (the reading in which
   the test panel is itself a minimum over trials; selection on test, reported
-  only to reproduce the figure, LOG.md R5);
+  only to reproduce the figure);
 - mean, standard deviation and SEM over trials (Fig. 13, p23).
 
 Metrics are per-site NLL in bits, the KL to the split's empirical
-distribution, and the paper's plotted estimate NLL - log2(N)/n (R1, calibrated
+distribution, and the paper's plotted estimate NLL - log2(N)/n (calibrated
 in Phase 3; lib/metrics.py). Fig. 8 (p14): gap = n x (best HMM train value -
 best basis-enhanced train value) in bits per sequence, and the 5-sigma Wilks
 threshold with two df rules: the free-parameter difference planned before the
-sweep, and df = h^2 - 1, which reproduces the paper's solid curves (R7).
+sweep, and df = h^2 - 1, which reproduces the paper's solid curves.
 
 Phase 5 sweeps (``sweep_status.json`` with ``planned_runs``) are summarised
 per (dataset, config variant, model label, h, hyperparameters) at each run's
@@ -59,15 +59,15 @@ METRICS = (
     "paper_kl_estimate_bits_per_site",
 )
 SPLITS = ("train", "test")
-# Pre-declared in the E5 sweep plan (LOG.md): ties within 1e-6 bits go to the lowest seed.
+# Pre-declared in the E5 sweep plan: ties within 1e-6 bits go to the lowest seed.
 TIE_TOLERANCE_BITS = 1e-6
-# Phase 5 amendment (LOG.md): a basis-enhanced run whose unitarity error at the
+# Phase 5 amendment: a basis-enhanced run whose unitarity error at the
 # reported checkpoint exceeds this is INVALID (its likelihood is not normalised).
 UNITARITY_TOLERANCE = 1e-6
 
 
 def select_best_train_trial(trials: list[dict]) -> dict:
-    """Apply the pre-declared best-of-10 rule of the E5 sweep plan (LOG.md).
+    """Apply the pre-declared best-of-10 rule of the E5 sweep plan.
 
     The trial with the lowest final train NLL; trials within
     ``TIE_TOLERANCE_BITS`` of that minimum are tied and the lowest seed wins.

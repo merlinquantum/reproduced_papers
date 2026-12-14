@@ -13,7 +13,7 @@ NLL - log2(N)/n on train / test, unitarity error at the checkpoint (BE / B4),
 free_parameter_count, wall_seconds.
 
 A run is ``invalid`` when its unitarity error at the checkpoint exceeds
-1e-6 (LOG.md, Phase 5 amendment), ``failed`` when no attempt completed.
+1e-6 (Phase 5 amendment), ``failed`` when no attempt completed.
 
 Usage::
 

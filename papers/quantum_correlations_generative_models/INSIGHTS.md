@@ -2,7 +2,7 @@
 
 Durable lessons from reproducing the basis-enhanced (quantum-inspired MPS)
 sequence model against classical HMMs, and from its photonic adaptation.
-Evidence: `LOG.md`, `README.md`, `results/`.
+Evidence: `README.md`, `results/`.
 
 ## Baseline fairness
 

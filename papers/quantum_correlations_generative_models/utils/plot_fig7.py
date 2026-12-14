@@ -3,7 +3,7 @@
 Reads ``summary.json`` of every passed sweep (``utils/summarize_fig7.py``); a
 dataset present in several sweeps is taken from the last one passed, so
 ``<E5 sweep> <pooled SPECT sweep>`` replaces the SPECT column with the
-pooled-split arm. Values are in the paper's metric NLL - log2(N)/n (LOG.md R1).
+pooled-split arm. Values are in the paper's metric NLL - log2(N)/n.
 Paper values read from the figure (``results/paper_values_fig7_fig8.json``) are
 overlaid as open markers (Fig. 7 only; Fig. 13 was not digitised). Error bars
 are 1 SEM over the 10 trials, as in the paper.

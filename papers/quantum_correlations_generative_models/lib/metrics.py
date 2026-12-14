@@ -3,7 +3,7 @@
 The paper plots a "stochastic estimate of the KL divergence (normalized by the
 sequence length)" in bits (Fig. 7, p14) built from the negative
 log-likelihood of Eq. B7 (p19). The offset that turns the NLL into the plotted
-value is not stated (LOG.md, R1), so every run reports:
+value is not stated, so every run reports:
 
 - ``nll_bits_per_site``: -(1 / (N n)) sum_x log2 p(x), the unambiguous metric;
 - ``empirical_entropy_bits_per_site``: entropy of the split's empirical
@@ -60,7 +60,7 @@ def likelihood_ratio_threshold_bits(
     Wilks' theorem with ``extra_parameters`` degrees of freedom: the null (the
     larger model reduces to the smaller one) is rejected at a one-sided
     Gaussian ``sigma`` level when 2 N ln(2) * gap_bits exceeds the chi-square
-    quantile. This is the planned reading of Fig. 8 (LOG.md, R7), not a
+    quantile. This is the planned reading of Fig. 8, not a
     procedure stated in the paper.
     """
     tail = stats.norm.sf(sigma)
@@ -73,7 +73,7 @@ def paper_kl_estimate_bits_per_site(
 ) -> float:
     """Return the paper's plotted "stochastic estimate of the KL divergence".
 
-    Phase 3 calibration of R1 (LOG.md): the plotted value is
+    Phase 3 calibration of the plotted metric: the plotted value is
     ``NLL - log2(N) / n``, the KL divergence from a uniform distribution over
     the N evaluated rows (treated as distinct) to the model, per site. It
     reproduces the paper's h = 1 points within plot precision (Promoters
@@ -96,7 +96,7 @@ def paper_kl_estimate_bits_per_site(
 def paper_inferred_lrt_degrees_of_freedom(bond_dim: int) -> int:
     """Return the degrees of freedom that reproduce the Fig. 8 thresholds.
 
-    Inferred in Phase 3 (LOG.md, R7): with a one-sided 5 sigma Wilks test,
+    Inferred in Phase 3: with a one-sided 5 sigma Wilks test,
     ``df = h**2 - 1`` reproduces both solid curves of Fig. 8 (p14) within 0.02
     bits for h = 2..12, with N_train = 80 (Promoters) and N_train = 200
     (SPECT). It is independent of M, unlike the free-parameter difference

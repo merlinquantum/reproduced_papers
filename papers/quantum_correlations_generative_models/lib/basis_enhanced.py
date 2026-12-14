@@ -1,6 +1,6 @@
 """Translation-invariant basis-enhanced 2-gram model of Sec. V A (Fig. 6a, p12).
 
-Reading of Fig. 6a used here (LOG.md, R2). Each site i has a top wire of
+Reading of Fig. 6a used here. Each site i has a top wire of
 dimension h (the bond dimension) and a bottom wire of dimension M:
 
 1. a prior unitary ``U_p`` prepares the top wire of site 1 from ``|0>``;
@@ -33,8 +33,8 @@ After the last emission p(m) is the sum of all entries of rho (the last
 top wire is traced after ``U_o``, so its coherences contribute; Fig. 6a/6b,
 p12, read at 300 dpi). Summing G_m over m gives the identity, so p is
 normalised whenever the parameters are unitary (Z = 1, p12). An earlier
-version read out only the trace at the last site (a different model; LOG.md,
-Pre-handoff verification, V1). If ``U_o`` keeps j and writes
+version read out only the trace at the last site (a different model,
+found and fixed in a pre-handoff check). If ``U_o`` keeps j and writes
 ``sqrt(e(m|j))`` on the bottom wire, rho stays diagonal and the model is the
 classical HMM with transition ``|U_t^{(j)}[a, 0]|^2`` and emission ``e``
 (``from_hmm``).
@@ -52,8 +52,8 @@ def haar_unitary(
 ) -> torch.Tensor:
     """Draw a Haar-random unitary (complex dtype) or orthogonal (real dtype) matrix.
 
-    The paper does not state the initialisation (LOG.md, R4); Haar-random
-    initialisation is the assumption recorded there.
+    The paper does not state the initialisation; Haar-random
+    initialisation is an assumption of this reproduction.
     """
     real_dtype = (
         torch.float64 if dtype in (torch.complex128, torch.float64) else torch.float32
@@ -214,7 +214,7 @@ def free_parameter_count(
     ``T[j, :]`` (unit vectors) and on the prior column (a unit vector). The
     counts below are the generic rank of the Jacobian of p over all
     sequences with respect to the unitary tangent directions, computed for
-    (h, M) in {2, 3} x {2, 3} (LOG.md, Pre-handoff verification, V3):
+    (h, M) in {2, 3} x {2, 3}:
 
     - complex: (M + 1) h^2 - 2. The coherent last-site readout (Fig. 6a/6b)
       breaks the row-phase gauge of ``T`` that a trace readout would have
@@ -223,7 +223,7 @@ def free_parameter_count(
 
     At h = 1 both are M - 1, the same as the HMM; the classical HMM has
     h (h + M - 1) - 1. The Fig. 8 test does not use this count: its degrees
-    of freedom are inferred as h^2 - 1 (LOG.md, R7).
+    of freedom are inferred as h^2 - 1 (see ``metrics.py``).
     """
     h, M = int(bond_dim), int(alphabet_size)
     if field == "complex":
@@ -242,7 +242,7 @@ def hmm_parameter_count(bond_dim: int, alphabet_size: int) -> int:
 def parameter_matched_hmm_bond_dim(parameter_count: int, alphabet_size: int) -> int:
     """Return the smallest HMM bond dimension h' with at least ``parameter_count`` parameters.
 
-    Phase 5 control B3 (LOG.md, Phase 5 Comparison Plan): the HMM matched to
+    Phase 5 control B3: the HMM matched to
     a model with ``parameter_count`` free parameters.
     """
     bond_dim = 1
@@ -263,8 +263,7 @@ class RiemannianMomentum:
     Eq. 26 as printed reads exp(-(U v^dagger - v U^dagger)) U. With the
     elementwise convention for dL/dconj(U) that is an ascent step; the sign
     used here is the descent direction of Abrudan et al. (paper Ref. [82]),
-    verified by ``tests/test_basis_enhanced.py`` (LOG.md, Strategy and Key
-    Decisions). The exponent is skew-Hermitian, so U stays unitary up to
+    verified by ``tests/test_basis_enhanced.py``. The exponent is skew-Hermitian, so U stays unitary up to
     round-off.
     """
 

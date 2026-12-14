@@ -1,6 +1,6 @@
 """Known-answer check of a trained HMM run: normalisation and independent likelihood.
 
-Gap diagnosis (LOG.md, Phase 3). Loads ``model_state.pt`` and
+Phase 3 gap diagnosis. Loads ``model_state.pt`` and
 ``config_snapshot.json`` of one HMM run and checks that its reported
 likelihood is a real likelihood:
 

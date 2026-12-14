@@ -1,5 +1,5 @@
 {
-  "description": "Phase 5 finals (LOG.md, Phase 5 Comparison Plan): arm B (validation-tuned, best-validation checkpoint) BE, B4, B2, B1 + B3, B5 with the values selected by utils/select_hyperparameters.py from phase5_tuning_20261113-124847; arm A (paper protocol) B2 at the arm-B lr, B4 at the paper alpha, B3 at the parameter-matched sizes, B5 at the arm-B smoothing.",
+  "description": "Phase 5 finals (Phase 5 Comparison Plan): arm B (validation-tuned, best-validation checkpoint) BE, B4, B2, B1 + B3, B5 with the values selected by utils/select_hyperparameters.py from phase5_tuning_20261113-124847; arm A (paper protocol) B2 at the arm-B lr, B4 at the paper alpha, B3 at the parameter-matched sizes, B5 at the arm-B smoothing.",
   "blocks": [
     {
       "datasets": [

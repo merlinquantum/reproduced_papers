@@ -1,6 +1,6 @@
 """Apply the Phase 5 tuning rule to the tuning sweep and write the finals sweep spec.
 
-Rule (LOG.md, Phase 5 Comparison Plan and its amendment): per arm and model,
+Rule (Phase 5 comparison plan and its amendment): per arm and model,
 the hyperparameter value with the lowest mean validation NLL at the
 best-validation checkpoint over all its tuning runs (h in {4, 8, 12} x seeds
 0-2; one deterministic run for k-grams, per order k); values within 1e-3 bits
@@ -10,7 +10,7 @@ it in log scale (the smaller on equal distance, and the smallest when the
 paper value is 0). A value is ineligible when any of its runs FAILED, or
 (basis-enhanced kinds) had a unitarity error above 1e-6 at any epoch, i.e.
 left the unitary group where its likelihood is no longer normalised
-(LOG.md, Phase 5 amendments).
+(Phase 5 amendments).
 
 Outputs ``<out>.json`` (every candidate's score, eligibility and the
 selection) and the finals spec (arm B with the selected values; arm A
@@ -43,7 +43,7 @@ TUNED_KEY = {
 }
 BOND_DIMS = list(range(1, 13))
 SEEDS = list(range(10))
-# Planned B3 sizes (LOG.md, Phase 5 Comparison Plan, as amended after the
+# Planned B3 sizes (Phase 5 comparison plan, as amended after the
 # pre-handoff verification: BE count (M + 1) h^2 - 2): arm B uses the
 # BE-matched sizes above 12, arm A the BE- and MerLin-matched sizes above 12.
 B3_ARM_B = {
@@ -230,7 +230,7 @@ def finals_spec(selection: dict) -> dict:
              "bond_dims": B3_ARM_A[dataset], "seeds": SEEDS, "grid": {}}
         )  # fmt: skip
     return {
-        "description": "Phase 5 finals (LOG.md, Phase 5 Comparison Plan): arm B (validation-tuned, best-validation checkpoint) "
+        "description": "Phase 5 finals (Phase 5 Comparison Plan): arm B (validation-tuned, best-validation checkpoint) "
         "BE, B4, B2, B1 + B3, B5 with the values selected by utils/select_hyperparameters.py from "
         f"{selection['tuning_sweep']}; arm A (paper protocol) B2 at the arm-B lr, B4 at the paper alpha, "
         "B3 at the parameter-matched sizes, B5 at the arm-B smoothing.",

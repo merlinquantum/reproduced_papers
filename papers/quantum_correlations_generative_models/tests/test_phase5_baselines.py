@@ -1,7 +1,7 @@
 """Phase 5 controls: B2 gradient HMM, B3 parameter matching, B4 real BE, B5 k-grams.
 
 Also the best-validation checkpoint rule and the sweep spec expansion used by
-the Phase 5 sweeps (LOG.md, Phase 5 Comparison Plan).
+the Phase 5 sweeps.
 """
 
 from __future__ import annotations

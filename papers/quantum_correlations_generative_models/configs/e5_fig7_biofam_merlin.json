@@ -1,5 +1,5 @@
 {
-  "description": "Phase 4 MerLin ADAPTATION (not the paper's model): heralded two-photon photonic quantum HMM (lib/photonic_hmm_merlin.py, LOG.md Phase 4 Adaptation Plan) on the same data, split and protocol as configs/e5_fig7_biofam_original.json: 75 epochs, minibatch 8, Adam lr 0.01 (fixed, not tuned). FOCK space, 2 photons, h + M modes. Sweep --bond-dim 1..12 and --seed 0..9.",
+  "description": "Phase 4 MerLin ADAPTATION (not the paper's model): heralded two-photon photonic quantum HMM (lib/photonic_hmm_merlin.py; Phase 4 Adaptation Plan) on the same data, split and protocol as configs/e5_fig7_biofam_original.json: 75 epochs, minibatch 8, Adam lr 0.01 (fixed, not tuned). FOCK space, 2 photons, h + M modes. Sweep --bond-dim 1..12 and --seed 0..9.",
   "experiment": "sequence_model",
   "dataset": {
     "name": "biofam",

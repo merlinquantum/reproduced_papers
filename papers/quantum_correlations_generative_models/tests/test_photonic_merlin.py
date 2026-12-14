@@ -142,7 +142,7 @@ def test_post_emission_memory_spans_at_most_two_dimensions(bond_dim):
 
     W = U[:h, :h] and c = U[:h, h] are shared by every symbol, so whatever h
     is, the memories reachable from one state after one emission span at most
-    two dimensions (the structural limit discussed in LOG.md, Phase 4 results).
+    two dimensions (the structural memory limit discussed in the README).
     """
     model = PhotonicQuantumHMM(bond_dim, 8, seed=7)
     with torch.no_grad():

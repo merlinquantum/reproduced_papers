@@ -5,7 +5,7 @@ Reads ``summary.json`` of each passed sweep (``utils/summarize_fig7.py``) and
 dataset, split, model, h) where the paper value was read: reproduced
 best-of-10 (best-on-train trial and min-over-trials), mean +- SEM over the 10
 trials, the paper value, and the difference, all in the paper's metric
-NLL - log2(N)/n (LOG.md R1). A per-(sweep, dataset, model, split) RMS
+NLL - log2(N)/n. A per-(sweep, dataset, model, split) RMS
 difference over h >= 2 is written alongside.
 
 Usage::

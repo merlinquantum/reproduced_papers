@@ -1,4 +1,4 @@
-"""Phase 3 calibrations of the paper's plotted metric (R1) and Fig. 8 test (R7)."""
+"""Phase 3 calibrations of the paper's plotted metric and Fig. 8 test."""
 
 from __future__ import annotations
 

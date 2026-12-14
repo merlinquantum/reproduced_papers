@@ -73,7 +73,7 @@ def _draw(axis, rows: list[dict], subject: str, controls: dict) -> None:
         name: (i - (len(controls) - 1) / 2) * 0.12 for i, name in enumerate(controls)
     }
     for name, style in controls.items():
-        # Decision range h = 2..12 only (LOG.md, Phase 5 decision rules); h = 1
+        # Decision range h = 2..12 only (Phase 5 decision rules); h = 1
         # stays in the JSON / CSV but would set the y-scale on its own.
         points = [
             r

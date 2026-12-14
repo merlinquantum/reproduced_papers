@@ -7,8 +7,8 @@ Sources (all read from structured sweep artifacts, never from logs):
 - the Phase 5 finals sweep: arm A controls (B2, B4, B3 above h' = 12, B5)
   and every arm B model (validation-tuned, best-validation checkpoint).
 
-Rules (LOG.md, "Phase 5 Comparison Plan — 2026-11-12T16:24:33Z" and its
-amendments), on per-site NLL in bits (lower is better):
+Rules (Phase 5 comparison plan and its amendments, declared before the
+final runs), on per-site NLL in bits (lower is better):
 
 - Separation: X beats Y if mean(Y) - mean(X) > 2 sqrt(SEM_X^2 + SEM_Y^2).
 - C3 "learns better" (arm A, train) / "generalizes better" (arm B, test):

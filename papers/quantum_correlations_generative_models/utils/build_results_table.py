@@ -9,12 +9,12 @@ agreement | Trend agreement | Claim support | Seeds | Comment.
 
 Agreement categories (bits/site, paper metric NLL - log2(N)/n; declared with
 the table, from the plot-reading precision in the paper-values file and the
-h = 1 test-split spread over 20 split seeds, SD <= 0.021, LOG.md):
+h = 1 test-split spread over 20 split seeds, SD <= 0.021):
 
 - ``match``: |delta| <= 0.01;
 - ``within test-split spread``: test split of a randomly drawn quarter,
   0.01 < |delta| <= 2 SD of that data set's h = 1 test value over 20 split
-  seeds (SD 0.0035 Promoters, 0.018 SPECT pooled, 0.021 biofam; LOG.md);
+  seeds (SD 0.0035 Promoters, 0.018 SPECT pooled, 0.021 biofam);
   the SPECT standard split is fixed, so it has no split spread;
 - ``biofam offset (R12)``: biofam, -0.08 <= delta <= -0.02 (the documented
   model-independent data offset of about -0.05);

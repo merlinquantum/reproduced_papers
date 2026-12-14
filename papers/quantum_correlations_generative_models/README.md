@@ -3,11 +3,10 @@
 Status: reproduction, photonic adaptation, fair comparison and notebook
 complete (phases 1-7). **Start with [`notebook.ipynb`](notebook.ipynb)**: it
 walks through the claim, live checks, a live 3-seed run and the stored full
-results, about 2-3 min on a laptop CPU. Working record: `LOG.md`; durable
-lessons: `INSIGHTS.md`. A pre-handoff check found an error in the
-basis-enhanced model's last-site readout; it was fixed and every affected
-sweep was rerun. All numbers below come from the rerun (`LOG.md`,
-Pre-handoff verification).
+results, about 2-3 min on a laptop CPU. Durable lessons: `INSIGHTS.md`.
+A pre-handoff check found an error in the basis-enhanced model's last-site
+readout; it was fixed and every affected sweep was rerun. All numbers below
+come from the rerun.
 
 **Bottom line.** The paper's basis-enhanced model is reproduced
 quantitatively on training data (RMS difference 0.005 bits/site on
@@ -30,8 +29,7 @@ the pre-declared split-robust threshold. A photonic (MerLin) adaptation shows no
 - DOI: [10.1103/PhysRevX.12.021037](https://doi.org/10.1103/PhysRevX.12.021037)
 - arXiv: [2101.08354](https://arxiv.org/abs/2101.08354)
 - Original repository: none. The paper has no code or data availability
-  statement, and GitHub and web searches found no release (`LOG.md`,
-  Available Resources). Everything here is reimplemented from the paper.
+  statement, and GitHub and web searches found no release. Everything here is reimplemented from the paper.
 - License and attribution: the article is open access under CC BY 4.0. This
   reproduction is independent work and cites the article above. Data
   licences are listed under Data.
@@ -175,7 +173,7 @@ C3 per data set:
 
 ```text
 papers/quantum_correlations_generative_models/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
+|-- README.md, INSIGHTS.md
 |-- requirements.txt, cli.json, notebook.ipynb
 |-- configs/            defaults, smoke, E1/E2/E4, e5_fig7_<arm>_<variant>.json, sweeps/*.json
 |-- lib/
@@ -358,14 +356,21 @@ complete (no subsampling):
 | Promoter Gene Sequences | n = 57, M = 4; 106 sequences, class label dropped | UCI ML Repository (paper Ref. [47]), DOI 10.24432/C5S01D | `data/quantum_correlations_generative_models/promoter_gene_sequences/raw/promoters.data` | CC BY 4.0 |
 | biofam | n = 16, M = 8; 2000 sequences, ages 15-30 | TraMineR 2.2-14 on CRAN (official distribution by the authors of paper Refs. [45,46]; Swiss Household Panel 2002) | `data/quantum_correlations_generative_models/biofam/biofam.csv` (columns `a15`..`a30`), converted from `raw/TraMineR/data/biofam.RData` | GPL (>= 2) package; SHP data |
 
-Acquisition, from the repository root (checksums and the full command list
-are in `LOG.md`, Data Acquisition Log):
+Acquisition, from the repository root. The biofam table ships as an R data
+file; `pyreadr` (a one-off conversion dependency, not in `requirements.txt`)
+writes it to CSV without needing R.
 
 ```bash
 D=data/quantum_correlations_generative_models
+mkdir -p "$D/spect_heart/raw" "$D/promoter_gene_sequences/raw" "$D/biofam/raw"
 curl -sSL -o "$D/spect_heart/spect+heart.zip" "https://archive.ics.uci.edu/static/public/95/spect+heart.zip"
 curl -sSL -o "$D/promoter_gene_sequences/molecular+biology+promoter+gene+sequences.zip" "https://archive.ics.uci.edu/static/public/67/molecular+biology+promoter+gene+sequences.zip"
 curl -sSL -o $D/biofam/TraMineR_2.2-14.tar.gz "https://cran.r-project.org/src/contrib/TraMineR_2.2-14.tar.gz"
+unzip -o "$D/spect_heart/spect+heart.zip" SPECT.train SPECT.test -d "$D/spect_heart/raw"
+unzip -o "$D/promoter_gene_sequences/molecular+biology+promoter+gene+sequences.zip" promoters.data -d "$D/promoter_gene_sequences/raw"
+tar xzf "$D/biofam/TraMineR_2.2-14.tar.gz" -C "$D/biofam/raw" TraMineR/data/biofam.RData
+pip install pyreadr
+python -c "import pyreadr; pyreadr.read_r('$D/biofam/raw/TraMineR/data/biofam.RData')['biofam'].to_csv('$D/biofam/biofam.csv', index=False)"
 ```
 
 Splits:
@@ -438,7 +443,7 @@ cell; 960 validated runs in two complete sweeps).
     the unknown test quarter alone does not explain.
 - **biofam:** the training values sit below the paper for both models
   (-0.037 / -0.043 at h = 1, -0.016 to -0.064 at h = 4, 8, 12), while the
-  test values agree within 0.03. The offset is a data difference (R12); it
+  test values agree within 0.03. The offset is a data difference; it
   is not constant in h.
 - **Standard SPECT split** (as stated in the text): the converged HMM beats
   the basis-enhanced model at h = 8 and 10-12 on train (h = 12: 0.341 vs
@@ -483,8 +488,8 @@ categories, declared with the table (bits/site):
 | Fig. 7 Promoters, test | 3 | 0 | 0 | 5 | BE 0.021-0.031 and HMM 0.013-0.022 above the paper at larger h; more than the split spread explains |
 | Fig. 7 SPECT pooled, train | 5 | 0 | 0 | 3 | BE 4/4 match; the converged HMM is better at h = 4, 8, 12 |
 | Fig. 7 SPECT pooled, test | 4 | 4 | 0 | 0 | All within 2 SD of the random-quarter spread |
-| Fig. 7 SPECT standard, train / test | 3 | 0 | 0 | 13 | The paper's values belong to the pooled split (R6) |
-| Fig. 7 biofam, train / test | 3 | 5 | 7 | 1 | Training-data offset (R12); BE h = 4 train is 0.016 below the paper |
+| Fig. 7 SPECT standard, train / test | 3 | 0 | 0 | 13 | The paper's values belong to the pooled split |
+| Fig. 7 biofam, train / test | 3 | 5 | 7 | 1 | Training-data offset; BE h = 4 train is 0.016 below the paper |
 | Fig. 8 Promoters, SPECT pooled | 0 | 0 | 0 | 6 | Smaller gaps against a converged HMM. Same 5-sigma decision at Promoters h = 4, 8; different at Promoters h = 12 and on SPECT |
 
 Ranking (trend) agreement, HMM - BE sign per point:
@@ -526,9 +531,8 @@ in either of the two allowed attempts.
 | `phase5_finals_20261113-134830` | Fair-comparison finals, both protocols | train, validation, test / final or best validation | 3414 / 3 / 27 of 3444 | PARTIAL: all at biofam, validation-tuned (BE h = 1: 10 failed; B4 h = 1: 10 failed; B4 h = 2: 7 failed + 3 invalid) |
 
 The tuning selection comes from a PARTIAL sweep; its selection rules are
-under Fair Baselines. The sweeps run before the readout fix are superseded
-(listed in `LOG.md`, Rerun ledger); their summaries are kept in
-`results/sweep_summaries/superseded/`. The Baum-Welch runs of the rerun
+under Fair Baselines. The sweeps run before the readout fix are superseded;
+their summaries are kept in `results/sweep_summaries/superseded/`. The Baum-Welch runs of the rerun
 reproduce the superseded ones exactly.
 
 ## Fair Baselines
@@ -542,8 +546,8 @@ differences confound that comparison:
 - neither is tuned or early-stopped.
 
 Baseline state: `MISSING_OR_UNFAIR`. The controls below are independent
-additions, decided and frozen in `LOG.md` ("Phase 5 Comparison Plan", plus
-two amendments) before any final run.
+additions, decided and frozen (a Phase 5 comparison plan, plus two
+amendments) before any final run.
 
 | Control | What it isolates | Matching |
 |---|---|---|
@@ -638,7 +642,7 @@ What the evidence says:
   (h = 2..12, both arms and splits) and better in none. Training the HMM
   with the paper's Baum-Welch did not handicap it.
 
-**Split-seed check (extension, declared in `LOG.md` before it ran).** The
+**Split-seed check (extension, declared before it ran).** The
 fair comparison above uses one random test quarter (split seed 0). The
 validation-tuned Promoters comparison was repeated on split seeds 1-5 (new
 test quarter and validation carve-out each), at h = 8 and 12, for BE, B1,
@@ -708,7 +712,7 @@ paper's model.*
     reported.
   - `ComputationSpace.FOCK` is required, because `UNBUNCHED` renormalises
     rows and would distort K_m.
-- **Rejected mappings** (`LOG.md`, Photonic Translation Assessment):
+- **Rejected mappings:**
   - gate-level two-photon qudits (KLM-style gates);
   - a one-photon reparameterisation;
   - more photons per step;
@@ -722,7 +726,7 @@ paper's model.*
   - training uses Adam on mesh phases instead of Riemannian descent.
 
 Comparison with the reproduced models (mean of 10 trials, paper metric;
-rules declared in `LOG.md` before the runs). Full table:
+rules declared before the runs). Full table:
 `results/photonic_comparison.csv`.
 
 ![MerLin adaptation vs reproduced models](results/photonic_merlin_comparison.png)

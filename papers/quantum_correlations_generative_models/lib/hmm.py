@@ -5,7 +5,7 @@ matrix ``A[j, a] = p(a | j)`` and an emission matrix ``E[j, m] = p(m | j)``,
 shared by all sites (general form of Fig. 1b, p3). It is trained with the
 Baum-Welch EM algorithm (paper Ref. [78]) on the full training set per
 iteration. The paper does not state the initialisation, iteration cap,
-stopping rule or smoothing (LOG.md, R3): rows are drawn from a flat Dirichlet
+stopping rule or smoothing: rows are drawn from a flat Dirichlet
 and the cap, tolerance and pseudo-count come from the config.
 """
 

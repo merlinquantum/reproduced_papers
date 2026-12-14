@@ -131,7 +131,7 @@ def _amplitude_formula_probability(model, sequence):
 @pytest.mark.parametrize("bond_dim,alphabet", [(2, 3), (3, 2)])
 def test_log_prob_equals_the_amplitude_formula(dtype, bond_dim, alphabet):
     # Guards the last-site readout: a trace there instead of the sum of all
-    # entries is a different (still normalised) model (LOG.md, V1).
+    # entries is a different (still normalised) model.
     model = BasisEnhancedTwoGram(
         bond_dim, alphabet, torch.Generator().manual_seed(5), dtype
     )
@@ -146,7 +146,7 @@ def test_log_prob_equals_the_amplitude_formula(dtype, bond_dim, alphabet):
 
 
 def test_free_parameter_counts():
-    # Jacobian-rank values (LOG.md, V3): complex (M + 1) h^2 - 2, real as B4.
+    # Jacobian-rank values: complex (M + 1) h^2 - 2, real as B4.
     assert free_parameter_count(2, 2) == 10
     assert free_parameter_count(3, 3) == 34
     assert free_parameter_count(2, 3, "real") == 9

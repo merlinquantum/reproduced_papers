@@ -14,10 +14,10 @@ integer values in ``0..M-1``:
   paper's text states (p13). With a numeric ``test_fraction`` the 267 rows are
   pooled and split like the other datasets: the paper's own numbers (the
   h = 1 point of Fig. 7 and the Fig. 8 threshold, which needs N_train = 200)
-  match that split instead (LOG.md, R6).
+  match that split instead.
 
 The paper withholds "a quarter" of biofam and Promoters for testing without
-naming it (LOG.md, R6); here the test set is the first ``floor(N *
+naming it; here the test set is the first ``floor(N *
 test_fraction)`` rows of a permutation drawn with ``split_seed``. An optional
 validation set is carved from the remaining training rows with the same
 permutation stream, so the test set never changes with
@@ -94,8 +94,8 @@ def paper_data_dir(cfg: dict) -> Path:
     directory = root / PAPER_DATA_DIRNAME
     if not directory.is_dir():
         raise FileNotFoundError(
-            f"Missing data directory {directory}; see LOG.md Data Acquisition Log "
-            "for the re-acquisition commands."
+            f"Missing data directory {directory}; see the Data section of the paper "
+            "README for the acquisition commands."
         )
     return directory
 

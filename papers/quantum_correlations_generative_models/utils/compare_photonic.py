@@ -1,6 +1,6 @@
 """Compare the Phase 4 MerLin adaptation with the Phase 3 models, per (arm, h).
 
-Applies the rules pre-declared in ``LOG.md`` (Phase 4 Adaptation Plan) to the
+Applies the rules pre-declared in the Phase 4 adaptation plan to the
 paper metric NLL - log2(N)/n (``paper_kl_estimate_bits_per_site``):
 
 - ``matches_basis_enhanced``: |best-of-10 train (MerLin) - best-of-10 train
@@ -171,7 +171,7 @@ def compare(merlin_dirs: list[Path], phase3_dirs: list[Path]) -> dict:
         "rules": {
             "matches_basis_enhanced": f"|best-of-10 train MerLin - best-of-10 train BE| <= {MATCH_TOLERANCE_BITS}",
             "beats_converged_hmm": f"mean MerLin < mean HMM - {SEM_MULTIPLIER} x sqrt(SEM_MerLin^2 + SEM_HMM^2)",
-            "source": "LOG.md, Phase 4 Adaptation Plan (declared before the runs)",
+            "source": "Phase 4 Adaptation Plan (declared before the runs)",
         },
         "label": "MerLin adaptation (simulated), not the paper's model",
         "arms": arms,
