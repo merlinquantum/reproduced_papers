@@ -4,8 +4,8 @@ scipy>=1.11
 matplotlib>=3.8
 # Imported by the shared runtime (runtime_lib/runtime.py) and used for the
 # Phase 4 photonic adaptation
-merlinquantum>=0.4.1
-perceval-quandela>=1.2
+merlinquantum==0.4.2
+perceval-quandela==1.3.1
 torch>=2.2
 # Tests (qiskit is the independent reference for the circuit simulator)
 pytest>=8
