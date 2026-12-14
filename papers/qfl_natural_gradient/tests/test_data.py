@@ -15,6 +15,9 @@ DATA_ROOT = REPO_ROOT / "data"
 def _config(classes):
     cfg = deepcopy(load_runtime_ready_config())
     cfg["dataset"]["classes"] = classes
+    # defaults.json caps the splits for a fast default run; these tests need them whole.
+    cfg["dataset"]["max_train_samples"] = None
+    cfg["dataset"]["max_test_samples"] = None
     cfg["data_root"] = str(DATA_ROOT)
     return cfg
 
