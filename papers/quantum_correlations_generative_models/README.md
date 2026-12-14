@@ -357,8 +357,8 @@ complete (no subsampling):
 | biofam | n = 16, M = 8; 2000 sequences, ages 15-30 | TraMineR 2.2-14 on CRAN (official distribution by the authors of paper Refs. [45,46]; Swiss Household Panel 2002) | `data/quantum_correlations_generative_models/biofam/biofam.csv` (columns `a15`..`a30`), converted from `raw/TraMineR/data/biofam.RData` | GPL (>= 2) package; SHP data |
 
 Acquisition, from the repository root. The biofam table ships as an R data
-file; `pyreadr` (a one-off conversion dependency, not in `requirements.txt`)
-writes it to CSV without needing R.
+file; `pyreadr` (a one-off conversion dependency, not in `requirements.txt`;
+it needs `pandas`) writes it to CSV without needing R.
 
 ```bash
 D=data/quantum_correlations_generative_models
@@ -369,7 +369,7 @@ curl -sSL -o $D/biofam/TraMineR_2.2-14.tar.gz "https://cran.r-project.org/src/co
 unzip -o "$D/spect_heart/spect+heart.zip" SPECT.train SPECT.test -d "$D/spect_heart/raw"
 unzip -o "$D/promoter_gene_sequences/molecular+biology+promoter+gene+sequences.zip" promoters.data -d "$D/promoter_gene_sequences/raw"
 tar xzf "$D/biofam/TraMineR_2.2-14.tar.gz" -C "$D/biofam/raw" TraMineR/data/biofam.RData
-pip install pyreadr
+pip install pyreadr pandas
 python -c "import pyreadr; pyreadr.read_r('$D/biofam/raw/TraMineR/data/biofam.RData')['biofam'].to_csv('$D/biofam/biofam.csv', index=False)"
 ```
 
