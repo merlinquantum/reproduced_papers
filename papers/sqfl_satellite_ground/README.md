@@ -134,7 +134,8 @@ python papers/sqfl_satellite_ground/utils/collect_sweep_tables.py --sweeps-dir p
 ```
 
 Walkthrough notebook: start Jupyter from `papers/sqfl_satellite_ground` with
-the `.venv` kernel and run `notebook.ipynb` top to bottom (about 3 min on CPU).
+the `.venv` kernel and run `notebook.ipynb` top to bottom (about 3 min on a
+recent laptop CPU; about 13 min on a slower 6-thread server CPU).
 It runs the sanity checks, three 40-round live training runs and a photonic
 forward pass. Every other number is read from the committed files in
 `results/` (`phase5_comparison.json`, `paired_statistics.json`,
