@@ -1,4 +1,4 @@
-"""Minimal checks reported to the MerLin team (ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md).
+"""Minimal checks of MerLin API behaviour met during the photonic adaptation.
 
 1. Does ``torch.func.functional_call`` substitute ``QuantumLayer`` phases?
 2. Does ``merlin.__version__`` match the installed distribution?

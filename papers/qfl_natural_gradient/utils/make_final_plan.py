@@ -59,7 +59,7 @@ TASK_FIXED_OVERRIDES = {
 INHERITED_LRS = {"central_e1": ("e1", ["sgd", "adagrad", "adam"])}
 # Tuning sweeps whose candidates are pooled under one selection rule. E1 has an
 # amendment sweep (lr 10.0 added for every optimizer after adagrad's best lr
-# sat at the grid edge; see LOG.md Sweep Records).
+# sat at the grid edge).
 TUNING_SWEEPS = {
     "e1": ["tune_e1_lr", "tune_e1_lr_ext"],
     "e2": ["tune_e2_lr"],

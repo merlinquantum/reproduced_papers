@@ -23,7 +23,7 @@ def _model(hidden_units=9, classes=2):
 def test_parameter_count_matches_declared_control():
     model = _model()
     assert model.num_parameters == 8 * 9 + 9 + 9 * 2 + 2 == 101
-    # Matching criterion frozen in LOG.md: within 10 % of both quantum models.
+    # Matching criterion fixed before the Phase 5 runs: within 10 % of both quantum models.
     for quantum_parameters in (96, 112):
         assert (
             abs(model.num_parameters - quantum_parameters) / quantum_parameters <= 0.10
@@ -84,7 +84,7 @@ def test_fqngd_is_refused_for_the_classical_backend():
         mnist_raw_dir({"data_root": str(REPO_ROOT / "data")})
         / "train-images-idx3-ubyte.gz"
     ).is_file(),
-    reason="MNIST archives not present under data/qfl_natural_gradient (see LOG.md)",
+    reason="MNIST archives not present under data/qfl_natural_gradient (see the README Data section)",
 )
 def test_classical_tiny_run(tmp_path):
     original_cwd = Path.cwd()

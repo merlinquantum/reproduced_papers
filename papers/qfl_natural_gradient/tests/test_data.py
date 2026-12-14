@@ -23,7 +23,7 @@ pytestmark = pytest.mark.skipif(
     not (
         mnist_raw_dir({"data_root": str(DATA_ROOT)}) / "train-images-idx3-ubyte.gz"
     ).is_file(),
-    reason="MNIST archives not present under data/qfl_natural_gradient (see LOG.md)",
+    reason="MNIST archives not present under data/qfl_natural_gradient (see the README Data section)",
 )
 
 

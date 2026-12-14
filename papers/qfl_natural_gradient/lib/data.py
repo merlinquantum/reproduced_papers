@@ -106,8 +106,8 @@ def _load_split(raw_dir: Path, split: str) -> tuple[np.ndarray, np.ndarray]:
     for name in (image_name, label_name):
         if not (raw_dir / name).is_file():
             raise FileNotFoundError(
-                f"Missing MNIST archive {raw_dir / name}; see the Data Acquisition "
-                "Log in LOG.md for the re-acquisition command"
+                f"Missing MNIST archive {raw_dir / name}; see the Data "
+                "section of README.md for the download command"
             )
     return _read_idx_images(raw_dir / image_name), _read_idx_labels(
         raw_dir / label_name

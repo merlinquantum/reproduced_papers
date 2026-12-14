@@ -1,6 +1,6 @@
 # Federated Quantum Natural Gradient Descent for Quantum Federated Learning — Reproduction
 
-**Status:** complete through the fair-comparison phase. The protocol is inferred and the results are preliminary (5 paired seeds). The paper's accuracy claim is **not reproduced**, its convergence and communication claims are **partially supported** (FQNGD beats SGD only), and a parameter-matched classical model matches every quantum result. The MerLin photonic adaptation (simulated, E1 only) shows FQNGD as the best quantum optimizer on the mesh: a 15-seed extension confirms its faster convergence and its accuracy lead over SGD and Adagrad (the lead over Adam is at the 0.5-point margin), but the matched classical MLP remains significantly more accurate (`results/extension_merlin_seeds.json`). `LOG.md` is the authoritative record of every decision, sweep and audit.
+**Status:** complete through the fair-comparison phase. The protocol is inferred and the results are preliminary (5 paired seeds). The paper's accuracy claim is **not reproduced**, its convergence and communication claims are **partially supported** (FQNGD beats SGD only), and a parameter-matched classical model matches every quantum result. The MerLin photonic adaptation (simulated, E1 only) shows FQNGD as the best quantum optimizer on the mesh: a 15-seed extension confirms its faster convergence and its accuracy lead over SGD and Adagrad (the lead over Adam is at the 0.5-point margin), but the matched classical MLP remains significantly more accurate (`results/extension_merlin_seeds.json`).
 
 ## Reference and Attribution
 
@@ -44,7 +44,7 @@ What was run:
   - a depth probe.
 - **MerLin photonic adaptation (E1 only).**
 
-Every choice the paper leaves open is inferred, so all results carry the label `inferred-protocol` (validity level V1 on data, with an inferred model). The full decision table is in `LOG.md`, under Phase 2 Implementation Record.
+Every choice the paper leaves open is inferred, so all results carry the label `inferred-protocol` (validity level V1 on data, with an inferred model). The table below lists each inferred choice.
 
 | Item | Paper | This reproduction |
 |---|---|---|
@@ -63,15 +63,14 @@ Every choice the paper leaves open is inferred, so all results carry the label `
 
 ```text
 papers/qfl_natural_gradient/
-|-- README.md, LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md
-|-- ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md   # MerLin API feedback from the adaptation
+|-- README.md, INSIGHTS.md
 |-- cli.json, requirements.txt, notebook.ipynb
 |-- configs/            # defaults, e1/e2_original, e1_merlin, e1_classical, smoke_*, sweeps/*.json
 |-- lib/                # data.py, vqc.py (gate VQC), vqc_merlin.py (photonic), classical.py,
 |                       # federated.py (Algorithm 1), runner.py, experiment_logging.py
 |-- utils/              # run_sweep.py, sweep_summary.py, make_final_plan.py,
 |                       # plot_final_comparison.py, compare_fair.py, feature_ceiling.py,
-|                       # merlin_api_check.py (reproduces the MerLin feedback items),
+|                       # merlin_api_check.py (MerLin API behaviour checks),
 |                       # extension_seeds.py (15-seed MerLin extension analysis),
 |                       # export_per_seed.py (writes results/per_seed_e1.csv for the notebook)
 |-- tests/              # 29 tests: data, circuit, metric, MerLin QGT, classical control, CLI, smoke runs
@@ -165,7 +164,21 @@ The paper-specific CLI flags are `--optimizer`, `--lr`, `--steps`, `--num-client
 ## Data
 
 - **Source:** canonical MNIST, the original four IDX gzip archives with their MD5 checksums verified, in `data/qfl_natural_gradient/mnist/raw/`. Nothing is bundled in Git.
-- **Acquisition:** copied from a sibling reproduction's verified copy, with no network access: `mkdir -p data/qfl_natural_gradient/mnist/raw && cp data/qfl_entangled_superposition/mnist/raw/*.gz data/qfl_natural_gradient/mnist/raw/`. If no sibling copy exists, use `torchvision.datasets.MNIST(root="data/qfl_natural_gradient/mnist", download=True)` instead.
+- **Acquisition** (from the repository root; the torchvision mirror of the canonical archives, with MD5 checks):
+
+  ```bash
+  D=data/qfl_natural_gradient/mnist/raw; mkdir -p "$D"
+  for f in train-images-idx3-ubyte train-labels-idx1-ubyte t10k-images-idx3-ubyte t10k-labels-idx1-ubyte; do
+    curl -fsSL -o "$D/$f.gz" "https://ossci-datasets.s3.amazonaws.com/mnist/$f.gz"
+  done
+  (cd "$D" && md5sum -c - <<'EOF'
+  f68b3c2dcbeaaa9fbdd348bbdeb94873  train-images-idx3-ubyte.gz
+  d53e105ee54ea40749a09fcbcd1e9432  train-labels-idx1-ubyte.gz
+  9fb629c4189551a2d022fa330f9573f3  t10k-images-idx3-ubyte.gz
+  ec29112dd5afa0611ce80d1b7f02629c  t10k-labels-idx1-ubyte.gz
+  EOF
+  )
+  ```
 - **Overriding the location:** set `DATA_DIR` or pass `--data-root`.
 - **Splits:** the full standard splits for the selected digits, which reproduce the paper's counts exactly (11379/1924 and 19138/3173). Tuning holds out 10 % of the training pool as validation; final runs train on the whole pool. Clients are an IID, equal-size, seeded split of the training pool.
 - **Preprocessing (a deviation, because the paper is silent):** pixels / 255, then 8 PCA components fitted on the training pool. PCA uses `eigh` of the covariance, with each component's sign fixed so its largest loading is positive. Features are then min-max scaled to [0,1] with training bounds and clipped.
@@ -226,7 +239,7 @@ No selected lr sits at a grid edge after the E1 amendment. Where candidates tie,
 
 ## Fair Baselines
 
-Scope: E1, 5 paired seeds, preliminary. The plan, both amendments and the full statistics are in `LOG.md` (Phase 5 Comparison Plan and Results). The table and figure come from `utils/compare_fair.py`: `results/comparison_e1.csv`, `results/comparison_e1.json` and `results/fair_comparison_e1.png`.
+Scope: E1, 5 paired seeds, preliminary. The table and figure come from `utils/compare_fair.py`: `results/comparison_e1.csv`, `results/comparison_e1.json` and `results/fair_comparison_e1.png`.
 
 **Baselines.**
 - **The paper's baselines are reused.** SGD, Adagrad and Adam on the same circuit are fair for an optimizer claim, and they were re-run with equal-budget tuning (`FAIR_AND_REPRODUCED`).
@@ -303,7 +316,7 @@ Paper-reported values (gate VQC, untuned, one run; not comparable in absolute te
 
 ### Extension: 15 seeds for the photonic comparison
 
-Why: at n = 5 the MerLin FQNGD edge was nominal and failed the frozen Bonferroni rule. The extension was declared in `LOG.md` before any extension run: 10 more paired seeds (5–14) for the mesh and for the classical MLP, at the learning rates already selected on validation. Both sweeps are COMPLETE (40/40 and 30/30) and passed the logging validator, and all 70 runs also passed it individually. The rules are the Phase 5 rules (more than 0.5 points, or fewer updates to cost 0.2, with paired t p < 0.0167). Label: **extension, advantage evidence, simulated, E1 only**; the Phase 4 and Phase 5 verdicts above stay as recorded. Statistics: `results/extension_merlin_seeds.json` (`utils/extension_seeds.py`). The pooled analysis includes seeds 0–4, which prompted the extension, so seeds 5–14 alone are the held-out replication.
+Why: at n = 5 the MerLin FQNGD edge was nominal and failed the frozen Bonferroni rule. The extension was declared before any extension run: 10 more paired seeds (5–14) for the mesh and for the classical MLP, at the learning rates already selected on validation. Both sweeps are COMPLETE (40/40 and 30/30) and passed the logging validator, and all 70 runs also passed it individually. The rules are the Phase 5 rules (more than 0.5 points, or fewer updates to cost 0.2, with paired t p < 0.0167). Label: **extension, advantage evidence, simulated, E1 only**; the Phase 4 and Phase 5 verdicts above stay as recorded. Statistics: `results/extension_merlin_seeds.json` (`utils/extension_seeds.py`). The pooled analysis includes seeds 0–4, which prompted the extension, so seeds 5–14 alone are the held-out replication.
 
 | MerLin FQNGD minus | Pooled, n = 15: accuracy (points), paired t p | Held-out, seeds 5–14: accuracy, p | Convergence (updates to cost 0.2) |
 |---|---|---|---|

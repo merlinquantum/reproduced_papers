@@ -2,7 +2,7 @@
 
 Reads only structured artifacts (each sweep's ``sweep_status.json``, each run's
 ``metrics.json`` and ``run_status.json``) of the four final E1 sweeps, applies the
-outcome rules frozen in ``LOG.md`` (Phase 5 Comparison Plan and its amendment)
+outcome rules frozen before the Phase 5 runs (the plan and its amendment)
 and writes ``comparison_e1.json``, ``comparison_e1.csv`` and
 ``fair_comparison_e1.png`` to ``results/``.
 
@@ -27,10 +27,10 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 SWEEPS = PROJECT_DIR / "outdir" / "sweeps"
 SEEDS = [0, 1, 2, 3, 4]
 COST_TARGET = "0.2"
-# Frozen outcome rules (LOG.md, Phase 5 Comparison Plan).
+# Outcome rules frozen in the Phase 5 comparison plan.
 ACCURACY_MARGIN_POINTS = 0.5
 ALPHA_BONFERRONI = 0.05 / 3
-# Host sleep interval (LOG.md interruption note): runs overlapping it are
+# Host sleep interval recorded during the runs: runs overlapping it are
 # excluded from wall-clock statistics only.
 SLEEP_START = datetime.fromisoformat("2026-12-11T00:11:25+00:00")
 SLEEP_END = datetime.fromisoformat("2026-12-11T08:05:11+00:00")
