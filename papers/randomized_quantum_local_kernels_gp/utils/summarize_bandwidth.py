@@ -1,6 +1,6 @@
 """Characterization summary of the encoding-bandwidth diagnostic (S8 vs S7).
 
-Pre-declared in the LOG.md amendment of 2026-11-19T16:00:08Z: S8 (qubit,
+Pre-declared in the plan amendment of 2026-11-19T16:00:08Z: S8 (qubit,
 exact features, L-BFGS, inputs × 2.5 before encoding) on data seeds
 {12345, 1, 2, 3, 4} × Sobol seed 12345, compared with S7 (same, input scale
 1.0) on the same seed pairs. C2 (RFF dictionary) and C5 (true-family GP) on

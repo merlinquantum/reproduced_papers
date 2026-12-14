@@ -1,6 +1,6 @@
 """Phase 5 comparison table and pairwise decisions from structured sweep artifacts.
 
-Implements the frozen rule of the "Phase 5 Comparison Plan" in LOG.md:
+Implements the frozen rule of the pre-declared Phase 5 comparison plan:
 system A is better than B on a metric only if the paired 95% bootstrap CI of
 A − B (paired by data seed and Sobol seed) excludes 0 AND the mean difference
 exceeds the practical tolerance (alignment 0.01, RMSE 5% relative, NLPD 0.05).

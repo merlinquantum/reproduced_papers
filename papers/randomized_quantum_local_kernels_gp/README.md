@@ -3,8 +3,7 @@
 > Status (2026-11-19): reproduction, photonic (MerLin) adaptation and fair
 > classical comparison complete; all results below come from completed and
 > validated runs. Two independent reviews of the discrepancies were carried
-> out and their corrections are included. Workflow state, decisions and the
-> full run ledger are in [`LOG.md`](LOG.md); durable lessons are in
+> out and their corrections are included. Durable lessons are in
 > [`INSIGHTS.md`](INSIGHTS.md).
 
 ## Reference and Attribution
@@ -144,7 +143,7 @@ papers/randomized_quantum_local_kernels_gp/
 ├── tests/          65 tests (Qiskit cross-checks, gradients, shadows, MerLin vs Perceval, runners)
 ├── results/        curated tables and figures (generated from outdir/ by the utils scripts)
 ├── outdir/         raw runs and sweeps (disposable, not committed)
-└── LOG.md, INSIGHTS.md, FEEDBACK.md, CONFLUENCE.md, VISITED_URLS.md, notebook.ipynb
+└── INSIGHTS.md, notebook.ipynb
 ```
 
 ## Install and How to Run

@@ -1,6 +1,6 @@
 # Phase 4 tolerance check (generated from sweep summary.json files)
 
-Rule (pre-declared in LOG.md Phase 4 Adaptation Plan): per kernel, |mean alignment difference| ≤ 0.02 and photonic RMSE within ±20% of qubit. M1/M2 use the Phase 4 circuit (layer-0 encoding inert); M3/M4 add the initial balanced brickwork (amendment 2026-11-19T16:00:08Z).
+Rule (pre-declared in the Phase 4 adaptation plan): per kernel, |mean alignment difference| ≤ 0.02 and photonic RMSE within ±20% of qubit. M1/M2 use the Phase 4 circuit (layer-0 encoding inert); M3/M4 add the initial balanced brickwork (amendment 2026-11-19T16:00:08Z).
 
 | Comparison | Kernel | Photonic alignment | Qubit alignment | Δ | RMSE ratio | Alignment OK | RMSE OK |
 |---|---|---|---|---|---|---|---|
