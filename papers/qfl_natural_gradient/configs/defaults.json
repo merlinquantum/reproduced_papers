@@ -1,6 +1,6 @@
 {
-  "description": "E1 defaults: binary MNIST {2,5}, 6 IID clients, FQNGD, inferred protocol (arXiv:2209.00564v1); 2000 training images and 20 updates so the default run finishes quickly",
-  "_comment_steps": "The paper uses the full digit splits and 200 global updates; e1_original.json, e2_original.json, e1_merlin.json, e1_classical.json and every sweep plan restore both.",
+  "description": "E1 defaults: binary MNIST {2,5}, 6 IID clients, FQNGD, inferred protocol (arXiv:2209.00564v1); 2000 training images and 10 updates so the default run finishes quickly",
+  "_comment_steps": "The paper uses the full digit splits and 200 global updates; e1_original.json, e2_original.json, e1_merlin.json, e1_classical.json and every sweep plan restore both (and eval_every 10).",
   "seed": 42,
   "dtype": "float64",
   "outdir": "outdir",
@@ -36,8 +36,8 @@
   "training": {
     "optimizer": "fqngd",
     "lr": 0.05,
-    "steps": 20,
-    "eval_every": 10,
+    "steps": 10,
+    "eval_every": 5,
     "cost_targets": [
       0.3,
       0.2,

@@ -140,7 +140,7 @@ Approximate cost on a 10-core Apple M5 CPU, with 4 workers and one thread each:
 
 ## Configuration
 
-`configs/defaults.json` is a short runnable default: E1, FQNGD, 8 qubits, 4 layers, but on 2000 training and 1000 test images and only 20 global updates, so it finishes in well under two minutes on a CPU. It is a plumbing check, not a result. Use the overlays below for the paper's full splits and 200 updates:
+`configs/defaults.json` is a short runnable default: E1, FQNGD, 8 qubits, 4 layers, but on 2000 training and 1000 test images and only 10 global updates, so it finishes in well under two minutes on a CPU. It is a plumbing check, not a result. Use the overlays below for the paper's full splits and 200 updates:
 - `e1_original.json`, `e2_original.json`: the paper's two tasks.
 - `e1_merlin.json`: the photonic backend, 8 modes and 4 photons.
 - `e1_classical.json`: the MLP 8-9-2 control.
