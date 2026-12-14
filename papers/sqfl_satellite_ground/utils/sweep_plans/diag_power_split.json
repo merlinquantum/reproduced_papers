@@ -1,0 +1,17 @@
+{
+  "sweep_id": "diag_power_split",
+  "purpose": "Gap diagnosis G2 (C1 reversal): rerun the four E1 collapse cells (u'=2 at 10 dB; u'=3 at 10, 12.5, 15 dB) for the two SC/SD methods with the Phase 1 planned fallback power split lambda = 0.9 fixed, instead of the implemented min_expected_failures rule (lambda = 0.999 there). Everything else identical to e1_main; compare with e1_main Quantum FL and Classical single on the same seeds. Diagnostic only, not a replacement for E1.",
+  "metric": "final_test_accuracy",
+  "direction": "maximize",
+  "split": "test (MNIST test split, classes 0-3, 4157 images)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean and sample std over seeds 0-4 (paired across methods)",
+  "tie_tolerance": 0.0,
+  "selection": {"kind": "none"},
+  "groups": [
+    {"config": "configs/e1_proposed_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "normalized", "channel.normalized_rate": 2.0, "channel.power_split": "fixed", "channel.power_split_value": 0.9}, "grid": {"channel.avg_snr_db": [10.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e1_proposed_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "normalized", "channel.normalized_rate": 3.0, "channel.power_split": "fixed", "channel.power_split_value": 0.9}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e1_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "channel.threshold_mode": "normalized", "channel.normalized_rate": 2.0, "channel.power_split": "fixed", "channel.power_split_value": 0.9}, "grid": {"channel.avg_snr_db": [10.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e1_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "channel.threshold_mode": "normalized", "channel.normalized_rate": 3.0, "channel.power_split": "fixed", "channel.power_split_value": 0.9}, "grid": {"channel.avg_snr_db": [10.0, 12.5, 15.0]}, "seeds": [0, 1, 2, 3, 4]}
+  ]
+}

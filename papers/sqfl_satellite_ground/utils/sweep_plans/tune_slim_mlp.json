@@ -1,0 +1,24 @@
+{
+  "sweep_id": "tune_slim_mlp",
+  "purpose": "Predeclared tuning of the Classical SlimFL stand-in: lr x T_Local for the parameter-matched width 4 (88 params, selected) and the width-8 capacity reference (report only), validation, alpha 100, ideal channel, 100 rounds.",
+  "metric": "final_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1000 images held out from the MNIST training pool)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {"kind": "argbest", "candidate_filter": {"model.hidden_units": 4}, "tie_break": [
+    {"path": "training.lr", "prefer": 0.01},
+    {"path": "training.local_epochs", "prefer": "min"}]},
+  "fixed_overrides": {"channel.kind": "ideal"},
+  "groups": [
+    {"config": "configs/e2_classical_slimfl_classical.json",
+     "overrides": {"model.hidden_units": 4, "model.narrow_hidden_units": 2},
+     "grid": {"training.lr": [0.003, 0.01, 0.03], "training.local_epochs": [1, 5]},
+     "seeds": [0, 1, 2]},
+    {"config": "configs/e2_classical_slimfl_classical.json",
+     "overrides": {"model.hidden_units": 8, "model.narrow_hidden_units": 4},
+     "grid": {"training.lr": [0.003, 0.01, 0.03], "training.local_epochs": [1, 5]},
+     "seeds": [0, 1, 2]}
+  ]
+}
