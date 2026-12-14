@@ -1,0 +1,12 @@
+{
+  "qcnnfs_sweep": "run_20261210-174241",
+  "classical_sweep": "run_20261210-175458",
+  "fig6_sweep": "run_20261210-175500",
+  "photonic_merged": "merged_photonic_stride",
+  "exported_at_commit": "02b1926c5129053d04d76bc95a0e2430b703dd3d",
+  "rows": {
+    "per_seed_accuracy.csv": 1880,
+    "fig6_per_seed.csv": 40,
+    "fig6_selected_losses.csv": 6000
+  }
+}

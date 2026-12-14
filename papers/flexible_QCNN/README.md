@@ -205,6 +205,19 @@ python papers/flexible_QCNN/utils/report_comparison.py --qcnnfs $D/<table3 origi
 `merge_shards.py` rebuilds the planned candidate list from the config and
 prints `COMPLETE SWEEP` only when the shards cover it exactly.
 
+`notebook.ipynb` is the scientific walkthrough: claim, sanity checks, a live
+one-seed run, the stored 5-seed results with every seed shown, controls, the
+photonic adaptation and a claim-level verdict. Start Jupyter from
+`papers/flexible_QCNN`; running every cell takes about 1 minute on a laptop
+CPU. Its stored results come from per-seed files in `results/`, which were
+exported from the sweeps with:
+
+```bash
+python utils/export_notebook_records.py --qcnnfs outdir/<table3 original> \
+    --classical outdir/<table3 classical> --fig6 outdir/<fig6> \
+    --photonic outdir/merged_photonic_stride --out results
+```
+
 ## Configuration
 
 - `configs/defaults.json`: lightweight runnable default (Table III, one seed,
