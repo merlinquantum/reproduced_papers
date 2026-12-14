@@ -1,0 +1,7 @@
+{
+    "description": "Smoke run of the classical control (NOT a result): 600 training samples, 3 steps, 3 clients",
+    "dataset": {"name": "mnist_binary_2_5", "classes": [2, 5], "max_train_samples": 600, "max_test_samples": 300},
+    "model": {"backend": "classical", "hidden_units": 9, "readout_scale": 1.0, "init": "glorot", "init_scale": 1.0},
+    "federated": {"num_clients": 3},
+    "training": {"optimizer": "adam", "steps": 3, "eval_every": 1}
+}

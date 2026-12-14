@@ -1,0 +1,38 @@
+{
+  "sgd": {
+    "selected_lr": 1.0,
+    "tied_lrs": [
+      1.0
+    ],
+    "mean_validation_accuracy": 0.9622144112478032
+  },
+  "adagrad": {
+    "selected_lr": 0.3,
+    "tied_lrs": [
+      0.03,
+      0.1,
+      0.3
+    ],
+    "mean_validation_accuracy": 0.9619214997070884
+  },
+  "adam": {
+    "selected_lr": 0.1,
+    "tied_lrs": [
+      0.1
+    ],
+    "mean_validation_accuracy": 0.9771528998242531
+  },
+  "_grid_edge_warnings": [],
+  "_source": [
+    "outdir/sweeps/classical_tune_e1_lr/summary.json"
+  ],
+  "_pooled_lr_grid": [
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+  ]
+}

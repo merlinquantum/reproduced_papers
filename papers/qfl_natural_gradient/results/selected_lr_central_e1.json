@@ -1,0 +1,36 @@
+{
+  "fqngd": {
+    "selected_lr": 0.3,
+    "tied_lrs": [
+      0.03,
+      0.1,
+      0.3
+    ],
+    "mean_validation_accuracy": 0.9628002343292326
+  },
+  "sgd": {
+    "selected_lr": 0.3,
+    "inherited_from": "results/selected_lr_e1.json"
+  },
+  "adagrad": {
+    "selected_lr": 3.0,
+    "inherited_from": "results/selected_lr_e1.json"
+  },
+  "adam": {
+    "selected_lr": 1.0,
+    "inherited_from": "results/selected_lr_e1.json"
+  },
+  "_grid_edge_warnings": [],
+  "_source": [
+    "outdir/sweeps/central_tune_e1_lr/summary.json"
+  ],
+  "_pooled_lr_grid": [
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+  ]
+}
