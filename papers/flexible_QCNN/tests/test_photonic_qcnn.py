@@ -99,6 +99,60 @@ def test_pooling_moves_a_photon_to_its_window():
     assert torch.allclose(pooled[0], expected)
 
 
+def test_pooling_matches_merlin_native_qcnn_pooling():
+    """QPooling equals MerLin's native QCNNClassifier pooling for window 2.
+
+    MerLin measures the first mode of each window and reinserts a detected
+    photon into the second; QPooling measures the second and keeps the first.
+    Mirroring the image inside each window aligns the two conventions. MerLin
+    returns pure branch states weighted by their probabilities; their mixture
+    must equal QPooling's density matrix.
+    """
+    from merlin.models import QCNNClassifier
+
+    side, batch = 4, 6
+    generator = torch.Generator().manual_seed(0)
+    image = torch.randn(batch, side, side, generator=generator, dtype=torch.float64)
+    image = image / image.flatten(1).norm(dim=1)[:, None, None]
+
+    amplitudes = image.flatten(1).to(torch.complex128)
+    rho = amplitudes[:, :, None] * amplitudes[:, None, :].conj()
+    ours = QPooling(side, 2)(rho)
+
+    window_mirror = torch.tensor([mode ^ 1 for mode in range(side)])
+    mirrored = image[:, window_mirror][:, :, window_mirror]
+    native_model = QCNNClassifier(input_shape=(side, side), num_classes=2).double()
+    measurement = native_model.layers.QPool_1(
+        native_model.amplitude_encode(mirrored[:, None])
+    )
+
+    reduced = side // 2
+    native = torch.zeros(batch, reduced**2, reduced**2, dtype=torch.complex128)
+    for branch in measurement.branches:
+        if not native_model.verify_outcome(list(branch.outcome), branch.probability):
+            assert torch.allclose(
+                branch.probability, torch.zeros_like(branch.probability)
+            )
+            continue
+        state = branch.amplitudes.clone()
+        for index, photons in enumerate(branch.outcome):
+            if photons > 0:
+                reinsert_mode = measurement.measured_modes[index] - index
+                state = native_model.reinsert_photon(state.clone(), reinsert_mode)
+        branch_vector = torch.zeros(batch, reduced**2, dtype=torch.complex128)
+        for basis_index, fock in enumerate(state.basis.iter_states()):
+            x_register, y_register = fock[:reduced], fock[reduced:]
+            if sum(x_register) == 1 and sum(y_register) == 1:
+                flat = x_register.index(1) * reduced + y_register.index(1)
+                branch_vector[:, flat] = state.tensor[:, basis_index]
+        norm = branch_vector.abs().pow(2).sum(dim=1, keepdim=True).sqrt()
+        branch_vector = branch_vector / norm.clamp_min(1e-30)
+        weight = branch.probability.to(torch.float64)[:, None, None]
+        native += weight * branch_vector[:, :, None] * branch_vector[:, None, :].conj()
+
+    assert torch.allclose(ours, native, atol=1e-6)
+
+
 def test_dense_uses_unbunched_space_and_threshold_outcomes():
     dense = QDense(2)
     assert dense._slos.computation_space is ComputationSpace.UNBUNCHED

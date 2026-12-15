@@ -6,8 +6,10 @@ Four MerLin items came up while building a photonic QCNN (2 photons, 8 modes,
 `UNBUNCHED` space, threshold detection) on MerLin 0.5.0.dev0:
 - an older `CircuitConverter` calling style now fails with an unhelpful
   error;
-- `QCNNClassifier` cannot scale its convolution capacity with kernel size;
-- measure-and-reinject pooling has no native support;
+- `QCNNClassifier` works, but its convolution capacity does not scale with
+  kernel size and it always ends in a classical readout;
+- measure-and-reinject pooling exists inside `QCNNClassifier` but not as a
+  standalone layer;
 - an in-repo photonic QCNN example no longer runs on the current API.
 
 ## Context
@@ -20,8 +22,10 @@ stride). Its photonic adaptation is a two-photon amplitude-encoded QCNN:
   postselection.
 
 The model was built from `CircuitConverter` and
-`build_slos_distribution_computegraph`, because the high-level classifier did
-not fit. 20 runs trained successfully (5 seeds, 150 epochs). The items below
+`build_slos_distribution_computegraph`, because the study's design (scalable
+convolution filters, threshold detection, a photon-only readout) did not fit
+`QCNNClassifier`. `QCNNClassifier` itself runs; it was not rejected for being
+missing or broken. 20 runs trained successfully (5 seeds, 150 epochs). The items below
 are API and usability issues that cost time, not result-breaking defects.
 
 ## Items to Send
@@ -57,28 +61,45 @@ are API and usability issues that cost time, not result-breaking defects.
   Recorded in `papers/flexible_QCNN/LOG.md`, Phase 4 implementation notes.
 - Why it matters: a study that varies the convolution width or kernel size,
   or that counts only photonic parameters, cannot use the built-in
-  classifier. This reproduction had to rebuild the layers from lower-level
-  primitives.
+  classifier as it stands. This reproduction rebuilt the layers from
+  lower-level primitives for that reason. The classifier otherwise works,
+  including its native pooling.
 - Suggested action: offer a conv option with a full `GenericInterferometer`
   mesh on k modes (k(k−1) phases), and an optional photon-only readout:
   probabilities of selected outcomes, no `Linear`. Alternatively, document
   the current parameterisation explicitly.
 
-### Low — Measurement and feedforward: no native measure-and-reinject pooling
+### Low — Measurement and feedforward: re-injection is tied to QCNNClassifier
 
-- Type: improvement
-- What happened: QCNN pooling (measure some modes of a window and re-inject
-  the photon into the window's first mode) needs a density-matrix map
-  outside MerLin. Only the final dense stage uses SLOS.
-- Evidence: `papers/flexible_QCNN/lib/photonic_qcnn.py` (`QPooling`). Photonic
-  runs took 372-520 s each, against 7-15 s for classical models of similar
-  size on the same CPU (`papers/flexible_QCNN/results/comparison.md`).
-  Thread settings differed between those runs, so the ratio is indicative.
-- Why it matters: QCNN-style photonic models with mid-circuit measurement and
-  feedforward are common in the literature. A native primitive would avoid
-  each user writing their own density-matrix code, and could be faster.
-- Suggested action: consider a feedforward or "measure-and-reinject" layer,
-  or a documented recipe in the cookbook.
+- Type: improvement / missing documentation
+- What happened: MerLin already supports measure-and-reinject pooling
+  natively. `QCNNClassifier.QPool` partially measures one mode per window
+  (`MeasurementStrategy.partial`), and `QCNNClassifier.reinsert_photon` puts
+  a detected photon back into the reduced register.
+  `MeasurementStrategy.partial` and `FeedForwardBlock` are also exported for
+  standalone use. This reproduction did not look at these during its
+  Phase 4 and wrote its own density-matrix pooling (`QPooling`). That was an
+  oversight on our side, not a MerLin gap.
+- Evidence:
+  - `tests/test_photonic_qcnn.py::test_pooling_matches_merlin_native_qcnn_pooling`
+    shows that `QPooling` and MerLin's native `QCNNClassifier` pooling give the
+    same pooled state, to 1.8e-8, for window 2 (the only window used). The
+    two conventions differ only by which mode of each window is measured.
+  - The re-injection step is a method of `QCNNClassifier`
+    (`reinsert_photon`), not a reusable layer. A model with its own
+    convolution, a threshold-detected dense stage or a photon-only readout
+    cannot reuse it without copying that method.
+  - Native `QPool` measures one mode per window, so a window of k modes
+    shrinks a register of d modes to d − d/k modes, not d/k. For k = 2 the two
+    coincide.
+  - Not tested: whether `MeasurementStrategy.partial` plus `FeedForwardBlock`
+    alone would reproduce this pooling in the `UNBUNCHED` space.
+- Why it matters: users building their own photonic QCNN may not find the
+  existing support (we did not), and cannot reuse re-injection outside the
+  classifier.
+- Suggested action: expose re-injection as a standalone layer or utility, and
+  add a cookbook recipe that combines `MeasurementStrategy.partial`,
+  re-injection and a downstream circuit.
 
 ### Low — Examples: the in-repo photonic QCNN no longer runs on the current API
 

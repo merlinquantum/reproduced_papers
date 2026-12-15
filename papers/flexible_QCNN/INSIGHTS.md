@@ -76,12 +76,17 @@
 - `build_slos_distribution_computegraph` with an explicit
   `ComputationSpace.UNBUNCHED` gives threshold-detector (collision-free)
   outcomes. `compute(U, state)` returns `(keys, complex amplitudes)`.
-- `merlin.models.QCNNClassifier` is unsuitable for capacity studies: one
-  conv parameter per register whatever the kernel size, and a classical
-  linear readout.
-- Measure-and-reinject pooling needs a density-matrix map outside MerLin. It
-  made photonic runs about 30x slower than classical models of similar size
-  on CPU.
+- `merlin.models.QCNNClassifier` works but is unsuitable for capacity
+  studies: one conv parameter per register whatever the kernel size, and a
+  classical linear readout.
+- Measure-and-reinject pooling is native in MerLin: `QCNNClassifier.QPool`
+  (`MeasurementStrategy.partial`) plus `QCNNClassifier.reinsert_photon`.
+  `MeasurementStrategy.partial` and `FeedForwardBlock` are exported
+  separately. Re-injection itself is a classifier method, not a standalone
+  layer. The custom density-matrix `QPooling` used here matches the native
+  pooling to 1.8e-8 for window 2. Check these primitives before writing a
+  custom one. Photonic runs were about 30x slower than classical models of
+  similar size on CPU.
 
 ## Operational
 
