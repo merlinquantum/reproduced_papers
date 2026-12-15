@@ -1,0 +1,26 @@
+{
+  "description": "Reduced E8: d=3, depths 0 and 2, 6 per phase, T=60 (smoke only).",
+  "experiment": "topological",
+  "variant": "e8_reduced",
+  "seeds": [
+    0
+  ],
+  "kernel_variants": [
+    {
+      "name": "shadow_normalized_inductive",
+      "normalized": true,
+      "pca_mode": "inductive"
+    }
+  ],
+  "data": {
+    "topological": {
+      "distance": 3,
+      "depths": [
+        0,
+        2
+      ],
+      "n_per_phase": 6,
+      "n_snapshots": 60
+    }
+  }
+}

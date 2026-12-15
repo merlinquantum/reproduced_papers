@@ -1,0 +1,15 @@
+{
+  "description": "C4 sensitivity check (LOG.md 2026-12-15): E6 no-symmetry case with the alternative gate family exp(i theta P), P uniform over all 16 two-qubit Paulis, instead of Haar SU(4). Otherwise identical to e6_original. Substitute-data V4.",
+  "experiment": "spt_classification",
+  "variant": "e6_none_pauli_gates",
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "cases": ["none"],
+  "n_train_per_phase": 10,
+  "sop_samples": 300,
+  "kernel_variants": [
+    {"name": "shadow_normalized_inductive", "normalized": true, "pca_mode": "inductive"},
+    {"name": "shadow_raw_inductive", "normalized": false, "pca_mode": "inductive"},
+    {"name": "shadow_normalized_transductive", "normalized": true, "pca_mode": "transductive"}
+  ],
+  "data": {"cache": true, "spt": {"none_gate_set": "pauli_rotation"}}
+}

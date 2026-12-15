@@ -1,0 +1,125 @@
+{
+  "description": "Smoke run: tiny E1-E3 regression pipeline on simulated noisy data (substitute-data, V4). Not a paper-accurate result.",
+  "experiment": "regression",
+  "variant": "smoke",
+  "seed": 0,
+  "seeds": [
+    0
+  ],
+  "dtype": null,
+  "outdir": "outdir",
+  "device": "cpu",
+  "logging": {
+    "level": "info"
+  },
+  "analyses": [
+    "learning_curve",
+    "lambda_sweep",
+    "ssh_transfer"
+  ],
+  "label_sources": [
+    "mitigated",
+    "raw",
+    "exact"
+  ],
+  "purify_predictions": false,
+  "model": {
+    "kernels": [
+      "gaussian",
+      "dirichlet",
+      "ntk"
+    ],
+    "ntk_depths": [
+      1
+    ],
+    "ntk_w_std": 1.5,
+    "ntk_b_std": 0.05,
+    "ridge_grid": [
+      0.0125,
+      0.025,
+      0.05,
+      0.125,
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_train_grid": [
+      10,
+      20
+    ],
+    "tau": 1.0,
+    "gamma": 1.0
+  },
+  "data": {
+    "cache": false,
+    "regression": {
+      "n_train": 20,
+      "n_validation": 50,
+      "n_test": 200,
+      "shots": 2000,
+      "n_trajectories": 4,
+      "noise_scale": 1.25,
+      "ssh_intra": 1.0,
+      "ssh_inter": [
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "eval_seed": 12345
+    },
+    "spt": {
+      "n_qubits": 44,
+      "n_per_phase": 20,
+      "n_snapshots": 100,
+      "noise_scale": 1.1719
+    },
+    "cluster_ising": {
+      "n_sites": 44,
+      "n_per_phase": 20,
+      "max_bond": 100,
+      "h1_range": [
+        0.0,
+        1.6
+      ],
+      "h2_range": [
+        -0.8,
+        1.6
+      ],
+      "label_length": 21,
+      "label_threshold": 0.2,
+      "n_snapshots": 100
+    },
+    "topological": {
+      "distance": 5,
+      "depths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "n_per_phase": 20,
+      "n_snapshots": 300,
+      "noise_scale": 2.3594
+    },
+    "renyi": {
+      "n_train_per_phase": 10,
+      "noise_scale": 2.3594,
+      "tomography_shots": 2000,
+      "mem_shots": 50000,
+      "n_test_sets": 100,
+      "n_test_per_phase": 3000,
+      "feature_noise": 0.1,
+      "layer_order": "single_first"
+    }
+  },
+  "_comment_noise_scales": "Calibrated 2026-12-10 by configs/calibration_*.json (LOG.md Calibration): s_reg=1.25 (raw RMSE 0.02414 vs 0.0244), s_spt=1.1719 (<ZXZ> 0.8761 vs 0.876), s_topo=2.3594 (|0_L> stabilizer 0.7334 vs 0.733); s_renyi reuses s_topo."
+}

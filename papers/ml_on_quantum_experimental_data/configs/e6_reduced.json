@@ -1,0 +1,29 @@
+{
+  "description": "Reduced E6: 1 instance per case, T=50, 6 states per phase (smoke only).",
+  "experiment": "spt_classification",
+  "variant": "e6_reduced",
+  "seeds": [
+    0
+  ],
+  "cases": [
+    "z2z2",
+    "trs",
+    "none"
+  ],
+  "n_train_per_phase": 3,
+  "sop_samples": 50,
+  "kernel_variants": [
+    {
+      "name": "shadow_normalized_inductive",
+      "normalized": true,
+      "pca_mode": "inductive"
+    }
+  ],
+  "data": {
+    "spt": {
+      "n_qubits": 12,
+      "n_per_phase": 6,
+      "n_snapshots": 50
+    }
+  }
+}

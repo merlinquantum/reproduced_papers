@@ -1,0 +1,27 @@
+{
+  "description": "E8+E9 (Fig. 4c,d): d=5 surface code (25 data qubits) and non-topological control vs trivial at d_LU=0..5, unsupervised kernel PCA PC1, T=300, 20 per phase, 5 seeds. Substitute-data V4.",
+  "experiment": "topological",
+  "variant": "e8_original",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "kernel_variants": [
+    {
+      "name": "shadow_normalized_inductive",
+      "normalized": true,
+      "pca_mode": "inductive"
+    },
+    {
+      "name": "shadow_raw_inductive",
+      "normalized": false,
+      "pca_mode": "inductive"
+    }
+  ],
+  "data": {
+    "cache": true
+  }
+}
