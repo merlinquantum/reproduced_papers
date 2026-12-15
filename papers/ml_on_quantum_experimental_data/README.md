@@ -218,7 +218,7 @@ Also available: `e2_merlin.json`, `e3_merlin.json`, `e1_merlin_shot_noise.json`,
 
 | Paper item | Claim tested | Paper value | Reproduced value | Delta | Metric agreement | Trend agreement | Claim support | Seeds | Comment |
 |---|---|---:|---:|---:|---|---|---|---:|---|
-| Fig. 2d (E1) Gaussian, N=200 | C1 | ≈0.022 | 0.0223 ± 0.0003 | +0.0003 | Yes | Yes: decreases with N | SUPPORTED (partial: text value 0.0168 not reached) | 5 | Text value 0.0168 matches only purified predictions (0.0181, seed 0) |
+| Fig. 2d (E1) Gaussian, N=200 | C1 | ≈0.022 | 0.0223 ± 0.0003 | +0.0003 | Yes | Yes: decreases with N | PARTIALLY SUPPORTED (figure value reached; text value 0.0168 not reached) | 5 | Text value 0.0168 matches only purified predictions (0.0181, seed 0) |
 | Fig. 2d (E1) NTK(2), N=200 | C1, C9 | ≈0.022 | 0.0207 ± 0.0001 | −0.0013 | Yes | Yes | SUPPORTED | 5 | |
 | Fig. 2d (E1) Dirichlet, N=200 | C9 | ≈0.040 | 0.0594 ± 0.0007 | +0.019 | No (×1.49) | Yes: worst kernel | SUPPORTED (ranking) | 5 | Residual gap unresolved; kernel checked against its source |
 | Fig. 2d red line (E1) raw training RMSE | C2 | 0.0244 | 0.0244 | 0 | calibration input | — | N/A | 5 | Not a result: this is the noise calibration target |
@@ -301,7 +301,7 @@ The plan was fixed in Phase 1 and frozen with a tie rule in `LOG.md` → Phase 5
 
 | Claim | Fair baseline | Method | Baseline | Decision | Outcome |
 |---|---|---:|---:|---|---|
-| C1/C2 | Mean predictor / raw labels / exact labels (ceiling) | 0.0223 ± 0.0003 | 0.0626 / 0.0334 / 0.0216 | better / better / ceiling better by 3% | SUPPORTED |
+| C1/C2 | Mean predictor / raw labels / exact labels (ceiling) | 0.0223 ± 0.0003 | 0.0626 / 0.0334 / 0.0216 | better / better / ceiling better by 3% | SUPPORTED against the baselines (C1 overall: PARTIALLY SUPPORTED, text value) |
 | C9, C3 | Dirichlet kernel, same data | 0.0223 (G), 0.0207 (NTK) | 0.0594 | better | SUPPORTED |
 | C4 ℤ2⊗ℤ2 | SOP / Pauli linear / Pauli RBF | 0.000 | 0.140 / 0.000 / 0.000 | better / tie / tie | UNSUPPORTED (as "shadow kernel needed") |
 | C4 TRS | SOP / Pauli linear / Pauli RBF | 0.015 ± 0.015 | 0.015 / 0.410 / 0.005 | tie / better / tie | |
