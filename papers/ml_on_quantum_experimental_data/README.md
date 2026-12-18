@@ -163,7 +163,7 @@ Also available: `e2_merlin.json`, `e3_merlin.json`, `e1_merlin_shot_noise.json`,
 .venv/bin/python utils/fair_comparison.py --e1 ... --timing ...     # results/fair_comparison.*
 ```
 
-**Notebook.** `notebook.ipynb` is the guided walkthrough: claims, method, known-answer checks, a reduced live regression and a live 44-qubit SPT check, the headline results, fair baselines, controls, robustness, the photonic extension and claim-level verdicts. It runs top to bottom in about 4 minutes on a laptop CPU. Run it from this folder with the paper venv as its kernel (`ipykernel` is in `requirements.txt`). Full-size results are loaded from `results/notebook_evidence.json`, which is regenerated from the stored runs with:
+**Notebook.** `notebook.ipynb` is the guided walkthrough: claims, method, known-answer checks, a reduced live regression and a live 44-qubit SPT check, the headline results, fair baselines, controls, robustness, the photonic extension and claim-level verdicts. It runs top to bottom in about 4 minutes on a recent laptop CPU (about 15 minutes on a 4-thread Windows laptop). Run it from this folder with the paper venv as its kernel (`ipykernel` is in `requirements.txt`). Full-size results are loaded from `results/notebook_evidence.json`, which is regenerated from the stored runs with:
 
 ```bash
 .venv/bin/python utils/export_notebook_evidence.py --run e1=outdir/<run> --run e6=outdir/<run> ...   # needs the raw run directories
@@ -391,7 +391,7 @@ These settings apply to all MerLin runs: `merlin_smoke`, `calibration_regression
 - **Unresolved gaps:** Dirichlet ×1.5; E3 has no interior λ minimum.
 - **Not run:** E4 and E11–E13 (deferred), and E14 (hardware-only).
 - **MerLin** covers only E1–E3 and is simulated, not run on hardware.
-- **Code state.** All runs used commit 8840a3ce plus uncommitted changes (`code.dirty = true` in every `run_status.json`).
+- **Code state.** All runs used the author's development commit 8840a3ce (not in this repository's history; its code is what this folder contains) plus uncommitted changes (`code.dirty = true` in every `run_status.json`).
 - **Wall-clock** numbers are from one laptop. Long E8 and E10 runs include periods when the host was asleep, so their wall-clock times overstate compute.
 
 ## Tests
