@@ -1,37 +1,28 @@
-# ML on quantum experimental data
+# <PAPER_SHORT_NAME> — Reproduction Template
 
-Short summary of the reproduction in `papers/ml_on_quantum_experimental_data/`. Its own `README.md`, `notebook.ipynb` and `LOG.md` hold the full details.
+Replace the placeholders below with the relevant information for the specific paper.
 
 ## Reference and Attribution
 
-- Paper: Machine learning on quantum experimental data toward solving quantum many-body problems (Nature Communications 15, 7552, 2024)
-- Authors: Gyungmin Cho & Dohun Kim
-- DOI/ArXiv: https://doi.org/10.1038/s41467-024-51932-3, https://arxiv.org/abs/2310.19416
-- Original repository (if any): none. The paper has no code-availability section, and its data are available from the corresponding author on request.
-- License and attribution notes: the arXiv preprint is CC BY 4.0 and the published article is CC BY-NC-ND 4.0. Cite the Nature Communications article when reusing these results. The reproduction code was written for this repository and follows its licence.
+- Paper: <Paper title> (<venue, year>)
+- Authors: <Authors list>
+- DOI/ArXiv: <link>
+- Original repository (if any): <URL>
+- License and attribution notes: <how you attribute and cite>
 
 ## Overview
 
-The paper trains classical learners on noisy, error-mitigated measurement data from IBM quantum processors (up to 44 qubits) to predict and classify properties of quantum many-body states.
+Briefly describe the paper’s goal and the scope of this reproduction.
 
-- **What was reproduced:**
-  - E1–E3: kernel ridge regression (Gaussian, NTK, Dirichlet kernels) of 12-mode free-fermion correlation matrices, with transfer to the SSH model; metric RMSE vs exact diagonalization.
-  - E5–E7: shadow-kernel PCA + SVM classification of 44-qubit SPT vs trivial states, and generalisation to cluster-Ising ground states; metric classification error or success rate.
-  - E8–E9: unsupervised surface-code separation; AUC is our addition.
-  - E10: Rényi-2 entropy classifier vs topological entanglement entropy; metric classification error.
-  - E4 and E11–E13 were deferred; E14 needs hardware.
-- **Deviations and assumptions:**
-  - The hardware data are not public. Every experiment runs on a noise-model simulation calibrated to the paper (substitute data, evidence level V4).
-  - Unspecified details (RMSE definition, kernel normalisation, no-symmetry gate set, control state, E10 layer order) are fixed by documented choices in `LOG.md`.
-  - Added: local-Pauli SVM fair baselines, controls and ablations, and a MerLin photonic data source for E1–E3.
-- **Hardware/software environment:** Apple M2 CPU only, Python 3.13.7, MerLin (pip `merlinquantum` 0.4.2), Perceval 1.3.2, torch 2.12.1. No GPU or QPU.
+- What was reproduced (datasets, models, metrics)
+- Any deviations/assumptions
+- Hardware/software environment
 
 ## How to Run
 
 ### Install dependencies
 
 ```bash
-cd papers/ml_on_quantum_experimental_data
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -39,100 +30,106 @@ pip install -r requirements.txt
 
 ### Command-line interface
 
-Main entry point: the repo-level `implementation.py`. The CLI is described in `papers/ml_on_quantum_experimental_data/cli.json`.
+Main entry point: the repo-level `implementation.py`. The CLI is entirely described in `cli.json`, so updating/adding arguments does not require editing Python code.
 
 ```bash
-# From inside papers/ml_on_quantum_experimental_data
+# From inside papers/reproduction_template
 python ../../implementation.py --help
 
 # From the repo root
-python implementation.py --paper ml_on_quantum_experimental_data --help
+python implementation.py --paper reproduction_template --help
 ```
 
-Options (see `cli.json` for the authoritative list):
+Example overrides (see `cli.json` for the authoritative list):
 
-- `--config PATH` Load a JSON config merged over `defaults.json`.
-- `--seed INT` Run seed. The data seeds, instances or repeats of each experiment are listed under `seeds` in its config.
-- `--seeds` and `--cache` Paper-specific overrides of the seed list and the dataset cache.
-- `--dtype`, `--device`, `--log-level`, `--outdir` Global options from the shared runtime.
+- `--config PATH` Load an additional JSON config (merged over `defaults.json`).
+- `--seed INT` Random seed applied via the generic runtime.
+- `--dtype STR` Force a global torch/NumPy dtype (e.g., `float32`, `float64`).
+- `--device STR` Device override (`cpu`, `cuda:0`, `mps`, etc.).
+- `--log-level LEVEL` Logging verbosity (`DEBUG`, `INFO`, ...).
+- `--outdir DIR` Base output directory (default in `defaults.json`).
+- `--epochs INT` Override `training.epochs`.
+- `--batch-size INT` Override `dataset.batch_size`.
+- `--lr FLOAT` Override `training.lr`.
 
 Example runs:
 
 ```bash
-# Smoke run (seconds)
-python implementation.py --paper ml_on_quantum_experimental_data --config configs/defaults.json --seed 42
+# From a JSON config (inside the project)
+python ../../implementation.py --config configs/example.json
 
-# Paper experiments, e.g. E1 learning curve (~23 min) and E6 SPT classification (~8 min)
-python implementation.py --paper ml_on_quantum_experimental_data --config configs/e1_original.json --seed 0
-python implementation.py --paper ml_on_quantum_experimental_data --config configs/e6_original.json --seed 0
+# Override some parameters inline
+python ../../implementation.py --config configs/example.json --epochs 50 --lr 1e-3
+
+# Equivalent from the repo root
+python implementation.py --paper reproduction_template --config configs/example.json --epochs 50 --lr 1e-3
 ```
 
-Each run saves a snapshot of the resolved config alongside its results and logs.
+The script saves a snapshot of the resolved config alongside results and logs.
 
 ### Data location and shared code
 
-- The simulated datasets are generated by `lib/data.py` and cached under the paper's data folder (`data/ml_on_quantum_experimental_data/simulated_noise_model/`). The cache is rebuilt automatically when missing.
-- If the authors ever provide the hardware data, they go under `data/ml_on_quantum_experimental_data/ibm_sherbrooke_hardware/` (layout in the paper's `LOG.md`).
-- No shared helpers under `papers/shared/` are used.
+- The shared data root defaults to `<repo>/data`; each paper is scoped to a subfolder named after the paper (e.g., `data/reproduction_template/`). The runner resolves this via `runtime_lib.data_paths.paper_data_dir`, so you usually just pass `--paper` or set `dataset.root` to `null` and downloads land in the right place.
+- Override the base root with `DATA_DIR=/abs/path` or `--data-root /abs/path` when calling `implementation.py`; the paper subfolder is appended automatically.
+- No datasets are bundled. Download or place assets under the resolved paper-specific subfolder.
+- Reusable helpers can live under `papers/shared/<paper>/...`; import them from your paper code to avoid duplication while keeping code on the Python path (e.g., `from papers.shared.<paper>.module import helper`).
 
 ### Output directory and generated files
 
-Each run creates a timestamped folder under `outdir/`:
+At each run, a timestamped folder is created under the base `outdir` (default: `outdir`):
 
 ```
-outdir/run_YYYYMMDD-HHMMSS/
+<outdir>/run_YYYYMMDD-HHMMSS/
 ├── config_snapshot.json   # Resolved configuration used for the run
-├── run.log                # Structured lifecycle, training and evaluation events
-├── run_status.json        # Terminal status, code revision, timing
-└── metrics.json           # Per-seed and aggregate metrics
-```
-
-Curated tables and figures are regenerated from these run folders into `results/` by the scripts in `utils/`.
-
-## Configuration
-
-- `configs/defaults.json`: a lightweight runnable default (the smoke regression run).
-- `configs/<experiment>_original.json`: the paper settings for E1–E3 and E6–E10.
-- `configs/*_reduced.json`: quick variants.
-- `configs/*_merlin*.json`: the photonic data source.
-- Ablations: `configs/e6_equal_noise.json`, `configs/e6_none_pauli_gates.json`, `configs/e10_cx_first.json`.
-- `configs/calibration_*.json`: the noise-scale calibrations.
-- `configs/fair_timing.json`: the wall-clock benchmark.
-
-Configs overlay `defaults.json` through the shared runtime. Required keys are validated, and missing ones fail with a clear error.
-
-## Results and Analysis
-
-The reproduction is partially reproduced on substitute data (V4):
-
-- **Regression:** Gaussian KRR reaches test RMSE 0.0223 at N = 200 (paper Fig. 2d ≈0.022), within 3% of a noiseless-label ceiling. It transfers to SSH, and Gaussian and NTK beat Dirichlet. Dirichlet is ×1.5 above the paper, and the text value 0.0168 is matched only with purified predictions.
-- **SPT classification:** ≈0 error with symmetry and 0.96 cluster-Ising success, as in the paper. However, a local-Pauli SVM on the same shadows ties the shadow kernel in every case tested, at about 1/34 of the cost. The claim that the shadow kernel is needed is therefore unsupported. Without symmetry the outcome depends on the unspecified gate set.
-- **Rényi-2 classifier:** beats the TEE (0.018 vs 0.240 error). The MEM effect is within seed variability.
-- **Photonic extension:** a simulated MerLin chip (6 photons, 12 modes) preserves regression quality within the declared ×1.5 criterion.
-
-Details, the full tables and figures are in `papers/ml_on_quantum_experimental_data/README.md` and `results/`. The guided walkthrough is `notebook.ipynb`.
-
-## Extensions and Next Steps
-
-- Request the hardware data from the authors and rerun the experiments on it.
-- Run E4 (error-reduction ablation) and E11–E13 (supplementary simulations).
-- Test whether the shadow kernel is needed on harder phases, where local reduced states coincide.
-- Run the photonic data source on a QPU.
-
-## Reproducibility Notes
-
-- **Seeds:** each experiment lists its seeds or instances in its config, and data are generated from named random streams per seed (`lib/data.rng_for`).
-- **Precision:** float64 throughout; the shared `dtype` option is not used.
-- **Determinism:** dataset generation is deterministic per seed and stream; the notebook checks that a live E6 rerun matches the stored run exactly.
-- **Library versions:** see `requirements.txt` and the Dependency Additions section of `LOG.md`.
-
-## Testing
-
-```bash
-cd papers/ml_on_quantum_experimental_data
-.venv/bin/python -m pytest -q
+└── done.txt               # Placeholder artifact (replace with real outputs)
 ```
 
 Notes:
-- 89 tests cover the physics models, kernels, classifiers, data generation, the runner and the MerLin adaptation.
+- Change the base output directory with `--outdir` or in `configs/example.json` (key `outdir`).
+- Add your own artifacts in the training code (e.g. checkpoints, metrics, figures). The template ignores `outdir/` in Git by default.
+
+## Configuration
+
+Place configuration files in `configs/`.
+
+- `defaults.json` defines the default parameter values.
+- `cli.json` declares the CLI arguments, their types, and the config keys they mutate.
+- The shared runtime automatically loads `configs/defaults.json`, `cli.json`, and calls `lib/runner.py::train_and_evaluate`, so keep that entry point in every project.
+- Any config value named `dtype` is normalized into a `(label, torch.dtype)` pair at runtime via `runtime_lib.dtypes`, so you can inspect both the requested string and the resolved `torch.dtype` without duplicating conversion logic.
+- `example.json` shows the structure for a specific experiment.
+- Keys typically include: dataset, model, training, evaluation, logging.
+- Precision control: add a top-level `"dtype"` entry (mirrors `"seed"`) to force the entire pipeline (datasets + models) to run in a specific torch dtype; individual models may still expose a `model.dtype` override if required.
+
+**Placeholder guard:** If any config value still contains a `<<...>>` placeholder (e.g., `"teacher_path": "<<TEACHER_PATH>>"`), the shared runner aborts early with a clear error. Replace these placeholders with real paths/values before launching a run.
+
+## Results and Analysis
+
+- Where results are stored, how to reproduce key figures/tables
+- Any divergence from reported metrics and possible causes
+- Post-hoc analyses (ablation, sensitivity, robustness)
+
+## Extensions and Next Steps
+
+- Potential model variations to explore
+- Additional datasets or tasks
+- Improved training strategies or evaluation metrics
+
+## Reproducibility Notes
+
+- Random seed control
+- Precision/number format control via `dtype` (global or per-model) so experiments can target `float32`, `float64`, `bfloat16`, etc.
+- Determinism settings (if applicable)
+- Exact versions of libraries (consider `pip freeze > results/requirements.txt`)
+
+## Testing
+
+Run tests from inside the `papers/reproduction_template/` directory:
+
+```bash
+cd papers/reproduction_template
+pytest -q
+```
+
+Notes:
+- Tests are scoped to this template folder and expect the current working directory to be `reproduction_template/`.
 - If `pytest` is not installed: `pip install pytest`.

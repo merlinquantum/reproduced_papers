@@ -186,15 +186,12 @@ Use these sections unless the paper has a stronger existing structure:
 
 ## Reference and Attribution
 ## Original Paper
-## Reproduction Scope, Claims, and Deviations
+## Reproduction Scope (incuding Updates and Deviations)
 ## Project Layout (optional as it is fixed by the template)
 ## Install and How to Run
 ## Configuration
 ## Data (optional if the dataset is well-known)
 ## Results Obtained and Comparison with the Paper
-## Fair Baselines (when the paper makes a comparative claim)
-## Photonic Assessment and MerLin Extension (when applicable)
-## Hardware-Aware Settings (when MerLin was executed)
 ## Limitations
 ## Tests (optional description)
 ## Citation and License
