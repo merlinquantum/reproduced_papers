@@ -1,0 +1,28 @@
+{
+  "description": "Calibrate s_reg: raw training-data RMSE ~ 0.0244 (paper M p.6), 20 points, seed 999.",
+  "experiment": "calibration",
+  "variant": "calibration_regression",
+  "calibration": {
+    "family": "regression",
+    "target": 0.0244,
+    "tolerance": 0.00244,
+    "grid": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6
+    ],
+    "seed": 999,
+    "n_points": 20
+  },
+  "data": {
+    "regression": {
+      "shots": 20000,
+      "n_trajectories": 32
+    }
+  }
+}

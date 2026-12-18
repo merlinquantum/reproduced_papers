@@ -1,0 +1,11 @@
+# Paper-specific dependencies.
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+quimb>=1.10
+matplotlib>=3.8
+torch>=2.3
+merlinquantum==0.4.2
+perceval-quandela==1.3.2
+pytest>=8
+ipykernel>=6  # notebook kernel

@@ -1,0 +1,167 @@
+{
+  "runs": [
+    "outdir/run_20261210-172611",
+    "outdir/run_20261210-175021",
+    "outdir/run_20261210-174910",
+    "outdir/run_20261210-175504",
+    "outdir/run_20261210-180306",
+    "outdir/run_20261210-175507",
+    "outdir/run_20261211-103920"
+  ],
+  "rows": [
+    {
+      "panel": "rmse",
+      "experiment": "E1",
+      "metric": "Gaussian, largest N (paper N=200)",
+      "paper": 0.022,
+      "paper_source": "figure",
+      "reproduced_mean": 0.022321238596914626,
+      "reproduced_ci95": 0.00026953584091923155,
+      "n": 5,
+      "run_variant": "e1_original"
+    },
+    {
+      "panel": "rmse",
+      "experiment": "E1",
+      "metric": "NTK (depth 2), largest N (paper N=200)",
+      "paper": 0.022,
+      "paper_source": "figure",
+      "reproduced_mean": 0.02066105424135096,
+      "reproduced_ci95": 0.00014463883871262102,
+      "n": 5,
+      "run_variant": "e1_original"
+    },
+    {
+      "panel": "rmse",
+      "experiment": "E1",
+      "metric": "Dirichlet, largest N (paper N=200)",
+      "paper": 0.04,
+      "paper_source": "figure",
+      "reproduced_mean": 0.05944130152812873,
+      "reproduced_ci95": 0.0007035964318120775,
+      "n": 5,
+      "run_variant": "e1_original"
+    },
+    {
+      "panel": "rmse",
+      "experiment": "E3",
+      "metric": "Gaussian, best λ",
+      "paper": 0.0183,
+      "paper_source": "figure",
+      "reproduced_mean": 0.022321238596914626,
+      "reproduced_ci95": 0.00026953584091923155,
+      "n": 5,
+      "run_variant": "e3_original"
+    },
+    {
+      "panel": "rmse",
+      "experiment": "E2",
+      "metric": "Gaussian, SSH mean",
+      "paper": 0.0105,
+      "paper_source": "figure",
+      "reproduced_mean": 0.014556833061308542,
+      "reproduced_ci95": 0.0021808874958416245,
+      "n": 5,
+      "run_variant": "e2_original"
+    },
+    {
+      "panel": "error",
+      "experiment": "E6",
+      "metric": "ℤ2×ℤ2",
+      "paper": 0.0,
+      "paper_source": "figure",
+      "reproduced_mean": 0.0,
+      "reproduced_ci95": 0.0,
+      "n": 10,
+      "run_variant": "e6_original"
+    },
+    {
+      "panel": "error",
+      "experiment": "E6",
+      "metric": "TRS",
+      "paper": 0.01,
+      "paper_source": "figure",
+      "reproduced_mean": 0.015000000000000003,
+      "reproduced_ci95": 0.014969747270189078,
+      "n": 10,
+      "run_variant": "e6_original"
+    },
+    {
+      "panel": "error",
+      "experiment": "E6",
+      "metric": "No symmetry",
+      "paper": 0.37,
+      "paper_source": "figure",
+      "reproduced_mean": 0.465,
+      "reproduced_ci95": 0.02939999999999999,
+      "n": 10,
+      "run_variant": "e6_original"
+    },
+    {
+      "panel": "error",
+      "experiment": "E10",
+      "metric": "Rényi-2 ML (raw)",
+      "paper": 0.058,
+      "paper_source": "text",
+      "reproduced_mean": 0.043837,
+      "reproduced_ci95": 0.024083606515916817,
+      "n": 5,
+      "run_variant": "e10_original"
+    },
+    {
+      "panel": "error",
+      "experiment": "E10",
+      "metric": "Rényi-2 ML (MEM)",
+      "paper": 0.041,
+      "paper_source": "text",
+      "reproduced_mean": 0.01831433333333333,
+      "reproduced_ci95": 0.011722361377234914,
+      "n": 5,
+      "run_variant": "e10_original"
+    },
+    {
+      "panel": "error",
+      "experiment": "E10",
+      "metric": "Rényi-2 TEE",
+      "paper": 0.32,
+      "paper_source": "figure",
+      "reproduced_mean": 0.2404916666666667,
+      "reproduced_ci95": 0.0005517708477660398,
+      "n": 5,
+      "run_variant": "e10_original"
+    },
+    {
+      "panel": "score",
+      "experiment": "E7",
+      "metric": "Cluster-Ising success",
+      "paper": 0.945,
+      "paper_source": "text",
+      "reproduced_mean": 0.9599999999999997,
+      "reproduced_ci95": 0.008001666493091723,
+      "n": 10,
+      "run_variant": "e7_original"
+    },
+    {
+      "panel": "score",
+      "experiment": "E8",
+      "metric": "Surface code AUC, d_LU=0",
+      "paper": 1.0,
+      "paper_source": "qualitative",
+      "reproduced_mean": 1.0,
+      "reproduced_ci95": 0.0,
+      "n": 5,
+      "run_variant": "e8_original"
+    },
+    {
+      "panel": "score",
+      "experiment": "E9",
+      "metric": "Control AUC, d_LU=0",
+      "paper": 0.5,
+      "paper_source": "qualitative",
+      "reproduced_mean": 0.9964999999999999,
+      "reproduced_ci95": 0.004800999895855013,
+      "n": 5,
+      "run_variant": "e8_original"
+    }
+  ]
+}

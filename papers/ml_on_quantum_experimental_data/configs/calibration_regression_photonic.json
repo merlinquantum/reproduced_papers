@@ -1,0 +1,29 @@
+{
+  "description": "Phase 04 MerLin adaptation: calibrate the coherent Givens-angle error sigma (rad) so the raw photonic training RMSE ~ 0.0244 (paper M p.6), 20 points, seed 999.",
+  "experiment": "calibration",
+  "variant": "calibration_regression_photonic",
+  "calibration": {
+    "family": "regression_photonic",
+    "target": 0.0244,
+    "tolerance": 0.00244,
+    "grid": [
+      0,
+      0.02,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "seed": 999,
+    "n_points": 20
+  },
+  "data": {
+    "regression": {
+      "platform": "photonic_merlin",
+      "photonic": {
+        "shots": 20000
+      }
+    }
+  }
+}

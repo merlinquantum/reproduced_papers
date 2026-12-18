@@ -1,0 +1,49 @@
+{
+  "description": "Phase 05 wall-clock benchmark of every compared system (shadow kernel, local-Pauli SVMs, SOP threshold, KRR kernels, qubit vs photonic data generation) on cached E1/E6 data. Single process; no other jobs.",
+  "experiment": "timing_benchmark",
+  "variant": "fair_timing",
+  "seeds": [
+    0
+  ],
+  "n_train_per_phase": 10,
+  "model": {
+    "kernels": [
+      "gaussian",
+      "dirichlet",
+      "ntk"
+    ],
+    "ntk_depths": [
+      1,
+      2,
+      3
+    ]
+  },
+  "timing": {
+    "repeats": 3,
+    "cases": [
+      "z2z2",
+      "trs",
+      "none"
+    ],
+    "instances": [
+      0,
+      1,
+      2
+    ],
+    "regression_seed": 0,
+    "regression_n_train": 200,
+    "regression_ridge": 0.0125,
+    "data_points": 10,
+    "photonic_angle_error": 0.035
+  },
+  "data": {
+    "cache": true,
+    "regression": {
+      "n_train": 200,
+      "n_validation": 1000,
+      "n_test": 10000,
+      "shots": 20000,
+      "n_trajectories": 32
+    }
+  }
+}

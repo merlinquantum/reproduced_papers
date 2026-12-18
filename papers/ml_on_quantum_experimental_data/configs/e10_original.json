@@ -1,0 +1,15 @@
+{
+  "description": "E10 (Fig. 5b): linear SVM on 15 Renyi-2 entropies (raw/MEM/exact training) vs Renyi-2 TEE and the paper's printed weights; 100 x 6000 test states; 5 seeds. Substitute-data V4.",
+  "experiment": "renyi",
+  "variant": "e10_original",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "data": {
+    "cache": true
+  }
+}
