@@ -118,7 +118,7 @@ python -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ```
 
-Tested with Python 3.13.7, MerLin (pip `merlinquantum` 0.4.2, whose `merlin.__version__` reports 0.4.1) and Perceval 1.3.2 (`requirements.txt` pins the rest).
+Tested with Python 3.13.7, MerLin (pip `merlinquantum` 0.4.2, whose `merlin.__version__` reports 0.4.1) and Perceval 1.3.2 (`requirements.txt` pins both and lists the minimum versions of the rest).
 
 **Smoke run** (seconds), from the repository root:
 
