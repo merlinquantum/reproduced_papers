@@ -2,9 +2,9 @@
 
 States: fixed point (cluster state |C> or |+>^n), then two brick-wall layers of
 symmetric two-qubit gates ``exp(i theta P)`` (SI 5.2.3, Fig. 3b). Layer 1 acts on
-pairs ``(2k, 2k+1)``, layer 2 on ``(2k+1, 2k+2 mod n)`` (LOG.md choice).
+pairs ``(2k, 2k+1)``, layer 2 on ``(2k+1, 2k+2 mod n)`` (reproduction choice).
 
-Noise (LOG.md decision): effective local depolarizing before measurement, with
+Noise (reproduction choice): effective local depolarizing before measurement, with
 per-qubit probability ``scale * (n_two_qubit_gates * p2 + n_one_qubit_gates * p1)``
 counted on that qubit's circuit, plus readout flips ``scale * p_m``. The cluster
 circuit has two more CZ per qubit than the trivial one, as on hardware.
@@ -36,7 +36,7 @@ GATE_SETS = {
 SYMMETRY_CASES = ("z2z2", "trs", "none")
 # Gate families for the unconstrained ("none") case. "haar" is the primary choice;
 # "pauli_rotation" is the paper's exp(i theta P) form over all 16 two-qubit Paulis
-# (C4 sensitivity check, LOG.md 2026-12-15).
+# (C4 sensitivity check, fixed 2026-12-15).
 NONE_GATE_SETS = ("haar", "pauli_rotation")
 ALL_TWO_QUBIT_PAULIS = [(a, b) for a in PAULIS for b in PAULIS]
 
@@ -92,7 +92,7 @@ def symmetric_gate(
     """
     if case == "none":
         if none_gate_set == "haar":
-            # No symmetry constraint (LOG.md choice): Haar SU(4)-like via QR.
+            # No symmetry constraint (reproduction choice): Haar SU(4)-like via QR.
             ginibre = rng.standard_normal((4, 4)) + 1j * rng.standard_normal((4, 4))
             q, r = np.linalg.qr(ginibre)
             return q * (np.diagonal(r) / np.abs(np.diagonal(r)))

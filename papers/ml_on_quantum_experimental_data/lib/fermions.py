@@ -243,7 +243,7 @@ def _apply_two(state: np.ndarray, gate: np.ndarray, q0: int, q1: int) -> np.ndar
 
 @dataclass(frozen=True)
 class NoiseModel:
-    """Pauli noise per gate, scaled by ``scale`` (LOG.md Synthetic Data Specification).
+    """Pauli noise per gate, scaled by ``scale`` (synthetic data specification).
 
     ``p_single`` / ``p_two`` are depolarizing probabilities in the convention
     ``rho -> (1 - p) rho + p I/d``: a uniformly random Pauli (identity included)
@@ -270,7 +270,7 @@ class NoiseModel:
 
 # Each Givens block is 2 CNOT/ECR plus single-qubit R_Y layers (Fig. S7): we model
 # two 2-qubit depolarizing events and two single-qubit events per qubit after the
-# block (noise placed at block boundaries; LOG.md decision).
+# block (noise placed at block boundaries; reproduction choice).
 _TWO_QUBIT_EVENTS_PER_BLOCK = 2
 _SINGLE_QUBIT_EVENTS_PER_BLOCK = 2
 
@@ -457,6 +457,6 @@ def measure_correlation(
 
 
 def correlation_rmse(predicted: np.ndarray, target: np.ndarray) -> np.ndarray:
-    """Per-point RMSE over all ``n x n`` entries (primary RMSE definition, LOG.md)."""
+    """Per-point RMSE over all ``n x n`` entries (primary RMSE definition)."""
     diff = np.asarray(predicted) - np.asarray(target)
     return np.sqrt(np.mean(diff**2, axis=(-2, -1)))

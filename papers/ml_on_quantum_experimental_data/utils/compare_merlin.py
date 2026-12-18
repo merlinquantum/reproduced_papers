@@ -8,7 +8,7 @@ Usage (from the paper folder)::
         --e3 outdir/<phase03_e3> outdir/<merlin_e3>
 
 Reads ``metrics.json`` at full precision, evaluates the preservation criteria
-declared in the Phase 4 Adaptation Plan (LOG.md), prints a markdown table, and
+declared in the Phase 4 adaptation plan, prints a markdown table, and
 writes ``results/merlin_comparison.json`` plus ``results/merlin_comparison.png``.
 """
 

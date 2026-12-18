@@ -1,6 +1,6 @@
 """Interpretable Renyi-2 classifier on 9 qubits (S5; paper Fig. 5, SI 3.8, 5.4).
 
-Choices (LOG.md):
+Reproduction choices:
 
 - Topological fixed point = d = 3 rotated surface code |0_L>; trivial = |0>^9.
 - Data points: fixed point, then 2 layers of (CX layer, Haar single-qubit gates),
@@ -100,7 +100,7 @@ def random_states(
 
     Each of the ``N_LAYERS`` layers is one Haar single-qubit gate per qubit and
     one grid CX layer. The paper does not give the order within a layer
-    (PAPER_ANALYSIS §6.12). ``"single_first"`` (primary, LOG.md decision) applies
+    (PAPER_ANALYSIS §6.12). ``"single_first"`` (primary, reproduction choice) applies
     the single-qubit gates before the CX gates; ``"cx_first"`` applies the CX gates
     directly to the fixed point, which partly disentangles |0_L> and makes the
     paper's printed classifier weights fail.

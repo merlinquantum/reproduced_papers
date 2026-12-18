@@ -121,5 +121,5 @@
       "layer_order": "single_first"
     }
   },
-  "_comment_noise_scales": "Calibrated 2026-12-10 by configs/calibration_*.json (LOG.md Calibration): s_reg=1.25 (raw RMSE 0.02414 vs 0.0244), s_spt=1.1719 (<ZXZ> 0.8761 vs 0.876), s_topo=2.3594 (|0_L> stabilizer 0.7334 vs 0.733); s_renyi reuses s_topo."
+  "_comment_noise_scales": "Calibrated 2026-12-10 by configs/calibration_*.json: s_reg=1.25 (raw RMSE 0.02414 vs 0.0244), s_spt=1.1719 (<ZXZ> 0.8761 vs 0.876), s_topo=2.3594 (|0_L> stabilizer 0.7334 vs 0.733); s_renyi reuses s_topo."
 }

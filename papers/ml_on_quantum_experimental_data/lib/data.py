@@ -1,7 +1,7 @@
 """Dataset construction for every experiment, behind one interface.
 
 All hardware-derived data are the ``simulated_noise_model`` substitute
-(LOG.md Synthetic Data Specification, evidence level V4). Each dataset is a
+(synthetic data specification, evidence level V4). Each dataset is a
 pure function of (generator config, seed): independent random streams come
 from ``numpy.random.SeedSequence([seed, stream])``.
 

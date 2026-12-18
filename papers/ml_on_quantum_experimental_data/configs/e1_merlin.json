@@ -1,5 +1,5 @@
 {
-  "description": "Phase 04 MerLin adaptation (not the paper reproduction): E1 (Fig. 2c,d): KRR learning curve N=20..200, Gaussian/Dirichlet/NTK; mitigated vs raw vs exact labels; 5 seeds. Substitute-data V4. Training labels from a simulated 6-photon / 12-mode linear-optical chip (lib/photonic_merlin.py), calibrated angle error sigma (LOG.md Phase 4 amendment).",
+  "description": "Phase 04 MerLin adaptation (not the paper reproduction): E1 (Fig. 2c,d): KRR learning curve N=20..200, Gaussian/Dirichlet/NTK; mitigated vs raw vs exact labels; 5 seeds. Substitute-data V4. Training labels from a simulated 6-photon / 12-mode linear-optical chip (lib/photonic_merlin.py), calibrated angle error sigma.",
   "experiment": "regression",
   "variant": "e1_merlin",
   "seeds": [

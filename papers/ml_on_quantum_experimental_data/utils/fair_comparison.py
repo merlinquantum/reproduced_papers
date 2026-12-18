@@ -7,7 +7,7 @@ Usage (from the paper folder)::
         --e7 outdir/<run> --e8 outdir/<run> --e10 outdir/<run> \
         --merlin-e1 outdir/<run> --merlin-e2 outdir/<run> --timing outdir/<run>
 
-Applies the frozen protocol of ``LOG.md`` → "Phase 5 Comparison Plan": full-precision
+Applies the frozen Phase 5 comparison protocol: full-precision
 means, 95% CI half-widths from ``metrics.json``, and the tie rule
 ``|Δ| <= max(CI95_a, CI95_b)`` (classification errors also ``|Δ| <= 0.05``).
 Writes ``results/fair_comparison.md``, ``.json`` and ``.png``.

@@ -52,7 +52,7 @@ def ntk_raw(
     the closed form computed by ``neural_tangents.stax`` for
     ``serial(Dense(W_std, b_std), Relu(), ..., Dense(W_std, b_std))``. The
     paper does not state the architecture; ``depth``, ``w_std`` and ``b_std``
-    are chosen on validation (LOG.md Fair Baseline Plan).
+    are chosen on validation (fair baseline plan).
     """
     n_features = a.shape[1]
     w2, b2 = w_std**2, b_std**2

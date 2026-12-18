@@ -7,10 +7,10 @@ and right edges. This gives ``(d^2 - 1) / 2`` stabilizers of each type.
 
 ``|0_L> = prod_p (I + B_p) / sqrt2 |0>^n`` with ``B_p`` the X-type stabilizers
 (paper Eq. 4, SE16). Measurement-assisted preparation with heavy-hex ancillas is
-not simulated (LOG.md deviation); its noise is replaced by the effective local
+not simulated (deviation); its noise is replaced by the effective local
 depolarizing model below.
 
-Noise (LOG.md decision): per-qubit pre-measurement depolarizing
+Noise (reproduction choice): per-qubit pre-measurement depolarizing
 ``scale * (two_qubit_gates_per_qubit * p2 + one_qubit_gates_per_qubit * p1)`` and
 readout flips ``scale * p_m``, as in :mod:`lib.spt`.
 """
@@ -136,7 +136,7 @@ def trivial_state(
 ) -> np.ndarray:
     """Random product state then ``depth`` layers of (CX layer, Haar single-qubit gates).
 
-    Layer ``k`` uses the CX pairs ``grid_neighbour_layers[k % 4]`` (LOG.md choice).
+    Layer ``k`` uses the CX pairs ``grid_neighbour_layers[k % 4]`` (reproduction choice).
     """
     n_qubits = distance**2
     state = product_state(haar_unitaries(rng, (n_qubits,)), dtype)
@@ -152,7 +152,7 @@ def trivial_state(
 def control_state(
     distance: int, rng: np.random.Generator, dtype=np.complex64
 ) -> np.ndarray:
-    """Non-topological control (E9; LOG.md choice).
+    """Non-topological control (E9; reproduction choice).
 
     Random product state, then as many CX gates as the |0_L> encoder on random
     nearest-neighbour grid pairs with random orientation, so the gate count

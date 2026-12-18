@@ -8,7 +8,7 @@ Conventions
 - The single-qubit snapshot is ``sigma = 3 |u><u| - I`` with ``|u> = U^dag |b>``.
 - Qubit 0 is the leftmost tensor factor / first MPS site.
 
-Noise (LOG.md decision): an effective local depolarizing channel acts on every
+Noise (reproduction choice): an effective local depolarizing channel acts on every
 qubit just before measurement, folded into the physical measurement unitary
 ``U P`` (the recorded shadow keeps ``U``), followed by independent readout flips.
 """
@@ -193,7 +193,7 @@ def local_pauli_features(
 ) -> np.ndarray:
     """Shadow estimates of all 1-local and nearest-neighbour 2-local Paulis.
 
-    Baseline features for the classification fair baseline (LOG.md): ``3n``
+    Baseline features for the classification fair baseline: ``3n``
     single-qubit and ``9 n_bonds`` two-qubit expectation estimates.
     """
     values = pauli_snapshot_values(bits, unitaries)

@@ -1,4 +1,4 @@
-"""Phase 05: focused tests for the fair classification baselines (LOG.md Fair Baseline Plan)."""
+"""Phase 05: focused tests for the fair classification baselines."""
 
 import numpy as np
 import pytest

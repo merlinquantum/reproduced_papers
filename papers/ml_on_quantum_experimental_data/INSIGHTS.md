@@ -1,6 +1,6 @@
 # Insights — ML on Quantum Experimental Data (Cho & Kim 2024)
 
-Durable notes for later reproductions of "classical ML on quantum data" papers: kernel methods on shadows, correlation-matrix regression, and phase classification. Evidence and run IDs are in `LOG.md`; results are in `README.md`.
+Durable notes for later reproductions of "classical ML on quantum data" papers: kernel methods on shadows, correlation-matrix regression, and phase classification. Results are in `README.md`.
 
 ## Scientific findings worth carrying forward
 

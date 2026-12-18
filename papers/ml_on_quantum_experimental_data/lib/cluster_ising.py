@@ -1,7 +1,7 @@
 """Cluster-Ising ground states by DMRG (S3; paper Fig. 3g, Methods, SI Note 4).
 
 ``H_CI = -J sum_i Z_i X_(i+1) Z_(i+2) - h1 sum_i X_i - h2 sum_i X_i X_(i+1)``, J = 1,
-open boundary conditions (LOG.md choice: the paper's DMRG boundary condition is
+open boundary conditions (reproduction choice: the paper's DMRG boundary condition is
 unstated; the classifier was trained on a periodic ring).
 """
 
@@ -88,5 +88,5 @@ def bulk_string_order(tensors: list[np.ndarray], length: int) -> float:
 
 
 def phase_label(tensors: list[np.ndarray], length: int, threshold: float) -> int:
-    """1 (SPT) when the centred long string order exceeds ``threshold`` (LOG.md choice)."""
+    """1 (SPT) when the centred long string order exceeds ``threshold`` (reproduction choice)."""
     return int(bulk_string_order(tensors, length) > threshold)

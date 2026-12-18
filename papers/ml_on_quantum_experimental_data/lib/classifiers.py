@@ -1,6 +1,6 @@
 """Phase classifiers: shadow-kernel PCA + RBF SVM (paper Methods, SI 5) and baselines.
 
-Choices for the paper's gaps (LOG.md Strategy and Key Decisions):
+Choices for the paper's gaps:
 
 - Kernel PCA is centred (standard kernel PCA) and fitted on the training kernel;
   test points are projected with the centred cross-kernel ("inductive"). The
@@ -30,7 +30,7 @@ def normalize_gram(
     gram: np.ndarray, diag_rows: np.ndarray, diag_cols: np.ndarray
 ) -> np.ndarray:
     """``k(a, b) / sqrt(k(a, a) k(b, b))``, the normalization the paper applies to its
-    regression kernels (SI 5.1.1), used here for the shadow kernel (LOG.md decision)."""
+    regression kernels (SI 5.1.1), used here for the shadow kernel (reproduction choice)."""
     return gram / np.sqrt(np.outer(diag_rows, diag_cols))
 
 

@@ -35,7 +35,7 @@ The paper claims no quantum advantage: the learners are classical, and the claim
 | E4 (Fig. S10 error-reduction ablation), E11–E13 (supplementary simulations) | deferred by the user |
 | E14 (hardware-only details) | excluded |
 
-**Claims tested** (full inventory with confounders in `LOG.md` → Claim Inventory):
+**Claims tested:**
 - C1/C2: KRR accuracy and the need for error reduction.
 - C3: transfer to SSH.
 - C4: SPT classification.
@@ -53,7 +53,7 @@ The paper claims no quantum advantage: the learners are classical, and the claim
 1. **Substitute data (V4).**
    - The noise is depolarizing at the paper's Supp. Table 1 rates, rescaled once per task family to match one hardware statistic: raw regression RMSE 0.0244, cluster stabilizer 0.876, surface-code stabilizer 0.733. These calibration targets are inputs, not results.
    - Coherent errors, crosstalk, drift and leakage are not modelled.
-2. **Unspecified details fixed by one documented choice each** (`LOG.md` → Implementation decisions). These cover:
+2. **Unspecified details fixed by one documented choice each.** These cover:
    - the RMSE definition: all 144 entries, averaged over points;
    - the NTK: analytic ReLU, depth 1–3;
    - the normalized shadow kernel with inductive kernel PCA;
@@ -83,7 +83,7 @@ The paper claims no quantum advantage: the learners are classical, and the claim
 
 ```text
 papers/ml_on_quantum_experimental_data/
-├── README.md, PAPER_ANALYSIS.md, LOG.md, FEEDBACK.md, INSIGHTS.md, CONFLUENCE.md
+├── README.md, PAPER_ANALYSIS.md, INSIGHTS.md
 ├── cli.json                 # paper-specific CLI flags (authoritative)
 ├── configs/                 # defaults + one JSON per experiment / variant
 ├── lib/
@@ -152,7 +152,7 @@ python implementation.py --paper ml_on_quantum_experimental_data --config config
 
 Also available: `e2_merlin.json`, `e3_merlin.json`, `e1_merlin_shot_noise.json`, `merlin_smoke.json`, the `calibration_*.json` noise-scale calibrations, and the `*_reduced.json` quick variants.
 
-**Outputs.** Each run writes `outdir/run_YYYYMMDD-HHMMSS/` with `config_snapshot.json`, `run.log`, `run_status.json` and `metrics.json`. The curated tables and figures in `results/` are regenerated from those run directories (exact run IDs in `LOG.md`):
+**Outputs.** Each run writes `outdir/run_YYYYMMDD-HHMMSS/` with `config_snapshot.json`, `run.log`, `run_status.json` and `metrics.json`. The curated tables and figures in `results/` are regenerated from those run directories, which are not committed:
 
 ```bash
 .venv/bin/python utils/summarize_results.py outdir/<run> ...        # results/summary.{md,json}
@@ -166,7 +166,7 @@ Also available: `e2_merlin.json`, `e3_merlin.json`, `e1_merlin_shot_noise.json`,
 **Notebook.** `notebook.ipynb` is the guided walkthrough: claims, method, known-answer checks, a reduced live regression and a live 44-qubit SPT check, the headline results, fair baselines, controls, robustness, the photonic extension and claim-level verdicts. It runs top to bottom in about 4 minutes on a laptop CPU. Run it from this folder with the paper venv as its kernel (`ipykernel` is in `requirements.txt`). Full-size results are loaded from `results/notebook_evidence.json`, which is regenerated from the stored runs with:
 
 ```bash
-.venv/bin/python utils/export_notebook_evidence.py --run e1=outdir/<run> --run e6=outdir/<run> ...   # exact run IDs in LOG.md
+.venv/bin/python utils/export_notebook_evidence.py --run e1=outdir/<run> --run e6=outdir/<run> ...   # needs the raw run directories
 ```
 
 ## Configuration
@@ -202,11 +202,11 @@ Also available: `e2_merlin.json`, `e3_merlin.json`, `e1_merlin_shot_noise.json`,
 | E10 tomography | ibm_sherbrooke, 9 qubits | 81-basis simulated tomography, Hradil MLE, calibrated readout response for MEM | generated |
 | MerLin E1–E3 data | — (adaptation) | MerLin FOCK simulation, σ = 0.035 rad angle noise, 20,000 shots | generated + cache `s1_regression_photonic` |
 
-- **Acquisition.** The hardware data are not deposited anywhere: we checked the journal's Source Data, Zenodo, Hugging Face and GitHub. A real substitute does not exist either. The fallback is therefore the synthetic specification in `LOG.md` → Synthetic Data Specification (Phase 2), recorded as `SYNTHETIC_FALLBACK_SPECIFIED`.
+- **Acquisition.** The hardware data are not deposited anywhere: we checked the journal's Source Data, Zenodo, Hugging Face and GitHub. A real substitute does not exist either. The fallback is therefore a synthetic specification with a noise model calibrated to the paper (see `lib/data.py` and the `calibration_*.json` configs).
 - **Generation and caching.** Data are generated on the fly from (config, seed). Every random stream is derived from `(seed, stream name)` via `lib.data.rng_for`. Caches are keyed by a hash of the generator config plus `GENERATOR_VERSION`.
 - **Data root.** It defaults to `<repo>/data/ml_on_quantum_experimental_data/`. Override it with `DATA_DIR` or `--data-root`.
 - **Paper sources.** The paper PDF, Supplementary Information and Peer Review File are cached in `data/ml_on_quantum_experimental_data/sources/`.
-- **If the authors share the hardware data,** place them in `data/ml_on_quantum_experimental_data/ibm_sherbrooke_hardware/`. The expected layout is in `LOG.md` → Data Acquisition Log.
+- **If the authors share the hardware data,** place them in `data/ml_on_quantum_experimental_data/ibm_sherbrooke_hardware/`.
 
 ## Results Obtained and Comparison with the Paper
 
@@ -214,7 +214,7 @@ Also available: `e2_merlin.json`, `e3_merlin.json`, `e1_merlin_shot_noise.json`,
 - Reproduced values are mean ± 95% CI half-width (1.96·s/√n, sample std) over the stated n, read from `metrics.json` by `utils/summarize_results.py`.
 - Paper values marked ≈ are read off figures. The others are stated in the paper's text: E3 0.0183, E7 0.945, E10 0.058 / 0.041 / 0.32. Locations are in `PAPER_ANALYSIS.md` §4.
 - Delta = reproduced − paper.
-- "Metric agreement" uses the success criteria declared before any run (`LOG.md` → Strategy and Key Decisions); where none was declared, it asks whether the paper value lies within ×1.5.
+- "Metric agreement" uses the success criteria declared before any run; where none was declared, it asks whether the paper value lies within ×1.5.
 
 | Paper item | Claim tested | Paper value | Reproduced value | Delta | Metric agreement | Trend agreement | Claim support | Seeds | Comment |
 |---|---|---:|---:|---:|---|---|---|---:|---|
@@ -281,7 +281,6 @@ RMSE rises monotonically with λ for every kernel. At small λ the three NTK dep
 
 ### Main divergences and their diagnosis
 
-Full detail is in `LOG.md` → Results (Phase 03) and Gap diagnosis.
 - **E1 text value 0.0168 vs our 0.0223.** The paper's text value is most consistent with RMSE on McWeeny-purified *predictions*: 0.0181 on seed 0. Fig. 2d (≈0.022) matches our primary definition.
 - **Dirichlet about 1.5× the paper.** The kernel was checked against its definition, and the SSH Dirichlet values do match the paper. The remaining gap is unresolved. Nothing was tuned to close it.
 - **E3 has no interior minimum.** Simulated mitigated labels are cleaner than the hardware labels, so less regularisation helps. Below the paper's grid the RMSE is flat.
@@ -291,7 +290,7 @@ Full detail is in `LOG.md` → Results (Phase 03) and Gap diagnosis.
 
 ## Fair Baselines
 
-The plan was fixed in Phase 1 and frozen with a tie rule in `LOG.md` → Phase 5 Comparison Plan before the comparison table was generated.
+The plan was fixed in Phase 1 and frozen with a tie rule before the comparison table was generated.
 - **Tie rule:** |Δ| ≤ max(CI95); classification errors also tie when |Δ| ≤ 0.05.
 - **Baselines used:**
   - KRR claims: mean-predictor floor, raw-label control, exact-label ceiling.
@@ -324,7 +323,7 @@ The plan was fixed in Phase 1 and frozen with a tie rule in `LOG.md` → Phase 5
 | KRR Gaussian / NTK(2) / Dirichlet | N = 200 fit + 10,000 predictions | 0.052 / 0.406 / 1.162 |
 | Data generation per point | qubit noise model vs MerLin photonic simulation | 0.415 vs 0.222 |
 
-The full pairwise table, with run counts, commensurability statuses and paper values listed separately, is in `results/fair_comparison.md`. It is regenerated by `utils/fair_comparison.py`; the exact command is in `LOG.md` → Results (Phase 05). No quantum-advantage claim is made: the paper makes none, and none of these results would support one.
+The full pairwise table, with run counts, commensurability statuses and paper values listed separately, is in `results/fair_comparison.md`. It is regenerated by `utils/fair_comparison.py`; No quantum-advantage claim is made: the paper makes none, and none of these results would support one.
 
 ## Photonic Assessment and MerLin Extension
 
@@ -336,7 +335,7 @@ The full pairwise table, with run counts, commensurability statuses and paper va
 - **Pipeline.** Everything downstream of the training data is unchanged: KRR, splits, ED labels, metrics and seeds.
 - **Code:** `lib/photonic_merlin.py` and `data.regression.platform = "photonic_merlin"`.
 
-**Not translated (E5–E10).** The SPT, surface-code and Rényi experiments use qubit stabilizer states. Linear optics can make these only with post-selected entangling gates, which keep no photonic-specific role. The 44-qubit case would also need 88 modes with 44 photons, which is beyond simulation. The reasoning and the alternatives considered are in `LOG.md` → Photonic Assessment.
+**Not translated (E5–E10).** The SPT, surface-code and Rényi experiments use qubit stabilizer states. Linear optics can make these only with post-selected entangling gates, which keep no photonic-specific role. The 44-qubit case would also need 88 modes with 44 photons, which is beyond simulation.
 
 | Training-data source | Gaussian | NTK(2) | Dirichlet | Train RMSE raw → mitigated |
 |---|---:|---:|---:|---|
@@ -393,7 +392,7 @@ These settings apply to all MerLin runs: `merlin_smoke`, `calibration_regression
 - **Not run:** E4 and E11–E13 (deferred), and E14 (hardware-only).
 - **MerLin** covers only E1–E3 and is simulated, not run on hardware.
 - **Code state.** All runs used commit 8840a3ce plus uncommitted changes (`code.dirty = true` in every `run_status.json`).
-- **Wall-clock** numbers are from one laptop. Long E8 and E10 runs include periods when the host was asleep; their compute times are in `LOG.md`.
+- **Wall-clock** numbers are from one laptop. Long E8 and E10 runs include periods when the host was asleep, so their wall-clock times overstate compute.
 
 ## Tests
 

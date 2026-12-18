@@ -656,7 +656,7 @@ def plot_run(run_dir: Path, results_dir: Path) -> list[Path]:
 
 
 # ------------------------------------------------------- paper comparison
-# Headline numbers reported by the paper (LOG.md Experiment Inventory).
+# Headline numbers reported by the paper.
 # (panel, experiment, label, paper value, kind) where kind marks a value read off
 # a figure ("figure") or printed in the text ("text"); "qualitative" means the
 # paper only shows a picture, and the target drawn is the qualitative statement.

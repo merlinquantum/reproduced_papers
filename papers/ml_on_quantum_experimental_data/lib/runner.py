@@ -1,6 +1,6 @@
 """Runtime entry point: ``train_and_evaluate(cfg, run_dir)`` dispatching on ``cfg['experiment']``.
 
-Experiments (LOG.md Experiment Inventory):
+Experiments:
 
 - ``calibration``: noise-scale calibration per task family (Synthetic Data Spec).
 - ``regression``: E1 learning curve, E2 SSH transfer, E3 lambda sweep.
