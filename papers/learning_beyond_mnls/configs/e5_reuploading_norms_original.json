@@ -1,0 +1,36 @@
+{
+  "description": "E5 (Thms. 5, 14, 15 / H5): single-layer re-uploading model with Haar V1, V2. Paper setting.",
+  "experiment": {
+    "name": "e5_reuploading_norms"
+  },
+  "params": {
+    "e5_reuploading_norms": {
+      "encodings": [
+        "pauli",
+        "ternary"
+      ],
+      "n_list": {
+        "pauli": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "ternary": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "n_samples": 500,
+      "observable": "Z0"
+    }
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "sweep_id": "power_allocation",
+  "purpose": "E5 (Table II): optimal SC power allocation vs the paper's comparison allocation, the paper's own nu*, and 5 random feasible allocations (seeded draws, fixed here), for L=3 and L=2. alpha=10, 17 dB, u'=2.0 (Table II conditions are not stated).",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 5,
+  "selection": null,
+  "random_allocations_L3": [
+    [
+      0.8547,
+      0.1119,
+      0.0334
+    ],
+    [
+      0.868,
+      0.1007,
+      0.0313
+    ],
+    [
+      0.7941,
+      0.1877,
+      0.0182
+    ],
+    [
+      0.8324,
+      0.1466,
+      0.021
+    ],
+    [
+      0.7325,
+      0.1989,
+      0.0686
+    ]
+  ],
+  "comparisons": [
+    {
+      "name": "L3_optimal_vs_paper_comparison",
+      "a": "L3_nu_optimal",
+      "b": "L3_nu_paper_comparison",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "L3_paper_optimal_vs_paper_comparison",
+      "a": "L3_nu_paper_optimal",
+      "b": "L3_nu_paper_comparison",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "L2_optimal_vs_paper_comparison",
+      "a": "L2_nu_optimal",
+      "b": "L2_nu_paper_comparison",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "L2_paper_optimal_vs_paper_comparison",
+      "a": "L2_nu_paper_optimal_renormalised",
+      "b": "L2_nu_paper_comparison",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "L3_optimal_vs_random1",
+      "a": "L3_nu_optimal",
+      "b": "L3_nu_random1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "L3_optimal_vs_random2",
+      "a": "L3_nu_optimal",
+      "b": "L3_nu_random2",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "L3_optimal_vs_random3",
+      "a": "L3_nu_optimal",
+      "b": "L3_nu_random3",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "L3_optimal_vs_random4",
+      "a": "L3_nu_optimal",
+      "b": "L3_nu_random4",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "L3_optimal_vs_random5",
+      "a": "L3_nu_optimal",
+      "b": "L3_nu_random5",
+      "metric": "final_test.accuracy[-1]"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "L3_nu_optimal",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          }
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "L3_nu_paper_optimal",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.8909,
+            0.0989,
+            0.0102
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "L3_nu_paper_comparison",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.917,
+            0.082,
+            0.001
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "L3_nu_random1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.8547,
+            0.1119,
+            0.0334
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "L3_nu_random2",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.868,
+            0.1007,
+            0.0313
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "L3_nu_random3",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.7941,
+            0.1877,
+            0.0182
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "L3_nu_random4",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.8324,
+            0.1466,
+            0.021
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "L3_nu_random5",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.7325,
+            0.1989,
+            0.0686
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "L2_nu_optimal",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          }
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "num_layers": 2
+        }
+      }
+    },
+    {
+      "name": "L2_nu_paper_optimal_renormalised",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.8944,
+            0.1056
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "num_layers": 2
+        }
+      }
+    },
+    {
+      "name": "L2_nu_paper_comparison",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty",
+          "channel": {
+            "avg_snr_db": 17.0,
+            "rate_threshold_sinr": 2.0
+          },
+          "power_allocation": [
+            0.8333,
+            0.1667
+          ]
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "num_layers": 2
+        }
+      }
+    }
+  ],
+  "expected_runs": 55
+}

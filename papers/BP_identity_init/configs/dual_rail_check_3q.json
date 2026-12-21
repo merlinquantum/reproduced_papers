@@ -1,0 +1,69 @@
+{
+  "description": "Dual-rail compilation check on 3 qubits (CZ ladder of two gates per layer): identity block L=1 and a 2-layer random circuit, 4 heralded CZ, 14 modes and 11 photons, 3 circuits each. Run separately because of its memory need.",
+  "experiment": {
+    "name": "dual_rail_check"
+  },
+  "trials": 3,
+  "dual_rail": {
+    "cases": [
+      {
+        "name": "3_qubits_identity_block_L1",
+        "num_qubits": 3,
+        "num_blocks": 1,
+        "block_depth": 1,
+        "structure": "mirrored",
+        "init": "identity_block"
+      },
+      {
+        "name": "3_qubits_random_2_layers",
+        "num_qubits": 3,
+        "num_blocks": 1,
+        "block_depth": 1,
+        "structure": "plain",
+        "init": "random"
+      }
+    ],
+    "resource_table": [
+      {
+        "name": "fig1_2_qubits_120_layers",
+        "num_qubits": 2,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_4_qubits_120_layers",
+        "num_qubits": 4,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_6_qubits_120_layers",
+        "num_qubits": 6,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_8_qubits_120_layers",
+        "num_qubits": 8,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_10_qubits_120_layers",
+        "num_qubits": 10,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_12_qubits_120_layers",
+        "num_qubits": 12,
+        "num_layers": 120
+      },
+      {
+        "name": "fig4_vqe_7_qubits_132_layers_plus_7_input_layers",
+        "num_qubits": 7,
+        "num_layers": 139
+      },
+      {
+        "name": "fig2_qnn_10_qubits_132_layers",
+        "num_qubits": 10,
+        "num_layers": 132
+      }
+    ]
+  }
+}

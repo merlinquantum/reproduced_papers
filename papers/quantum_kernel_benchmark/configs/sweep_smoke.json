@@ -1,0 +1,4 @@
+{
+  "description": "Smoke configuration for the shard coordinator (utils/run_shards.py): the default studies with a sweep id. Not a paper setting.",
+  "experiment": {"name": "sweep_smoke", "sweep_id": "sweep_smoke", "tune_architecture": false}
+}

@@ -1,0 +1,118 @@
+{
+  "description": "Fair classical baseline (rules fixed before the runs): classical KRR / SVR / SVC with RBF (gaussian), Matern 3/2 and RationalQuadratic kernels on the 64 datasets of performance_grid_original.json, same protocol as performance_grid_original.json (100 trials, seed offset 0). No quantum study. 270 studies.",
+  "experiment": {
+    "name": "fair_baseline_classical",
+    "sweep_id": "fair_baseline_classical",
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [],
+  "kernels": [],
+  "classical_baseline": {
+    "enabled": true,
+    "outer_kernels": [
+      "gaussian",
+      "matern",
+      "rationalquadratic"
+    ]
+  },
+  "hpo": {
+    "n_trials": 100
+  }
+}

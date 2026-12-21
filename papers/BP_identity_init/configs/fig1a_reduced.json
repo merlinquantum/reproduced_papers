@@ -1,0 +1,63 @@
+{
+  "description": "Reduced E1 smoke run: qubits 2-6, one identity block with L=10 (20 layers), 50 circuits, 2 repetitions. Not a paper setting.",
+  "experiment": {
+    "name": "gradient_variance"
+  },
+  "circuit": {
+    "num_qubits": [
+      2,
+      4,
+      6
+    ],
+    "num_blocks": 1,
+    "block_depth": 10,
+    "angle_scale": 0.5,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "input_state": {
+    "kind": "sqrt_hadamard"
+  },
+  "observable": {
+    "kind": "zz",
+    "qubits": [
+      0,
+      1
+    ]
+  },
+  "trials": 50,
+  "repetitions": 2,
+  "reported_parameters": [
+    {
+      "name": "first_layer",
+      "layer": 0,
+      "qubit": 0
+    },
+    {
+      "name": "block_centre_before",
+      "layer": 9,
+      "qubit": 0
+    },
+    {
+      "name": "block_centre_after",
+      "layer": 10,
+      "qubit": 0
+    },
+    {
+      "name": "last_layer",
+      "layer": 19,
+      "qubit": 0
+    }
+  ]
+}

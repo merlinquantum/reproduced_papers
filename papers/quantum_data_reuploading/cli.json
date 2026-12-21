@@ -1,0 +1,64 @@
+{
+  "description": "Quantum data re-uploading (arXiv:2509.18530): one run trains one task, depth and seed",
+  "arguments": [
+    {
+      "flags": ["--task"],
+      "help": "Task: purity, entanglement_entropy, bloch_abs_z, bloch_upper_middle_lower or polynomial (the model must match; see the shipped configs)",
+      "type": "str",
+      "choices": ["purity", "entanglement_entropy", "bloch_abs_z", "bloch_upper_middle_lower", "polynomial", "purity_regression"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "dataset.task"}
+    },
+    {
+      "flags": ["--polynomial-target"],
+      "help": "Regression target for the polynomial task: lambda, quartic or cos",
+      "type": "str",
+      "choices": ["lambda", "quartic", "cos"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "dataset.target"}
+    },
+    {
+      "flags": ["--layers"],
+      "help": "Number of re-uploading layers L (= number of input copies)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.layers"}
+    },
+    {
+      "flags": ["--initial-state"],
+      "help": "Initial signal-qubit state: zero (|0>) or plus (|+>)",
+      "type": "str",
+      "choices": ["zero", "plus"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.initial_state"}
+    },
+    {
+      "flags": ["--epochs"],
+      "help": "Override number of full-batch training epochs",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.epochs"}
+    },
+    {
+      "flags": ["--lr"],
+      "help": "Override Adam learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.lr"}
+    },
+    {
+      "flags": ["--repetition"],
+      "help": "Repetition index recorded in run_status.json (the seed itself comes from --seed)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "experiment.repetition"}
+    },
+    {
+      "flags": ["--sweep-id"],
+      "help": "Sweep identifier recorded in run_status.json (set by the sweep coordinator)",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "experiment.sweep_id"}
+    }
+  ]
+}

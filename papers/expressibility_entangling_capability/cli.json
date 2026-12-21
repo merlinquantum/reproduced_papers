@@ -1,0 +1,60 @@
+{
+  "description": "Expressibility and entangling capability of parameterized quantum circuits (Sim, Johnson, Aspuru-Guzik 2019)",
+  "arguments": [
+    {
+      "flags": ["--circuit-ids"],
+      "help": "Circuit ids: 1-19 (Fig. 2), nn/cb/aa (Fig. 5, n=4, L=1), idle/a/b (Fig. 1, n=1), haar (Haar-random reference states)",
+      "type": "str",
+      "nargs": "+",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "circuits.ids"}
+    },
+    {
+      "flags": ["--n-qubits"],
+      "help": "Circuit widths n to evaluate",
+      "type": "int",
+      "nargs": "+",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "circuits.n_qubits"}
+    },
+    {
+      "flags": ["--layers"],
+      "help": "Numbers of circuit layers L to evaluate",
+      "type": "int",
+      "nargs": "+",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "circuits.layers"}
+    },
+    {
+      "flags": ["--n-sample-pairs"],
+      "help": "Numbers of sampled state pairs per circuit instance (paper: 5000)",
+      "type": "int",
+      "nargs": "+",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "descriptors.n_sample_pairs"}
+    },
+    {
+      "flags": ["--n-bins"],
+      "help": "Number of histogram bins for the fidelity KL divergence (paper: 75)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "descriptors.n_bins"}
+    },
+    {
+      "flags": ["--seeds"],
+      "help": "Repetition seeds; each grid point is evaluated once per seed",
+      "type": "int",
+      "nargs": "+",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "descriptors.seeds"}
+    },
+    {
+      "flags": ["--haar-reference"],
+      "help": "Haar bin reference: bin_integral (exact bin mass) or bin_center_density",
+      "type": "str",
+      "choices": ["bin_integral", "bin_center_density"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "descriptors.haar_reference"}
+    }
+  ]
+}

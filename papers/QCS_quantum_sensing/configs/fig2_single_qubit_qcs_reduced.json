@@ -1,0 +1,28 @@
+{
+  "description": "Reduced E1 run: fewer restarts, rounds and epochs (RED/AMBER tier override).",
+  "task": {
+    "name": "interval_1d",
+    "num_regions": 6,
+    "num_samples_per_class": 6000,
+    "start_spacing": 0.05,
+    "permutation_index": 0,
+    "equal_spacing": false
+  },
+  "model": {
+    "sensor": "qcs",
+    "num_qubits": 1,
+    "num_layers": 64,
+    "num_shots": 1
+  },
+  "training": {
+    "num_models": 3,
+    "num_rounds": 2,
+    "epochs_per_round": 40
+  },
+  "selection": {
+    "top_k": 3
+  },
+  "bayes": {
+    "grid_points": 4001
+  }
+}

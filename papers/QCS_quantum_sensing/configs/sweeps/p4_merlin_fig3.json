@@ -1,0 +1,33 @@
+{
+  "sweep_id": "p4_merlin_fig3",
+  "purpose": "Phase 4 MerLin ADAPTATION (mapping M3, PARTIAL_MERLIN_TRANSLATION): photonic QCS vs photonic QS on binary (N = 32) and 4-class (N = 64) Logspirals; 2 photons, 4 modes, PNR detection; reduced-scope validation (1 restart x 2 rounds x 40 epochs, top-1).",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "common_overrides": {},
+  "metric_declaration": "test_error_val_selected (test error % of the validation-best candidate of the single restart), minimize, mean and sample std over seeds 0,1,2. Compared with the qubit per-restart reference of e4e5_fig3_entangled (see the LOG Phase 4 Adaptation Plan).",
+  "selection": {
+    "rule": "none",
+    "reason": "comparison of photonic QCS and QS at equal N; no hyperparameter is chosen."
+  },
+  "candidates": [
+    {
+      "name": "4class_merlin_qcs_L64_S1",
+      "base_config": "configs/fig3_logspirals_4class_merlin.json"
+    },
+    {
+      "name": "binary_merlin_qcs_L32_S1",
+      "base_config": "configs/fig3_logspirals_binary_merlin.json"
+    },
+    {
+      "name": "4class_merlin_qs_L1_S64",
+      "base_config": "configs/fig3_logspirals_4class_qs_merlin.json"
+    },
+    {
+      "name": "binary_merlin_qs_L1_S32",
+      "base_config": "configs/fig3_logspirals_binary_qs_merlin.json"
+    }
+  ]
+}

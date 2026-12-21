@@ -1,0 +1,28 @@
+{
+  "description": "Reduced E7: 12 sites, 4 states per phase, 1 repeat (smoke only).",
+  "experiment": "cluster_ising",
+  "variant": "e7_reduced",
+  "seeds": [
+    0
+  ],
+  "cluster_ising_seed": 0,
+  "kernel_variant": {
+    "name": "shadow_normalized_inductive",
+    "normalized": true,
+    "pca_mode": "inductive"
+  },
+  "data": {
+    "spt": {
+      "n_qubits": 12,
+      "n_per_phase": 6,
+      "n_snapshots": 50
+    },
+    "cluster_ising": {
+      "n_sites": 12,
+      "n_per_phase": 4,
+      "max_bond": 32,
+      "label_length": 7,
+      "n_snapshots": 50
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "description": "A1 ideal channel (every message received), mini-MNIST. Logistic-regression control (added): 16x4+4 = 68 params, one message at u_whole.",
+  "federated": {
+    "method": "logistic_fl"
+  },
+  "model": {
+    "kind": "logistic"
+  },
+  "channel": {
+    "kind": "ideal"
+  }
+}

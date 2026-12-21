@@ -1,0 +1,6 @@
+{
+  "description": "E5 (Supp. Note 9): check C_L' <= C_G' <= n_B C_L' on the L = 2 autoencoder ansatz at random parameters.",
+  "experiment": "faithfulness",
+  "seed": 5,
+  "faithfulness": {"n_b": [2, 5, 10, 20, 50, 100], "layers": 2, "samples": 500, "tolerance": 1e-12}
+}

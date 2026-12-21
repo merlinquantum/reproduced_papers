@@ -1,0 +1,30 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Table I classical columns (mnist): paper linear/sigmoid SVM and paper NN, plus fair baselines B1 (tuned linear/RBF/sigmoid SVM) and B2 (properly trained NN); NN hidden width d=2 N_TBU(m=12, l=12).",
+  "experiment": {
+    "name": "table1_mnist_classical",
+    "kind": "classical_baselines",
+    "n_runs": 5
+  },
+  "model": {
+    "n_modes": 12,
+    "depth": "equal_modes"
+  },
+  "baselines": {
+    "include": [
+      "paper_linear",
+      "paper_sigmoid",
+      "paper_nn",
+      "tuned_linear",
+      "tuned_rbf",
+      "tuned_sigmoid",
+      "tuned_nn"
+    ]
+  }
+}

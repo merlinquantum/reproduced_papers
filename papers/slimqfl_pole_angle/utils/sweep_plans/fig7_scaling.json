@@ -1,0 +1,69 @@
+{
+  "sweep_id": "fig7_scaling",
+  "purpose": "E2-E4 (Fig. 7): SlimQFL at -20 dB, u_whole 8; N in {2,5,10,20}, L in {2,5,10,20}, B in {4,8,16,32} (one factor at a time from N 10, L 10, B 32). Report-only.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e2_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "federated.num_devices": [
+          2,
+          5,
+          10,
+          20
+        ]
+      }
+    },
+    {
+      "config": "configs/e3_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "training.local_iterations": [
+          2,
+          5,
+          10,
+          20
+        ]
+      }
+    },
+    {
+      "config": "configs/e4_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "training.batch_size": [
+          4,
+          8,
+          16,
+          32
+        ]
+      }
+    }
+  ]
+}

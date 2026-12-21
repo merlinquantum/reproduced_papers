@@ -1,0 +1,124 @@
+{
+  "description": "MerLin adaptation, photonic counterpart of importance_original.json (paper Figs. 5, 6): hyperparameter importance studies on the same datasets (Friedman d=5, QFMNIST d=5, NH3-PES; all 19 + 19 classification datasets). n_layers (1..8, log scale) and the photon number (2..min(5, modes)) are tuned with the other hyperparameters; the mode count stays n_features + 1. PhotonicMesh and PhotonicBeamSplitter; FQK and PQK (Gaussian outer kernel; C1, C12, N1, N12); KRR / SVR (regression), SVC (classification); 100 Optuna trials. 440 studies.",
+  "experiment": {
+    "name": "photonic_importance_merlin",
+    "sweep_id": "photonic_importance_merlin",
+    "tune_architecture": true
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "PhotonicMesh",
+    "PhotonicBeamSplitter"
+  ],
+  "kernels": [
+    {
+      "family": "FQK"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N12"
+    }
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": []
+  },
+  "hpo": {
+    "n_trials": 100,
+    "architecture": {
+      "max_photons": 5
+    }
+  },
+  "artifacts": {
+    "save_trials": true
+  }
+}

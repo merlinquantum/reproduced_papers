@@ -1,0 +1,30 @@
+{
+  "dataset": {
+    "name": "ionosphere",
+    "test_portion": 0.2,
+    "seed_base": 110,
+    "n_samples": null
+  },
+  "seed": 110,
+  "description": "Fair baseline B3 (ionosphere): same network (d=2 N_TBU(m=6)), loss, budget and SVM as the quantum model, Gaussian kernel on the embedding (gamma by median heuristic at init).",
+  "experiment": {
+    "name": "control_ionosphere_gaussian",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "model": {
+    "n_modes": 6,
+    "depth": "equal_modes",
+    "kernel": "gaussian_embedding",
+    "n_photons": 1
+  },
+  "evaluation": {
+    "tune_c": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "description": "Reduced gate-based grid with RBF baselines (not the paper setting): one dataset per family (Friedman d=5, QFMNIST d=5, NH3, two curves diff D=13, hidden manifold diff m=13), 9 circuits, n_layers in {1, 2, 4}, 30 trials. A quick local check of the pipeline and of claims C1 / C2.",
+  "experiment": {
+    "name": "performance_grid_reduced",
+    "sweep_id": "performance_grid_reduced",
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "YZ_CX",
+    "HighDim",
+    "HZY_CZ",
+    "ChebyshevPQC",
+    "ParamZFeatureMap",
+    "SeparableRx",
+    "HardwareEfficientRx",
+    "ZFeatureMap",
+    "ZZFeatureMap"
+  ],
+  "num_layers": [
+    1,
+    2,
+    4
+  ],
+  "hpo": {
+    "n_trials": 30
+  }
+}

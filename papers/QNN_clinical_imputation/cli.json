@@ -1,0 +1,53 @@
+{
+  "description": "Butterfly QNN on-hardware training and clinical data imputation (arXiv:2606.03517) reproduction runner",
+  "arguments": [
+    {
+      "flags": [
+        "--missing-rate"
+      ],
+      "help": "Override the MCAR masking rate (imputation experiments)",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "dataset.missing_rate"
+      }
+    },
+    {
+      "flags": [
+        "--n-folds"
+      ],
+      "help": "Override the number of stratified train/test folds (imputation experiments)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "dataset.n_folds"
+      }
+    },
+    {
+      "flags": [
+        "--sweep-id"
+      ],
+      "help": "Sweep this run belongs to (set by utils/run_seeds.py)",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "sweep_id"
+      }
+    },
+    {
+      "flags": [
+        "--run-id"
+      ],
+      "help": "Run identifier recorded in run_status.json (defaults to the run directory name)",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "run_id"
+      }
+    }
+  ]
+}

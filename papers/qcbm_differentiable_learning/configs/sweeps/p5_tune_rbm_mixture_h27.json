@@ -1,0 +1,99 @@
+{
+  "sweep_id": "p5_tune_rbm_mixture_h27",
+  "purpose": "Phase 5 RBM tuning (mixture, 27 hidden units): lr x Adam beta1, 2000 steps, seeds 5-7; selection on mean final.mmd_to_validation.",
+  "workers": 4,
+  "seeds": [
+    5,
+    6,
+    7
+  ],
+  "candidates": [
+    {
+      "name": "lr0.001_b0.0",
+      "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.001",
+        "--rbm-beta1",
+        "0.0"
+      ]
+    },
+    {
+      "name": "lr0.001_b0.9",
+      "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.001",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    },
+    {
+      "name": "lr0.01_b0.0",
+      "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.01",
+        "--rbm-beta1",
+        "0.0"
+      ]
+    },
+    {
+      "name": "lr0.01_b0.9",
+      "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.01",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    },
+    {
+      "name": "lr0.1_b0.0",
+      "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.1",
+        "--rbm-beta1",
+        "0.0"
+      ]
+    },
+    {
+      "name": "lr0.1_b0.9",
+      "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.1",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_validation",
+    "final.mmd_to_test",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation"
+  ],
+  "selection": {
+    "select": true,
+    "metric": "final.mmd_to_validation",
+    "direction": "minimize",
+    "split": "validation",
+    "relative_tie_tolerance": 0.05
+  }
+}

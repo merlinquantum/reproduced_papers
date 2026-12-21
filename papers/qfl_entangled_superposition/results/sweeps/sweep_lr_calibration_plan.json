@@ -1,0 +1,194 @@
+{
+  "sweep_id": "lr_calibration",
+  "purpose": "Learning-rate calibration for eSQFL and Vanilla QFL (Table I gives lr 0.01 but D1 showed under-training at 100 rounds). alpha 10, 17 dB, u'=2, 100 rounds. Each model tuned separately with the same grid and budget.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 5,
+  "selection": {
+    "metric": "final_validation.accuracy[-1]",
+    "direction": "maximize",
+    "tie_tolerance": 0.01,
+    "groups": {
+      "esqfl": [
+        "esqfl_lr0.01",
+        "esqfl_lr0.02",
+        "esqfl_lr0.05",
+        "esqfl_lr0.1",
+        "esqfl_lr0.2"
+      ],
+      "vanilla_qfl": [
+        "vanilla_qfl_lr0.01",
+        "vanilla_qfl_lr0.02",
+        "vanilla_qfl_lr0.05",
+        "vanilla_qfl_lr0.1",
+        "vanilla_qfl_lr0.2"
+      ]
+    },
+    "tie_handling": "Ties: choose the smallest lr among tied candidates (closest to the paper's 0.01). Validation accuracy of the full-depth model; test metrics are not used."
+  },
+  "comparisons": [
+    {
+      "name": "esqfl_lr0.05_vs_lr0.01_L3",
+      "a": "esqfl_lr0.05",
+      "b": "esqfl_lr0.01",
+      "metric": "final_test.accuracy[-1]"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "esqfl_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_lr0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.01,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      }
+    },
+    {
+      "name": "esqfl_lr0.02",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.02
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_lr0.02",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.02,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      }
+    },
+    {
+      "name": "esqfl_lr0.05",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.05
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_lr0.05",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.05,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      }
+    },
+    {
+      "name": "esqfl_lr0.1",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.1
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_lr0.1",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.1,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      }
+    },
+    {
+      "name": "esqfl_lr0.2",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2
+        }
+      }
+    },
+    {
+      "name": "vanilla_qfl_lr0.2",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.2,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      }
+    }
+  ]
+}

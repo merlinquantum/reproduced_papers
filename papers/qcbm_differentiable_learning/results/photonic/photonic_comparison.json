@@ -1,0 +1,395 @@
+{
+  "bas_valid_rate": {
+    "Adam N=2000": {
+      "photonic": {
+        "mean": 0.6118912900274159,
+        "std": 0.04488439156480522,
+        "median": 0.623593379119167,
+        "n": 5
+      },
+      "qubit": {
+        "mean": 0.678452062244307,
+        "std": 0.12344086496187326,
+        "median": 0.6823557792573122,
+        "n": 5
+      },
+      "valid_rate_comparison": {
+        "difference_of_means": -0.06656077221689105,
+        "tolerance_max_std": 0.12344086496187326,
+        "mann_whitney_p": 0.42063492063492064,
+        "verdict": "preserved"
+      },
+      "mmd_comparison": {
+        "difference_of_means": 0.004877658882191518,
+        "tolerance_max_std": 0.0075090478970068235,
+        "mann_whitney_p": 0.42063492063492064,
+        "verdict": "preserved"
+      },
+      "photonic_fraction_valid_above_0.95": 0.0,
+      "qubit_fraction_valid_above_0.95": 0.0
+    },
+    "Adam N=20000": {
+      "photonic": {
+        "mean": 0.73443720563211,
+        "std": 0.07559894158153109,
+        "median": 0.688571852937798,
+        "n": 5
+      },
+      "qubit": {
+        "mean": 0.7241184638926311,
+        "std": 0.19272558416746208,
+        "median": 0.6032004917473985,
+        "n": 5
+      },
+      "valid_rate_comparison": {
+        "difference_of_means": 0.010318741739478887,
+        "tolerance_max_std": 0.19272558416746208,
+        "mann_whitney_p": 0.6904761904761905,
+        "verdict": "preserved"
+      },
+      "mmd_comparison": {
+        "difference_of_means": -0.001991249116906211,
+        "tolerance_max_std": 0.009623499962886497,
+        "mann_whitney_p": 0.6904761904761905,
+        "verdict": "preserved"
+      },
+      "photonic_fraction_valid_above_0.95": 0.0,
+      "qubit_fraction_valid_above_0.95": 0.0
+    },
+    "Adam exact": {
+      "photonic": {
+        "mean": 0.6960739337520879,
+        "std": 0.09127399509679861,
+        "median": 0.7394553294253189,
+        "n": 5
+      },
+      "qubit": {
+        "mean": 0.6436520616377948,
+        "std": 0.06466281274712533,
+        "median": 0.6008230534279725,
+        "n": 5
+      },
+      "valid_rate_comparison": {
+        "difference_of_means": 0.052421872114293167,
+        "tolerance_max_std": 0.09127399509679861,
+        "mann_whitney_p": 0.2222222222222222,
+        "verdict": "preserved"
+      },
+      "mmd_comparison": {
+        "difference_of_means": -0.003783533798131844,
+        "tolerance_max_std": 0.006061847931214366,
+        "mann_whitney_p": 0.30952380952380953,
+        "verdict": "preserved"
+      },
+      "photonic_fraction_valid_above_0.95": 0.0,
+      "qubit_fraction_valid_above_0.95": 0.0
+    },
+    "L-BFGS-B exact": {
+      "photonic": {
+        "mean": 0.7798557566100318,
+        "std": 0.06112422314318454,
+        "median": 0.7714729519548236,
+        "n": 5
+      },
+      "qubit": {
+        "mean": 0.7483913869450918,
+        "std": 0.16179427700824403,
+        "median": 0.7835617817250523,
+        "n": 5
+      },
+      "valid_rate_comparison": {
+        "difference_of_means": 0.03146436966494004,
+        "tolerance_max_std": 0.16179427700824403,
+        "mann_whitney_p": 1.0,
+        "verdict": "preserved"
+      },
+      "mmd_comparison": {
+        "difference_of_means": -0.0037563247036014906,
+        "tolerance_max_std": 0.00847680414304975,
+        "mann_whitney_p": 0.6904761904761905,
+        "verdict": "preserved"
+      },
+      "photonic_fraction_valid_above_0.95": 0.0,
+      "qubit_fraction_valid_above_0.95": 0.2
+    }
+  },
+  "layers": {
+    "layers_1": {
+      "valid_rate": {
+        "mean": 0.7798557566100318,
+        "std": 0.06112422314318454,
+        "median": 0.7714729519548236,
+        "n": 5
+      },
+      "mmd_to_target": {
+        "mean": 0.005492118692993478,
+        "std": 0.0030226629678117727,
+        "median": 0.005061879200130032,
+        "n": 5
+      },
+      "num_parameters": 306
+    },
+    "layers_2": {
+      "valid_rate": {
+        "mean": 0.8561046043225076,
+        "std": 0.08995221513853079,
+        "median": 0.865851912833444,
+        "n": 5
+      },
+      "mmd_to_target": {
+        "mean": 0.002503630366334465,
+        "std": 0.002473340375993515,
+        "median": 0.001859351939841326,
+        "n": 5
+      },
+      "num_parameters": 612
+    },
+    "layers_3": {
+      "valid_rate": {
+        "mean": 0.9083910522773548,
+        "std": 0.02659497082168453,
+        "median": 0.9028093452316802,
+        "n": 5
+      },
+      "mmd_to_target": {
+        "mean": 0.0008044523544479005,
+        "std": 0.0004661556716508324,
+        "median": 0.0008349487757375569,
+        "n": 5
+      },
+      "num_parameters": 918
+    }
+  },
+  "mixture": {
+    "mmd_to_training": {
+      "photonic": {
+        "mean": 0.0002593456108327703,
+        "std": 6.525167013964633e-05,
+        "median": 0.00024510756798781146,
+        "n": 5
+      },
+      "qubit": {
+        "mean": 0.00034911581835983296,
+        "std": 6.572964325039913e-05,
+        "median": 0.0003684640042498651,
+        "n": 5
+      },
+      "comparison": {
+        "difference_of_means": -8.977020752706268e-05,
+        "tolerance_max_std": 6.572964325039913e-05,
+        "mann_whitney_p": 0.09523809523809523,
+        "verdict": "better"
+      }
+    },
+    "mmd_to_validation": {
+      "photonic": {
+        "mean": 0.0006086580522477981,
+        "std": 0.00012267461439162945,
+        "median": 0.0006086029942769866,
+        "n": 5
+      },
+      "qubit": {
+        "mean": 0.0006677881690747371,
+        "std": 5.529171747451582e-05,
+        "median": 0.0006580134252963562,
+        "n": 5
+      },
+      "comparison": {
+        "difference_of_means": -5.9130116826938976e-05,
+        "tolerance_max_std": 0.00012267461439162945,
+        "mann_whitney_p": 0.42063492063492064,
+        "verdict": "preserved"
+      }
+    },
+    "mmd_to_test": {
+      "photonic": {
+        "mean": 0.0005939685812686026,
+        "std": 0.00013267814682402227,
+        "median": 0.0006316904451790246,
+        "n": 5
+      },
+      "qubit": {
+        "mean": 0.0006908284619784451,
+        "std": 4.3665959412583954e-05,
+        "median": 0.0007043600376334216,
+        "n": 5
+      },
+      "comparison": {
+        "difference_of_means": -9.685988070984243e-05,
+        "tolerance_max_std": 0.00013267814682402227,
+        "mann_whitney_p": 0.30952380952380953,
+        "verdict": "preserved"
+      }
+    }
+  },
+  "hardware": {
+    "p4r_m1_bas_dual_rail/adam_exact": {
+      "num_parameters": 306,
+      "num_modes": 18,
+      "num_photons": 9,
+      "postselection_probability_final": {
+        "mean": 0.008093225727194146,
+        "std": 0.0021353482198766733,
+        "median": 0.008853470171684155,
+        "n": 5
+      },
+      "training_wall_clock_seconds": {
+        "mean": 72.87094825820095,
+        "std": 8.088846736898622,
+        "median": 69.28560770799959,
+        "n": 5
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "p4r_m1_bas_dual_rail/adam_n20000": {
+      "num_parameters": 306,
+      "num_modes": 18,
+      "num_photons": 9,
+      "postselection_probability_final": {
+        "mean": 0.007558909264939807,
+        "std": 0.0016488867635322975,
+        "median": 0.006753995950008413,
+        "n": 5
+      },
+      "training_wall_clock_seconds": {
+        "mean": 81.90107223360027,
+        "std": 1.317451395618031,
+        "median": 82.32848670900057,
+        "n": 5
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "p4r_m1_bas_dual_rail/adam_n2000": {
+      "num_parameters": 306,
+      "num_modes": 18,
+      "num_photons": 9,
+      "postselection_probability_final": {
+        "mean": 0.009604903832174334,
+        "std": 0.00175895604491676,
+        "median": 0.010591962222930728,
+        "n": 5
+      },
+      "training_wall_clock_seconds": {
+        "mean": 81.88241128360023,
+        "std": 1.9719476896388566,
+        "median": 81.76679966700249,
+        "n": 5
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "p4r_m1_bas_dual_rail/lbfgsb_exact": {
+      "num_parameters": 306,
+      "num_modes": 18,
+      "num_photons": 9,
+      "postselection_probability_final": {
+        "mean": 0.0010633703558253602,
+        "std": 0.0005577223097614005,
+        "median": 0.0008363426826390244,
+        "n": 5
+      },
+      "training_wall_clock_seconds": {
+        "mean": 67.86513384200006,
+        "std": 16.839925080520626,
+        "median": 61.74801470899911,
+        "n": 5
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "p4r_m2_bas_dual_rail_layers/layers_2": {
+      "num_parameters": 612,
+      "num_modes": 18,
+      "num_photons": 9,
+      "postselection_probability_final": {
+        "mean": 0.0024184697717420734,
+        "std": 0.0010163942016892214,
+        "median": 0.0025669236460491443,
+        "n": 5
+      },
+      "training_wall_clock_seconds": {
+        "mean": 101.25759112520026,
+        "std": 2.2694755210465885,
+        "median": 100.15496550000171,
+        "n": 5
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "p4r_m2_bas_dual_rail_layers/layers_3": {
+      "num_parameters": 918,
+      "num_modes": 18,
+      "num_photons": 9,
+      "postselection_probability_final": {
+        "mean": 0.0014482634624575416,
+        "std": 0.0009962660555424057,
+        "median": 0.0011530210995847603,
+        "n": 5
+      },
+      "training_wall_clock_seconds": {
+        "mean": 148.81684289999976,
+        "std": 13.984619611318223,
+        "median": 156.06984045799982,
+        "n": 5
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "p4r_m3_gaussian_mixture_dual_rail/lr_0.01": {
+      "num_parameters": 380,
+      "num_modes": 20,
+      "num_photons": 10,
+      "postselection_probability_final": {
+        "mean": 0.008977832743770071,
+        "std": 0.003635007205093762,
+        "median": 0.0072304552619408356,
+        "n": 5
+      },
+      "training_wall_clock_seconds": {
+        "mean": 96.45413136679926,
+        "std": 10.26057134770944,
+        "median": 101.77741570799844,
+        "n": 5
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

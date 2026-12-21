@@ -1,0 +1,29 @@
+ionosphere     paper_linear   diff +7.324 2SE 2.582 photonic better  OK
+ionosphere     paper_nn       diff +28.732 2SE 4.846 photonic better  OK
+ionosphere     paper_sigmoid  diff +28.732 2SE 4.846 photonic better  OK
+ionosphere     tuned_linear   diff +7.606 2SE 2.288 photonic better  OK
+ionosphere     tuned_nn       diff +7.606 2SE 1.911 photonic better  OK
+ionosphere     tuned_rbf      diff +0.000 2SE 1.543 tie              OK
+ionosphere     tuned_sigmoid  diff +8.169 2SE 1.643 photonic better  OK
+spambase       paper_linear   diff +1.390 2SE 0.534 photonic better  OK
+spambase       paper_nn       diff +30.380 2SE 1.785 photonic better  OK
+spambase       paper_sigmoid  diff +11.596 2SE 1.553 photonic better  OK
+spambase       tuned_linear   diff -1.672 2SE 0.613 baseline better  OK
+spambase       tuned_nn       diff -1.694 2SE 0.751 baseline better  OK
+spambase       tuned_rbf      diff -2.454 2SE 0.829 baseline better  OK
+spambase       tuned_sigmoid  diff -0.977 2SE 0.481 baseline better  OK
+mnist          paper_linear   diff +1.036 2SE 0.402 photonic better  OK
+mnist          paper_nn       diff +12.549 2SE 1.684 photonic better  OK
+mnist          paper_sigmoid  diff +9.692 2SE 0.496 photonic better  OK
+mnist          tuned_linear   diff +2.829 2SE 0.976 photonic better  OK
+mnist          tuned_nn       diff -0.784 2SE 0.361 baseline better  OK
+mnist          tuned_rbf      diff -3.053 2SE 0.512 baseline better  OK
+mnist          tuned_sigmoid  diff +2.969 2SE 0.926 photonic better  OK
+fashion_mnist  paper_linear   diff +2.549 2SE 1.108 photonic better  OK
+fashion_mnist  paper_nn       diff +22.157 2SE 1.888 photonic better  OK
+fashion_mnist  paper_sigmoid  diff +47.143 2SE 3.886 photonic better  OK
+fashion_mnist  tuned_linear   diff +1.204 2SE 1.251 tie              OK
+fashion_mnist  tuned_nn       diff +0.168 2SE 1.166 tie              OK
+fashion_mnist  tuned_rbf      diff -1.485 2SE 1.301 baseline better  OK
+fashion_mnist  tuned_sigmoid  diff +3.137 2SE 1.735 photonic better  OK
+32 checks, 0 mismatches

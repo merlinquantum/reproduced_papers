@@ -1,0 +1,39 @@
+{
+  "name": "purity_regression_depth",
+  "description": "E5b: lowest reachable training MSE when fitting the continuous purity with L = 2, 3, 4 layers, six random restarts (seeds 0-5) per depth; replaces the invalid first attempt that trained 18 models inside one run directory.",
+  "candidates": [
+    {
+      "label": "L2",
+      "config": "configs/purity_regression_probe.json",
+      "args": [
+        "--layers",
+        "2"
+      ]
+    },
+    {
+      "label": "L3",
+      "config": "configs/purity_regression_probe.json",
+      "args": [
+        "--layers",
+        "3"
+      ]
+    },
+    {
+      "label": "L4",
+      "config": "configs/purity_regression_probe.json",
+      "args": [
+        "--layers",
+        "4"
+      ]
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "selection": "none; descriptive sweep, no candidate is selected"
+}

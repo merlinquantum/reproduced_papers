@@ -1,0 +1,67 @@
+{
+  "sweep_id": "e6_spoof_failure_rate",
+  "purpose": "Cor. 4 appendix: measure how often random Clifford circuits (hea layout, depth 12) admit no {I,Y}^n universal spoof, versus the paper's 2^(-2^n) bound and the 2^(-n) group-structure estimate. 300 circuits per n; Haar-state verification reduced to 200 states.",
+  "workers": 3,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "n4",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 4,
+        "experiment": {
+          "families": [
+            "clifford"
+          ],
+          "n_circuits": 300,
+          "n_states": 200
+        }
+      },
+      "seed": 7,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 4
+      }
+    },
+    {
+      "label": "n6",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 6,
+        "experiment": {
+          "families": [
+            "clifford"
+          ],
+          "n_circuits": 300,
+          "n_states": 200
+        }
+      },
+      "seed": 7,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6
+      }
+    },
+    {
+      "label": "n8",
+      "config": "configs/e6_clifford.json",
+      "overrides": {
+        "n_qubits": 8,
+        "experiment": {
+          "families": [
+            "clifford"
+          ],
+          "n_circuits": 300,
+          "n_states": 200
+        }
+      },
+      "seed": 7,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "description": "E1 (Fig. 6) mini-MNIST; set --noise-db -40/-30/-20. SlimQFL (paper): pole-to-angle training, pole sent at u_small, angle at u_whole.",
+  "federated": {
+    "method": "slimqfl"
+  },
+  "model": {
+    "kind": "qsnn"
+  }
+}

@@ -1,0 +1,15 @@
+task | N used | L per shot | S | bias phi | error % | selection
+unequal R6 | 64 | 1 | 64 | 2.3355 | 40.30 | paper QS family (L=1), best phi
+unequal R6 | 64 | 64 | 1 | 2.0741 | 47.85 | duration-matched to QCS L64 S1, best phi
+unequal R6 | 16 | 16 | 1 | 2.2222 | 31.53 | L=16, one shot, 48 periods unused
+unequal R6 | 64 | 16 | 4 | 0.6492 | 27.98 | best (L,S) with L*S=64, L<=64, best phi
+unequal R6 | 64 | 32 | 2 | 0.2614 | 43.02 | L*S=64
+unequal R6 | 64 | 8 | 8 | 1.8693 | 30.00 | L*S=64
+unequal R6 | 64 | 1 | 64 | 3pi/8 | 40.97 | paper bias
+equal R4 | 64 | 1 | 64 | 0.7843 | 38.63 | paper QS family (L=1), best phi
+equal R4 | 64 | 64 | 1 | 0.0000 | 49.99 | duration-matched to QCS L64 S1, best phi
+equal R4 | 16 | 16 | 1 | 0.7843 | 18.22 | L=16, one shot, 48 periods unused
+equal R4 | 64 | 16 | 4 | 0.7843 | 12.92 | best (L,S) with L*S=64, L<=64, best phi
+equal R4 | 64 | 32 | 2 | 0.0000 | 49.98 | L*S=64
+equal R4 | 64 | 8 | 8 | 2.7494 | 18.42 | L*S=64
+equal R4 | 64 | 1 | 64 | 3pi/8 | n/a (paper bias) | paper bias

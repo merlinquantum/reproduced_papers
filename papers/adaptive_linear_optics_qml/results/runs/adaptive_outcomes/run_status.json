@@ -1,0 +1,214 @@
+{
+  "candidate": {
+    "description": "E5 (Eq. 16): adaptive outcome counts and concentration for m in {6, 8}, n 1..4, k 1..4; 5 Haar seeds; analytic regime counts for m in {16, 32, 64, 128}.",
+    "experiment": "adaptive_outcomes"
+  },
+  "code": {
+    "commit": "7c60cde3baba6271ae0053396355dd702f8cbc6e",
+    "dirty": false
+  },
+  "completed_at": "2026-12-08T17:14:26Z",
+  "config_path": "config_snapshot.json",
+  "config_sha256": "f6ebfafd3aedc3e975b31fd8650e7f64753e329ad197f40baef231d12251bc07",
+  "dataset": {
+    "name": "haar_random_adaptive_interferometers (full_prefix family)",
+    "preprocessing": "none; U_0 and each outcome-dependent U_j drawn Haar-random from SeedSequence([seed, j, *prefix])",
+    "splits": [
+      "instances"
+    ],
+    "subset": {
+      "grid": [
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          2
+        ],
+        [
+          6,
+          1,
+          3
+        ],
+        [
+          6,
+          1,
+          4
+        ],
+        [
+          6,
+          2,
+          1
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          2,
+          3
+        ],
+        [
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          3,
+          1
+        ],
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          6,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          4,
+          2
+        ],
+        [
+          6,
+          4,
+          3
+        ],
+        [
+          6,
+          4,
+          4
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          1,
+          3
+        ],
+        [
+          8,
+          1,
+          4
+        ],
+        [
+          8,
+          2,
+          1
+        ],
+        [
+          8,
+          2,
+          2
+        ],
+        [
+          8,
+          2,
+          3
+        ],
+        [
+          8,
+          2,
+          4
+        ],
+        [
+          8,
+          3,
+          1
+        ],
+        [
+          8,
+          3,
+          2
+        ],
+        [
+          8,
+          3,
+          3
+        ],
+        [
+          8,
+          3,
+          4
+        ],
+        [
+          8,
+          4,
+          1
+        ],
+        [
+          8,
+          4,
+          2
+        ],
+        [
+          8,
+          4,
+          3
+        ],
+        [
+          8,
+          4,
+          4
+        ]
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "error": null,
+  "log_path": "run.log",
+  "metrics_path": "metrics.json",
+  "metrics_sha256": "7cec93c38f67ab8e28aed82353a1a406dcd3e8a547e1f9e1ce09731590e32b49",
+  "repetition": null,
+  "run_id": "run_20261208-171420",
+  "schema_version": 1,
+  "seed": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": {
+    "checkpoint": "not applicable (no training)",
+    "direction": "minimize",
+    "name": "no model selection; primary metric: number of adaptive outcomes (Eq. 16) and max outcome probability",
+    "split": "instances (seeded Haar draws; no train/test split)"
+  },
+  "started_at": "2026-12-08T17:14:20Z",
+  "status": "COMPLETED",
+  "sweep_id": null
+}

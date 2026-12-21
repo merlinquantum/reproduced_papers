@@ -1,0 +1,49 @@
+{
+  "dataset": {
+    "name": "ionosphere",
+    "test_portion": 0.2,
+    "seed_base": 110,
+    "n_samples": null
+  },
+  "seed": 110,
+  "description": "Table I / Fig. 2 / Fig. 4 / Fig. 6 / Fig. 7 / Table II: ionosphere, m=l=6, n=1..5, 5 repetitions, paper training; tuned-C SVM reported separately.",
+  "experiment": {
+    "name": "table1_ionosphere_original",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "model": {
+    "n_modes": 6,
+    "depth": "equal_modes",
+    "kernel": "boson_indistinguishable",
+    "n_photons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "evaluation": {
+    "readout_points": [
+      2,
+      5,
+      10,
+      20,
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "readout_repeats": 3,
+    "tune_c": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "diagnostics": true
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "decision_rule": "paired over units; stochastic models seed-averaged per unit; |mean diff| > 2 SE counts; bootstrap 95% CI of 1 - MAE_paper_method / MAE_system (positive = paper method better)",
+  "machine": "one remote machine (NVIDIA H100 PCIe); CPU for GP runs",
+  "tables": [
+    {
+      "claim": "C1",
+      "units": 45,
+      "paper_reported": "paper (triplet B, E.ON data): KQRC-RM 0.10 (sim), 0.34 (hw); ESN-KRR 0.16; naive 0.36; claimed +36.92%",
+      "paper_vs_local": "PARTIALLY_COMMENSURABLE (different data: compare relative improvements only)",
+      "systems": [
+        {
+          "system": "kqrc_rm",
+          "role": "paper method",
+          "provenance": "local run outdir/run_20261209-125146",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "135/135",
+          "mean_mae_kwh": 0.06296038388717372,
+          "se_units": 0.010936009920542479,
+          "seed_sd": 0.0007355449990671806,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "KQRC-RM, 15 qubits/customer, 4096 shots, phi in 2 values",
+          "median_fit_seconds": 19.0,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "esn_krr",
+          "role": "paper baseline",
+          "provenance": "local run outdir/run_20261209-125146",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "135/135",
+          "mean_mae_kwh": 0.10255706831628517,
+          "se_units": 0.01292762764092819,
+          "seed_sd": 0.0019319609349187855,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "ESN per customer, 50-200 units, 27 configurations",
+          "median_fit_seconds": 4.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 45,
+            "mean_a": 0.06296038388717372,
+            "mean_b": 0.10255706831628517,
+            "mean_diff": -0.03959668442911144,
+            "se_diff": 0.006230912114253493,
+            "verdict_2se": "a better",
+            "improvement": 0.3860941530328811,
+            "improvement_ci95": [
+              0.27922995116197186,
+              0.493134335875117
+            ]
+          }
+        },
+        {
+          "system": "esn_krr_joint",
+          "role": "Phase 1 baseline B2",
+          "provenance": "local run outdir/run_20261209-125146",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "135/135",
+          "mean_mae_kwh": 0.11384701789653981,
+          "se_units": 0.02039149956096929,
+          "seed_sd": 0.010988264658215525,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "joint ESN, 50-200 units, 27 configurations",
+          "median_fit_seconds": 3.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 45,
+            "mean_a": 0.06296038388717372,
+            "mean_b": 0.11384701789653981,
+            "mean_diff": -0.0508866340093661,
+            "se_diff": 0.016851282322742894,
+            "verdict_2se": "a better",
+            "improvement": 0.44697379825627126,
+            "improvement_ci95": [
+              0.24221612547517865,
+              0.6005688276197043
+            ]
+          }
+        },
+        {
+          "system": "rbf_krr_lag",
+          "role": "Phase 1 baseline B3",
+          "provenance": "local run outdir/run_20261209-125146",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "45/45",
+          "mean_mae_kwh": 0.08937332947036356,
+          "se_units": 0.009806280189556536,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "RBF-KRR on lags, no reservoir",
+          "median_fit_seconds": 0.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 45,
+            "mean_a": 0.06296038388717372,
+            "mean_b": 0.08937332947036356,
+            "mean_diff": -0.026412945583189806,
+            "se_diff": 0.007977591727421856,
+            "verdict_2se": "a better",
+            "improvement": 0.29553498498619146,
+            "improvement_ci95": [
+              0.115855485634575,
+              0.45697092955201324
+            ]
+          }
+        },
+        {
+          "system": "ridge_lag",
+          "role": "Phase 1 baseline B4",
+          "provenance": "local run outdir/run_20261209-125146",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "45/45",
+          "mean_mae_kwh": 0.0976484408818661,
+          "se_units": 0.009566777586638556,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "ridge on lags",
+          "median_fit_seconds": 0.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 45,
+            "mean_a": 0.06296038388717372,
+            "mean_b": 0.0976484408818661,
+            "mean_diff": -0.03468805699469235,
+            "se_diff": 0.009351750703043428,
+            "verdict_2se": "a better",
+            "improvement": 0.3552341100525872,
+            "improvement_ci95": [
+              0.17095485274573263,
+              0.5240702634112042
+            ]
+          }
+        },
+        {
+          "system": "persistence",
+          "role": "paper baseline (naive)",
+          "provenance": "local run outdir/run_20261209-125146",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "45/45",
+          "mean_mae_kwh": 0.08812,
+          "se_units": 0.01695699658941209,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "last value",
+          "median_fit_seconds": 0.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 45,
+            "mean_a": 0.06296038388717372,
+            "mean_b": 0.08812,
+            "mean_diff": -0.02515961611282627,
+            "se_diff": 0.010932022566671983,
+            "verdict_2se": "a better",
+            "improvement": 0.28551538938749754,
+            "improvement_ci95": [
+              0.07636186071758906,
+              0.4252576127424135
+            ]
+          }
+        },
+        {
+          "system": "sbr_krr",
+          "role": "Phase 5 control (b)",
+          "provenance": "local run outdir/run_20261209-160418",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "135/135",
+          "mean_mae_kwh": 0.08077550307277458,
+          "se_units": 0.010674036810093924,
+          "seed_sd": 0.0054165535270074006,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "stochastic binary reservoir, 15 bits/customer, 4096 shots, g in 2 values",
+          "median_fit_seconds": 0.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 45,
+            "mean_a": 0.06296038388717372,
+            "mean_b": 0.08077550307277458,
+            "mean_diff": -0.017815119185600855,
+            "se_diff": 0.003917188856039652,
+            "verdict_2se": "a better",
+            "improvement": 0.22055101494756835,
+            "improvement_ci95": [
+              0.12027247524126641,
+              0.33540164106063797
+            ]
+          }
+        },
+        {
+          "system": "moving_average",
+          "role": "Phase 5 post-hoc mechanism control (c)",
+          "provenance": "local run outdir/run_20261209-160418",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "45/45",
+          "mean_mae_kwh": 0.07892533333333335,
+          "se_units": 0.015422901879472563,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "mean of last L hours, L in 4 values",
+          "median_fit_seconds": 0.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 45,
+            "mean_a": 0.06296038388717372,
+            "mean_b": 0.07892533333333335,
+            "mean_diff": -0.015964949446159605,
+            "se_diff": 0.010230069641295372,
+            "verdict_2se": "tie",
+            "improvement": 0.2022791513433747,
+            "improvement_ci95": [
+              -0.042771804103380454,
+              0.37343080786113103
+            ]
+          }
+        },
+        {
+          "system": "pkqrc_merlin",
+          "role": "Phase 4 MerLin adaptation",
+          "provenance": "local run outdir/run_20261209-145633",
+          "scope": "substitute-data, simulator, MerLin adaptation",
+          "records_successful_expected": "135/135",
+          "mean_mae_kwh": 0.07324082353644568,
+          "se_units": 0.009426789864455385,
+          "seed_sd": 0.0022403530900457227,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "6 modes / 3 photons per customer, FOCK + PNR, 4096 shots",
+          "median_fit_seconds": 0.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 45,
+            "mean_a": 0.06296038388717372,
+            "mean_b": 0.07324082353644568,
+            "mean_diff": -0.010280439649271961,
+            "se_diff": 0.0041823125619887365,
+            "verdict_2se": "a better",
+            "improvement": 0.14036488331068897,
+            "improvement_ci95": [
+              0.016805320345263962,
+              0.26379157411975357
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "run_dir": "outdir/run_20261209-125146",
+          "suffix": "",
+          "run_id": "run_20261209-125146",
+          "code": {
+            "commit": "2db9efccbd422cc1732348d30191560ef9b11abd",
+            "dirty": true
+          },
+          "dataset_fingerprint": "337ef9dac98989e1f418a616c277d39e9ddc884b414b58a874a00f76107ff195",
+          "seed": 42,
+          "device": "cuda:0",
+          "wall_clock_seconds": 1161.857556967996
+        },
+        {
+          "run_dir": "outdir/run_20261209-145633",
+          "suffix": "",
+          "run_id": "run_20261209-145633",
+          "code": {
+            "commit": "2db9efccbd422cc1732348d30191560ef9b11abd",
+            "dirty": true
+          },
+          "dataset_fingerprint": "337ef9dac98989e1f418a616c277d39e9ddc884b414b58a874a00f76107ff195",
+          "seed": 42,
+          "device": "cuda:0",
+          "wall_clock_seconds": 15.257326466962695
+        },
+        {
+          "run_dir": "outdir/run_20261209-160418",
+          "suffix": "",
+          "run_id": "run_20261209-160418",
+          "code": {
+            "commit": "2db9efccbd422cc1732348d30191560ef9b11abd",
+            "dirty": true
+          },
+          "dataset_fingerprint": "337ef9dac98989e1f418a616c277d39e9ddc884b414b58a874a00f76107ff195",
+          "seed": 42,
+          "device": "cuda:0",
+          "wall_clock_seconds": 9.324815439991653
+        }
+      ]
+    },
+    {
+      "claim": "C3",
+      "units": 75,
+      "paper_reported": "paper (group A, E.ON data): QGP 0.16 (sim), 0.24 (hw); MO-GP 0.41; naive 0.28; claimed +62.01%",
+      "paper_vs_local": "PARTIALLY_COMMENSURABLE (different data: compare relative improvements only)",
+      "systems": [
+        {
+          "system": "qgp",
+          "role": "paper method",
+          "provenance": "local run outdir/run_20261209-132558",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "225/225",
+          "mean_mae_kwh": 0.16199474279894463,
+          "se_units": 0.02658641930822088,
+          "seed_sd": 1.0007415106216802e-16,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "QGP, 5 qubits, adjacent-pair projected kernel, 50 Adam iterations",
+          "median_fit_seconds": 0.0,
+          "status": "COMMENSURABLE"
+        },
+        {
+          "system": "gp_lmc",
+          "role": "paper baseline",
+          "provenance": "local run outdir/run_20261209-132558",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "75/75",
+          "mean_mae_kwh": 0.136319300023684,
+          "se_units": 0.014966558696457223,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "LMC GP rank 2, RBF, 300 iterations x 5 restarts",
+          "median_fit_seconds": 1.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 75,
+            "mean_a": 0.16199474279894463,
+            "mean_b": 0.136319300023684,
+            "mean_diff": 0.025675442775260616,
+            "se_diff": 0.021210964455301795,
+            "verdict_2se": "tie",
+            "improvement": -0.18834781847324478,
+            "improvement_ci95": [
+              -0.5512402447846007,
+              0.05618847468544912
+            ]
+          }
+        },
+        {
+          "system": "gp_rbf",
+          "role": "Phase 1 baseline B2",
+          "provenance": "local run outdir/run_20261209-132558",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "75/75",
+          "mean_mae_kwh": 0.12222258896397399,
+          "se_units": 0.014280365586774228,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "shared RBF GP, 300 x 5",
+          "median_fit_seconds": 1.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 75,
+            "mean_a": 0.16199474279894463,
+            "mean_b": 0.12222258896397399,
+            "mean_diff": 0.039772153834970604,
+            "se_diff": 0.02111972787666771,
+            "verdict_2se": "tie",
+            "improvement": -0.32540755495445906,
+            "improvement_ci95": [
+              -0.7297997419237687,
+              -0.06574329594111822
+            ]
+          }
+        },
+        {
+          "system": "gp_matern52",
+          "role": "Phase 1 baseline B2",
+          "provenance": "local run outdir/run_20261209-132558",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "75/75",
+          "mean_mae_kwh": 0.12692365702993538,
+          "se_units": 0.015657891496102666,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "shared Matern-5/2 GP, 300 x 5",
+          "median_fit_seconds": 1.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 75,
+            "mean_a": 0.16199474279894463,
+            "mean_b": 0.12692365702993538,
+            "mean_diff": 0.03507108576900922,
+            "se_diff": 0.02014917452374366,
+            "verdict_2se": "tie",
+            "improvement": -0.27631638253802926,
+            "improvement_ci95": [
+              -0.6535910239492221,
+              -0.05089656469798701
+            ]
+          }
+        },
+        {
+          "system": "gp_rq",
+          "role": "Phase 1 baseline B2",
+          "provenance": "local run outdir/run_20261209-132558",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "75/75",
+          "mean_mae_kwh": 0.12807516832715074,
+          "se_units": 0.01574882662202535,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "shared RQ GP, 300 x 5",
+          "median_fit_seconds": 1.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 75,
+            "mean_a": 0.16199474279894463,
+            "mean_b": 0.12807516832715074,
+            "mean_diff": 0.03391957447179385,
+            "se_diff": 0.01830789328452277,
+            "verdict_2se": "tie",
+            "improvement": -0.26484114692046257,
+            "improvement_ci95": [
+              -0.580509236354683,
+              -0.05847683589693987
+            ]
+          }
+        },
+        {
+          "system": "persistence",
+          "role": "paper baseline (naive)",
+          "provenance": "local run outdir/run_20261209-132558",
+          "scope": "substitute-data, simulator",
+          "records_successful_expected": "75/75",
+          "mean_mae_kwh": 0.163072,
+          "se_units": 0.02622580934674642,
+          "seed_sd": null,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "last value",
+          "median_fit_seconds": 0.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 75,
+            "mean_a": 0.16199474279894463,
+            "mean_b": 0.163072,
+            "mean_diff": -0.0010772572010553795,
+            "se_diff": 0.012350168742084826,
+            "verdict_2se": "tie",
+            "improvement": 0.0066060218863776,
+            "improvement_ci95": [
+              -0.14146991185005178,
+              0.14837693507587374
+            ]
+          }
+        },
+        {
+          "system": "pqgp_merlin",
+          "role": "Phase 4 MerLin adaptation",
+          "provenance": "local run outdir/run_20261209-145853",
+          "scope": "substitute-data, simulator, MerLin adaptation",
+          "records_successful_expected": "225/225",
+          "mean_mae_kwh": 0.15882944072508198,
+          "se_units": 0.014363659177934392,
+          "seed_sd": 5.887846720064156e-17,
+          "matching_basis": "same units, windows, scaling, metric and training-only selection",
+          "resources": "5 modes / 3 photons, FOCK amplitudes, 50 Adam iterations",
+          "median_fit_seconds": 1.0,
+          "status": "COMMENSURABLE",
+          "paired_vs_paper_method": {
+            "n_units": 75,
+            "mean_a": 0.16199474279894463,
+            "mean_b": 0.15882944072508198,
+            "mean_diff": 0.0031653020738626647,
+            "se_diff": 0.018873440639679075,
+            "verdict_2se": "tie",
+            "improvement": -0.01992893798160167,
+            "improvement_ci95": [
+              -0.2678873299001781,
+              0.1904971465040359
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "run_dir": "outdir/run_20261209-132558",
+          "suffix": "",
+          "run_id": "run_20261209-132558",
+          "code": {
+            "commit": "2db9efccbd422cc1732348d30191560ef9b11abd",
+            "dirty": true
+          },
+          "dataset_fingerprint": "337ef9dac98989e1f418a616c277d39e9ddc884b414b58a874a00f76107ff195",
+          "seed": 42,
+          "device": "cpu",
+          "wall_clock_seconds": 67.79454308701679
+        },
+        {
+          "run_dir": "outdir/run_20261209-145853",
+          "suffix": "",
+          "run_id": "run_20261209-145853",
+          "code": {
+            "commit": "2db9efccbd422cc1732348d30191560ef9b11abd",
+            "dirty": true
+          },
+          "dataset_fingerprint": "337ef9dac98989e1f418a616c277d39e9ddc884b414b58a874a00f76107ff195",
+          "seed": 42,
+          "device": "cpu",
+          "wall_clock_seconds": 23.925843714969233
+        }
+      ]
+    }
+  ]
+}

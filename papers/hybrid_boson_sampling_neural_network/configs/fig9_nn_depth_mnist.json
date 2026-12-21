@@ -1,0 +1,39 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Fig. 9: MNIST, m=l=12, n=1..5, embedding network with one or two 256-unit ReLU hidden layers (shallow case = table1_mnist_original), 5 repetitions.",
+  "experiment": {
+    "name": "fig9_nn_depth_mnist",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "model": {
+    "kernel": "boson_indistinguishable",
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "n_photons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "hidden_dims_grid": [
+      [
+        256
+      ],
+      [
+        256,
+        256
+      ]
+    ]
+  },
+  "evaluation": {
+    "every_n_epochs": 0
+  }
+}

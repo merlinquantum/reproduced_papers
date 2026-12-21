@@ -1,0 +1,66 @@
+{
+  "description": "Phase 4 MerLin ADAPTATION of E3 (not the paper's model): photonic measured-feedforward reservoir (PKQRC; 6 modes, 3 photons per customer, FOCK + PNR, 3 frozen MZI meshes, chain feedforward coupling) with the identical RBF-KRR readout and protocol; triplets A, B, C; 5 windows; seeds 0-2 (meshes and shots).",
+  "device": "cuda",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00",
+      "2018-01-10 01:00:00",
+      "2018-01-12 01:00:00",
+      "2018-01-14 01:00:00",
+      "2018-01-16 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "kqrc_benchmark"
+  },
+  "params": {
+    "kqrc_benchmark": {
+      "triplets": [
+        "A",
+        "B",
+        "C"
+      ],
+      "models": [
+        "pkqrc_merlin"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "warmup_hours": 0,
+      "pkqrc": {
+        "n_modes": 6,
+        "n_photons": 3,
+        "angle_scale": 3.141592653589793,
+        "phi_grid": [
+          0.0,
+          0.7853981633974483
+        ],
+        "coupling": "chain",
+        "shots": 4096,
+        "readout_mode": "stacked"
+      },
+      "readout_grid": {
+        "window_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "gamma_factors": [
+          0.1,
+          1.0,
+          10.0
+        ],
+        "lambdas": [
+          1e-06,
+          0.0001,
+          0.01,
+          1.0
+        ]
+      }
+    }
+  }
+}

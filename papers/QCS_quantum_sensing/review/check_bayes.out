@@ -1,0 +1,32 @@
+== 1. Tiny instance: full-record enumeration (S = 3, R = 2 unequal, nonmonotone p) ==
+full-record enumeration + quad : 35.743291 %
+lib bayes_error_binomial (4001): 35.753976 %
+difference                     : 1.07e-02 pp
+sufficiency of the count: max posterior spread within a count = 0.00e+00
+
+== 2. Monte Carlo of the generative model (latent fixed across the S shots) ==
+MC error 35.7841 % +- 0.0339 (1 s.e.) vs exact 35.7433 %
+wrong integration order (latent redrawn per shot) would give 33.7332 %
+
+== 3. Integration accuracy: Ramsey QS, R = 6 unequal, S = 64 ==
+quad reference: 40.967581 %
+grid   1001: 40.986123 %  (error +1.85e-02 pp)
+grid   2001: 40.984584 %  (error +1.70e-02 pp)
+grid   4001: 40.972195 %  (error +4.61e-03 pp)
+grid  16001: 40.968733 %  (error +1.15e-03 pp)
+grid  64001: 40.967869 %  (error +2.88e-04 pp)
+
+== 4. Null cases ==
+identical class densities: 50.000000 % (must be 50)
+outcome independent of theta: 50.000000 % (must be 50)
+noiseless sensor p = indicator(class 1), S = 1: 0.0499 % (must be ~0)
+
+== 5. count_bayes: tiny K = 4, S = 2 instance vs full-record enumeration ==
+decision agreement: 100.0 %
+expected_error exact 69.179 % vs MC 69.090 % +- 0.146
+
+== 6. count_bayes null case: labels independent of the input ==
+held-out error with shuffled training labels: 50.51 % (expect ~50)
+
+== 7. Plug-in count-Bayes vs exact Bayes (1 qubit, Ramsey, R = 6, S = 64) ==
+plug-in rule, test inputs: 41.2546 %   exact population Bayes: 40.9676 %

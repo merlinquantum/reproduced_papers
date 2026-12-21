@@ -1,0 +1,42 @@
+{
+  "name": "merlin_bloch_upper_middle_lower_depth",
+  "description": "MerLin dual-rail adaptation of rule (b), L = 1, 2, 3 (2 to 4 photons), same seeds and data as bloch_upper_middle_lower_depth; reduced-scope photonic adaptation, not the original method.",
+  "candidates": [
+    {
+      "label": "L1",
+      "config": "configs/bloch_upper_middle_lower_merlin.json",
+      "args": [
+        "--layers",
+        "1"
+      ]
+    },
+    {
+      "label": "L2",
+      "config": "configs/bloch_upper_middle_lower_merlin.json",
+      "args": [
+        "--layers",
+        "2"
+      ]
+    },
+    {
+      "label": "L3",
+      "config": "configs/bloch_upper_middle_lower_merlin.json",
+      "args": [
+        "--layers",
+        "3"
+      ]
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "paper_test_accuracy": {
+    "L2": 0.53,
+    "L3": 0.99
+  },
+  "selection": "none; descriptive sweep, no candidate is selected"
+}

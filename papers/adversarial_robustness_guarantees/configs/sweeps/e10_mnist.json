@@ -1,0 +1,139 @@
+{
+  "sweep_id": "e10_mnist",
+  "purpose": "Fig. 2d: product-U3 adversaries (lr 0.05) vs trained MNIST 0/1 brickwork classifiers (our assumed architecture), plus E3 margins and the parameter-matched classical baseline (additive |w| <= pi universal perturbation). n=6, 8 full planned depth grid with 3 classifier seeds; n=10 partial; n=12 preliminary.",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "quantum_n12",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 12,
+        "experiment": {
+          "depths": [
+            10,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "n_adversaries": 10
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "quantum",
+        "n_qubits": 12,
+        "scope": "preliminary: depths {10,50}, 1 classifier seed, 10 adversaries"
+      }
+    },
+    {
+      "label": "quantum_n10",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 10,
+        "experiment": {
+          "depths": [
+            2,
+            10,
+            50
+          ]
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "quantum",
+        "n_qubits": 10,
+        "scope": "partial: depths {2,10,50}"
+      }
+    },
+    {
+      "label": "quantum_n8",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "quantum",
+        "n_qubits": 8,
+        "scope": "full planned grid"
+      }
+    },
+    {
+      "label": "quantum_n6",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "quantum",
+        "n_qubits": 6,
+        "scope": "full planned grid"
+      }
+    },
+    {
+      "label": "classical_n6",
+      "config": "configs/e10_mnist_classical.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "classical",
+        "n_qubits": 6,
+        "scope": "fair baseline, full planned grid"
+      }
+    },
+    {
+      "label": "classical_n8",
+      "config": "configs/e10_mnist_classical.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "classical",
+        "n_qubits": 8,
+        "scope": "fair baseline, full planned grid"
+      }
+    },
+    {
+      "label": "classical_n10",
+      "config": "configs/e10_mnist_classical.json",
+      "overrides": {
+        "n_qubits": 10
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "classical",
+        "n_qubits": 10,
+        "scope": "fair baseline, full planned grid"
+      }
+    },
+    {
+      "label": "classical_n12",
+      "config": "configs/e10_mnist_classical.json",
+      "overrides": {
+        "n_qubits": 12
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "model_family": "classical",
+        "n_qubits": 12,
+        "scope": "fair baseline, full planned grid"
+      }
+    }
+  ]
+}

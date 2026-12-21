@@ -1,0 +1,259 @@
+{
+  "sweep_id": "worker_scaling_merlin_photons",
+  "purpose": "worker-scaling with MerLin workers by circuit size (Fig. 5 analogue, extension, simulation only): DQuLearn manager, 1/2/4 workers, 2/3/4 photons in 4/6/8 modes, 60 samples per epoch",
+  "order": "interleaved",
+  "order_seed": 0,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "candidates": [
+    {
+      "name": "merlin_p2_w1",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "1",
+        "--qubits",
+        "5",
+        "--circuits-per-epoch",
+        "1440"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 1,
+        "photons": 2,
+        "qubits_counterpart": 5,
+        "circuits_per_epoch": 1440
+      }
+    },
+    {
+      "name": "merlin_p3_w1",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "1",
+        "--qubits",
+        "7",
+        "--circuits-per-epoch",
+        "3600"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 1,
+        "photons": 3,
+        "qubits_counterpart": 7,
+        "circuits_per_epoch": 3600
+      }
+    },
+    {
+      "name": "merlin_p4_w1",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "1",
+        "--qubits",
+        "9",
+        "--circuits-per-epoch",
+        "6720"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 1,
+        "photons": 4,
+        "qubits_counterpart": 9,
+        "circuits_per_epoch": 6720
+      }
+    },
+    {
+      "name": "merlin_p2_w2",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "2",
+        "--qubits",
+        "5",
+        "--circuits-per-epoch",
+        "1440"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 2,
+        "photons": 2,
+        "qubits_counterpart": 5,
+        "circuits_per_epoch": 1440
+      }
+    },
+    {
+      "name": "merlin_p3_w2",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "2",
+        "--qubits",
+        "7",
+        "--circuits-per-epoch",
+        "3600"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 2,
+        "photons": 3,
+        "qubits_counterpart": 7,
+        "circuits_per_epoch": 3600
+      }
+    },
+    {
+      "name": "merlin_p4_w2",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "2",
+        "--qubits",
+        "9",
+        "--circuits-per-epoch",
+        "6720"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 2,
+        "photons": 4,
+        "qubits_counterpart": 9,
+        "circuits_per_epoch": 6720
+      }
+    },
+    {
+      "name": "merlin_p2_w4",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "4",
+        "--qubits",
+        "5",
+        "--circuits-per-epoch",
+        "1440"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 4,
+        "photons": 2,
+        "qubits_counterpart": 5,
+        "circuits_per_epoch": 1440
+      }
+    },
+    {
+      "name": "merlin_p3_w4",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "4",
+        "--qubits",
+        "7",
+        "--circuits-per-epoch",
+        "3600"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 4,
+        "photons": 3,
+        "qubits_counterpart": 7,
+        "circuits_per_epoch": 3600
+      }
+    },
+    {
+      "name": "merlin_p4_w4",
+      "config": "configs/worker_scaling_merlin.json",
+      "args": [
+        "--workers",
+        "4",
+        "--qubits",
+        "9",
+        "--circuits-per-epoch",
+        "6720"
+      ],
+      "labels": {
+        "family": "manager_merlin",
+        "workers": 4,
+        "photons": 4,
+        "qubits_counterpart": 9,
+        "circuits_per_epoch": 6720
+      }
+    }
+  ],
+  "metrics": {
+    "epoch_seconds": [
+      [
+        "epoch_seconds"
+      ]
+    ],
+    "circuits_per_second": [
+      [
+        "circuits_per_second"
+      ]
+    ],
+    "circuits": [
+      [
+        "epochs",
+        0,
+        "circuits"
+      ]
+    ],
+    "worker_utilization": [
+      [
+        "worker_utilization"
+      ]
+    ],
+    "execution_median_seconds": [
+      [
+        "timing_seconds",
+        "execution_median"
+      ]
+    ],
+    "round_trip_median_seconds": [
+      [
+        "timing_seconds",
+        "round_trip_median"
+      ]
+    ]
+  },
+  "comparisons": [
+    {
+      "name": "merlin_p2_w2_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_p2_w2",
+      "reference": "merlin_p2_w1"
+    },
+    {
+      "name": "merlin_p2_w4_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_p2_w4",
+      "reference": "merlin_p2_w1"
+    },
+    {
+      "name": "merlin_p3_w2_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_p3_w2",
+      "reference": "merlin_p3_w1"
+    },
+    {
+      "name": "merlin_p3_w4_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_p3_w4",
+      "reference": "merlin_p3_w1"
+    },
+    {
+      "name": "merlin_p4_w2_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_p4_w2",
+      "reference": "merlin_p4_w1"
+    },
+    {
+      "name": "merlin_p4_w4_vs_w1",
+      "metric": "epoch_seconds",
+      "candidate": "merlin_p4_w4",
+      "reference": "merlin_p4_w1"
+    }
+  ],
+  "selection": null
+}

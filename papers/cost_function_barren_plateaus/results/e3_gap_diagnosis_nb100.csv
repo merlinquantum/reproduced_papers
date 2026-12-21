@@ -1,0 +1,4 @@
+seed,n_b,cost,max_iterations,iterations,stop_reason,first_iteration_cost_le_1e-2,first_iteration_cost_le_3e-3,first_iteration_cost_le_1e-3,cost_at_iteration_1000,final_exact_local,cumulative_shots,run_dir
+1,100,local,3000,1332,plateau_at_max_shots,1066,,,0.01567032159847348,0.004765662512497548,950691080,papers/cost_function_barren_plateaus/outdir/diagnostics/e3_nb100_local_3000it_seed1/run_20261209-110820
+2,100,local,3000,1532,plateau_at_max_shots,1202,1520,,0.019559299831786947,0.0030440252136412216,1309880840,papers/cost_function_barren_plateaus/outdir/diagnostics/e3_nb100_local_3000it_seed2/run_20261209-110822
+3,100,local,3000,1237,plateau_at_max_shots,1061,,,0.012347208501915063,0.0066323125839796715,872723200,papers/cost_function_barren_plateaus/outdir/diagnostics/e3_nb100_local_3000it_seed3/run_20261209-110824

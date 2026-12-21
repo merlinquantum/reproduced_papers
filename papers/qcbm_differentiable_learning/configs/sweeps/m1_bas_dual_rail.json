@@ -1,0 +1,51 @@
+{
+  "sweep_id": "m1_bas_dual_rail",
+  "purpose": "Phase 4 adaptation of E2: MerLin dual-rail photonic Born machine (1 interferometer, 306 parameters) on 3x3 BAS; same optimizers, N, steps and seeds as S1.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "adam_n2000",
+      "config": "configs/m1_bas_dual_rail_adam_n2000_merlin.json",
+      "flags": []
+    },
+    {
+      "name": "adam_n20000",
+      "config": "configs/m1_bas_dual_rail_adam_n2000_merlin.json",
+      "flags": [
+        "--measurement-batch-size",
+        "20000"
+      ]
+    },
+    {
+      "name": "adam_exact",
+      "config": "configs/m1_bas_dual_rail_adam_n2000_merlin.json",
+      "flags": [
+        "--measurement-batch-size",
+        "0"
+      ]
+    },
+    {
+      "name": "lbfgsb_exact",
+      "config": "configs/m1_bas_dual_rail_lbfgsb_exact_merlin.json",
+      "flags": []
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": false
+  }
+}

@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each run dir of s1c_adam_exact_lr> --sweep-dir outdir/sweeps/s1c_adam_exact_lr/ --require-evaluation --require-training
+Logging validation passed: 30 run(s), 1 sweep(s).

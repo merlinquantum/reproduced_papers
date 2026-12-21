@@ -1,0 +1,39 @@
+{
+  "description": "Reduced dual-rail smoke run: 2 qubits, one identity block with L=1 and a 2-layer random circuit, 2 circuits each. Not evidence.",
+  "experiment": {
+    "name": "dual_rail_check"
+  },
+  "trials": 2,
+  "dual_rail": {
+    "cases": [
+      {
+        "name": "2_qubits_identity_block_L1",
+        "num_qubits": 2,
+        "num_blocks": 1,
+        "block_depth": 1,
+        "structure": "mirrored",
+        "init": "identity_block"
+      },
+      {
+        "name": "2_qubits_random_2_layers",
+        "num_qubits": 2,
+        "num_blocks": 1,
+        "block_depth": 1,
+        "structure": "plain",
+        "init": "random"
+      }
+    ],
+    "resource_table": [
+      {
+        "name": "fig1_2_qubits_120_layers",
+        "num_qubits": 2,
+        "num_layers": 120
+      },
+      {
+        "name": "fig1_4_qubits_120_layers",
+        "num_qubits": 4,
+        "num_layers": 120
+      }
+    ]
+  }
+}

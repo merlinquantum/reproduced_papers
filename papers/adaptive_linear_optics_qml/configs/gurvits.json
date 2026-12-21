@@ -1,0 +1,33 @@
+{
+  "description": "E7 (Lemma 2): Gurvits estimator error vs samples on n x n Haar blocks and row-repeated U_{s,t} (m=16, n in {4,6,8}); 3 Haar seeds, 10 repeats.",
+  "experiment": "gurvits",
+  "instances": {
+    "grid": [
+      [
+        16,
+        8,
+        0
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "gurvits": {
+    "m": 16,
+    "sizes": [
+      4,
+      6,
+      8
+    ],
+    "samples": [
+      100,
+      1000,
+      10000,
+      100000
+    ],
+    "repeats": 10
+  }
+}

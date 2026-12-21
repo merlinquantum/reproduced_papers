@@ -1,0 +1,19 @@
+{
+  "description": "E8 (Sec. IV E, App. I): discrete-log model, expansion I3-I5, I7-I8 and variance. Paper setting.",
+  "experiment": {
+    "name": "e8_discrete_log"
+  },
+  "params": {
+    "e8_discrete_log": {
+      "n_list": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "n_uniform": 10000
+    }
+  }
+}

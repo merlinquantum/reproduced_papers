@@ -1,0 +1,129 @@
+{
+  "sweep_id": "p5_tuned_e1",
+  "purpose": "Phase 5 stage C: E1 (Rayleigh, u_whole 8, Algorithm 2) at -40 and -20 dB with the lr selected on validation by the tuning sweeps (QSNN 0.03 from tune_slimqfl / tune_vanilla_qfl; MLP and logistic 0.3 from tune_*_fl + _lr03 follow-ups; SlimQFL-Pole uses SlimQFL's lr, Classical SlimFL the MLP's). Seeds 0-4 paired with Phase 3. Report-only. Written 2026-12-07T23:26:42Z.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "training.lr": 0.03
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_pole_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "training.lr": 0.03
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "training.lr": 0.03
+      }
+    },
+    {
+      "config": "configs/e1_classical_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "training.lr": 0.3
+      }
+    },
+    {
+      "config": "configs/e1_classical_slimfl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "training.lr": 0.3
+      }
+    },
+    {
+      "config": "configs/e1_logistic_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -20.0
+        ]
+      },
+      "overrides": {
+        "training.lr": 0.3
+      }
+    }
+  ]
+}

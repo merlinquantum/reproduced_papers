@@ -1,0 +1,168 @@
+{
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "27175ef331359bdfed881af40bebea1f34e8b90ec9abf94d3cf4e3ea495ce6f9"
+  },
+  "completed_at": "2026-11-23T13:42:01Z",
+  "error": null,
+  "expected_runs": 5,
+  "runs": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/m3_gaussian_mixture_dual_rail_merlin.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/m3_gaussian_mixture_dual_rail/runs/lr_0.01_s0_a1 --sweep-context {\"sweep_id\": \"m3_gaussian_mixture_dual_rail\", \"run_id\": \"lr_0.01_s0\", \"candidate\": {\"name\": \"lr_0.01\", \"config\": \"configs/m3_gaussian_mixture_dual_rail_merlin.json\", \"flags\": []}, \"repetition\": 0}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/m3_gaussian_mixture_dual_rail_merlin.json",
+        "flags": [],
+        "name": "lr_0.01"
+      },
+      "config_path": "runs/lr_0.01_s0_a1/run_20261123-143734/config_snapshot.json",
+      "metrics_path": "runs/lr_0.01_s0_a1/run_20261123-143734/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr_0.01_s0_a1/run_20261123-143734",
+      "run_id": "lr_0.01_s0",
+      "run_log": "runs/lr_0.01_s0_a1/run_20261123-143734/run.log",
+      "run_status": "runs/lr_0.01_s0_a1/run_20261123-143734/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/m3_gaussian_mixture_dual_rail_merlin.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/m3_gaussian_mixture_dual_rail/runs/lr_0.01_s1_a1 --sweep-context {\"sweep_id\": \"m3_gaussian_mixture_dual_rail\", \"run_id\": \"lr_0.01_s1\", \"candidate\": {\"name\": \"lr_0.01\", \"config\": \"configs/m3_gaussian_mixture_dual_rail_merlin.json\", \"flags\": []}, \"repetition\": 1}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/m3_gaussian_mixture_dual_rail_merlin.json",
+        "flags": [],
+        "name": "lr_0.01"
+      },
+      "config_path": "runs/lr_0.01_s1_a1/run_20261123-143734/config_snapshot.json",
+      "metrics_path": "runs/lr_0.01_s1_a1/run_20261123-143734/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/lr_0.01_s1_a1/run_20261123-143734",
+      "run_id": "lr_0.01_s1",
+      "run_log": "runs/lr_0.01_s1_a1/run_20261123-143734/run.log",
+      "run_status": "runs/lr_0.01_s1_a1/run_20261123-143734/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/m3_gaussian_mixture_dual_rail_merlin.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/m3_gaussian_mixture_dual_rail/runs/lr_0.01_s2_a1 --sweep-context {\"sweep_id\": \"m3_gaussian_mixture_dual_rail\", \"run_id\": \"lr_0.01_s2\", \"candidate\": {\"name\": \"lr_0.01\", \"config\": \"configs/m3_gaussian_mixture_dual_rail_merlin.json\", \"flags\": []}, \"repetition\": 2}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/m3_gaussian_mixture_dual_rail_merlin.json",
+        "flags": [],
+        "name": "lr_0.01"
+      },
+      "config_path": "runs/lr_0.01_s2_a1/run_20261123-143734/config_snapshot.json",
+      "metrics_path": "runs/lr_0.01_s2_a1/run_20261123-143734/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/lr_0.01_s2_a1/run_20261123-143734",
+      "run_id": "lr_0.01_s2",
+      "run_log": "runs/lr_0.01_s2_a1/run_20261123-143734/run.log",
+      "run_status": "runs/lr_0.01_s2_a1/run_20261123-143734/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/m3_gaussian_mixture_dual_rail_merlin.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/m3_gaussian_mixture_dual_rail/runs/lr_0.01_s3_a1 --sweep-context {\"sweep_id\": \"m3_gaussian_mixture_dual_rail\", \"run_id\": \"lr_0.01_s3\", \"candidate\": {\"name\": \"lr_0.01\", \"config\": \"configs/m3_gaussian_mixture_dual_rail_merlin.json\", \"flags\": []}, \"repetition\": 3}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/m3_gaussian_mixture_dual_rail_merlin.json",
+        "flags": [],
+        "name": "lr_0.01"
+      },
+      "config_path": "runs/lr_0.01_s3_a1/run_20261123-143734/config_snapshot.json",
+      "metrics_path": "runs/lr_0.01_s3_a1/run_20261123-143734/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": true,
+      "run_dir": "runs/lr_0.01_s3_a1/run_20261123-143734",
+      "run_id": "lr_0.01_s3",
+      "run_log": "runs/lr_0.01_s3_a1/run_20261123-143734/run.log",
+      "run_status": "runs/lr_0.01_s3_a1/run_20261123-143734/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/m3_gaussian_mixture_dual_rail_merlin.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/m3_gaussian_mixture_dual_rail/runs/lr_0.01_s4_a1 --sweep-context {\"sweep_id\": \"m3_gaussian_mixture_dual_rail\", \"run_id\": \"lr_0.01_s4\", \"candidate\": {\"name\": \"lr_0.01\", \"config\": \"configs/m3_gaussian_mixture_dual_rail_merlin.json\", \"flags\": []}, \"repetition\": 4}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/m3_gaussian_mixture_dual_rail_merlin.json",
+        "flags": [],
+        "name": "lr_0.01"
+      },
+      "config_path": "runs/lr_0.01_s4_a1/run_20261123-144014/config_snapshot.json",
+      "metrics_path": "runs/lr_0.01_s4_a1/run_20261123-144014/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": true,
+      "run_dir": "runs/lr_0.01_s4_a1/run_20261123-144014",
+      "run_id": "lr_0.01_s4",
+      "run_log": "runs/lr_0.01_s4_a1/run_20261123-144014/run.log",
+      "run_status": "runs/lr_0.01_s4_a1/run_20261123-144014/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    }
+  ],
+  "schema_version": 1,
+  "selected_candidates": [],
+  "started_at": "2026-11-23T13:37:29Z",
+  "status": "COMPLETED",
+  "summary_path": "summary.json",
+  "sweep_id": "m3_gaussian_mixture_dual_rail"
+}

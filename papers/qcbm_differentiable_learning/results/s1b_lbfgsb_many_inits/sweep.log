@@ -1,0 +1,123 @@
+2026-11-23T10:22:01Z [INFO] SWEEP_STARTED | sweep_id=s1b_lbfgsb_many_inits | expected_runs=30 | workers=4 | commit=5e087d37b1 | dirty=True
+2026-11-23T10:22:01Z [INFO] SWEEP_PROGRESS | 0/30 runs completed · 0% done · time left unknown
+2026-11-23T10:22:01Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s0 | seed=0
+2026-11-23T10:22:01Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s1 | seed=1
+2026-11-23T10:22:01Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s2 | seed=2
+2026-11-23T10:22:01Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s3 | seed=3
+2026-11-23T10:22:01Z [INFO] SWEEP_PROGRESS | 0/30 runs completed · 0% done · time left unknown
+2026-11-23T10:22:01Z [INFO] SWEEP_PROGRESS | 0/30 runs completed · 0% done · time left unknown
+2026-11-23T10:22:01Z [INFO] SWEEP_PROGRESS | 0/30 runs completed · 0% done · time left unknown
+2026-11-23T10:22:01Z [INFO] SWEEP_PROGRESS | 0/30 runs completed · 0% done · time left unknown
+2026-11-23T10:22:16Z [INFO] SWEEP_PROGRESS | 1/30 runs completed · 3% done · about 8m left
+2026-11-23T10:22:16Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s1 | metrics=runs/lbfgsb_exact_s1_a1/run_20261123-112205/metrics.json
+2026-11-23T10:22:16Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s4 | seed=4
+2026-11-23T10:22:16Z [INFO] SWEEP_PROGRESS | 1/30 runs completed · 3% done · about 8m left
+2026-11-23T10:22:20Z [INFO] SWEEP_PROGRESS | 2/30 runs completed · 7% done · about 5m left
+2026-11-23T10:22:20Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s0 | metrics=runs/lbfgsb_exact_s0_a1/run_20261123-112205/metrics.json
+2026-11-23T10:22:20Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s5 | seed=5
+2026-11-23T10:22:20Z [INFO] SWEEP_PROGRESS | 2/30 runs completed · 7% done · about 5m left
+2026-11-23T10:22:21Z [INFO] SWEEP_PROGRESS | 3/30 runs completed · 10% done · about 4m left
+2026-11-23T10:22:21Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s2 | metrics=runs/lbfgsb_exact_s2_a1/run_20261123-112205/metrics.json
+2026-11-23T10:22:21Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s6 | seed=6
+2026-11-23T10:22:21Z [INFO] SWEEP_PROGRESS | 3/30 runs completed · 10% done · about 4m left
+2026-11-23T10:22:21Z [INFO] SWEEP_PROGRESS | 4/30 runs completed · 13% done · about 3m left
+2026-11-23T10:22:21Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s3 | metrics=runs/lbfgsb_exact_s3_a1/run_20261123-112205/metrics.json
+2026-11-23T10:22:21Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s7 | seed=7
+2026-11-23T10:22:21Z [INFO] SWEEP_PROGRESS | 4/30 runs completed · 13% done · about 3m left
+2026-11-23T10:22:33Z [INFO] SWEEP_PROGRESS | 5/30 runs completed · 17% done · about 3m left
+2026-11-23T10:22:33Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s4 | metrics=runs/lbfgsb_exact_s4_a1/run_20261123-112220/metrics.json
+2026-11-23T10:22:33Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s8 | seed=8
+2026-11-23T10:22:33Z [INFO] SWEEP_PROGRESS | 5/30 runs completed · 17% done · about 3m left
+2026-11-23T10:22:36Z [INFO] SWEEP_PROGRESS | 6/30 runs completed · 20% done · about 3m left
+2026-11-23T10:22:36Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s7 | metrics=runs/lbfgsb_exact_s7_a1/run_20261123-112223/metrics.json
+2026-11-23T10:22:36Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s9 | seed=9
+2026-11-23T10:22:36Z [INFO] SWEEP_PROGRESS | 6/30 runs completed · 20% done · about 3m left
+2026-11-23T10:22:36Z [INFO] SWEEP_PROGRESS | 7/30 runs completed · 23% done · about 2m left
+2026-11-23T10:22:36Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s6 | metrics=runs/lbfgsb_exact_s6_a1/run_20261123-112223/metrics.json
+2026-11-23T10:22:36Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s10 | seed=10
+2026-11-23T10:22:36Z [INFO] SWEEP_PROGRESS | 7/30 runs completed · 23% done · about 2m left
+2026-11-23T10:22:37Z [INFO] SWEEP_PROGRESS | 8/30 runs completed · 27% done · about 2m left
+2026-11-23T10:22:37Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s5 | metrics=runs/lbfgsb_exact_s5_a1/run_20261123-112223/metrics.json
+2026-11-23T10:22:37Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s11 | seed=11
+2026-11-23T10:22:37Z [INFO] SWEEP_PROGRESS | 8/30 runs completed · 27% done · about 2m left
+2026-11-23T10:22:52Z [INFO] SWEEP_PROGRESS | 9/30 runs completed · 30% done · about 2m left
+2026-11-23T10:22:52Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s8 | metrics=runs/lbfgsb_exact_s8_a1/run_20261123-112237/metrics.json
+2026-11-23T10:22:52Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s12 | seed=12
+2026-11-23T10:22:52Z [INFO] SWEEP_PROGRESS | 9/30 runs completed · 30% done · about 2m left
+2026-11-23T10:22:53Z [INFO] SWEEP_PROGRESS | 10/30 runs completed · 33% done · about 2m left
+2026-11-23T10:22:53Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s9 | metrics=runs/lbfgsb_exact_s9_a1/run_20261123-112239/metrics.json
+2026-11-23T10:22:53Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s13 | seed=13
+2026-11-23T10:22:53Z [INFO] SWEEP_PROGRESS | 10/30 runs completed · 33% done · about 2m left
+2026-11-23T10:22:53Z [INFO] SWEEP_PROGRESS | 11/30 runs completed · 37% done · about 2m left
+2026-11-23T10:22:53Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s10 | metrics=runs/lbfgsb_exact_s10_a1/run_20261123-112239/metrics.json
+2026-11-23T10:22:53Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s14 | seed=14
+2026-11-23T10:22:53Z [INFO] SWEEP_PROGRESS | 11/30 runs completed · 37% done · about 2m left
+2026-11-23T10:22:53Z [INFO] SWEEP_PROGRESS | 12/30 runs completed · 40% done · about 2m left
+2026-11-23T10:22:53Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s11 | metrics=runs/lbfgsb_exact_s11_a1/run_20261123-112240/metrics.json
+2026-11-23T10:22:53Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s15 | seed=15
+2026-11-23T10:22:53Z [INFO] SWEEP_PROGRESS | 12/30 runs completed · 40% done · about 2m left
+2026-11-23T10:23:07Z [INFO] SWEEP_PROGRESS | 13/30 runs completed · 43% done · about 2m left
+2026-11-23T10:23:07Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s13 | metrics=runs/lbfgsb_exact_s13_a1/run_20261123-112255/metrics.json
+2026-11-23T10:23:07Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s16 | seed=16
+2026-11-23T10:23:07Z [INFO] SWEEP_PROGRESS | 13/30 runs completed · 43% done · about 2m left
+2026-11-23T10:23:08Z [INFO] SWEEP_PROGRESS | 14/30 runs completed · 47% done · about 2m left
+2026-11-23T10:23:08Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s14 | metrics=runs/lbfgsb_exact_s14_a1/run_20261123-112255/metrics.json
+2026-11-23T10:23:08Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s17 | seed=17
+2026-11-23T10:23:08Z [INFO] SWEEP_PROGRESS | 14/30 runs completed · 47% done · about 2m left
+2026-11-23T10:23:08Z [INFO] SWEEP_PROGRESS | 15/30 runs completed · 50% done · about 2m left
+2026-11-23T10:23:08Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s12 | metrics=runs/lbfgsb_exact_s12_a1/run_20261123-112255/metrics.json
+2026-11-23T10:23:08Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s18 | seed=18
+2026-11-23T10:23:08Z [INFO] SWEEP_PROGRESS | 15/30 runs completed · 50% done · about 2m left
+2026-11-23T10:23:09Z [INFO] SWEEP_PROGRESS | 16/30 runs completed · 53% done · about <1m left
+2026-11-23T10:23:09Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s15 | metrics=runs/lbfgsb_exact_s15_a1/run_20261123-112256/metrics.json
+2026-11-23T10:23:09Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s19 | seed=19
+2026-11-23T10:23:09Z [INFO] SWEEP_PROGRESS | 16/30 runs completed · 53% done · about <1m left
+2026-11-23T10:23:21Z [INFO] SWEEP_PROGRESS | 17/30 runs completed · 57% done · about 2m left
+2026-11-23T10:23:21Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s16 | metrics=runs/lbfgsb_exact_s16_a1/run_20261123-112310/metrics.json
+2026-11-23T10:23:21Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s20 | seed=20
+2026-11-23T10:23:21Z [INFO] SWEEP_PROGRESS | 17/30 runs completed · 57% done · about 2m left
+2026-11-23T10:23:22Z [INFO] SWEEP_PROGRESS | 18/30 runs completed · 60% done · about <1m left
+2026-11-23T10:23:22Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s17 | metrics=runs/lbfgsb_exact_s17_a1/run_20261123-112310/metrics.json
+2026-11-23T10:23:22Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s21 | seed=21
+2026-11-23T10:23:22Z [INFO] SWEEP_PROGRESS | 18/30 runs completed · 60% done · about <1m left
+2026-11-23T10:23:22Z [INFO] SWEEP_PROGRESS | 19/30 runs completed · 63% done · about <1m left
+2026-11-23T10:23:22Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s18 | metrics=runs/lbfgsb_exact_s18_a1/run_20261123-112310/metrics.json
+2026-11-23T10:23:22Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s22 | seed=22
+2026-11-23T10:23:22Z [INFO] SWEEP_PROGRESS | 19/30 runs completed · 63% done · about <1m left
+2026-11-23T10:23:24Z [INFO] SWEEP_PROGRESS | 20/30 runs completed · 67% done · about <1m left
+2026-11-23T10:23:24Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s19 | metrics=runs/lbfgsb_exact_s19_a1/run_20261123-112312/metrics.json
+2026-11-23T10:23:24Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s23 | seed=23
+2026-11-23T10:23:24Z [INFO] SWEEP_PROGRESS | 20/30 runs completed · 67% done · about <1m left
+2026-11-23T10:23:36Z [INFO] SWEEP_PROGRESS | 21/30 runs completed · 70% done · about <1m left
+2026-11-23T10:23:36Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s20 | metrics=runs/lbfgsb_exact_s20_a1/run_20261123-112324/metrics.json
+2026-11-23T10:23:36Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s24 | seed=24
+2026-11-23T10:23:36Z [INFO] SWEEP_PROGRESS | 21/30 runs completed · 70% done · about <1m left
+2026-11-23T10:23:36Z [INFO] SWEEP_PROGRESS | 22/30 runs completed · 73% done · about <1m left
+2026-11-23T10:23:36Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s21 | metrics=runs/lbfgsb_exact_s21_a1/run_20261123-112325/metrics.json
+2026-11-23T10:23:36Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s25 | seed=25
+2026-11-23T10:23:36Z [INFO] SWEEP_PROGRESS | 22/30 runs completed · 73% done · about <1m left
+2026-11-23T10:23:36Z [INFO] SWEEP_PROGRESS | 23/30 runs completed · 77% done · about <1m left
+2026-11-23T10:23:36Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s22 | metrics=runs/lbfgsb_exact_s22_a1/run_20261123-112325/metrics.json
+2026-11-23T10:23:36Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s26 | seed=26
+2026-11-23T10:23:36Z [INFO] SWEEP_PROGRESS | 23/30 runs completed · 77% done · about <1m left
+2026-11-23T10:23:38Z [INFO] SWEEP_PROGRESS | 24/30 runs completed · 80% done · about <1m left
+2026-11-23T10:23:38Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s23 | metrics=runs/lbfgsb_exact_s23_a1/run_20261123-112326/metrics.json
+2026-11-23T10:23:38Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s27 | seed=27
+2026-11-23T10:23:38Z [INFO] SWEEP_PROGRESS | 24/30 runs completed · 80% done · about <1m left
+2026-11-23T10:23:47Z [INFO] SWEEP_PROGRESS | 25/30 runs completed · 83% done · about <1m left
+2026-11-23T10:23:47Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s25 | metrics=runs/lbfgsb_exact_s25_a1/run_20261123-112339/metrics.json
+2026-11-23T10:23:47Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s28 | seed=28
+2026-11-23T10:23:47Z [INFO] SWEEP_PROGRESS | 25/30 runs completed · 83% done · about <1m left
+2026-11-23T10:23:50Z [INFO] SWEEP_PROGRESS | 26/30 runs completed · 87% done · about <1m left
+2026-11-23T10:23:50Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s24 | metrics=runs/lbfgsb_exact_s24_a1/run_20261123-112339/metrics.json
+2026-11-23T10:23:50Z [INFO] CANDIDATE_STARTED | run_id=lbfgsb_exact_s29 | seed=29
+2026-11-23T10:23:50Z [INFO] SWEEP_PROGRESS | 26/30 runs completed · 87% done · about <1m left
+2026-11-23T10:23:51Z [INFO] SWEEP_PROGRESS | 27/30 runs completed · 90% done · about <1m left
+2026-11-23T10:23:51Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s26 | metrics=runs/lbfgsb_exact_s26_a1/run_20261123-112339/metrics.json
+2026-11-23T10:23:52Z [INFO] SWEEP_PROGRESS | 28/30 runs completed · 93% done · about <1m left
+2026-11-23T10:23:52Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s27 | metrics=runs/lbfgsb_exact_s27_a1/run_20261123-112341/metrics.json
+2026-11-23T10:24:01Z [INFO] SWEEP_PROGRESS | 29/30 runs completed · 97% done · about <1m left
+2026-11-23T10:24:01Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s28 | metrics=runs/lbfgsb_exact_s28_a1/run_20261123-112350/metrics.json
+2026-11-23T10:24:04Z [INFO] SWEEP_PROGRESS | 30/30 runs completed · 100% done · about <1m left
+2026-11-23T10:24:04Z [INFO] CANDIDATE_COMPLETED | run_id=lbfgsb_exact_s29 | metrics=runs/lbfgsb_exact_s29_a1/run_20261123-112353/metrics.json
+2026-11-23T10:24:04Z [INFO] SWEEP_COMPLETED | summary=summary.json | selected=[]

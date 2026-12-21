@@ -1,0 +1,25 @@
+{
+  "description": "E10 (Thm. 8, Cor. 1): E34 and E35 on interpolating models beta_MNLS + u (u in the null space). Paper setting.",
+  "experiment": {
+    "name": "e10_lipschitz"
+  },
+  "params": {
+    "e10_lipschitz": {
+      "M": 20,
+      "p": 200,
+      "repetitions": 5,
+      "target": "dense",
+      "null_scales": [
+        0.1,
+        0.5,
+        1.0,
+        2.0,
+        5.0,
+        10.0
+      ],
+      "n_point_sets": 20,
+      "grid_size": 4096,
+      "n_refine": 5
+    }
+  }
+}

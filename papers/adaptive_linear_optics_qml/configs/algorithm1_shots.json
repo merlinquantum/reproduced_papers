@@ -1,0 +1,40 @@
+{
+  "description": "E6 (Eq. 17, Algorithm 1): shot-based overlap estimate vs T for three small adaptive interferometers; 5 Haar seeds, 20 repeats per T.",
+  "experiment": "algorithm1_shots",
+  "instances": {
+    "grid": [
+      [
+        5,
+        3,
+        1
+      ],
+      [
+        6,
+        3,
+        2
+      ],
+      [
+        6,
+        4,
+        2
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "algorithm1_shots": {
+    "shots": [
+      10,
+      100,
+      1000,
+      10000,
+      100000
+    ],
+    "repeats": 20
+  }
+}

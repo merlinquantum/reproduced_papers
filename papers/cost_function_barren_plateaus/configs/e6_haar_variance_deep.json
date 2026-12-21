@@ -1,0 +1,17 @@
+{
+  "description": "E6 positive control: deep Haar-block ALA with L = n, where both costs are expected to show McClean-type barren plateaus (paper, end of Main results).",
+  "experiment": "haar_variance",
+  "seed": 62,
+  "plot": true,
+  "haar_variance": {
+    "n_qubits": [4, 6, 8, 10, 12],
+    "layers": null,
+    "layers_per_qubit": 1.0,
+    "target_layer": "first",
+    "target_position": "middle",
+    "samples": 3000,
+    "bootstrap": 1000,
+    "backend": "statevector",
+    "statevector_max_qubits": 12
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "description": "E7 simulated analogue (Table I): QGP on 100 customers / 100 qubits (exact MPS, adjacent pairs) vs shared-kernel RBF GP, LMC GP and persistence; one fixed window; tiers at the paper's MAE thresholds 0.15 / 0.35 (kWh here; not comparable in absolute terms).",
+  "device": "cpu",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "qgp_utility"
+  },
+  "params": {
+    "qgp_utility": {
+      "n_customers": 100,
+      "models": [
+        "qgp",
+        "gp_rbf",
+        "gp_lmc",
+        "persistence"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0
+      ],
+      "qgp": {
+        "angle_scale": 3.141592653589793,
+        "pairs": "adjacent",
+        "simulator": "mps",
+        "iterations": 50,
+        "lr_grid": [
+          0.01,
+          0.05
+        ]
+      },
+      "classical_gp": {
+        "iterations": 300,
+        "lr": 0.05,
+        "restarts": 5,
+        "lmc_rank": 2
+      },
+      "tier_thresholds_kwh": [
+        0.15,
+        0.35
+      ]
+    }
+  }
+}

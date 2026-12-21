@@ -1,0 +1,46 @@
+{
+  "description": "E1 KS arm A5 (uniform prior over value bins; negative control). Reduced budget shared by every E1 arm: 300 trajectories (240/30/30 by trajectory), all 1,600 released training transitions per trajectory (budget calibrated 2026-11-05), 1,024/1,024/512 MLP Koopman AE, 30 epochs, 10-step rollout prior term, 500-step test rollouts. Label: partial.",
+  "dataset": {
+    "n_trajectories": 300,
+    "split_fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "t_end": 1800,
+    "train_window": 1600,
+    "batch_size": 400
+  },
+  "prior": {
+    "n_bins": 1024,
+    "n_qubits": 10,
+    "n_layers": 8,
+    "n_components": 80,
+    "fit_mode": "global",
+    "fit_epochs": 500,
+    "max_units": 1,
+    "log_every": 100,
+    "kind": "uniform"
+  },
+  "model": {
+    "hidden": 1024,
+    "latent": 512
+  },
+  "loss": {
+    "rollout_steps": 10,
+    "target_bins": 128,
+    "lambda_kl": 1000.0,
+    "lambda_mmd": 1000.0
+  },
+  "training": {
+    "epochs": 30
+  },
+  "evaluation": {
+    "horizon": 500,
+    "autocorr_max_lag": 200,
+    "max_trajectories": 30
+  },
+  "output": {
+    "save_checkpoint": true
+  }
+}

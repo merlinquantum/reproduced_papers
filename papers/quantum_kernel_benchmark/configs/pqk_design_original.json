@@ -1,0 +1,218 @@
+{
+  "description": "E6 + E7, paper setting (Table 1, Figs. 9, G19-G22, Table G1): PQK design sweep, 3 outer kernels x 9 measurement operators x 9 circuits, SVR / SVC only, n_qubits = n_features. The layer grid 1..8 is an assumption (the paper does not state it for Sec. 4.4). Training Gram matrices are saved for the distance analysis of Fig. 9.",
+  "experiment": {
+    "name": "pqk_design_original",
+    "sweep_id": "pqk_design_original",
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        10
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        8
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "YZ_CX",
+    "HighDim",
+    "HZY_CZ",
+    "ChebyshevPQC",
+    "ParamZFeatureMap",
+    "SeparableRx",
+    "HardwareEfficientRx",
+    "ZFeatureMap",
+    "ZZFeatureMap"
+  ],
+  "num_layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "kernels": [
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "X1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "Z1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "XZ1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "XYZ1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "X2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "Z2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "XZ2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "XYZ2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "XYZ12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "X1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "Z1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "XZ1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "XYZ1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "X2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "Z2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "XZ2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "XYZ2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "XYZ12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "X1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "Z1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "XZ1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "XYZ1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "X2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "Z2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "XZ2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "XYZ2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "XYZ12"
+    }
+  ],
+  "methods": [
+    "SVR",
+    "SVC"
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": []
+  },
+  "hpo": {
+    "n_trials": 100
+  },
+  "artifacts": {
+    "save_gram_matrices": true
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "sweep_id": "e1_column_layout",
+  "purpose": "Post-handoff sensitivity (2026-12-08): E1 at -40 dB with torchquantum's own 4x4_ryzxy layout (model.encoder_layout = column: wire q gets image column q) for SlimQFL and Vanilla QFL, seeds 0-4, paired with the stored row-layout runs in e1_main. Tests whether the layout explains the level gap to papers/slim_qfl (0.691 vs our 0.603). Report-only; the primary protocol (row layout) is unchanged.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed against e1_main (row layout)",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    }
+  ]
+}

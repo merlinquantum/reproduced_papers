@@ -1,0 +1,55 @@
+{
+  "candidate": {
+    "description": "E7 (Lemma 2): Gurvits estimator error vs samples on n x n Haar blocks and row-repeated U_{s,t} (m=16, n in {4,6,8}); 3 Haar seeds, 10 repeats.",
+    "experiment": "gurvits"
+  },
+  "code": {
+    "commit": "7c60cde3baba6271ae0053396355dd702f8cbc6e",
+    "dirty": false
+  },
+  "completed_at": "2026-12-08T17:14:37Z",
+  "config_path": "config_snapshot.json",
+  "config_sha256": "50b83f5a75115f76d7f11b9b4c5d2998ab32a18b01d188a430c44a13aeaad0d3",
+  "dataset": {
+    "name": "haar_random_adaptive_interferometers (full_prefix family)",
+    "preprocessing": "none; U_0 and each outcome-dependent U_j drawn Haar-random from SeedSequence([seed, j, *prefix])",
+    "splits": [
+      "instances"
+    ],
+    "subset": {
+      "grid": [
+        [
+          16,
+          8,
+          0
+        ]
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "error": null,
+  "log_path": "run.log",
+  "metrics_path": "metrics.json",
+  "metrics_sha256": "808a09753b3c5ed59a517842252a5c7a8b662e894e99371d0e06fecd7ae183b0",
+  "repetition": null,
+  "run_id": "run_20261208-171433",
+  "schema_version": 1,
+  "seed": [
+    0,
+    1,
+    2
+  ],
+  "selection": {
+    "checkpoint": "not applicable (no training)",
+    "direction": "minimize",
+    "name": "no model selection; primary metric: mean abs error of the Gurvits estimate vs exact Ryser permanent",
+    "split": "instances (seeded Haar draws; no train/test split)"
+  },
+  "started_at": "2026-12-08T17:14:33Z",
+  "status": "COMPLETED",
+  "sweep_id": null
+}

@@ -1,0 +1,70 @@
+{
+  "description": "E3 / Fig. 3: gradient variance of every parameter at initialization, 7-qubit Heisenberg ring (J=h=1), input B|0> with 7 fixed random layers, 132 layers; identity blocks (M=2, L=33) vs random circuit; 200 trials, 3 repetitions.",
+  "experiment": {
+    "name": "gradient_variance"
+  },
+  "circuit": {
+    "num_qubits": [
+      7
+    ],
+    "num_blocks": 2,
+    "block_depth": 33,
+    "angle_scale": 0.5,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "input_state": {
+    "kind": "random_layers",
+    "num_layers": 7
+  },
+  "observable": {
+    "kind": "heisenberg_ring",
+    "coupling_j": 1.0,
+    "field_h": 1.0
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "reported_parameters": [
+    {
+      "name": "block1_first_layer",
+      "layer": 0,
+      "qubit": 0
+    },
+    {
+      "name": "block1_centre",
+      "layer": 33,
+      "qubit": 0
+    },
+    {
+      "name": "block1_last_layer",
+      "layer": 65,
+      "qubit": 0
+    },
+    {
+      "name": "block2_first_layer",
+      "layer": 66,
+      "qubit": 0
+    },
+    {
+      "name": "block2_centre",
+      "layer": 99,
+      "qubit": 0
+    },
+    {
+      "name": "block2_last_layer",
+      "layer": 131,
+      "qubit": 0
+    }
+  ]
+}

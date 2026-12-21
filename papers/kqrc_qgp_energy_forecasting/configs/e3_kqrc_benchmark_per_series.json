@@ -1,0 +1,86 @@
+{
+  "description": "E3 variant: KQRC-RM with the per-series readout of Eqs. 11-13 (instead of the stacked Fig. 1 readout); the paper is inconsistent on this.",
+  "device": "cuda",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00",
+      "2018-01-10 01:00:00",
+      "2018-01-12 01:00:00",
+      "2018-01-14 01:00:00",
+      "2018-01-16 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "kqrc_benchmark"
+  },
+  "params": {
+    "kqrc_benchmark": {
+      "triplets": [
+        "A",
+        "B",
+        "C"
+      ],
+      "models": [
+        "kqrc_rm"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "warmup_hours": 0,
+      "kqrc": {
+        "n_qubits": 15,
+        "angle_scale": 3.141592653589793,
+        "phi_grid": [
+          0.0,
+          0.7853981633974483
+        ],
+        "coupling": "chain",
+        "coupling_order": "before_measure",
+        "intra": "none",
+        "shots": 4096,
+        "chunk": 1024,
+        "readout_mode": "per_series"
+      },
+      "esn": {
+        "sizes": [
+          50,
+          100,
+          200
+        ],
+        "spectral_radii": [
+          0.5,
+          0.9,
+          1.2
+        ],
+        "leaks": [
+          0.3,
+          0.6,
+          1.0
+        ],
+        "input_scale": 1.0
+      },
+      "readout_grid": {
+        "window_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "gamma_factors": [
+          0.1,
+          1.0,
+          10.0
+        ],
+        "lambdas": [
+          1e-06,
+          0.0001,
+          0.01,
+          1.0
+        ]
+      }
+    }
+  }
+}

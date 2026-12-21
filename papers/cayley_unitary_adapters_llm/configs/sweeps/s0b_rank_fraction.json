@@ -1,0 +1,109 @@
+{
+    "sweep_id": "s0b_rank_fraction",
+    "description": "S0b: choose the uniform rank fraction rho of the truncated-SVD substitute backbone whose compressed/original WikiText-2 test word PPL ratio is closest (in log) to the paper's 35.31/24.10. Deterministic (no training), one seed. Not an adapter result.",
+    "selection": {
+        "metric": "degradation.abs_log_ratio_error",
+        "direction": "minimize",
+        "group_by": null,
+        "tie_tolerance": 0.0,
+        "tie_break": null
+    },
+    "candidates": [
+        {
+            "name": "rho_0.50",
+            "rank_fraction": 0.5,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.5"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.60",
+            "rank_fraction": 0.6,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.6"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.70",
+            "rank_fraction": 0.7,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.7"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.75",
+            "rank_fraction": 0.75,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.75"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.80",
+            "rank_fraction": 0.8,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.8"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.85",
+            "rank_fraction": 0.85,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.85"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.90",
+            "rank_fraction": 0.9,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.9"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "rho_0.95",
+            "rank_fraction": 0.95,
+            "config": "configs/s0b_compress_smollm2_reduced.json",
+            "overrides": [
+                "--rank-fraction",
+                "0.95"
+            ],
+            "seeds": [
+                0
+            ]
+        }
+    ]
+}

@@ -1,0 +1,628 @@
+{
+  "plan": {
+    "candidates": [
+      {
+        "base_config": "configs/fig14_ramsey_qs_logspirals_binary_original.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_ramsey (e4e5_fig3_entangled).",
+        "name": "binary_qs_ramsey_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "source": {
+            "candidate": "binary_qs_ramsey",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qs_angle2.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_general_angle2 (e4e5_fig3_entangled).",
+        "name": "binary_qs_general_angle2_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "source": {
+            "candidate": "binary_qs_general_angle2",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qs_original.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_general_angle1 (e4e5_fig3_entangled).",
+        "name": "binary_qs_general_angle1_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "source": {
+            "candidate": "binary_qs_general_angle1",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qcs_reduced.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qcs_ent_fixed (e4e5_fig3_entangled).",
+        "name": "binary_qcs_ent_fixed_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "source": {
+            "candidate": "binary_qcs_ent_fixed",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qcs_reduced.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qcs_ent_trained (e4e5_fig3_entangled).",
+        "name": "binary_qcs_ent_trained_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "model": {
+            "entangler_trainable": true
+          },
+          "source": {
+            "candidate": "binary_qcs_ent_trained",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig14_ramsey_qs_logspirals_binary_original.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_ramsey (e4e5_fig3_entangled).",
+        "name": "4class_qs_ramsey_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "model": {
+            "num_shots": 64
+          },
+          "source": {
+            "candidate": "4class_qs_ramsey",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          },
+          "task": {
+            "name": "logspirals_mc2",
+            "num_samples_per_class": 3000
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qs_angle2.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_general_angle2 (e4e5_fig3_entangled).",
+        "name": "4class_qs_general_angle2_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "source": {
+            "candidate": "4class_qs_general_angle2",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qs_original.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_general_angle1 (e4e5_fig3_entangled).",
+        "name": "4class_qs_general_angle1_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "source": {
+            "candidate": "4class_qs_general_angle1",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qcs_ent_fixed (e4e5_fig3_entangled).",
+        "name": "4class_qcs_ent_fixed_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "source": {
+            "candidate": "4class_qcs_ent_fixed",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qcs_ent_trained (e4e5_fig3_entangled).",
+        "name": "4class_qcs_ent_trained_countbayes",
+        "overrides": {
+          "experiment": {
+            "type": "count_bayes_postprocessing"
+          },
+          "model": {
+            "entangler_trainable": true
+          },
+          "source": {
+            "candidate": "4class_qcs_ent_trained",
+            "sweep_dir": "outdir/sweeps/e4e5_fig3_entangled_20261208-142630"
+          }
+        }
+      }
+    ],
+    "common_overrides": {
+      "selection": {
+        "top_k": 3
+      },
+      "training": {
+        "epochs_per_round": 40,
+        "num_models": 3,
+        "num_rounds": 2
+      }
+    },
+    "metric_declaration": "count_bayes_test_error (exact expected test error % over shot noise, mean over the 3 validation-selected models of a run), minimize, mean and sample std over seeds 0,1,2. Separation: A beats B when mean_B - mean_A > std_A + std_B.",
+    "purpose": "Phase 5 control B-C34 (LOG.md, Phase 5 Comparison Plan): replace the MLP read-out of the saved Fig. 3 QS and QCS models by the plug-in Bayes-optimal classifier on the S-shot counts; evaluation only, no training.",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": {
+      "reason": "control evaluation; no hyperparameter is chosen.",
+      "rule": "none"
+    },
+    "sweep_id": "p5_count_bayes"
+  },
+  "summary": {
+    "sweep_id": "p5_count_bayes",
+    "complete_sweep": true,
+    "label": "COMPLETE SWEEP",
+    "expected_runs": 30,
+    "successful_runs": 30,
+    "missing_runs": [],
+    "problems": [],
+    "code_commit": [
+      "bd0976559f98f9710419b79a9ce1d1f60205f4b5"
+    ],
+    "paper_code_sha256": "ccb6a611e418b38d02b505beb684a537b4c60f1c281a57a2b2a10112fba0bfae",
+    "selected_candidates": [],
+    "selection_note": "control evaluation; no hyperparameter is chosen.",
+    "candidates": {
+      "binary_qs_ramsey_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_ramsey (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 32.72936899981773,
+            "std": 0.0,
+            "n": 3,
+            "values": [
+              32.72936899981773,
+              32.72936899981773,
+              32.72936899981773
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 33.681299179393655,
+            "std": 0.0,
+            "n": 3,
+            "values": [
+              33.681299179393655,
+              33.681299179393655,
+              33.681299179393655
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 37.800925925925924,
+            "std": 1.7937699397380453,
+            "n": 3,
+            "values": [
+              35.730555555555554,
+              38.78333333333334,
+              38.88888888888889
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qs_general_angle2_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_general_angle2 (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 35.358763064149166,
+            "std": 0.29919359488383984,
+            "n": 3,
+            "values": [
+              35.06488587923749,
+              35.348399535319864,
+              35.66300377789015
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 36.13166914813414,
+            "std": 0.3141550246930208,
+            "n": 3,
+            "values": [
+              35.77268798357042,
+              36.26596269338669,
+              36.35635676744531
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 38.43425925925926,
+            "std": 0.7714041096672548,
+            "n": 3,
+            "values": [
+              37.724999999999994,
+              39.25555555555556,
+              38.32222222222222
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qs_general_angle1_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qs_general_angle1 (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 43.922004397473664,
+            "std": 0.48561378758735035,
+            "n": 3,
+            "values": [
+              44.41801405706256,
+              43.447501082274094,
+              43.90049805308433
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 44.209769795914916,
+            "std": 0.348605805305585,
+            "n": 3,
+            "values": [
+              44.50908277610077,
+              43.82701501665634,
+              44.29321159498764
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 45.80833333333334,
+            "std": 0.6213846048627991,
+            "n": 3,
+            "values": [
+              46.47777777777778,
+              45.25,
+              45.697222222222216
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qcs_ent_fixed_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qcs_ent_fixed (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 11.724847836076783,
+            "std": 1.9015816475380736,
+            "n": 3,
+            "values": [
+              11.278233080129505,
+              10.086324339056342,
+              13.809986089044505
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 12.1960282105738,
+            "std": 1.894261026534823,
+            "n": 3,
+            "values": [
+              11.776135394767003,
+              10.546944668725407,
+              14.265004568228987
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 11.828703703703702,
+            "std": 1.7812126828088695,
+            "n": 3,
+            "values": [
+              11.638888888888891,
+              10.149999999999999,
+              13.697222222222218
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_qcs_ent_trained_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of binary_qcs_ent_trained (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 6.144325820896729,
+            "std": 1.0853837979797154,
+            "n": 3,
+            "values": [
+              5.674748956821706,
+              7.385434860623943,
+              5.3727936452445375
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 6.482417414660954,
+            "std": 1.079621332947385,
+            "n": 3,
+            "values": [
+              5.992293767218423,
+              7.720160622421585,
+              5.734797854342855
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 6.205555555555556,
+            "std": 0.9638648732198707,
+            "n": 3,
+            "values": [
+              5.76388888888889,
+              7.311111111111109,
+              5.541666666666667
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qs_ramsey_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_ramsey (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 23.10032377757455,
+            "std": 0.0,
+            "n": 3,
+            "values": [
+              23.10032377757455,
+              23.10032377757455,
+              23.10032377757455
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 23.673789658272792,
+            "std": 0.0,
+            "n": 3,
+            "values": [
+              23.673789658272792,
+              23.673789658272792,
+              23.673789658272792
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 28.79351851851852,
+            "std": 0.8759929697934629,
+            "n": 3,
+            "values": [
+              28.616666666666664,
+              29.744444444444444,
+              28.019444444444446
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qs_general_angle2_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_general_angle2 (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 27.0628237339744,
+            "std": 0.8761240594494838,
+            "n": 3,
+            "values": [
+              27.020858349721706,
+              26.208436477199353,
+              27.959176375002148
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 27.572393948038126,
+            "std": 0.9057129530221503,
+            "n": 3,
+            "values": [
+              27.500136832654317,
+              26.704973871051518,
+              28.51207114040855
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 33.30925925925926,
+            "std": 1.3622028879058095,
+            "n": 3,
+            "values": [
+              34.01666666666667,
+              31.73888888888889,
+              34.17222222222222
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qs_general_angle1_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qs_general_angle1 (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 44.03921800211034,
+            "std": 0.553055032143942,
+            "n": 3,
+            "values": [
+              43.690677324471416,
+              43.75006691759787,
+              44.67690976426172
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 44.490286968089215,
+            "std": 0.5456290604219576,
+            "n": 3,
+            "values": [
+              44.150246469307824,
+              44.20097028671088,
+              45.11964414824896
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 47.328703703703695,
+            "std": 0.8626166647405259,
+            "n": 3,
+            "values": [
+              46.39722222222222,
+              47.48888888888888,
+              48.1
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qcs_ent_fixed_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qcs_ent_fixed (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 9.47595242421941,
+            "std": 0.20179012385167908,
+            "n": 3,
+            "values": [
+              9.243410383641313,
+              9.604967211883412,
+              9.579479677133506
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 9.674839810040405,
+            "std": 0.2234463451536198,
+            "n": 3,
+            "values": [
+              9.417018783170292,
+              9.795118536856203,
+              9.812382110094724
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 9.328703703703704,
+            "std": 0.22488565910431385,
+            "n": 3,
+            "values": [
+              9.083333333333334,
+              9.524999999999999,
+              9.377777777777782
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_qcs_ent_trained_countbayes": {
+        "description": "Bayes-optimal count read-out of the validation-selected models of 4class_qcs_ent_trained (e4e5_fig3_entangled).",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "count_bayes_test_error": {
+            "mean": 12.069451958693449,
+            "std": 3.9918640171341337,
+            "n": 3,
+            "values": [
+              8.66158409081342,
+              16.461285774993925,
+              11.085486010273003
+            ]
+          },
+          "count_bayes_validation_error": {
+            "mean": 12.41164233240768,
+            "std": 4.021344564170608,
+            "n": 3,
+            "values": [
+              8.93823396083611,
+              16.817201669191153,
+              11.479491367195777
+            ]
+          },
+          "mlp_test_error_same_models": {
+            "mean": 11.933333333333335,
+            "std": 3.8782702250193473,
+            "n": 3,
+            "values": [
+              8.749999999999998,
+              16.25277777777778,
+              10.797222222222222
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      }
+    }
+  }
+}

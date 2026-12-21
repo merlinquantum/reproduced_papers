@@ -1,0 +1,34 @@
+{
+  "sweep_name": "e1_gap_diag",
+  "description": "E1 gap diagnosis (Sweep S2 plan). Single seed, preliminary. D1 tests H1 (base-predictor instability vs training budget); D2-D4 test H2 (prior signal strength: paper-text V-fixed loss, released and 10x lambda) with an empirical-histogram control. Soft histogram estimated on 131,072 sampled predicted values per batch. No candidate is selected.",
+  "seeds": [
+    0
+  ],
+  "candidates": [
+    {
+      "label": "D1_A0_e100",
+      "config": "configs/e1_ks_classical.json",
+      "args": ["--device", "mps", "--epochs", "100"]
+    },
+    {
+      "label": "D2_A1_fixed_l1e3",
+      "config": "configs/e1_ks_reduced.json",
+      "args": ["--device", "mps", "--prior-variant", "fixed", "--soft-hist-max-values", "131072"]
+    },
+    {
+      "label": "D3_A1_fixed_l1e4",
+      "config": "configs/e1_ks_reduced.json",
+      "args": ["--device", "mps", "--prior-variant", "fixed", "--soft-hist-max-values", "131072", "--lambda-kl", "10000", "--lambda-mmd", "10000"]
+    },
+    {
+      "label": "D4_A2_fixed_l1e4",
+      "config": "configs/e1_ks_empirical_classical.json",
+      "args": ["--device", "mps", "--prior-variant", "fixed", "--soft-hist-max-values", "131072", "--lambda-kl", "10000", "--lambda-mmd", "10000"]
+    }
+  ],
+  "selection": {
+    "metric": null,
+    "direction": "minimize",
+    "tie_tolerance_relative": 0.0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "candidate": "molgan_qrl",
+  "code": {
+    "commit": "bd7e31fdedd355125e731960a13348a64ab7f2a8",
+    "dirty": true
+  },
+  "completed_at": "2026-12-09T04:28:35Z",
+  "config_path": "config_snapshot.json",
+  "config_sha256": "8bc30bd6fa9bb5140ca5604f2041697dff1cf881b143d892d495dae007de789a",
+  "dataset": {
+    "name": "qm9_sample.sparsedataset",
+    "preprocessing": "official SparseMolecularDataset",
+    "splits": "80/10/10 (as shipped in the sparse dataset)",
+    "subset": 1.0
+  },
+  "error": null,
+  "log_path": "run.log",
+  "metrics_path": "metrics.json",
+  "metrics_sha256": "d4bf466df1d9978bdc500354fa57ffd21c5f99b17289cea00baef4b68d976d3c",
+  "repetition": null,
+  "run_id": "run_20261209-042009",
+  "schema_version": "1.0",
+  "seed": 3,
+  "selection": {
+    "checkpoint": "final",
+    "direction": "maximize",
+    "name": "nvu",
+    "split": "generated-samples"
+  },
+  "started_at": "2026-12-09T04:20:09Z",
+  "status": "COMPLETED",
+  "sweep_id": null
+}

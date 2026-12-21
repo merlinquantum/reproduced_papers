@@ -1,0 +1,250 @@
+{
+  "p5": {
+    "run": "outdir/run_20261208-193920",
+    "readout": "parity_n0",
+    "scope": "photonic adaptation (MerLin, simulated, lossless PNR); no data; multi-draw",
+    "R1_norm_law": {
+      "photonic": {
+        "inside_ci": 10,
+        "groups": 12,
+        "ratio_range": [
+          0.958946988812732,
+          1.0639298295146509
+        ]
+      },
+      "unitary_2design": {
+        "inside_ci": 9,
+        "groups": 12,
+        "ratio_range": [
+          0.957793803722474,
+          1.0940770435834353
+        ]
+      },
+      "control_valid": false
+    },
+    "R2_concentration": {
+      "photonic,exponential": {
+        "slope": -0.7463046242465814,
+        "ci": [
+          -0.9137433556089845,
+          -0.5788658928841783
+        ],
+        "verdict": "entirely above -1 (less concentrated)"
+      },
+      "photonic,photon_number": {
+        "slope": -0.8571157528135661,
+        "ci": [
+          -1.0509225673858542,
+          -0.6633089382412779
+        ],
+        "verdict": "contains -1 (concentrated like the 2-design models)"
+      },
+      "unitary_2design,exponential": {
+        "slope": -0.9016517299573218,
+        "ci": [
+          -0.97424470265953,
+          -0.8290587572551136
+        ],
+        "verdict": "entirely above -1 (less concentrated)"
+      },
+      "unitary_2design,photon_number": {
+        "slope": -0.9629352901113607,
+        "ci": [
+          -1.0949365577215049,
+          -0.8309340225012165
+        ],
+        "verdict": "contains -1 (concentrated like the 2-design models)"
+      }
+    },
+    "post_hoc": {
+      "per_group": {
+        "exponential,n=2,m=3": {
+          "N": 6,
+          "var_x_photonic": 0.12273286388634987,
+          "var_x_control": 0.10958318572723226,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.1199972246823429,
+            "ci_low": 1.008473527231444,
+            "ci_high": 1.2315209221332417
+          },
+          "c0_sq_photonic": 0.12450326667043861,
+          "c0_sq_control": 0.127667144289911,
+          "nonconstant_norm_sq_photonic": 1.472794366636198,
+          "nonconstant_norm_sq_control": 1.314998228726787,
+          "spectrum_size_positive": 6
+        },
+        "exponential,n=2,m=4": {
+          "N": 10,
+          "var_x_photonic": 0.06936466253934706,
+          "var_x_control": 0.06580599394662615,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.0540781831455548,
+            "ci_low": 0.9660608388202743,
+            "ci_high": 1.1420955274708355
+          },
+          "c0_sq_photonic": 0.16646863008997478,
+          "c0_sq_control": 0.1770030181673836,
+          "nonconstant_norm_sq_photonic": 2.3583985263378,
+          "nonconstant_norm_sq_control": 2.2374037941852887,
+          "spectrum_size_positive": 17
+        },
+        "exponential,n=3,m=4": {
+          "N": 20,
+          "var_x_photonic": 0.039487151215448574,
+          "var_x_control": 0.04140016851572215,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 0.9537920407365713,
+            "ci_low": 0.8950409362629589,
+            "ci_high": 1.0125431452101838
+          },
+          "c0_sq_photonic": 0.09603190414254216,
+          "c0_sq_control": 0.0888925191171807,
+          "nonconstant_norm_sq_photonic": 3.5538436093903725,
+          "nonconstant_norm_sq_control": 3.726015166414993,
+          "spectrum_size_positive": 45
+        },
+        "exponential,n=3,m=5": {
+          "N": 35,
+          "var_x_photonic": 0.0293071782470859,
+          "var_x_control": 0.02323529972750013,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.261321290914935,
+            "ci_low": 1.1948426221244226,
+            "ci_high": 1.3277999597054473
+          },
+          "c0_sq_photonic": 0.14294812748385755,
+          "c0_sq_control": 0.13883640634103522,
+          "nonconstant_norm_sq_photonic": 8.79215347412577,
+          "nonconstant_norm_sq_control": 6.970589918250039,
+          "spectrum_size_positive": 150
+        },
+        "exponential,n=4,m=5": {
+          "N": 70,
+          "var_x_photonic": 0.014344854913890029,
+          "var_x_control": 0.012453734556870264,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.151851667335924,
+            "ci_low": 1.0860654244192138,
+            "ci_high": 1.2176379102526345
+          },
+          "c0_sq_photonic": 0.09744025910009729,
+          "c0_sq_control": 0.09918235051200995,
+          "nonconstant_norm_sq_photonic": 11.13160741317866,
+          "nonconstant_norm_sq_control": 9.664098016131327,
+          "spectrum_size_positive": 388
+        },
+        "exponential,n=4,m=6": {
+          "N": 126,
+          "var_x_photonic": 0.013289456195256916,
+          "var_x_control": 0.00674968040093497,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.9689015487927477,
+            "ci_low": 1.884504104386936,
+            "ci_high": 2.0532989931985597
+          },
+          "c0_sq_photonic": 0.13482715357914232,
+          "c0_sq_control": 0.1339977371041914,
+          "nonconstant_norm_sq_photonic": 38.06100254321581,
+          "nonconstant_norm_sq_control": 19.331084668277754,
+          "spectrum_size_positive": 1432
+        },
+        "photon_number,n=2,m=3": {
+          "N": 6,
+          "var_x_photonic": 0.09101788442206857,
+          "var_x_control": 0.08027091087634908,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.1338837871451881,
+            "ci_low": 0.9486255780823138,
+            "ci_high": 1.3191419962080622
+          },
+          "c0_sq_photonic": 0.14921463759027273,
+          "c0_sq_control": 0.1477752328670971,
+          "nonconstant_norm_sq_photonic": 0.36407153768827427,
+          "nonconstant_norm_sq_control": 0.3210836435053963,
+          "spectrum_size_positive": 2
+        },
+        "photon_number,n=2,m=4": {
+          "N": 10,
+          "var_x_photonic": 0.03854938807604893,
+          "var_x_control": 0.04160582768615386,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 0.9265381851513533,
+            "ci_low": 0.7352858078102849,
+            "ci_high": 1.1177905624924218
+          },
+          "c0_sq_photonic": 0.1949192148198324,
+          "c0_sq_control": 0.2169942007972036,
+          "nonconstant_norm_sq_photonic": 0.15419755230419568,
+          "nonconstant_norm_sq_control": 0.16642331074461544,
+          "spectrum_size_positive": 2
+        },
+        "photon_number,n=3,m=4": {
+          "N": 20,
+          "var_x_photonic": 0.025888850749106337,
+          "var_x_control": 0.02903388820857484,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 0.8916770142229986,
+            "ci_low": 0.7200708017008359,
+            "ci_high": 1.063283226745161
+          },
+          "c0_sq_photonic": 0.10197074775925795,
+          "c0_sq_control": 0.09977660472715516,
+          "nonconstant_norm_sq_photonic": 0.15533310449463802,
+          "nonconstant_norm_sq_control": 0.17420332925144902,
+          "spectrum_size_positive": 3
+        },
+        "photon_number,n=3,m=5": {
+          "N": 35,
+          "var_x_photonic": 0.013887255164880364,
+          "var_x_control": 0.01348932084563197,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.0294999521326718,
+            "ci_low": 0.821532044158722,
+            "ci_high": 1.2374678601066214
+          },
+          "c0_sq_photonic": 0.1541490046030999,
+          "c0_sq_control": 0.16036176081662012,
+          "nonconstant_norm_sq_photonic": 0.08332353098928218,
+          "nonconstant_norm_sq_control": 0.08093592507379181,
+          "spectrum_size_positive": 3
+        },
+        "photon_number,n=4,m=5": {
+          "N": 70,
+          "var_x_photonic": 0.008542469757546444,
+          "var_x_control": 0.007853228301664102,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.0877653659624655,
+            "ci_low": 0.889490075531539,
+            "ci_high": 1.2860406563933922
+          },
+          "c0_sq_photonic": 0.10368616235721018,
+          "c0_sq_control": 0.10120554188281805,
+          "nonconstant_norm_sq_photonic": 0.06833975806037157,
+          "nonconstant_norm_sq_control": 0.06282582641331282,
+          "spectrum_size_positive": 4
+        },
+        "photon_number,n=4,m=6": {
+          "N": 126,
+          "var_x_photonic": 0.006145234513307799,
+          "var_x_control": 0.003913978464926772,
+          "var_x_ratio_photonic_over_control": {
+            "ratio": 1.5700736650381066,
+            "ci_low": 1.2207078927292094,
+            "ci_high": 1.9194394373470038
+          },
+          "c0_sq_photonic": 0.13919441963310977,
+          "c0_sq_control": 0.1309437344772487,
+          "nonconstant_norm_sq_photonic": 0.0491618761064624,
+          "nonconstant_norm_sq_control": 0.031311827719414174,
+          "spectrum_size_positive": 4
+        }
+      },
+      "slope_cis_overlap_photonic_vs_control": {
+        "exponential": true,
+        "photon_number": true
+      },
+      "max_abs_diff_vs_permanent_reference": 2.1417794148776185e-15,
+      "max_abs_var_identity_error": 5.551115123125783e-17
+    }
+  }
+}

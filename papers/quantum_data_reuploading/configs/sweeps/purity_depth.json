@@ -1,0 +1,52 @@
+{
+  "name": "purity_depth",
+  "description": "E1: purity classification, test accuracy versus layers L = 1..4 (Sec. 5.2, Figs. 6a, 7), signal qubit starting in |0>.",
+  "candidates": [
+    {
+      "label": "L1",
+      "config": "configs/purity_original.json",
+      "args": [
+        "--layers",
+        "1"
+      ]
+    },
+    {
+      "label": "L2",
+      "config": "configs/purity_original.json",
+      "args": [
+        "--layers",
+        "2"
+      ]
+    },
+    {
+      "label": "L3",
+      "config": "configs/purity_original.json",
+      "args": [
+        "--layers",
+        "3"
+      ]
+    },
+    {
+      "label": "L4",
+      "config": "configs/purity_original.json",
+      "args": [
+        "--layers",
+        "4"
+      ]
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "paper_test_accuracy": {
+    "L1": 0.51,
+    "L2": 0.61,
+    "L3": 0.95,
+    "L4": 0.98
+  },
+  "selection": "none; descriptive sweep, no candidate is selected"
+}

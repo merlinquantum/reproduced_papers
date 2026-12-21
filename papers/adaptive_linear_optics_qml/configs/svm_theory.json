@@ -1,0 +1,38 @@
+{
+  "description": "Post-handoff extension E8-theory: consistency checks T1-T4 of Algorithms 2-5 (Eq. 24 vs post-selection; kernel validity of Eq. 39 and of Algorithm 4 as printed; Algorithm 5 vs 4). No training, no feature map.",
+  "experiment": "svm_theory",
+  "instances": {
+    "grid": [
+      [
+        5,
+        3,
+        1
+      ],
+      [
+        6,
+        3,
+        2
+      ],
+      [
+        6,
+        4,
+        2
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "family": "full_prefix"
+  },
+  "svm_theory": {
+    "tolerance": 1e-10,
+    "points": 10,
+    "outcomes_per_device": 3,
+    "shots": 100000,
+    "detected": 1
+  }
+}

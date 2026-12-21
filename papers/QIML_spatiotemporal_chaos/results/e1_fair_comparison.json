@@ -1,0 +1,696 @@
+{
+  "primary_metric": "test.mse_first_k",
+  "separation_rule": "all paired differences same sign and |mean| > 2 x sd",
+  "paper_reported": {
+    "field_mse_first_100_relative_gain_pct": "17.25 \u00b1 5.25",
+    "spectrum_relative_gain_pct": "29.36 \u00b1 9.01",
+    "note": "QCBM prior vs no prior, paper-reported, full budget, single unseeded run"
+  },
+  "arms": {
+    "A0_none": {
+      "name": "A0 no prior",
+      "role": "paper's baseline",
+      "provenance": "reproduced, Phase 3 (S1)",
+      "scope": "partial, reduced-scope",
+      "successful_runs": 3,
+      "expected_runs": 3,
+      "status": "COMPLETE",
+      "mse_first_k": {
+        "values": [
+          9.367809440082953,
+          7.535582352346538,
+          10.204090870795426
+        ],
+        "mean": 9.035827554408305,
+        "sd": 1.3648785321671082
+      },
+      "spectrum_log_mse": {
+        "values": [
+          83.92447855284362,
+          69.07194954295394,
+          91.71532300411327
+        ],
+        "mean": 81.57058369997027,
+        "sd": 11.503747483284364
+      },
+      "prior_js_test": {
+        "values": [
+          NaN,
+          NaN,
+          NaN
+        ],
+        "mean": NaN,
+        "sd": NaN
+      },
+      "prior_trainable_params": 0,
+      "prior_stored_numbers": 0,
+      "forecaster_params": 4723712,
+      "train_seconds": [
+        437.1702998330002,
+        404.69905779202236,
+        397.88534741601325
+      ],
+      "run_dirs": [
+        "outdir/sweeps/e1_main_20261105-121437/A0_none/seed0/run_20261105-121439",
+        "outdir/sweeps/e1_main_20261105-121437/A0_none/seed1/run_20261105-122251",
+        "outdir/sweeps/e1_main_20261105-121437/A0_none/seed2/run_20261105-123040"
+      ]
+    },
+    "A1_qcbm": {
+      "name": "A1 QCBM prior",
+      "role": "paper's method",
+      "provenance": "reproduced, Phase 3 (S1)",
+      "scope": "partial, reduced-scope",
+      "successful_runs": 3,
+      "expected_runs": 3,
+      "status": "COMPLETE",
+      "mse_first_k": {
+        "values": [
+          7.99220045379558,
+          10.387637703981365,
+          12.518171393121518
+        ],
+        "mean": 10.299336516966155,
+        "sd": 2.2642771607351757
+      },
+      "spectrum_log_mse": {
+        "values": [
+          69.99664366837834,
+          88.34272830936303,
+          105.19219810838693
+        ],
+        "mean": 87.84385669537609,
+        "sd": 17.60307978026384
+      },
+      "prior_js_test": {
+        "values": [
+          0.06273386343309253,
+          0.061819197829920916,
+          0.06303239333675974
+        ],
+        "mean": 0.06252848486659106,
+        "sd": 0.0006321361412995825
+      },
+      "prior_trainable_params": 240,
+      "prior_stored_numbers": 240,
+      "forecaster_params": 4723712,
+      "train_seconds": [
+        2335.4968712909904,
+        2549.964413834008,
+        2788.750755584013
+      ],
+      "run_dirs": [
+        "outdir/sweeps/e1_main_20261105-121437/A1_qcbm/seed0/run_20261105-123813",
+        "outdir/sweeps/e1_main_20261105-121437/A1_qcbm/seed1/run_20261105-131805",
+        "outdir/sweeps/e1_main_20261105-121437/A1_qcbm/seed2/run_20261105-140139"
+      ]
+    },
+    "A1P_photonic": {
+      "name": "A1P photonic prior",
+      "role": "MerLin adaptation",
+      "provenance": "Phase 4",
+      "scope": "partial, reduced-scope",
+      "successful_runs": 3,
+      "expected_runs": 3,
+      "status": "COMPLETE",
+      "mse_first_k": {
+        "values": [
+          8.815827456735592,
+          8.507325278740641,
+          11.392905654189924
+        ],
+        "mean": 9.572019463222054,
+        "sd": 1.5844599360034386
+      },
+      "spectrum_log_mse": {
+        "values": [
+          74.01815338598189,
+          107.98364213117635,
+          144.52187357307108
+        ],
+        "mean": 108.84122303007643,
+        "sd": 35.25968269572857
+      },
+      "prior_js_test": {
+        "values": [
+          0.07350442808453103,
+          0.09225770505267167,
+          0.06722891621680754
+        ],
+        "mean": 0.07766368311800341,
+        "sd": 0.013022465952064077
+      },
+      "prior_trainable_params": 156,
+      "prior_stored_numbers": 156,
+      "forecaster_params": 4723712,
+      "train_seconds": [
+        4191.829784542031,
+        2295.548563999997,
+        2501.7300785830002
+      ],
+      "run_dirs": [
+        "outdir/sweeps/e1_merlin_20261110-155442/A1P_photonic/seed0/run_20261110-155447",
+        "outdir/sweeps/e1_merlin_20261110-155442/A1P_photonic/seed1/run_20261111-220100",
+        "outdir/sweeps/e1_merlin_seed2_20261112-103614/A1P_photonic/seed2/run_20261112-103617"
+      ]
+    },
+    "A2_empirical": {
+      "name": "A2 exact histogram",
+      "role": "fair control, 0 trainable params",
+      "provenance": "Phase 3 (S1)",
+      "scope": "partial, reduced-scope",
+      "successful_runs": 3,
+      "expected_runs": 3,
+      "status": "COMPLETE",
+      "mse_first_k": {
+        "values": [
+          7.321841446932981,
+          8.275330522879065,
+          9.151485675416076
+        ],
+        "mean": 8.249552548409374,
+        "sd": 0.9150944643484599
+      },
+      "spectrum_log_mse": {
+        "values": [
+          70.87306682217513,
+          94.77870252784557,
+          88.55144986961878
+        ],
+        "mean": 84.73440640654648,
+        "sd": 12.401500724601577
+      },
+      "prior_js_test": {
+        "values": [
+          8.64674695236361e-06,
+          8.64674695236361e-06,
+          8.64674695236361e-06
+        ],
+        "mean": 8.64674695236361e-06,
+        "sd": 0.0
+      },
+      "prior_trainable_params": 0,
+      "prior_stored_numbers": 1024,
+      "forecaster_params": 4723712,
+      "train_seconds": [
+        2692.3050354169973,
+        2487.609406457981,
+        2809.0996424579935
+      ],
+      "run_dirs": [
+        "outdir/sweeps/e1_main_20261105-121437/A2_empirical/seed0/run_20261105-144936",
+        "outdir/sweeps/e1_main_20261105-121437/A2_empirical/seed1/run_20261105-153546",
+        "outdir/sweeps/e1_main_20261105-121437/A2_empirical/seed2/run_20261105-161832"
+      ]
+    },
+    "A3_gmm": {
+      "name": "A3 Gaussian mixture",
+      "role": "fair control, iso-parameter",
+      "provenance": "Phase 5",
+      "scope": "partial, reduced-scope",
+      "successful_runs": 3,
+      "expected_runs": 3,
+      "status": "COMPLETE",
+      "mse_first_k": {
+        "values": [
+          7.206755755847284,
+          9.367305084913196,
+          9.846321723288419
+        ],
+        "mean": 8.8067941880163,
+        "sd": 1.4062206346350798
+      },
+      "spectrum_log_mse": {
+        "values": [
+          73.4263685417316,
+          106.24679241222829,
+          94.93557173524648
+        ],
+        "mean": 91.53624422973546,
+        "sd": 16.672181212338714
+      },
+      "prior_js_test": {
+        "values": [
+          0.001704827436617117,
+          0.0018950595015510025,
+          0.0019402632604654713
+        ],
+        "mean": 0.0018467167328778636,
+        "sd": 0.00012494108311530999
+      },
+      "prior_trainable_params": 240,
+      "prior_stored_numbers": 240,
+      "forecaster_params": 4723712,
+      "train_seconds": [
+        2601.33617375,
+        2585.48526675,
+        2570.8654764159983
+      ],
+      "run_dirs": [
+        "outdir/sweeps/e1_fair_gmm_20261112-130101/A3_gmm/seed0/run_20261112-130104",
+        "outdir/sweeps/e1_fair_gmm_20261112-130101/A3_gmm/seed1/run_20261112-134533",
+        "outdir/sweeps/e1_fair_gmm_20261112-130101/A3_gmm/seed2/run_20261112-142956"
+      ]
+    },
+    "A5_uniform": {
+      "name": "A5 uniform",
+      "role": "negative control",
+      "provenance": "Phase 3 (S1)",
+      "scope": "partial, reduced-scope",
+      "successful_runs": 3,
+      "expected_runs": 3,
+      "status": "COMPLETE",
+      "mse_first_k": {
+        "values": [
+          7.3465689223097685,
+          9.881134601843346,
+          11.5631019236354
+        ],
+        "mean": 9.596935149262839,
+        "sd": 2.1225844233981204
+      },
+      "spectrum_log_mse": {
+        "values": [
+          64.03052903246433,
+          98.23533913530903,
+          91.70034758085949
+        ],
+        "mean": 84.65540524954429,
+        "sd": 18.158074454126034
+      },
+      "prior_js_test": {
+        "values": [
+          0.15094541110566834,
+          0.15094541110566834,
+          0.15094541110566834
+        ],
+        "mean": 0.15094541110566834,
+        "sd": 0.0
+      },
+      "prior_trainable_params": 0,
+      "prior_stored_numbers": 0,
+      "forecaster_params": 4723712,
+      "train_seconds": [
+        3957.4876577499963,
+        3238.1864032089943,
+        2991.624079207977
+      ],
+      "run_dirs": [
+        "outdir/sweeps/e1_main_20261105-121437/A5_uniform/seed0/run_20261105-170729",
+        "outdir/sweeps/e1_main_20261105-121437/A5_uniform/seed1/run_20261105-181549",
+        "outdir/sweeps/e1_main_20261105-121437/A5_uniform/seed2/run_20261105-191145"
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "first": "A1_qcbm",
+      "second": "A0_none",
+      "claim": "C1",
+      "status": "COMMENSURABLE",
+      "note": "",
+      "mse_first_k": {
+        "differences": [
+          -1.3756089862873724,
+          2.852055351634827,
+          2.3140805223260923
+        ],
+        "mean_difference": 1.263508962557849,
+        "sd_difference": 2.301317424906916,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          -13.927834884465284,
+          19.27077876640908,
+          13.47687510427366
+        ],
+        "mean_difference": 6.273272995405819,
+        "sd_difference": 17.73290443193583,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A1_qcbm",
+      "second": "A2_empirical",
+      "claim": "C4",
+      "status": "COMMENSURABLE",
+      "note": "",
+      "mse_first_k": {
+        "differences": [
+          0.6703590068625989,
+          2.1123071811023006,
+          3.366685717705442
+        ],
+        "mean_difference": 2.0497839685567807,
+        "sd_difference": 1.3492502721813346,
+        "same_sign": true,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          -0.876423153796793,
+          -6.435974218482542,
+          16.640748238768154
+        ],
+        "mean_difference": 3.1094502888296063,
+        "sd_difference": 12.043636085822273,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A1_qcbm",
+      "second": "A3_gmm",
+      "claim": "C4",
+      "status": "COMMENSURABLE",
+      "note": "240 vs 240 trainable prior parameters",
+      "mse_first_k": {
+        "differences": [
+          0.7854446979482965,
+          1.020332619068169,
+          2.671849669833099
+        ],
+        "mean_difference": 1.492542328949855,
+        "sd_difference": 1.0280405814304392,
+        "same_sign": true,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          -3.4297248733532655,
+          -17.904064102865263,
+          10.256626373140449
+        ],
+        "mean_difference": -3.69238753435936,
+        "sd_difference": 14.082182564377753,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A1_qcbm",
+      "second": "A5_uniform",
+      "claim": "C4",
+      "status": "COMMENSURABLE",
+      "note": "",
+      "mse_first_k": {
+        "differences": [
+          0.6456315314858116,
+          0.5065031021380193,
+          0.9550694694861175
+        ],
+        "mean_difference": 0.7024013677033162,
+        "sd_difference": 0.22960848679238527,
+        "same_sign": true,
+        "separated": true,
+        "verdict": "separation: first arm higher (worse)"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          5.9661146359140105,
+          -9.892610825946008,
+          13.491850527527447
+        ],
+        "mean_difference": 3.1884514458318165,
+        "sd_difference": 11.937119325707378,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A3_gmm",
+      "second": "A0_none",
+      "claim": "control",
+      "status": "COMMENSURABLE",
+      "note": "",
+      "mse_first_k": {
+        "differences": [
+          -2.161053684235669,
+          1.831722732566658,
+          -0.35776914750700683
+        ],
+        "mean_difference": -0.2290333663920059,
+        "sd_difference": 1.999498825868041,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          -10.498110011112018,
+          37.17484286927434,
+          3.2202487311332106
+        ],
+        "mean_difference": 9.965660529765179,
+        "sd_difference": 24.541863098259817,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A2_empirical",
+      "second": "A0_none",
+      "claim": "control",
+      "status": "COMMENSURABLE",
+      "note": "",
+      "mse_first_k": {
+        "differences": [
+          -2.0459679931499712,
+          0.7397481705325264,
+          -1.0526051953793498
+        ],
+        "mean_difference": -0.7862750059989315,
+        "sd_difference": 1.4118259324300713,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          -13.051411730668491,
+          25.706752984891622,
+          -3.1638731344944944
+        ],
+        "mean_difference": 3.1638227065762123,
+        "sd_difference": 20.138982944092533,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A1P_photonic",
+      "second": "A0_none",
+      "claim": "MerLin",
+      "status": "COMMENSURABLE",
+      "note": "",
+      "mse_first_k": {
+        "differences": [
+          -0.5519819833473605,
+          0.9717429263941026,
+          1.1888147833944984
+        ],
+        "mean_difference": 0.5361919088137469,
+        "sd_difference": 0.9486157612338043,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          -9.906325166861734,
+          38.91169258822241,
+          52.8065505689578
+        ],
+        "mean_difference": 27.27063933010616,
+        "sd_difference": 32.93724011636084,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A1P_photonic",
+      "second": "A1_qcbm",
+      "claim": "MerLin",
+      "status": "COMMENSURABLE",
+      "note": "156 vs 240 parameters",
+      "mse_first_k": {
+        "differences": [
+          0.8236270029400119,
+          -1.8803124252407244,
+          -1.1252657389315939
+        ],
+        "mean_difference": -0.7273170537441022,
+        "sd_difference": 1.395204097918807,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          4.02150971760355,
+          19.640913821813328,
+          39.32967546468414
+        ],
+        "mean_difference": 20.99736633470034,
+        "sd_difference": 17.6931233723901,
+        "same_sign": true,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A1P_photonic",
+      "second": "A2_empirical",
+      "claim": "MerLin",
+      "status": "COMMENSURABLE",
+      "note": "",
+      "mse_first_k": {
+        "differences": [
+          1.4939860098026108,
+          0.23199475586157625,
+          2.2414199787738482
+        ],
+        "mean_difference": 1.3224669148126784,
+        "sd_difference": 1.0156335616641627,
+        "same_sign": true,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          3.145086563806757,
+          13.204939603330786,
+          55.9704237034523
+        ],
+        "mean_difference": 24.106816623529948,
+        "sd_difference": 28.049371702445733,
+        "same_sign": true,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    },
+    {
+      "first": "A1P_photonic",
+      "second": "A3_gmm",
+      "claim": "MerLin",
+      "status": "PARTIALLY_COMMENSURABLE",
+      "note": "156 vs 240 parameters: the classical generator has 54 % more",
+      "mse_first_k": {
+        "differences": [
+          1.6090717008883084,
+          -0.8599798061725554,
+          1.5465839309015053
+        ],
+        "mean_difference": 0.7652252752057528,
+        "sd_difference": 1.407815629886558,
+        "same_sign": false,
+        "separated": false,
+        "verdict": "no clear separation"
+      },
+      "spectrum_log_mse": {
+        "differences": [
+          0.5917848442502844,
+          1.736849718948065,
+          49.58630183782459
+        ],
+        "mean_difference": 17.30497880034098,
+        "sd_difference": 27.96230777635484,
+        "same_sign": true,
+        "separated": false,
+        "verdict": "no clear separation"
+      }
+    }
+  ],
+  "paper_text_loss_seed0": {
+    "D3_A1_fixed_l1e4": {
+      "status": "COMPLETED",
+      "run_dir": "outdir/sweeps/e1_gap_diag_20261109-103509/D3_A1_fixed_l1e4/seed0/run_20261109-124534",
+      "mse_first_k": 4731183.908619433,
+      "spectrum_log_mse": 1213.8112519543038,
+      "prior_js_test": 0.06273386343309253,
+      "prior_trainable_params": 240,
+      "train_seconds": 3352.291170957964
+    },
+    "DP3_A1P_fixed_l1e4": {
+      "status": "COMPLETED",
+      "run_dir": "outdir/sweeps/e1_merlin_diag_20261112-111925/DP3_A1P_fixed_l1e4/seed0/run_20261112-111927",
+      "mse_first_k": 14032848462.350775,
+      "spectrum_log_mse": 4276.823313980115,
+      "prior_js_test": 0.07350442808453103,
+      "prior_trainable_params": 156,
+      "train_seconds": 3515.058007625
+    },
+    "DG3_A3_fixed_l1e4": {
+      "status": "COMPLETED",
+      "run_dir": "outdir/sweeps/e1_fair_gmm_diag_20261112-151414/DG3_A3_fixed_l1e4/seed0/run_20261112-151417",
+      "mse_first_k": 2.994091105590708,
+      "spectrum_log_mse": 43.57768615188341,
+      "prior_js_test": 0.001704827436617117,
+      "prior_trainable_params": 240,
+      "train_seconds": 3234.4511856669997
+    },
+    "D4_A2_fixed_l1e4": {
+      "status": "COMPLETED",
+      "run_dir": "outdir/sweeps/e1_gap_diag_20261109-103509/D4_A2_fixed_l1e4/seed0/run_20261109-134355",
+      "mse_first_k": 3.6084519215381894,
+      "spectrum_log_mse": 49.2933530780947,
+      "prior_js_test": 8.64674695236361e-06,
+      "prior_trainable_params": 0,
+      "train_seconds": 7822.462663499988
+    }
+  },
+  "storage": {
+    "raw_training_numbers": 196730880,
+    "raw_training_bytes": 786923520,
+    "priors": {
+      "A1_qcbm": {
+        "stored_numbers": 240,
+        "bytes": 960,
+        "ratio_raw_data_to_prior": 819712.0,
+        "ratio_histogram_to_prior": 4.266666666666667
+      },
+      "A1P_photonic": {
+        "stored_numbers": 156,
+        "bytes": 624,
+        "ratio_raw_data_to_prior": 1261095.3846153845,
+        "ratio_histogram_to_prior": 6.564102564102564
+      },
+      "A3_gmm": {
+        "stored_numbers": 240,
+        "bytes": 960,
+        "ratio_raw_data_to_prior": 819712.0,
+        "ratio_histogram_to_prior": 4.266666666666667
+      },
+      "A2_empirical": {
+        "stored_numbers": 1024,
+        "bytes": 4096,
+        "ratio_raw_data_to_prior": 192120.0,
+        "ratio_histogram_to_prior": 1.0
+      }
+    }
+  },
+  "excluded_attempts": [
+    {
+      "run_dir": "outdir/sweeps/e1_merlin_20261110-155442/A1P_photonic/seed2/run_20261111-224017",
+      "label": "A1P_photonic",
+      "seed": 2,
+      "status": "RUNNING"
+    }
+  ],
+  "code_states": [
+    "{\"commit\": \"bd0976559f98f9710419b79a9ce1d1f60205f4b5\", \"dirty\": true}"
+  ]
+}

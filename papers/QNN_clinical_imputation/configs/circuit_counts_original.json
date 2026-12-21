@@ -1,0 +1,36 @@
+{
+  "description": "E2 (Table I): shifted circuits per optimisation step, per-parameter shift vs parallel shift.",
+  "experiment": "circuit_counts",
+  "circuit_counts": {
+    "n_qubits": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "measure_batch_size": 4,
+    "paper_table": {
+      "8": {
+        "ps": 48,
+        "pps": 12
+      },
+      "16": {
+        "ps": 128,
+        "pps": 16
+      },
+      "32": {
+        "ps": 320,
+        "pps": 20
+      },
+      "64": {
+        "ps": 768,
+        "pps": 24
+      },
+      "128": {
+        "ps": 1792,
+        "pps": 28
+      }
+    }
+  }
+}

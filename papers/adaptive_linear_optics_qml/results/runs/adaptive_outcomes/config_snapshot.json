@@ -1,0 +1,196 @@
+{
+  "seed": 42,
+  "dtype": "float64",
+  "device": "cpu",
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  },
+  "data_root": "/home/qdmin/runs146/papers/adaptive_linear_optics_qml/data",
+  "description": "E5 (Eq. 16): adaptive outcome counts and concentration for m in {6, 8}, n 1..4, k 1..4; 5 Haar seeds; analytic regime counts for m in {16, 32, 64, 128}.",
+  "outdir": "outdir",
+  "experiment": "adaptive_outcomes",
+  "instances": {
+    "grid": [
+      [
+        6,
+        1,
+        1
+      ],
+      [
+        6,
+        1,
+        2
+      ],
+      [
+        6,
+        1,
+        3
+      ],
+      [
+        6,
+        1,
+        4
+      ],
+      [
+        6,
+        2,
+        1
+      ],
+      [
+        6,
+        2,
+        2
+      ],
+      [
+        6,
+        2,
+        3
+      ],
+      [
+        6,
+        2,
+        4
+      ],
+      [
+        6,
+        3,
+        1
+      ],
+      [
+        6,
+        3,
+        2
+      ],
+      [
+        6,
+        3,
+        3
+      ],
+      [
+        6,
+        3,
+        4
+      ],
+      [
+        6,
+        4,
+        1
+      ],
+      [
+        6,
+        4,
+        2
+      ],
+      [
+        6,
+        4,
+        3
+      ],
+      [
+        6,
+        4,
+        4
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        8,
+        1,
+        3
+      ],
+      [
+        8,
+        1,
+        4
+      ],
+      [
+        8,
+        2,
+        1
+      ],
+      [
+        8,
+        2,
+        2
+      ],
+      [
+        8,
+        2,
+        3
+      ],
+      [
+        8,
+        2,
+        4
+      ],
+      [
+        8,
+        3,
+        1
+      ],
+      [
+        8,
+        3,
+        2
+      ],
+      [
+        8,
+        3,
+        3
+      ],
+      [
+        8,
+        3,
+        4
+      ],
+      [
+        8,
+        4,
+        1
+      ],
+      [
+        8,
+        4,
+        2
+      ],
+      [
+        8,
+        4,
+        3
+      ],
+      [
+        8,
+        4,
+        4
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "family": "full_prefix"
+  },
+  "identities": {
+    "tolerance": 1e-10
+  },
+  "adaptive_outcomes": {
+    "analytic_modes": [
+      16,
+      32,
+      64,
+      128
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "seed": 42,
+  "dtype": "float64",
+  "device": "cpu",
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  },
+  "data_root": "/home/qdmin/runs146/papers/adaptive_linear_optics_qml/data",
+  "description": "E6 (Eq. 17, Algorithm 1): shot-based overlap estimate vs T for three small adaptive interferometers; 5 Haar seeds, 20 repeats per T.",
+  "outdir": "outdir",
+  "experiment": "algorithm1_shots",
+  "instances": {
+    "grid": [
+      [
+        5,
+        3,
+        1
+      ],
+      [
+        6,
+        3,
+        2
+      ],
+      [
+        6,
+        4,
+        2
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "family": "full_prefix"
+  },
+  "identities": {
+    "tolerance": 1e-10
+  },
+  "algorithm1_shots": {
+    "shots": [
+      10,
+      100,
+      1000,
+      10000,
+      100000
+    ],
+    "repeats": 20
+  }
+}

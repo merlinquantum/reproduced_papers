@@ -1,0 +1,24 @@
+{
+ "sweep_id": "P5_final_raw_floor",
+ "purpose": "Phase 05 floor: L2-normalized raw features, no training (deterministic; one run).",
+ "base_config": "configs/metric_learning_raw_features.json",
+ "candidates": [
+  {
+   "model.kind": "raw_features"
+  }
+ ],
+ "repetitions": {
+  "seed": [
+   0
+  ]
+ },
+ "selection": {
+  "metric": "final test loss (primary); test pair accuracy and 1-NN accuracy (secondary)",
+  "direction": "minimize (loss)",
+  "split": "test (authors split, 77 samples)",
+  "checkpoint": "final epoch",
+  "aggregation": "mean, std, 95% t-interval, median over seeds 0..99",
+  "tie_tolerance": "Welch p >= 0.01 (Holm over the 5 primary photonic-vs-classical comparisons) -> not separated",
+  "rule": "comparative sweep, no candidate selected; raw-feature floor (Phase 5 Comparison Plan, 2026-11-24T15:30Z)"
+ }
+}

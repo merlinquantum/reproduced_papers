@@ -1,0 +1,44 @@
+{
+  "sweep_id": "tune_slimqfl_column",
+  "purpose": "Column-layout re-tuning (2026-12-08) of slimqfl: same grid, validation split, seeds, metric, tie tolerance and tie-break as tune_slimqfl; only model.encoder_layout = column. Conditional (predeclared): if lr 0.1 is selected, a follow-up tune_slimqfl_column_lr03 (lr 0.3, seeds 0-2) is run and the selection is redone over five values.",
+  "metric": "last10_mean_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {
+    "kind": "argbest",
+    "tie_break": [
+      {
+        "path": "training.lr",
+        "prefer": 0.01
+      },
+      {
+        "path": "training.lr",
+        "prefer": "min"
+      }
+    ]
+  },
+  "groups": [
+    {
+      "config": "configs/a1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "grid": {
+        "training.lr": [
+          0.003,
+          0.01,
+          0.03,
+          0.1
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    }
+  ]
+}

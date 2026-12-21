@@ -1,0 +1,20 @@
+{
+  "description": "E2 QS side: exact Bayes error of the Ramsey QS at N = 64 on the equal-region task. Sweep R with --regions.",
+  "experiment": {
+    "type": "ramsey_bayes_curve"
+  },
+  "task": {
+    "name": "interval_1d",
+    "num_regions": 6,
+    "num_samples_per_class": 6000,
+    "start_spacing": 0.05,
+    "permutation_index": 0,
+    "equal_spacing": true
+  },
+  "bayes": {
+    "grid_points": 4001,
+    "sensing_periods": [
+      64
+    ]
+  }
+}

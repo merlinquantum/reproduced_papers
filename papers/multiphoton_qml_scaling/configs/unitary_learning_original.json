@@ -1,0 +1,7 @@
+{
+  "description": "E6 hardware protocol (Fig. 3b): learn a Haar 5x5 unitary with SPSA (c = 0.4, a = 3, 1500 iterations), infidelity loss summed over training states (the hardware scripts' loss). Default n = 2, L = 2 with the hardware inputs (modes 1,2 and 3,4); use --n-photons, --n-states, --training-inputs rolled, --target-seed, --init-seed for the sweep.",
+  "experiment": "unitary_learning",
+  "dataset": {"name": "haar_unitary_task"},
+  "task": {"n_modes": 5, "n_photons": 2, "n_states": 2, "training_inputs": "hardware", "loss": "infidelity"},
+  "training": {"optimizer": "spsa", "iterations": 1500, "spsa_a": 3.0, "spsa_c": 0.4}
+}

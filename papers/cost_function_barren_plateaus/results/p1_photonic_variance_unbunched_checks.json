@@ -1,0 +1,176 @@
+{
+  "computation_space": "UNBUNCHED",
+  "seeds": [
+    21,
+    22,
+    23
+  ],
+  "run_dirs": [
+    "papers/cost_function_barren_plateaus/outdir/merlin/p1_unbunched_seed21/run_20261209-125208",
+    "papers/cost_function_barren_plateaus/outdir/merlin/p1_unbunched_seed22/run_20261209-125426",
+    "papers/cost_function_barren_plateaus/outdir/merlin/p1_unbunched_seed23/run_20261209-125647"
+  ],
+  "shallow_contrast": {
+    "details": [
+      {
+        "depth_rule": "1",
+        "parameter": "first_edge_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.4702297381020267,
+        "preserved": true
+      },
+      {
+        "depth_rule": "1",
+        "parameter": "first_centre_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.44641277467435614,
+        "preserved": true
+      },
+      {
+        "depth_rule": "1",
+        "parameter": "last_centre_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.44641277467435614,
+        "preserved": true
+      },
+      {
+        "depth_rule": "1",
+        "parameter": "mean_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.45622451894286714,
+        "preserved": true
+      },
+      {
+        "depth_rule": "2",
+        "parameter": "first_edge_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.26314127635416834,
+        "preserved": true
+      },
+      {
+        "depth_rule": "2",
+        "parameter": "first_centre_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.2633833455304235,
+        "preserved": true
+      },
+      {
+        "depth_rule": "2",
+        "parameter": "last_centre_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.24660550984486496,
+        "preserved": true
+      },
+      {
+        "depth_rule": "2",
+        "parameter": "mean_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.27034671107238945,
+        "preserved": true
+      },
+      {
+        "depth_rule": "4",
+        "parameter": "first_edge_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.25935505537836734,
+        "preserved": true
+      },
+      {
+        "depth_rule": "4",
+        "parameter": "first_centre_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.2869401027453144,
+        "preserved": true
+      },
+      {
+        "depth_rule": "4",
+        "parameter": "last_centre_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.2694566650043047,
+        "preserved": true
+      },
+      {
+        "depth_rule": "4",
+        "parameter": "mean_theta",
+        "global_exponential_detected": true,
+        "local_polynomial": true,
+        "local_to_global_slope_ratio": 0.2767344077358832,
+        "preserved": true
+      }
+    ],
+    "preserved_for_all_parameters_and_shallow_depths": true,
+    "preserved_count": 12,
+    "evaluated_count": 12
+  },
+  "deep_local": [
+    {
+      "parameter": "first_edge_theta",
+      "local_exponential_detected": false,
+      "local_polynomial": true,
+      "log10_slope_per_photon": -0.31289920559979845,
+      "exponential_r_squared": 0.9518121495925623,
+      "power_law_r_squared": 0.999381538848796
+    },
+    {
+      "parameter": "first_centre_theta",
+      "local_exponential_detected": false,
+      "local_polynomial": true,
+      "log10_slope_per_photon": -0.37442688856219575,
+      "exponential_r_squared": 0.9710550884811973,
+      "power_law_r_squared": 0.9987641194581574
+    },
+    {
+      "parameter": "last_centre_theta",
+      "local_exponential_detected": false,
+      "local_polynomial": true,
+      "log10_slope_per_photon": -0.37022049962272047,
+      "exponential_r_squared": 0.9745271762484528,
+      "power_law_r_squared": 0.997212380319439
+    },
+    {
+      "parameter": "mean_theta",
+      "local_exponential_detected": false,
+      "local_polynomial": true,
+      "log10_slope_per_photon": -0.3594307429755019,
+      "exponential_r_squared": 0.9672896252673294,
+      "power_law_r_squared": 0.999674854977162
+    }
+  ],
+  "depth_one_closed_form": {
+    "global": {
+      "inside_ci": 41,
+      "evaluated": 42,
+      "skipped_unreliable": 0,
+      "coverage": 0.9761904761904762,
+      "passes": true
+    },
+    "local": {
+      "inside_ci": 42,
+      "evaluated": 42,
+      "skipped_unreliable": 0,
+      "coverage": 1.0,
+      "passes": true
+    }
+  },
+  "zero_mean": {
+    "points": 504,
+    "above_2": 21,
+    "above_3": 2,
+    "chance_rate_above_2": 0.0455,
+    "chance_rate_above_3": 0.0027,
+    "max_abs_z": 3.0594928858549615
+  },
+  "faithfulness_violations": 0,
+  "samples_per_point_per_seed": 2000
+}

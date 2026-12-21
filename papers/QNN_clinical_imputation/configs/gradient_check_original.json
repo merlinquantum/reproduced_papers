@@ -1,0 +1,13 @@
+{
+  "description": "E1 (Sec. II C, Eq. 6-7): per-parameter and parallel shift vs autograd on the full statevector, 8 and 16 qubits.",
+  "experiment": "gradient_check",
+  "gradient_check": {
+    "n_qubits": [
+      8,
+      16
+    ],
+    "batch_size": 8,
+    "angle_scale": 3.141592653589793,
+    "dependence_threshold": 1e-09
+  }
+}

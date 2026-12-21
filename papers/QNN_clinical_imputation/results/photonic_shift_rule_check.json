@@ -1,0 +1,591 @@
+{
+  "n_modes": 8,
+  "seed": 0,
+  "scope": "exact simulation, no loss, no shot noise, MerLin adaptation only",
+  "checks": [
+    {
+      "input_state": "magic",
+      "readout": "number_resolving",
+      "exact_gradient_max": 1.942890293094024e-16,
+      "last_layer_dependence_on_other_pairs": 8.326672684688674e-17,
+      "rules": [
+        {
+          "max_frequency": 1,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 2,
+          "single_gate_error_per_layer": [
+            2.4993379303423693e-16,
+            3.5480516094588133e-16,
+            1.8735013540549517e-16
+          ],
+          "simultaneous_last_layer_error": 4.163336342344337e-16
+        },
+        {
+          "max_frequency": 1,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            2.846612229804045e-16,
+            3.608224830031759e-16,
+            2.983724378680108e-16
+          ],
+          "simultaneous_last_layer_error": 5.273559366969494e-16
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            6.323941969531327e-16,
+            6.418476861114186e-16,
+            6.418476861114186e-16
+          ],
+          "simultaneous_last_layer_error": 5.412337245047638e-16
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            1.790818561819966e-15,
+            1.863093013199091e-15,
+            1.9186041644303486e-15
+          ],
+          "simultaneous_last_layer_error": 1.817990202823694e-15
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 6,
+          "single_gate_error_per_layer": [
+            2.1193327025623208e-15,
+            2.0122792321330962e-15,
+            2.1094237467877974e-15
+          ],
+          "simultaneous_last_layer_error": 2.0261570199409107e-15
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 12,
+          "single_gate_error_per_layer": [
+            4.5862747635003796e-15,
+            4.3330139823383185e-15,
+            4.468647674116255e-15
+          ],
+          "simultaneous_last_layer_error": 4.468647674116255e-15
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            3.595950121486119e-15,
+            3.752206878537834e-15,
+            3.9968028886505635e-15
+          ],
+          "simultaneous_last_layer_error": 3.469446951953614e-15
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 16,
+          "single_gate_error_per_layer": [
+            4.181253941799527e-15,
+            4.343747583845925e-15,
+            4.6629367034256575e-15
+          ],
+          "simultaneous_last_layer_error": 4.3576253716537394e-15
+        }
+      ]
+    },
+    {
+      "input_state": "product",
+      "readout": "number_resolving",
+      "exact_gradient_max": 0.4853322341357651,
+      "last_layer_dependence_on_other_pairs": 1.1102230246251565e-16,
+      "rules": [
+        {
+          "max_frequency": 1,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 2,
+          "single_gate_error_per_layer": [
+            3.885780586188048e-16,
+            3.885780586188048e-16,
+            5.551115123125783e-16
+          ],
+          "simultaneous_last_layer_error": 3.885780586188048e-16
+        },
+        {
+          "max_frequency": 1,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            5.551115123125783e-16,
+            5.551115123125783e-16,
+            5.551115123125783e-16
+          ],
+          "simultaneous_last_layer_error": 4.996003610813204e-16
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            9.992007221626409e-16,
+            6.661338147750939e-16,
+            6.661338147750939e-16
+          ],
+          "simultaneous_last_layer_error": 7.771561172376096e-16
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            3.3306690738754696e-15,
+            3.1086244689504383e-15,
+            2.7755575615628914e-15
+          ],
+          "simultaneous_last_layer_error": 2.886579864025407e-15
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 6,
+          "single_gate_error_per_layer": [
+            3.4416913763379853e-15,
+            3.3029134982598407e-15,
+            2.9976021664879227e-15
+          ],
+          "simultaneous_last_layer_error": 2.9976021664879227e-15
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 12,
+          "single_gate_error_per_layer": [
+            7.438494264988549e-15,
+            7.327471962526033e-15,
+            7.13318293321663e-15
+          ],
+          "simultaneous_last_layer_error": 7.882583474838611e-15
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            6.994405055138486e-15,
+            6.050715484207103e-15,
+            6.328271240363392e-15
+          ],
+          "simultaneous_last_layer_error": 6.106226635438361e-15
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 16,
+          "single_gate_error_per_layer": [
+            7.216449660063518e-15,
+            6.9111383282915995e-15,
+            7.105427357601002e-15
+          ],
+          "simultaneous_last_layer_error": 6.5503158452884236e-15
+        }
+      ]
+    },
+    {
+      "input_state": "magic",
+      "readout": "click",
+      "exact_gradient_max": 0.14304612544787168,
+      "last_layer_dependence_on_other_pairs": 5.551115123125783e-17,
+      "rules": [
+        {
+          "max_frequency": 1,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 2,
+          "single_gate_error_per_layer": [
+            0.1327490358647589,
+            0.061309693667688264,
+            0.08801130258354296
+          ],
+          "simultaneous_last_layer_error": 0.08801130258354296
+        },
+        {
+          "max_frequency": 1,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            0.13274903586475872,
+            0.06130969366768821,
+            0.08801130258354305
+          ],
+          "simultaneous_last_layer_error": 0.0880113025835431
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            5.143455106271233e-16,
+            5.815660453212246e-16,
+            0.012400526471147963
+          ],
+          "simultaneous_last_layer_error": 0.012400526471147796
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            1.6308401789519875e-15,
+            1.7139067942650854e-15,
+            0.01240052647114702
+          ],
+          "simultaneous_last_layer_error": 0.012400526471146908
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 6,
+          "single_gate_error_per_layer": [
+            1.809430087858742e-15,
+            1.7694179454963432e-15,
+            0.00020467172587346205
+          ],
+          "simultaneous_last_layer_error": 0.00020467172587351756
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 12,
+          "single_gate_error_per_layer": [
+            4.140898439571571e-15,
+            4.218767872478553e-15,
+            0.00020467172587550209
+          ],
+          "simultaneous_last_layer_error": 0.00020467172587546045
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            3.434752482434078e-15,
+            3.58046925441613e-15,
+            3.660266534311063e-15
+          ],
+          "simultaneous_last_layer_error": 3.247402347028583e-15
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 16,
+          "single_gate_error_per_layer": [
+            4.211908599671688e-15,
+            3.996723267553522e-15,
+            4.215378046623641e-15
+          ],
+          "simultaneous_last_layer_error": 4.3298697960381105e-15
+        }
+      ]
+    },
+    {
+      "input_state": "product",
+      "readout": "click",
+      "exact_gradient_max": 0.4435013414972185,
+      "last_layer_dependence_on_other_pairs": 1.1102230246251565e-16,
+      "rules": [
+        {
+          "max_frequency": 1,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 2,
+          "single_gate_error_per_layer": [
+            0.19918100375288122,
+            0.03967616645165534,
+            0.138228012083489
+          ],
+          "simultaneous_last_layer_error": 0.13822801208348895
+        },
+        {
+          "max_frequency": 1,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            0.19918100375288142,
+            0.03967616645165545,
+            0.13822801208348912
+          ],
+          "simultaneous_last_layer_error": 0.13822801208348917
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            8.049116928532385e-16,
+            4.440892098500626e-16,
+            0.017445125697338915
+          ],
+          "simultaneous_last_layer_error": 0.01744512569733908
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            2.1649348980190553e-15,
+            2.1094237467877974e-15,
+            0.017445125697340247
+          ],
+          "simultaneous_last_layer_error": 0.017445125697340302
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 6,
+          "single_gate_error_per_layer": [
+            2.248201624865942e-15,
+            2.275957200481571e-15,
+            0.0005983289237544986
+          ],
+          "simultaneous_last_layer_error": 0.0005983289237542766
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 12,
+          "single_gate_error_per_layer": [
+            5.578870698741412e-15,
+            4.829470157119431e-15,
+            0.0005983289237573852
+          ],
+          "simultaneous_last_layer_error": 0.0005983289237571632
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            3.9968028886505635e-15,
+            3.774758283725532e-15,
+            3.941291737419306e-15
+          ],
+          "simultaneous_last_layer_error": 4.232725281383409e-15
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 16,
+          "single_gate_error_per_layer": [
+            4.593547764386585e-15,
+            4.718447854656915e-15,
+            4.565792188770956e-15
+          ],
+          "simultaneous_last_layer_error": 4.565792188770956e-15
+        }
+      ]
+    },
+    {
+      "input_state": "magic",
+      "readout": "postselected",
+      "exact_gradient_max": 0.39423412619322995,
+      "last_layer_dependence_on_other_pairs": 0.251082131122684,
+      "rules": [
+        {
+          "max_frequency": 1,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 2,
+          "single_gate_error_per_layer": [
+            0.4077441144923258,
+            0.07743567569436685,
+            0.25108213112268385
+          ],
+          "simultaneous_last_layer_error": 0.3735431201778578
+        },
+        {
+          "max_frequency": 1,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            0.4077441144923257,
+            0.07799093483292978,
+            0.25108213112268396
+          ],
+          "simultaneous_last_layer_error": 0.37354312017785785
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            3.469446951953614e-16,
+            0.02380640356392824,
+            3.7470027081099033e-16
+          ],
+          "simultaneous_last_layer_error": 0.35932947900541895
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            6.661338147750939e-16,
+            3.469446951953614e-16,
+            4.996003610813204e-16
+          ],
+          "simultaneous_last_layer_error": 0.35932947900541856
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 6,
+          "single_gate_error_per_layer": [
+            6.800116025829084e-16,
+            0.031407274566697736,
+            5.551115123125783e-16
+          ],
+          "simultaneous_last_layer_error": 0.27866230328047464
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 12,
+          "single_gate_error_per_layer": [
+            8.604228440844963e-16,
+            7.91033905045424e-16,
+            1.2212453270876722e-15
+          ],
+          "simultaneous_last_layer_error": 0.27866230328047414
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            1.0547118733938987e-15,
+            0.038765846014566285,
+            9.992007221626409e-16
+          ],
+          "simultaneous_last_layer_error": 0.2753831443460672
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 16,
+          "single_gate_error_per_layer": [
+            9.992007221626409e-16,
+            1.0547118733938987e-15,
+            1.0547118733938987e-15
+          ],
+          "simultaneous_last_layer_error": 0.2753831443460672
+        }
+      ]
+    },
+    {
+      "input_state": "product",
+      "readout": "postselected",
+      "exact_gradient_max": 0.48023531948890963,
+      "last_layer_dependence_on_other_pairs": 0.3065051434835776,
+      "rules": [
+        {
+          "max_frequency": 1,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 2,
+          "single_gate_error_per_layer": [
+            0.3272321891911314,
+            0.07592103623874757,
+            0.3065051434835776
+          ],
+          "simultaneous_last_layer_error": 0.25216864405549194
+        },
+        {
+          "max_frequency": 1,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            0.32723218919113145,
+            0.07218914552531913,
+            0.3065051434835776
+          ],
+          "simultaneous_last_layer_error": 0.252168644055492
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 4,
+          "single_gate_error_per_layer": [
+            3.885780586188048e-16,
+            0.04141074261133829,
+            4.579669976578771e-16
+          ],
+          "simultaneous_last_layer_error": 0.39144052781211724
+        },
+        {
+          "max_frequency": 2,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            7.216449660063518e-16,
+            1.1657341758564144e-15,
+            6.938893903907228e-16
+          ],
+          "simultaneous_last_layer_error": 0.3914405278121168
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 6,
+          "single_gate_error_per_layer": [
+            6.661338147750939e-16,
+            0.04048431490428923,
+            6.106226635438361e-16
+          ],
+          "simultaneous_last_layer_error": 0.35561452387967074
+        },
+        {
+          "max_frequency": 3,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 12,
+          "single_gate_error_per_layer": [
+            8.881784197001252e-16,
+            7.216449660063518e-16,
+            9.992007221626409e-16
+          ],
+          "simultaneous_last_layer_error": 0.35561452387967063
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 1.0,
+          "circuits_per_gate": 8,
+          "single_gate_error_per_layer": [
+            8.187894806610529e-16,
+            0.04060550885766636,
+            9.43689570931383e-16
+          ],
+          "simultaneous_last_layer_error": 0.35662021082318257
+        },
+        {
+          "max_frequency": 4,
+          "frequency_step": 0.5,
+          "circuits_per_gate": 16,
+          "single_gate_error_per_layer": [
+            7.216449660063518e-16,
+            1.942890293094024e-15,
+            9.159339953157541e-16
+          ],
+          "simultaneous_last_layer_error": 0.35662021082318285
+        }
+      ]
+    }
+  ],
+  "unbunched_superposition": {
+    "merlin_version": "0.4.1",
+    "perceval_version": "1.3.1",
+    "n_collision_free_states": 70,
+    "probability_gap_to_physical_postselection": 0.030585135954569638,
+    "probability_gap_to_per_component_normalisation": 3.469446951953614e-17,
+    "occupation_gap_to_physical_postselection": 0.07688196159658446
+  }
+}

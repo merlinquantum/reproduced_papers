@@ -1,0 +1,22 @@
+{
+  "description": "Smoke run: Ionosphere, m=l=6, n=2, 2 epochs, one repetition; readout, tuned C and diagnostics exercised.",
+  "experiment": {
+    "name": "smoke",
+    "n_runs": 1
+  },
+  "training": {
+    "epochs": 2
+  },
+  "evaluation": {
+    "readout_points": [
+      5,
+      20
+    ],
+    "tune_c": [
+      0.1,
+      1,
+      10
+    ],
+    "diagnostics": true
+  }
+}

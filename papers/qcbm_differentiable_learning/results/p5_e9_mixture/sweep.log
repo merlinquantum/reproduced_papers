@@ -1,0 +1,113 @@
+2026-11-23T14:33:06Z [INFO] SWEEP_STARTED | sweep_id=p5_e9_mixture | expected_runs=20 | workers=4 | commit=5e087d37b1 | dirty=True
+2026-11-23T14:33:06Z [INFO] SWEEP_PROGRESS | 0/20 runs completed · 0% done · time left unknown
+2026-11-23T14:33:06Z [INFO] CANDIDATE_STARTED | run_id=rbm_h27_s0 | seed=0
+2026-11-23T14:33:06Z [INFO] CANDIDATE_STARTED | run_id=rbm_h27_s1 | seed=1
+2026-11-23T14:33:06Z [INFO] CANDIDATE_STARTED | run_id=rbm_h27_s2 | seed=2
+2026-11-23T14:33:06Z [INFO] CANDIDATE_STARTED | run_id=rbm_h27_s3 | seed=3
+2026-11-23T14:33:06Z [INFO] SWEEP_PROGRESS | 0/20 runs completed · 0% done · time left unknown
+2026-11-23T14:33:06Z [INFO] SWEEP_PROGRESS | 0/20 runs completed · 0% done · time left unknown
+2026-11-23T14:33:06Z [INFO] SWEEP_PROGRESS | 0/20 runs completed · 0% done · time left unknown
+2026-11-23T14:33:06Z [INFO] SWEEP_PROGRESS | 0/20 runs completed · 0% done · time left unknown
+2026-11-23T14:33:16Z [INFO] SWEEP_PROGRESS | 1/20 runs completed · 5% done · about 4m left
+2026-11-23T14:33:16Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h27_s1 | metrics=runs/rbm_h27_s1_a1/run_20261123-153311/metrics.json
+2026-11-23T14:33:16Z [INFO] CANDIDATE_STARTED | run_id=rbm_h27_s4 | seed=4
+2026-11-23T14:33:16Z [INFO] SWEEP_PROGRESS | 2/20 runs completed · 10% done · about 2m left
+2026-11-23T14:33:16Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h27_s2 | metrics=runs/rbm_h27_s2_a1/run_20261123-153311/metrics.json
+2026-11-23T14:33:16Z [INFO] CANDIDATE_STARTED | run_id=rbm_h34_s0 | seed=0
+2026-11-23T14:33:16Z [INFO] SWEEP_PROGRESS | 3/20 runs completed · 15% done · about <1m left
+2026-11-23T14:33:16Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h27_s3 | metrics=runs/rbm_h27_s3_a1/run_20261123-153311/metrics.json
+2026-11-23T14:33:16Z [INFO] CANDIDATE_STARTED | run_id=rbm_h34_s1 | seed=1
+2026-11-23T14:33:16Z [INFO] SWEEP_PROGRESS | 3/20 runs completed · 15% done · about <1m left
+2026-11-23T14:33:16Z [INFO] SWEEP_PROGRESS | 3/20 runs completed · 15% done · about <1m left
+2026-11-23T14:33:16Z [INFO] SWEEP_PROGRESS | 3/20 runs completed · 15% done · about <1m left
+2026-11-23T14:33:16Z [INFO] SWEEP_PROGRESS | 4/20 runs completed · 20% done · about <1m left
+2026-11-23T14:33:16Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h27_s0 | metrics=runs/rbm_h27_s0_a1/run_20261123-153311/metrics.json
+2026-11-23T14:33:16Z [INFO] CANDIDATE_STARTED | run_id=rbm_h34_s2 | seed=2
+2026-11-23T14:33:16Z [INFO] SWEEP_PROGRESS | 4/20 runs completed · 20% done · about <1m left
+2026-11-23T14:33:25Z [INFO] SWEEP_PROGRESS | 5/20 runs completed · 25% done · about <1m left
+2026-11-23T14:33:25Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h27_s4 | metrics=runs/rbm_h27_s4_a1/run_20261123-153321/metrics.json
+2026-11-23T14:33:25Z [INFO] CANDIDATE_STARTED | run_id=rbm_h34_s3 | seed=3
+2026-11-23T14:33:25Z [INFO] SWEEP_PROGRESS | 5/20 runs completed · 25% done · about <1m left
+2026-11-23T14:33:28Z [INFO] SWEEP_PROGRESS | 6/20 runs completed · 30% done · about <1m left
+2026-11-23T14:33:28Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h34_s0 | metrics=runs/rbm_h34_s0_a1/run_20261123-153321/metrics.json
+2026-11-23T14:33:28Z [INFO] CANDIDATE_STARTED | run_id=rbm_h34_s4 | seed=4
+2026-11-23T14:33:28Z [INFO] SWEEP_PROGRESS | 6/20 runs completed · 30% done · about <1m left
+2026-11-23T14:33:28Z [INFO] SWEEP_PROGRESS | 7/20 runs completed · 35% done · about <1m left
+2026-11-23T14:33:28Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h34_s1 | metrics=runs/rbm_h34_s1_a1/run_20261123-153321/metrics.json
+2026-11-23T14:33:28Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s0 | seed=0
+2026-11-23T14:33:28Z [INFO] SWEEP_PROGRESS | 7/20 runs completed · 35% done · about <1m left
+2026-11-23T14:33:28Z [INFO] SWEEP_PROGRESS | 8/20 runs completed · 40% done · about <1m left
+2026-11-23T14:33:28Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h34_s2 | metrics=runs/rbm_h34_s2_a1/run_20261123-153321/metrics.json
+2026-11-23T14:33:28Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s1 | seed=1
+2026-11-23T14:33:28Z [INFO] SWEEP_PROGRESS | 8/20 runs completed · 40% done · about <1m left
+2026-11-23T14:33:36Z [INFO] SWEEP_PROGRESS | 8/20 runs completed · 40% done · about <1m left
+2026-11-23T14:33:36Z [WARNING] ATTEMPT_RETRY | run_id=independent_marginal_s1 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s1_a1/run_20261123-153334: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:36Z [INFO] SWEEP_PROGRESS | 8/20 runs completed · 40% done · about <1m left
+2026-11-23T14:33:36Z [INFO] SWEEP_PROGRESS | 8/20 runs completed · 40% done · about <1m left
+2026-11-23T14:33:36Z [WARNING] ATTEMPT_RETRY | run_id=independent_marginal_s0 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s0_a1/run_20261123-153334: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:36Z [INFO] SWEEP_PROGRESS | 8/20 runs completed · 40% done · about <1m left
+2026-11-23T14:33:41Z [INFO] SWEEP_PROGRESS | 9/20 runs completed · 45% done · about <1m left
+2026-11-23T14:33:41Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h34_s4 | metrics=runs/rbm_h34_s4_a1/run_20261123-153334/metrics.json
+2026-11-23T14:33:41Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s2 | seed=2
+2026-11-23T14:33:41Z [INFO] SWEEP_PROGRESS | 9/20 runs completed · 45% done · about <1m left
+2026-11-23T14:33:41Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:41Z [INFO] CANDIDATE_COMPLETED | run_id=rbm_h34_s3 | metrics=runs/rbm_h34_s3_a1/run_20261123-153334/metrics.json
+2026-11-23T14:33:41Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s3 | seed=3
+2026-11-23T14:33:41Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:44Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:44Z [ERROR] CANDIDATE_FAILED | run_id=independent_marginal_s0 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s0_a2/run_20261123-153343: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:44Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s4 | seed=4
+2026-11-23T14:33:44Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:44Z [ERROR] CANDIDATE_FAILED | run_id=independent_marginal_s1 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s1_a2/run_20261123-153343: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:44Z [INFO] CANDIDATE_STARTED | run_id=uniform_s0 | seed=0
+2026-11-23T14:33:44Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:44Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:49Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:49Z [WARNING] ATTEMPT_RETRY | run_id=independent_marginal_s2 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s2_a1/run_20261123-153347: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:49Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:49Z [WARNING] ATTEMPT_RETRY | run_id=independent_marginal_s3 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s3_a1/run_20261123-153347: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:49Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:49Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:51Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:51Z [WARNING] ATTEMPT_RETRY | run_id=uniform_s0 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s0_a1/run_20261123-153350: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:51Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:51Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:51Z [WARNING] ATTEMPT_RETRY | run_id=independent_marginal_s4 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s4_a1/run_20261123-153350: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:51Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:59Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:59Z [ERROR] CANDIDATE_FAILED | run_id=independent_marginal_s3 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s3_a2/run_20261123-153357: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:59Z [INFO] CANDIDATE_STARTED | run_id=uniform_s1 | seed=1
+2026-11-23T14:33:59Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:59Z [ERROR] CANDIDATE_FAILED | run_id=independent_marginal_s2 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s2_a2/run_20261123-153357: training run requires TRAINING_STARTED and progress
+2026-11-23T14:33:59Z [INFO] CANDIDATE_STARTED | run_id=uniform_s2 | seed=2
+2026-11-23T14:33:59Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:33:59Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:34:02Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:34:02Z [ERROR] CANDIDATE_FAILED | run_id=independent_marginal_s4 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/independent_marginal_s4_a2/run_20261123-153401: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:02Z [INFO] CANDIDATE_STARTED | run_id=uniform_s3 | seed=3
+2026-11-23T14:34:02Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:34:02Z [ERROR] CANDIDATE_FAILED | run_id=uniform_s0 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s0_a2/run_20261123-153401: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:02Z [INFO] CANDIDATE_STARTED | run_id=uniform_s4 | seed=4
+2026-11-23T14:34:02Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:34:02Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about <1m left
+2026-11-23T14:34:06Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:06Z [WARNING] ATTEMPT_RETRY | run_id=uniform_s1 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s1_a1/run_20261123-153405: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:06Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:06Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:06Z [WARNING] ATTEMPT_RETRY | run_id=uniform_s2 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s2_a1/run_20261123-153405: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:06Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:08Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:08Z [WARNING] ATTEMPT_RETRY | run_id=uniform_s4 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s4_a1/run_20261123-153407: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:08Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:08Z [WARNING] ATTEMPT_RETRY | run_id=uniform_s3 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s3_a1/run_20261123-153407: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:08Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:08Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:12Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:12Z [ERROR] CANDIDATE_FAILED | run_id=uniform_s1 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s1_a2/run_20261123-153411: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:12Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:12Z [ERROR] CANDIDATE_FAILED | run_id=uniform_s2 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s2_a2/run_20261123-153411: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:14Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:14Z [ERROR] CANDIDATE_FAILED | run_id=uniform_s3 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s3_a2/run_20261123-153413: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:14Z [INFO] SWEEP_PROGRESS | 10/20 runs completed · 50% done · about 2m left
+2026-11-23T14:34:14Z [ERROR] CANDIDATE_FAILED | run_id=uniform_s4 | cause=logging validation failed: ERROR: <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture/runs/uniform_s4_a2/run_20261123-153413: training run requires TRAINING_STARTED and progress
+2026-11-23T14:34:14Z [INFO] SWEEP_PARTIAL | summary=summary.json | selected=[]

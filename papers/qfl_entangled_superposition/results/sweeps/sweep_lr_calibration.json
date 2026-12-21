@@ -1,0 +1,931 @@
+{
+  "sweep_id": "lr_calibration",
+  "coverage": {
+    "expected_runs": 50,
+    "observed_runs": 50,
+    "missing": [],
+    "unexpected": []
+  },
+  "status": "COMPLETE SWEEP",
+  "candidates": [
+    {
+      "candidate": "esqfl_lr0.01",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.01
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.3728650450706482,
+        "std": 0.044595806573904107
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.4069761872291565,
+        "std": 0.04114014135247313
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.45494347214698794,
+        "std": 0.08672167573539315
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.3588000059127808,
+        "std": 0.05217949194588126
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.39980000257492065,
+        "std": 0.062021773579097265
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.4568000018596649,
+        "std": 0.08808632464027444
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.34098713397979735,
+        "std": 0.07481102094453945
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.3848370313644409,
+        "std": 0.05801201787532667
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 1.0000001192092896,
+        "std": 1.1920928955078125e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.5147522032260895,
+        "std": 0.13732296415724005
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.6621447324752807,
+        "std": 0.02530438528735521
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.6811714172363281,
+        "std": 0.07786474183405613
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.08768142201006413,
+        "std": 0.045104425319224324
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.03504077345132828,
+        "std": 0.030308447514449763
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 9.811036316698108e-10,
+        "std": 1.0038630650762208e-09
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "vanilla_qfl_lr0.01",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.01,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.21169111728668213,
+        "std": 0.0864715122577649
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.17984122931957244,
+        "std": 0.07887161679202216
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.6537888050079346,
+        "std": 0.03240907838347079
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.20980000048875808,
+        "std": 0.08283236177007483
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.17900000065565108,
+        "std": 0.07998125476399734
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.6305999994277954,
+        "std": 0.047463670311388
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.05315300226211548,
+        "std": 0.03742799467815463
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.07072815299034119,
+        "std": 0.04194622284073129
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 1.0000003099441528,
+        "std": 3.917617017067667e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.8819886803627014,
+        "std": 0.13130806285489469
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.9025702834129333,
+        "std": 0.17256863689632476
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.9327205896377564,
+        "std": 0.11161880533379766
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.17876313924789428,
+        "std": 0.11332421441891333
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.17403211444616318,
+        "std": 0.04864355105826107
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 7.753478858951724e-10,
+        "std": 4.412248952794714e-10
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "esqfl_lr0.02",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.02
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.3664180874824524,
+        "std": 0.04395056262856152
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.40914120674133303,
+        "std": 0.10452925945387738
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.516189569234848,
+        "std": 0.0627843779098495
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.3471999943256378,
+        "std": 0.05476495319166677
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.40119999945163726,
+        "std": 0.11077995666206307
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.5273999989032745,
+        "std": 0.06691263802085161
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.33979239463806155,
+        "std": 0.07995543382377
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.38779906630516053,
+        "std": 0.05881394250070582
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 1.0000000715255737,
+        "std": 1.5993604499100135e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.5782535612583161,
+        "std": 0.11724107807778408
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.6925540447235108,
+        "std": 0.02042361417324283
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.7004451394081116,
+        "std": 0.04867690171768522
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.11419512331485748,
+        "std": 0.037534567445267425
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.04601711891591549,
+        "std": 0.04012958659801296
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 4.4520671038661417e-10,
+        "std": 1.0086588065804465e-09
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "vanilla_qfl_lr0.02",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.02,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.21751262992620468,
+        "std": 0.1062814117423975
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.20639884620904922,
+        "std": 0.0876264019512121
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.6949723243713379,
+        "std": 0.03809752430250231
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.21940000355243683,
+        "std": 0.10758624291196939
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.2033999964594841,
+        "std": 0.09256510521392627
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.6771999955177307,
+        "std": 0.045647561113238325
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.05012359470129013,
+        "std": 0.03123739889267339
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.06437037587165832,
+        "std": 0.04271331691424752
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 0.9999998569488525,
+        "std": 5.423695166624701e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.8973948001861572,
+        "std": 0.13408492979871417
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.9250341415405273,
+        "std": 0.15657366876698425
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.9537935853004456,
+        "std": 0.08347942919325663
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.1941310942173004,
+        "std": 0.09707062459919323
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.17316900193691254,
+        "std": 0.04283253190933148
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 1.9428504638430155e-10,
+        "std": 4.655155829179392e-10
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "esqfl_lr0.05",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.05
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.358383446931839,
+        "std": 0.03540840366419611
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.48371421694755556,
+        "std": 0.0812764999696937
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.6070724129676819,
+        "std": 0.07610378520216665
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.3378000020980835,
+        "std": 0.046181172363851095
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.47779999375343324,
+        "std": 0.07513120775106717
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.6138000011444091,
+        "std": 0.08539437678744559
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.3646681845188141,
+        "std": 0.06834216779063931
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.41560323238372804,
+        "std": 0.04993685864051486
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 1.0000000238418578,
+        "std": 1.3058723390225555e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.6245468497276306,
+        "std": 0.07044555594442313
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.7184668898582458,
+        "std": 0.02534955991217871
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.6938748836517334,
+        "std": 0.05744541100439552
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.11550320088863372,
+        "std": 0.017388414971914214
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.023847716115415096,
+        "std": 0.008656742783884432
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 7.821586045508866e-10,
+        "std": 9.184029936724698e-10
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "vanilla_qfl_lr0.05",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.05,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.2086600884795189,
+        "std": 0.08904835431807054
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.20298291742801666,
+        "std": 0.05594965001375146
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.7225884199142456,
+        "std": 0.02865944805754399
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.2117999956011772,
+        "std": 0.08713896645866935
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.1913999944925308,
+        "std": 0.06425573700643587
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.6967999935150146,
+        "std": 0.04514090601173088
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.04578553400933742,
+        "std": 0.019819938469098436
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.06304680928587914,
+        "std": 0.04305087618571666
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 1.0000001430511474,
+        "std": 8.233211827198032e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.8914762616157532,
+        "std": 0.11184128762458426
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.9111603021621704,
+        "std": 0.15813090687219128
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.9326899409294128,
+        "std": 0.06513252355288998
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.2121114268898964,
+        "std": 0.07249656388957473
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.1967291057109833,
+        "std": 0.014789565145583099
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 7.133343832288474e-10,
+        "std": 5.440250173650427e-10
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "esqfl_lr0.1",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.1
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.3577098846435547,
+        "std": 0.026555268228864264
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.5457301020622254,
+        "std": 0.02475795790940508
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.6772191405296326,
+        "std": 0.02933497788447248
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.33600000143051145,
+        "std": 0.03259601819749497
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.5483999967575073,
+        "std": 0.02486564133248087
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.6786000013351441,
+        "std": 0.029517793969695758
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.3664493501186371,
+        "std": 0.047411852548771505
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.430984354019165,
+        "std": 0.06749027195830065
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 1.0000000476837159,
+        "std": 1.066240299940009e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.6543362140655518,
+        "std": 0.04653691939287772
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.7190565705299378,
+        "std": 0.021790929574867
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.6939706921577453,
+        "std": 0.043770380386342504
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.10812841355800629,
+        "std": 0.020035046182468097
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.012331501580774784,
+        "std": 0.003667071323492924
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 6.230026050602077e-10,
+        "std": 5.823747918431991e-10
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "vanilla_qfl_lr0.1",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.1,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.20952610075473785,
+        "std": 0.050341916105448616
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.21019966304302215,
+        "std": 0.06418561475617486
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.7361077547073365,
+        "std": 0.022935177480508114
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.2070000022649765,
+        "std": 0.04631953910726323
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.20559999644756316,
+        "std": 0.07619579219332757
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.7173999905586242,
+        "std": 0.03541611010365123
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.044222553446888926,
+        "std": 0.018221983381914095
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.051113345101475714,
+        "std": 0.03589781642758553
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 0.9999997854232788,
+        "std": 7.65171362680493e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.886752438545227,
+        "std": 0.10674023427543428
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.9139487981796265,
+        "std": 0.10613615444677545
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.9414093732833863,
+        "std": 0.06954254770850955
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.21387616395950318,
+        "std": 0.05579075856097443
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.22349011301994323,
+        "std": 0.038147385763738495
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 1.0008188944254925e-09,
+        "std": 6.399651386820649e-10
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "esqfl_lr0.2",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "training": {
+          "lr": 0.2
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.3633870542049408,
+        "std": 0.02306511903090569
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.5712292432785034,
+        "std": 0.017814789180180715
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.6899206280708313,
+        "std": 0.023157396599420434
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.3430000007152557,
+        "std": 0.02526855891455334
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.5676000118255615,
+        "std": 0.022919431059712118
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.6898000001907348,
+        "std": 0.01870028638978432
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.37382277846336365,
+        "std": 0.018800094771352246
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.4213470757007599,
+        "std": 0.06174182495880896
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 1.0000001668930054,
+        "std": 1.066240299940009e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.6620024561882019,
+        "std": 0.03678461029264887
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.7198573470115661,
+        "std": 0.028468548346903527
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.6966987729072571,
+        "std": 0.045888894626407294
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.11351473331451416,
+        "std": 0.018665099483861327
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.007493599969893694,
+        "std": 0.003424191815832556
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 3.584588181837489e-12,
+        "std": 4.0884618058161864e-10
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    },
+    {
+      "candidate": "vanilla_qfl_lr0.2",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "architecture": "rotation_cnot"
+        },
+        "training": {
+          "lr": 0.2,
+          "distillation": "none",
+          "loss_depths": "full_only"
+        },
+        "federated": {
+          "scheme": "single_message"
+        }
+      },
+      "final_test.accuracy.L1": {
+        "mean": 0.221169114112854,
+        "std": 0.05673005534396431
+      },
+      "final_test.accuracy.L2": {
+        "mean": 0.2455617070198059,
+        "std": 0.06603383902028391
+      },
+      "final_test.accuracy.L3": {
+        "mean": 0.7490979194641113,
+        "std": 0.025687403423524064
+      },
+      "final_validation.accuracy.L1": {
+        "mean": 0.21480000019073486,
+        "std": 0.054545395872768375
+      },
+      "final_validation.accuracy.L2": {
+        "mean": 0.24279999732971191,
+        "std": 0.0799887473189912
+      },
+      "final_validation.accuracy.L3": {
+        "mean": 0.7367999911308288,
+        "std": 0.037718690409769676
+      },
+      "final_test.fidelity_to_full.L1": {
+        "mean": 0.04295126050710678,
+        "std": 0.012989143229996985
+      },
+      "final_test.fidelity_to_full.L2": {
+        "mean": 0.0462556216865778,
+        "std": 0.0260008823605086
+      },
+      "final_test.fidelity_to_full.L3": {
+        "mean": 1.000000500679016,
+        "std": 8.529922399520072e-07
+      },
+      "final_test.entanglement_entropy.L1": {
+        "mean": 0.8849618554115295,
+        "std": 0.12219526348298354
+      },
+      "final_test.entanglement_entropy.L2": {
+        "mean": 0.9390295505523681,
+        "std": 0.05731862653770037
+      },
+      "final_test.entanglement_entropy.L3": {
+        "mean": 0.9338433146476746,
+        "std": 0.08762663338945831
+      },
+      "final_test.kl_to_full.L1": {
+        "mean": 0.2012241393327713,
+        "std": 0.03943171958059907
+      },
+      "final_test.kl_to_full.L2": {
+        "mean": 0.21285513341426848,
+        "std": 0.03105179447868786
+      },
+      "final_test.kl_to_full.L3": {
+        "mean": 3.74231722000129e-10,
+        "std": 6.981917847544378e-10
+      },
+      "rounds_with_update": {
+        "mean": 100.0,
+        "std": 0.0
+      }
+    }
+  ],
+  "selection": {
+    "rule": {
+      "metric": "final_validation.accuracy[-1]",
+      "direction": "maximize",
+      "tie_tolerance": 0.01,
+      "groups": {
+        "esqfl": [
+          "esqfl_lr0.01",
+          "esqfl_lr0.02",
+          "esqfl_lr0.05",
+          "esqfl_lr0.1",
+          "esqfl_lr0.2"
+        ],
+        "vanilla_qfl": [
+          "vanilla_qfl_lr0.01",
+          "vanilla_qfl_lr0.02",
+          "vanilla_qfl_lr0.05",
+          "vanilla_qfl_lr0.1",
+          "vanilla_qfl_lr0.2"
+        ]
+      },
+      "tie_handling": "Ties: choose the smallest lr among tied candidates (closest to the paper's 0.01). Validation accuracy of the full-depth model; test metrics are not used."
+    },
+    "groups": {
+      "esqfl": {
+        "ranking": [
+          {
+            "candidate": "esqfl_lr0.2",
+            "mean": 0.6898000001907348,
+            "std": 0.01870028638978432
+          },
+          {
+            "candidate": "esqfl_lr0.1",
+            "mean": 0.6786000013351441,
+            "std": 0.029517793969695758
+          },
+          {
+            "candidate": "esqfl_lr0.05",
+            "mean": 0.6138000011444091,
+            "std": 0.08539437678744559
+          },
+          {
+            "candidate": "esqfl_lr0.02",
+            "mean": 0.5273999989032745,
+            "std": 0.06691263802085161
+          },
+          {
+            "candidate": "esqfl_lr0.01",
+            "mean": 0.4568000018596649,
+            "std": 0.08808632464027444
+          }
+        ],
+        "selected": "esqfl_lr0.2",
+        "tied": [],
+        "leading_exceeds_observed_variability": false,
+        "complete_candidates": 5,
+        "planned_candidates": 5
+      },
+      "vanilla_qfl": {
+        "ranking": [
+          {
+            "candidate": "vanilla_qfl_lr0.2",
+            "mean": 0.7367999911308288,
+            "std": 0.037718690409769676
+          },
+          {
+            "candidate": "vanilla_qfl_lr0.1",
+            "mean": 0.7173999905586242,
+            "std": 0.03541611010365123
+          },
+          {
+            "candidate": "vanilla_qfl_lr0.05",
+            "mean": 0.6967999935150146,
+            "std": 0.04514090601173088
+          },
+          {
+            "candidate": "vanilla_qfl_lr0.02",
+            "mean": 0.6771999955177307,
+            "std": 0.045647561113238325
+          },
+          {
+            "candidate": "vanilla_qfl_lr0.01",
+            "mean": 0.6305999994277954,
+            "std": 0.047463670311388
+          }
+        ],
+        "selected": "vanilla_qfl_lr0.2",
+        "tied": [],
+        "leading_exceeds_observed_variability": false,
+        "complete_candidates": 5,
+        "planned_candidates": 5
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "name": "esqfl_lr0.05_vs_lr0.01_L3",
+      "a": "esqfl_lr0.05",
+      "b": "esqfl_lr0.01",
+      "metric": "final_test.accuracy[-1]",
+      "n_pairs": 5,
+      "mean_a": 0.6070724129676819,
+      "mean_b": 0.45494347214698794,
+      "mean_difference": 0.15212894082069398,
+      "std_difference": 0.04952244981570796,
+      "paired_t_pvalue": 0.0023527314078371215,
+      "wins_for_a": 5
+    }
+  ]
+}

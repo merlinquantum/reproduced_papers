@@ -1,0 +1,49 @@
+{
+  "sweep_id": "p5_tune_c4_adam",
+  "purpose": "Phase 5 tuning for C4: Adam lr grid, N=2000, full budget, seed 5; selection on final exact MMD to the target (BAS has no held-out split).",
+  "workers": 4,
+  "seeds": [
+    5
+  ],
+  "candidates": [
+    {
+      "name": "lr_0.01",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": [
+        "--lr",
+        "0.01"
+      ]
+    },
+    {
+      "name": "lr_0.03",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": [
+        "--lr",
+        "0.03"
+      ]
+    },
+    {
+      "name": "lr_0.1",
+      "config": "configs/e2_bas_adam_n2000_original.json",
+      "flags": [
+        "--lr",
+        "0.1"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": true,
+    "metric": "final.mmd_to_target",
+    "direction": "minimize",
+    "split": "training",
+    "relative_tie_tolerance": 0.05
+  }
+}

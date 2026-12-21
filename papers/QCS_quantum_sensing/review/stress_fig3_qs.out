@@ -1,0 +1,18 @@
+== binary: N = 32; |u| max 0.924 rad ==
+paper bias (zeta = 3pi/4), L = 1: test 32.73 %
+  Monte Carlo, independent rule: 32.73 +- 0.33 %
+L= 1 S=32 | phis=(0.654, 0.720) | val 33.39 % | test 32.56 % | 75s
+L= 2 S=16 | phis=(1.374, 0.131) | val 33.74 % | test 33.10 % | 10s
+L= 4 S= 8 | phis=(1.702, 2.880) | val 36.83 % | test 37.02 % | 2s
+L= 8 S= 4 | phis=(0.393, 1.244) | val 40.64 % | test 41.44 % | 0s
+L=16 S= 2 | phis=(0.785, 0.720) | val 42.51 % | test 43.48 % | 0s
+L=32 S= 1 | phis=(0.327, 0.916) | val 45.41 % | test 45.26 % | 0s
+== 4class: N = 64; |u| max 1.031 rad ==
+paper bias (zeta = 3pi/4), L = 1: test 23.10 %
+L= 1 S=64 | phis=(2.356, 0.785) | val 23.67 % | test 23.10 % | 625s
+L= 2 S=32 | phis=(0.916, 0.524) | val 36.29 % | test 37.27 % | 71s
+L= 4 S=16 | phis=(0.196, 0.327) | val 48.41 % | test 49.04 % | 8s
+L= 8 S= 8 | phis=(0.589, 0.785) | val 60.66 % | test 60.62 % | 1s
+L=16 S= 4 | phis=(0.589, 1.113) | val 68.71 % | test 68.60 % | 0s
+L=32 S= 2 | phis=(0.458, 1.309) | val 71.63 % | test 71.34 % | 0s
+L=64 S= 1 | phis=(0.785, 0.524) | val 74.17 % | test 74.10 % | 0s

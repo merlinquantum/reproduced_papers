@@ -1,0 +1,21 @@
+{
+  "sweep_id": "diagnosis_depth_training",
+  "purpose": "Diagnostic (not paper evidence): why eSQFL L3 (0.45) trails Vanilla QFL L3 (0.65). Separates (a) ansatz (CU vs rotation+CNOT) from multi-depth loss, and (b) under-training (lr, rounds). alpha 10, 17 dB, u'=2, lambda_on distillation, all_depths_nonempty.",
+  "seeds": [0, 1, 2, 3, 4],
+  "workers": 5,
+  "selection": null,
+  "comparisons": [
+    {"name": "cu_fullonly_vs_esqfl_L3 (loss on full depth only, CU ansatz)", "a": "cu_fullonly_single_message", "b": "esqfl_ref", "metric": "final_test.accuracy[-1]"},
+    {"name": "esqfl_lr0.05_vs_ref_L3", "a": "esqfl_lr0.05", "b": "esqfl_ref", "metric": "final_test.accuracy[-1]"},
+    {"name": "esqfl_rounds300_vs_ref_L3", "a": "esqfl_rounds300", "b": "esqfl_ref", "metric": "final_test.accuracy[-1]"},
+    {"name": "vanilla_qfl_rounds300_vs_cu_fullonly_rounds300_L3", "a": "vanilla_qfl_rounds300", "b": "cu_fullonly_rounds300", "metric": "final_test.accuracy[-1]"}
+  ],
+  "candidates": [
+    {"name": "esqfl_ref", "overrides": {"dataset": {"dirichlet_alpha": 10.0}}},
+    {"name": "cu_fullonly_single_message", "overrides": {"dataset": {"dirichlet_alpha": 10.0}, "training": {"distillation": "none", "loss_depths": "full_only"}, "federated": {"scheme": "single_message"}}},
+    {"name": "esqfl_lr0.05", "overrides": {"dataset": {"dirichlet_alpha": 10.0}, "training": {"lr": 0.05}}},
+    {"name": "esqfl_rounds300", "overrides": {"dataset": {"dirichlet_alpha": 10.0}, "training": {"rounds": 300}}},
+    {"name": "cu_fullonly_rounds300", "overrides": {"dataset": {"dirichlet_alpha": 10.0}, "training": {"distillation": "none", "loss_depths": "full_only", "rounds": 300}, "federated": {"scheme": "single_message"}}},
+    {"name": "vanilla_qfl_rounds300", "overrides": {"dataset": {"dirichlet_alpha": 10.0}, "model": {"architecture": "rotation_cnot"}, "training": {"distillation": "none", "loss_depths": "full_only", "rounds": 300}, "federated": {"scheme": "single_message"}}}
+  ]
+}

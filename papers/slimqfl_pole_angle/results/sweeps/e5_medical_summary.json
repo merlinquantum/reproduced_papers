@@ -1,0 +1,468 @@
+{
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 60,
+  "metric": "last10_mean_test_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "channel.noise_power_db": -40.0,
+        "config": "configs/e5_slimqfl_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_slimqfl_original channel.noise_power_db=-40.0",
+      "last10_test_mean": 0.9999,
+      "last10_test_std": 9.128709291751764e-05,
+      "metric_mean": 0.9999,
+      "metric_std": 9.128709291751764e-05,
+      "metric_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9999,
+      "test_std": 9.128709291751764e-05,
+      "test_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -30.0,
+        "config": "configs/e5_slimqfl_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_slimqfl_original channel.noise_power_db=-30.0",
+      "last10_test_mean": 0.9999,
+      "last10_test_std": 9.128709291751764e-05,
+      "metric_mean": 0.9999,
+      "metric_std": 9.128709291751764e-05,
+      "metric_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9999,
+      "test_std": 9.128709291751764e-05,
+      "test_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "config": "configs/e5_slimqfl_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_slimqfl_original channel.noise_power_db=-20.0",
+      "last10_test_mean": 0.9999,
+      "last10_test_std": 9.128709291751764e-05,
+      "metric_mean": 0.9999,
+      "metric_std": 9.128709291751764e-05,
+      "metric_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9999,
+      "test_std": 9.128709291751764e-05,
+      "test_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -40.0,
+        "config": "configs/e5_slimqfl_pole_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_slimqfl_pole_original channel.noise_power_db=-40.0",
+      "last10_test_mean": 0.9128533333333333,
+      "last10_test_std": 0.0852767727591882,
+      "metric_mean": 0.9128533333333333,
+      "metric_std": 0.0852767727591882,
+      "metric_values": [
+        0.99,
+        0.8123333333333334,
+        0.9932333333333334,
+        0.9340833333333333,
+        0.8346166666666667
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9129666666666665,
+      "test_std": 0.0851958853988201,
+      "test_values": [
+        0.99,
+        0.8126666666666666,
+        0.9933333333333333,
+        0.9341666666666667,
+        0.8346666666666667
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -30.0,
+        "config": "configs/e5_slimqfl_pole_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_slimqfl_pole_original channel.noise_power_db=-30.0",
+      "last10_test_mean": 0.91286,
+      "last10_test_std": 0.08528173781974402,
+      "metric_mean": 0.91286,
+      "metric_std": 0.08528173781974402,
+      "metric_values": [
+        0.99,
+        0.8123333333333334,
+        0.9932500000000001,
+        0.9340999999999999,
+        0.8346166666666667
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9129666666666665,
+      "test_std": 0.0851958853988201,
+      "test_values": [
+        0.99,
+        0.8126666666666666,
+        0.9933333333333333,
+        0.9341666666666667,
+        0.8346666666666667
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "config": "configs/e5_slimqfl_pole_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_slimqfl_pole_original channel.noise_power_db=-20.0",
+      "last10_test_mean": 0.9128533333333333,
+      "last10_test_std": 0.08526684698312964,
+      "metric_mean": 0.9128533333333333,
+      "metric_std": 0.08526684698312964,
+      "metric_values": [
+        0.99,
+        0.8123666666666667,
+        0.9932166666666667,
+        0.9340833333333333,
+        0.8346
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9129999999999999,
+      "test_std": 0.08515761530505915,
+      "test_values": [
+        0.99,
+        0.8126666666666666,
+        0.9933333333333333,
+        0.9341666666666667,
+        0.8348333333333333
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -40.0,
+        "config": "configs/e5_vanilla_qfl_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_vanilla_qfl_original channel.noise_power_db=-40.0",
+      "last10_test_mean": 0.9999100000000001,
+      "last10_test_std": 8.465616732799263e-05,
+      "metric_mean": 0.9999100000000001,
+      "metric_std": 8.465616732799263e-05,
+      "metric_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998833333333333,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9999333333333332,
+      "test_std": 9.128709291751763e-05,
+      "test_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -30.0,
+        "config": "configs/e5_vanilla_qfl_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_vanilla_qfl_original channel.noise_power_db=-30.0",
+      "last10_test_mean": 0.9999233333333333,
+      "last10_test_std": 8.465616732800137e-05,
+      "metric_mean": 0.9999233333333333,
+      "metric_std": 8.465616732800137e-05,
+      "metric_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9999500000000001,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9999333333333332,
+      "test_std": 9.128709291751763e-05,
+      "test_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "config": "configs/e5_vanilla_qfl_original.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_vanilla_qfl_original channel.noise_power_db=-20.0",
+      "last10_test_mean": 0.9999,
+      "last10_test_std": 9.128709291751764e-05,
+      "metric_mean": 0.9999,
+      "metric_std": 9.128709291751764e-05,
+      "metric_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.9999,
+      "test_std": 9.128709291751764e-05,
+      "test_values": [
+        1.0,
+        0.9998333333333334,
+        0.9998333333333334,
+        0.9998333333333334,
+        1.0
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -40.0,
+        "config": "configs/e5_classical_fl_classical.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_classical_fl_classical channel.noise_power_db=-40.0",
+      "last10_test_mean": 1.0,
+      "last10_test_std": 0.0,
+      "metric_mean": 1.0,
+      "metric_std": 0.0,
+      "metric_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 1.0,
+      "test_std": 0.0,
+      "test_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -30.0,
+        "config": "configs/e5_classical_fl_classical.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_classical_fl_classical channel.noise_power_db=-30.0",
+      "last10_test_mean": 1.0,
+      "last10_test_std": 0.0,
+      "metric_mean": 1.0,
+      "metric_std": 0.0,
+      "metric_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 1.0,
+      "test_std": 0.0,
+      "test_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "config": "configs/e5_classical_fl_classical.json"
+      },
+      "expected_runs": 5,
+      "label": "e5_classical_fl_classical channel.noise_power_db=-20.0",
+      "last10_test_mean": 1.0,
+      "last10_test_std": 0.0,
+      "metric_mean": 1.0,
+      "metric_std": 0.0,
+      "metric_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 1.0,
+      "test_std": 0.0,
+      "test_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "selection": {
+    "kind": "none",
+    "note": "report-only sweep; no selection rule",
+    "selected_candidate": null,
+    "selected_label": null
+  },
+  "split": "test (full test set of the selected classes)",
+  "successful_runs": 60,
+  "sweep_id": "e5_medical",
+  "tie_tolerance": 0.0,
+  "verdict": "COMPLETE SWEEP"
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Paper setting for Sec. 5.4 rule (b), label 1 when r_z >= 0.5 or -0.5 <= r_z < 0 (Fig. 9b, 10c/d): L = 3 reaches 0.99 in the paper, L = 2 stays near chance. 1000 train / 500 test, 1000 epochs.",
+  "dataset": {
+    "task": "bloch_upper_middle_lower"
+  },
+  "model": {
+    "layers": 3
+  },
+  "training": {
+    "epochs": 1000
+  }
+}

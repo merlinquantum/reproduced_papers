@@ -1,0 +1,25 @@
+{
+  "description": "KQRC-RM and QGP multi-output smart-meter forecasting reproduction (arXiv:2605.24252)",
+  "arguments": [
+    {
+      "flags": [
+        "--experiment"
+      ],
+      "help": "Experiment to run (overrides experiment.name)",
+      "type": "str",
+      "choices": [
+        "kqrc_benchmark",
+        "kqrc_scaling",
+        "pkqrc_scaling",
+        "qgp_groups",
+        "qgp_utility",
+        "kernel_diagnostics"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "experiment.name"
+      }
+    }
+  ]
+}

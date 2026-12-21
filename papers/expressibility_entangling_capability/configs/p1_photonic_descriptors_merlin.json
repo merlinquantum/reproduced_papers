@@ -1,0 +1,62 @@
+{
+  "description": "Phase 04 MerLin adaptation (photonic native): expressibility on the Fock state and mode entangling capability of interferometer templates versus mesh depth, with Fock-Haar and linear-optics-Haar references. 5000 pairs, 5 seeds, 75 bins, as in the paper.",
+  "experiment_name": "p1_photonic_descriptors_merlin",
+  "backend": "merlin_photonic",
+  "photonic": {
+    "templates": [
+      "phase",
+      "brick_mzi",
+      "brick_bsps",
+      "butterfly_mzi",
+      "lo_haar",
+      "fock_haar"
+    ],
+    "geometries": [
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "layers": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16
+    ]
+  },
+  "descriptors": {
+    "n_sample_pairs": [
+      5000
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_bins": 75,
+    "haar_reference": "bin_integral",
+    "frame_potential_moments": 4,
+    "parameter_range": [
+      0.0,
+      6.283185307179586
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "description": "E1 (Fig. 6) mini-MNIST; set --noise-db -40/-30/-20. Vanilla QFL with 2L angle passes (added control: same SGD steps per round as SlimQFL).",
+  "federated": {
+    "method": "vanilla_qfl_2l"
+  },
+  "model": {
+    "kind": "qsnn"
+  }
+}

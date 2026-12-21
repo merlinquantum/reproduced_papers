@@ -1,0 +1,4 @@
+{
+  "description": "Vanilla SQNN ablation (paper Fig. 6): same slimmable training and superposition-coded uplink, rotation+CNOT layers instead of CU gates.",
+  "model": {"architecture": "rotation_cnot"}
+}

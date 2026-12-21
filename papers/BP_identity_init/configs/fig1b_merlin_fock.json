@@ -1,0 +1,40 @@
+{
+  "description": "MerLin photonic adaptation of Fig. 1(b), FOCK detection (photon-number resolving): as fig1b_merlin.",
+  "experiment": {
+    "name": "merlin_gradient_variance"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "data": {
+    "dataset": "mnist",
+    "num_images": 700,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 200,
+  "repetitions": 3,
+  "photonic": {
+    "input": "mnist_amplitude",
+    "num_modes": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "num_blocks": 1,
+    "block_depth": 16,
+    "computation_space": "fock",
+    "preparation_theta": null,
+    "trial_chunk": 25
+  }
+}

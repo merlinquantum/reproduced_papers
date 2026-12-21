@@ -1,0 +1,39 @@
+{
+  "description": "Phase 4 MerLin ADAPTATION of the E5 QCS: 2 photons in 4 modes, L = 64, S = 1, N = 64, PNR detection. Reduced budget: 1 restart x 2 rounds x 40 epochs.",
+  "task": {
+    "name": "logspirals_mc2",
+    "num_samples_per_class": 3000
+  },
+  "model": {
+    "sensor": "merlin",
+    "num_qubits": null,
+    "num_modes": 4,
+    "input_state": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "sensing_modes": [
+      0,
+      2
+    ],
+    "computation_space": "fock",
+    "entangling_gates": false,
+    "entangling_preparation": false,
+    "entangler_trainable": false,
+    "num_layers": 64,
+    "num_shots": 1
+  },
+  "training": {
+    "num_models": 1,
+    "num_rounds": 2,
+    "epochs_per_round": 40,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 1
+  }
+}

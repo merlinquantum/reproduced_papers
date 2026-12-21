@@ -1,0 +1,31 @@
+{
+  "description": "E6 (Prop. 1): norm estimator sqrt(p (2 E f^2 - E[f]^2)) from K uniform samples, exact and with shot noise. Paper setting.",
+  "experiment": {
+    "name": "e6_norm_estimator"
+  },
+  "params": {
+    "e6_norm_estimator": {
+      "encoding": "ternary",
+      "observable": "Z0",
+      "n_list": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "n_models": 5,
+      "K_list": [
+        100,
+        1000,
+        10000,
+        100000
+      ],
+      "shots_list": [
+        0,
+        100,
+        1000
+      ],
+      "n_estimates": 20
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "candidates": [
+    {
+      "candidate": "a_0.03",
+      "expected_runs": 1,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": 3.746080942562912,
+          "mean": 3.746080942562912,
+          "min": 3.746080942562912,
+          "per_seed": [
+            3.746080942562912
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_target": {
+          "max": 0.1247210870780986,
+          "mean": 0.1247210870780986,
+          "min": 0.1247210870780986,
+          "per_seed": [
+            0.1247210870780986
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_training": {
+          "max": 0.1247210870780986,
+          "mean": 0.1247210870780986,
+          "min": 0.1247210870780986,
+          "per_seed": [
+            0.1247210870780986
+          ],
+          "std": NaN
+        },
+        "final.total_variation": {
+          "max": 0.9626891477820225,
+          "mean": 0.9626891477820225,
+          "min": 0.9626891477820225,
+          "per_seed": [
+            0.9626891477820225
+          ],
+          "std": NaN
+        },
+        "final.valid_rate": {
+          "max": 0.03731085221797709,
+          "mean": 0.03731085221797709,
+          "min": 0.03731085221797709,
+          "per_seed": [
+            0.03731085221797709
+          ],
+          "std": NaN
+        },
+        "total_measurements": {
+          "max": 111800000.0,
+          "mean": 111800000.0,
+          "min": 111800000.0,
+          "per_seed": [
+            111800000.0
+          ],
+          "std": NaN
+        }
+      },
+      "status": "COMPLETE",
+      "successful_runs": 1
+    },
+    {
+      "candidate": "a_0.1",
+      "expected_runs": 1,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": 3.493312655345793,
+          "mean": 3.493312655345793,
+          "min": 3.493312655345793,
+          "per_seed": [
+            3.493312655345793
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_target": {
+          "max": 0.11401186095660445,
+          "mean": 0.11401186095660445,
+          "min": 0.11401186095660445,
+          "per_seed": [
+            0.11401186095660445
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_training": {
+          "max": 0.11401186095660445,
+          "mean": 0.11401186095660445,
+          "min": 0.11401186095660445,
+          "per_seed": [
+            0.11401186095660445
+          ],
+          "std": NaN
+        },
+        "final.total_variation": {
+          "max": 0.9511923151792384,
+          "mean": 0.9511923151792384,
+          "min": 0.9511923151792384,
+          "per_seed": [
+            0.9511923151792384
+          ],
+          "std": NaN
+        },
+        "final.valid_rate": {
+          "max": 0.048807684820763045,
+          "mean": 0.048807684820763045,
+          "min": 0.048807684820763045,
+          "per_seed": [
+            0.048807684820763045
+          ],
+          "std": NaN
+        },
+        "total_measurements": {
+          "max": 111800000.0,
+          "mean": 111800000.0,
+          "min": 111800000.0,
+          "per_seed": [
+            111800000.0
+          ],
+          "std": NaN
+        }
+      },
+      "status": "COMPLETE",
+      "successful_runs": 1
+    },
+    {
+      "candidate": "a_0.3",
+      "expected_runs": 1,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": 3.1836441685593817,
+          "mean": 3.1836441685593817,
+          "min": 3.1836441685593817,
+          "per_seed": [
+            3.1836441685593817
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_target": {
+          "max": 0.09474547058732277,
+          "mean": 0.09474547058732277,
+          "min": 0.09474547058732277,
+          "per_seed": [
+            0.09474547058732277
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_training": {
+          "max": 0.09474547058732277,
+          "mean": 0.09474547058732277,
+          "min": 0.09474547058732277,
+          "per_seed": [
+            0.09474547058732277
+          ],
+          "std": NaN
+        },
+        "final.total_variation": {
+          "max": 0.9150417999936623,
+          "mean": 0.9150417999936623,
+          "min": 0.9150417999936623,
+          "per_seed": [
+            0.9150417999936623
+          ],
+          "std": NaN
+        },
+        "final.valid_rate": {
+          "max": 0.08495820000633779,
+          "mean": 0.08495820000633779,
+          "min": 0.08495820000633779,
+          "per_seed": [
+            0.08495820000633779
+          ],
+          "std": NaN
+        },
+        "total_measurements": {
+          "max": 111800000.0,
+          "mean": 111800000.0,
+          "min": 111800000.0,
+          "per_seed": [
+            111800000.0
+          ],
+          "std": NaN
+        }
+      },
+      "status": "COMPLETE",
+      "successful_runs": 1
+    }
+  ],
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "3e8edb40facc68c52d898baaa066b85c5d4278e3c9d7bc1c3e3370598b1cca0b"
+  },
+  "completed_runs": 3,
+  "coverage": "COMPLETE SWEEP",
+  "planned_runs": 3,
+  "purpose": "Phase 5 partial SPSA arm tuning: gain a grid, perturbation 0.1, 27950 steps (10% of the matched budget), N=2000, seed 5.",
+  "seeds": [
+    5
+  ],
+  "selected_candidates": [
+    "a_0.3"
+  ],
+  "selection_note": "",
+  "selection_rule": {
+    "direction": "minimize",
+    "metric": "final.mmd_to_target",
+    "relative_tie_tolerance": 0.05,
+    "select": true,
+    "split": "training"
+  },
+  "sweep_id": "p5_tune_c4_spsa"
+}

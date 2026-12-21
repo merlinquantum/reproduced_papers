@@ -1,0 +1,55 @@
+{
+  "aggregation": "mean over seeds 0-2",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 3,
+  "metric": "last10_mean_validation_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/a1_logistic_fl_classical.json",
+        "training.lr": 0.3
+      },
+      "expected_runs": 3,
+      "label": "a1_logistic_fl_classical training.lr=0.3",
+      "last10_test_mean": 0.8663539411434528,
+      "last10_test_std": 0.006689086842511214,
+      "metric_mean": 0.8719999999999999,
+      "metric_std": 0.012288205727444495,
+      "metric_values": [
+        0.867,
+        0.8859999999999999,
+        0.8629999999999999
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.8668911875551278,
+      "test_std": 0.007305735212825359,
+      "test_values": [
+        0.858792398364205,
+        0.8688958383449603,
+        0.8729853259562185
+      ]
+    }
+  ],
+  "selection": {
+    "kind": "none",
+    "note": "report-only sweep; no selection rule",
+    "selected_candidate": null,
+    "selected_label": null
+  },
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "successful_runs": 3,
+  "sweep_id": "tune_logistic_fl_lr03",
+  "tie_tolerance": 0.005,
+  "verdict": "COMPLETE SWEEP"
+}

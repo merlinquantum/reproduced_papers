@@ -1,0 +1,41 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Phase 4 MerLin adaptation of Table I (MNIST, n=3): m=l=12, MerLin FidelityKernel (inverse TBU mesh, FOCK space, threshold detectors, exact probabilities), 3 repetitions (reduced from 5 for compute: ~3 h per run, LOG.md Phase 4 amendment), paper training (50 epochs); test accuracy evaluated at the final epoch only. Then evaluation-only MerLin-native noise (Perceval NoiseModel) on each trained model. Compare with table1_mnist_original n=3.",
+  "experiment": {
+    "name": "table1_mnist_merlin",
+    "kind": "kernel_model",
+    "n_runs": 3
+  },
+  "model": {
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "kernel": "merlin_fidelity",
+    "n_photons": 3
+  },
+  "training": {
+    "block_size": 256
+  },
+  "evaluation": {
+    "every_n_epochs": 0,
+    "block_size": 256,
+    "tune_c": [0.01, 0.1, 1, 10, 100],
+    "merlin_noise_eval": [
+      {"name": "ideal"},
+      {"name": "indistinguishability_0p95", "indistinguishability": 0.95},
+      {"name": "indistinguishability_0p90", "indistinguishability": 0.9},
+      {"name": "indistinguishability_0p80", "indistinguishability": 0.8},
+      {"name": "transmittance_0p90", "transmittance": 0.9},
+      {"name": "transmittance_0p70", "transmittance": 0.7},
+      {"name": "transmittance_0p50", "transmittance": 0.5},
+      {"name": "phase_error_0p02", "phase_error": 0.02},
+      {"name": "phase_error_0p04", "phase_error": 0.04},
+      {"name": "phase_error_0p06", "phase_error": 0.06}
+    ]
+  }
+}

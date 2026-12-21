@@ -1,0 +1,48 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Fig. 3b (REDUCED: 2 repetitions instead of 5, user-approved scope): MNIST, n=3, 3<=m<=12, 1<=l<=12.",
+  "experiment": {
+    "name": "fig3b_modes_depth_mnist_reduced",
+    "kind": "kernel_model",
+    "n_runs": 2
+  },
+  "model": {
+    "kernel": "boson_indistinguishable",
+    "n_modes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "depth": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "n_photons": 3
+  },
+  "evaluation": {
+    "every_n_epochs": 0
+  }
+}

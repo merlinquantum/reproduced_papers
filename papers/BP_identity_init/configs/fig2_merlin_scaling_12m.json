@@ -1,0 +1,48 @@
+{
+  "description": "Phase 5 extension of the MerLin adaptation of Fig. 2 (not in the paper): the 8-mode photonic even/odd classifier protocol at 12 modes and 6 photons, M = 2 mirrored MZI blocks of 12 + 12 columns, UNBUNCHED readout, Adam lr 0.001, 600 updates, 8 trials, 3 repetitions; identity blocks vs zeros vs random.",
+  "experiment": {
+    "name": "merlin_training"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "zeros",
+      "structure": "mirrored",
+      "init": "zeros"
+    },
+    {
+      "name": "random",
+      "structure": "mirrored",
+      "init": "random"
+    }
+  ],
+  "data": {
+    "dataset": "mnist",
+    "num_images": 700,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 8,
+  "repetitions": 3,
+  "photonic": {
+    "input": "mnist_amplitude",
+    "num_modes": 12,
+    "num_blocks": 2,
+    "block_depth": 12,
+    "computation_space": "unbunched",
+    "preparation_theta": null,
+    "trial_chunk": 1
+  },
+  "training": {
+    "objective": "binary_cross_entropy",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 600,
+    "eval_every": 50,
+    "eval_input_chunk": 100
+  }
+}

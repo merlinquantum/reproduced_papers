@@ -1,0 +1,49 @@
+{
+  "description": "Smoke (not evidence): SBR-KRR with 4 units and 64 shots plus the moving-average control; triplet B, one window, one seed.",
+  "device": "cuda",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "kqrc_benchmark"
+  },
+  "params": {
+    "kqrc_benchmark": {
+      "triplets": [
+        "B"
+      ],
+      "models": [
+        "sbr_krr",
+        "moving_average"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0
+      ],
+      "warmup_hours": 0,
+      "sbr": {
+        "n_units": 4,
+        "gain_grid": [
+          1.0
+        ],
+        "coupling": "chain",
+        "shots": 64,
+        "readout_mode": "stacked"
+      },
+      "readout_grid": {
+        "window_lengths": [
+          1,
+          2
+        ],
+        "gamma_factors": [
+          1.0
+        ],
+        "lambdas": [
+          0.01
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "c4": {
+    "adam_lr": 0.1,
+    "cmaes_sigma0": 1.0,
+    "spsa_gain": 0.3
+  },
+  "p5_tune_rbm_bas_h27": {
+    "selected": "lr0.01_b0.9"
+  },
+  "p5_tune_rbm_bas_h30": {
+    "selected": "lr0.01_b0.9"
+  },
+  "p5_tune_rbm_mixture_h27": {
+    "selected": "lr0.01_b0.9"
+  },
+  "p5_tune_rbm_mixture_h34": {
+    "selected": "lr0.1_b0.9"
+  }
+}

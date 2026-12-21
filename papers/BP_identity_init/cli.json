@@ -1,0 +1,47 @@
+{
+  "description": "Identity-block initialization for barren plateaus (Grant et al. 2019) reproduction runner. The experiment is chosen by --config; the flags below override single values of that config.",
+  "arguments": [
+    {
+      "flags": ["--trials"],
+      "help": "Override the number of independent circuits (trials) per arm",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "trials"}
+    },
+    {
+      "flags": ["--repetitions"],
+      "help": "Override the number of independent repetitions of each trial batch",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "repetitions"}
+    },
+    {
+      "flags": ["--arms"],
+      "help": "Comma-separated arm names to run (default: every arm of the config). Used to spread the arms of one experiment over parallel jobs",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "arm_filter"}
+    },
+    {
+      "flags": ["--iterations"],
+      "help": "Override the number of Adam iterations (training experiments)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.iterations"}
+    },
+    {
+      "flags": ["--lr"],
+      "help": "Override the Adam learning rate (training experiments)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.lr"}
+    },
+    {
+      "flags": ["--eval-every"],
+      "help": "Override the evaluation cadence in iterations (training experiments)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.eval_every"}
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "sweep_id": "p5_e9_mixture_analytic",
+  "purpose": "Authorized third attempt (user, 2026-11-23) of the analytic baselines of p5_e9_mixture: independent-marginal and uniform have no training loop, so the validator is run without --require-training. Original attempts failed validation twice (see p5_e9_mixture/ledger.md).",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "independent_marginal",
+      "config": "configs/e9_gaussian_mixture_independent_marginal_classical.json",
+      "flags": [],
+      "require_training": false
+    },
+    {
+      "name": "uniform",
+      "config": "configs/e9_gaussian_mixture_uniform_classical.json",
+      "flags": [],
+      "require_training": false
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_validation",
+    "final.mmd_to_test",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation"
+  ],
+  "selection": {
+    "select": false
+  }
+}

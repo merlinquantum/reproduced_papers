@@ -1,0 +1,18 @@
+{
+  "description": "E10 ambiguity variant: random-circuit layers apply CX before the single-qubit gates (the layout of the first E10 run, outdir/run_20261210-175505). Substitute-data V4.",
+  "experiment": "renyi",
+  "variant": "e10_cx_first",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "data": {
+    "cache": true,
+    "renyi": {
+      "layer_order": "cx_first"
+    }
+  }
+}

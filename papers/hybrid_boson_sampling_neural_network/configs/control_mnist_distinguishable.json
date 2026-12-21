@@ -1,0 +1,36 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Fair baseline B4 (mnist): same circuit and training with fully distinguishable photons, K = Per(|M|^2), n=1..5.",
+  "experiment": {
+    "name": "control_mnist_distinguishable",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "model": {
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "kernel": "boson_distinguishable",
+    "n_photons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "evaluation": {
+    "tune_c": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100
+    ]
+  }
+}

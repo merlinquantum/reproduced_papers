@@ -1,0 +1,27 @@
+{
+  "description": "Reduced classical smoke run matching fig2_reduced: 60 images at 8x8, 8 trials, 20 iterations, 50 full-batch steps. Not a paper setting.",
+  "experiment": {
+    "name": "classical_baseline"
+  },
+  "circuit": {
+    "num_qubits": 6
+  },
+  "data": {
+    "dataset": "mnist",
+    "num_images": 60,
+    "subset_seed": 2019,
+    "batch_size": 32
+  },
+  "trials": 8,
+  "repetitions": 1,
+  "training": {
+    "optimizer": "adam",
+    "lr": 0.001,
+    "iterations": 20,
+    "eval_every": 10
+  },
+  "classical": {
+    "converged_steps": 50,
+    "converged_lr": 0.01
+  }
+}

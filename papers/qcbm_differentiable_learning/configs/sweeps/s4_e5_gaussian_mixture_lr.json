@@ -1,0 +1,53 @@
+{
+  "sweep_id": "s4_e5_gaussian_mixture_lr",
+  "purpose": "E5 (claim C7): Gaussian mixture, 10 qubits, depth 10, Adam, N=20000, 2000 steps; learning rate not stated in the paper, so a small grid is run and the rate is selected on validation MMD.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "lr_0.01",
+      "config": "configs/e5_gaussian_mixture_adam_n20000_original.json",
+      "flags": [
+        "--lr",
+        "0.01"
+      ]
+    },
+    {
+      "name": "lr_0.03",
+      "config": "configs/e5_gaussian_mixture_adam_n20000_original.json",
+      "flags": [
+        "--lr",
+        "0.03"
+      ]
+    },
+    {
+      "name": "lr_0.1",
+      "config": "configs/e5_gaussian_mixture_adam_n20000_original.json",
+      "flags": [
+        "--lr",
+        "0.1"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_validation",
+    "final.mmd_to_test",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation"
+  ],
+  "selection": {
+    "select": true,
+    "metric": "final.mmd_to_validation",
+    "direction": "minimize",
+    "split": "validation",
+    "relative_tie_tolerance": 0.05
+  }
+}

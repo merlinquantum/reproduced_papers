@@ -1,0 +1,7 @@
+{
+  "description": "E11 (Fig. 4c protocol in simulation): BQNN_hardware ansatz, input |1,0,0,0,0,1> (n = 2), SPSA a = 150, c = 0.4, 200 steps, threshold 0.9. For the n = 1 hardware run use --input-state hardware_n1 --n-photons 1.",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "quantum", "ansatz": "hardware", "n_photons": 2, "input_state": "hardware_n2", "bunching": false},
+  "training": {"optimizer": "spsa", "epochs": 200, "threshold": 0.9, "spsa_a": 150.0, "spsa_c": 0.4}
+}

@@ -1,0 +1,20 @@
+{
+  "sweep_id": "e3_main",
+  "purpose": "E3 (Fig. 7, C3): accuracy vs Dirichlet alpha for Proposed, Quantum FL, Classical SlimFL w4 and Standalone at 20 dB; literal channel (primary) and normalized u' = 2 (secondary; Standalone has no channel); frozen tuned settings.",
+  "metric": "final_test_accuracy",
+  "direction": "maximize",
+  "split": "test (MNIST test split, classes 0-3, 4157 images)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean and sample std over seeds 0-4 (paired across methods)",
+  "tie_tolerance": 0.0,
+  "selection": {"kind": "none"},
+  "groups": [
+    {"config": "configs/e3_proposed_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "literal"}, "grid": {"dataset.dirichlet_alpha": [0.1, 0.5, 1.0, 10.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e3_quantum_fl_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "literal"}, "grid": {"dataset.dirichlet_alpha": [0.1, 0.5, 1.0, 10.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e3_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "channel.threshold_mode": "literal"}, "grid": {"dataset.dirichlet_alpha": [0.1, 0.5, 1.0, 10.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e3_standalone_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0}, "grid": {"dataset.dirichlet_alpha": [0.1, 0.5, 1.0, 10.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e3_proposed_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "normalized", "channel.normalized_rate": 2.0}, "grid": {"dataset.dirichlet_alpha": [0.1, 0.5, 1.0, 10.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e3_quantum_fl_original.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "model.beta": 5.0, "channel.threshold_mode": "normalized", "channel.normalized_rate": 2.0}, "grid": {"dataset.dirichlet_alpha": [0.1, 0.5, 1.0, 10.0]}, "seeds": [0, 1, 2, 3, 4]},
+    {"config": "configs/e3_classical_slimfl_classical.json", "overrides": {"training.lr": 0.01, "training.local_epochs": 5, "channel.threshold_mode": "normalized", "channel.normalized_rate": 2.0}, "grid": {"dataset.dirichlet_alpha": [0.1, 0.5, 1.0, 10.0]}, "seeds": [0, 1, 2, 3, 4]}
+  ]
+}

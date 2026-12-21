@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each run dir of s3_e3_bas_cmaes> --sweep-dir outdir/sweeps/s3_e3_bas_cmaes/ --require-evaluation --require-training
+Logging validation passed: 15 run(s), 1 sweep(s).

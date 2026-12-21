@@ -1,0 +1,38 @@
+{
+  "sweep_id": "s0_kernel_normalization_check",
+  "purpose": "E2 exact-gradient Adam (N=infinity) with kernel normalization 'sum' vs literal Eq. 1 'mean'; tests that the choice only rescales the loss (Adam is scale invariant).",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "candidates": [
+    {
+      "name": "adam_exact_sum",
+      "config": "configs/e2_bas_adam_exact_original.json",
+      "flags": [
+        "--kernel-normalization",
+        "sum"
+      ]
+    },
+    {
+      "name": "adam_exact_mean",
+      "config": "configs/e2_bas_adam_exact_original.json",
+      "flags": [
+        "--kernel-normalization",
+        "mean"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate"
+  ],
+  "selection": {
+    "select": false
+  }
+}

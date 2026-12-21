@@ -1,0 +1,17 @@
+{
+  "description": "Reduced E10: 4 training states per phase, 300 shots, 3 test sets of 200 (smoke only).",
+  "experiment": "renyi",
+  "variant": "e10_reduced",
+  "seeds": [
+    0
+  ],
+  "data": {
+    "renyi": {
+      "n_train_per_phase": 4,
+      "tomography_shots": 300,
+      "mem_shots": 5000,
+      "n_test_sets": 3,
+      "n_test_per_phase": 100
+    }
+  }
+}

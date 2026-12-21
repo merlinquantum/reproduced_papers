@@ -1,0 +1,222 @@
+{
+ "checkpoints": {
+  "S1_A1_seed0": {
+   "run_dir": "outdir/sweeps/e1_main_20261105-121437/A1_qcbm/seed0/run_20261105-123813",
+   "model_state.pt_sha256": "8c244e05f606e383c78c88bc60347aa2ad3d5ad14eef5a4b0124ef9b5d11b790",
+   "prior.npy_sha256": "b8c20bdd76d72e0719c8bc87ac31cdfa867238811eecebda94dd81bee62f2a07"
+  },
+  "S1_A2_seed0": {
+   "run_dir": "outdir/sweeps/e1_main_20261105-121437/A2_empirical/seed0/run_20261105-144936",
+   "model_state.pt_sha256": "2118a5ec9d2abb713633755c0e5eac65065d832c14f6a6e13a6a6a58a3a8c30d",
+   "prior.npy_sha256": "fa3aad2057e5f8b2305364fbfd66be38256fba60e96feb1a85f170476a80faa1"
+  },
+  "S3_A3_seed0": {
+   "run_dir": "outdir/sweeps/e1_fair_gmm_20261112-130101/A3_gmm/seed0/run_20261112-130104",
+   "model_state.pt_sha256": "64463b232abbedfcf4720fe52dcd2e040e7a5499e9caa901f94e2273d1ed8268",
+   "prior.npy_sha256": "46d62c15132ac1ac563d2ab659a72a5658888fe71edb265179eb65da28769450"
+  },
+  "A1P_seed0": {
+   "run_dir": "outdir/sweeps/e1_merlin_20261110-155442/A1P_photonic/seed0/run_20261110-155447",
+   "model_state.pt_sha256": "a420e464eae3d3af9b90b0bd9aa55ed71417e5821dd2de5776c88324fead9886",
+   "prior.npy_sha256": "e105050659d64b20706e6ed0b80cb7423f0edc1d2af2a7dc24d1947f8eb92c5e"
+  }
+ },
+ "init": {
+  "data_grad_norm": 5535.56396484375,
+  "per_prior": {
+   "qcbm": {
+    "KL": 0.0023484400007873774,
+    "MMD": 0.06698890030384064,
+    "weighted_prior_grad_over_data_grad": 7.52681717131054e-06,
+    "cos_original_vs_permuted_rows": 0.15856190025806427,
+    "cos_prior_vs_data": -0.020139766857028008
+   },
+   "data_hist": {
+    "KL": 0.003858838463202119,
+    "MMD": 0.07606618106365204,
+    "weighted_prior_grad_over_data_grad": 7.252117484313203e-06,
+    "cos_original_vs_permuted_rows": 0.07009285688400269,
+    "cos_prior_vs_data": -0.0153585746884346
+   },
+   "gmm": {
+    "KL": 0.003964022733271122,
+    "MMD": 0.07775340229272842,
+    "weighted_prior_grad_over_data_grad": 7.348521648964379e-06,
+    "cos_original_vs_permuted_rows": 0.09238294512033463,
+    "cos_prior_vs_data": -0.01831834577023983
+   },
+   "photonic": {
+    "KL": 0.0021113369148224592,
+    "MMD": 0.061354685574769974,
+    "weighted_prior_grad_over_data_grad": 7.565623491245788e-06,
+    "cos_original_vs_permuted_rows": 0.10449270904064178,
+    "cos_prior_vs_data": -0.025271622464060783
+   },
+   "uniform": {
+    "KL": 0.0,
+    "MMD": 3.97476060243207e-06,
+    "weighted_prior_grad_over_data_grad": 2.7438290999270976e-05,
+    "cos_original_vs_permuted_rows": 0.9263018369674683,
+    "cos_prior_vs_data": 0.04818807914853096
+   },
+   "spike": {
+    "KL": 0.03249122574925423,
+    "MMD": 0.7015606760978699,
+    "weighted_prior_grad_over_data_grad": 1.6435515135526657e-05,
+    "cos_original_vs_permuted_rows": 0.5079063177108765,
+    "cos_prior_vs_data": -0.014797634445130825
+   },
+   "qcbm_reversed": {
+    "KL": 0.002348453039303422,
+    "MMD": 0.06698907911777496,
+    "weighted_prior_grad_over_data_grad": 7.507407190132653e-06,
+    "cos_original_vs_permuted_rows": 0.12950310111045837,
+    "cos_prior_vs_data": -0.007520599290728569
+   }
+  },
+  "pairwise_cos": {
+   "qcbm|data_hist": 0.9149846434593201,
+   "qcbm|gmm": 0.9357259273529053,
+   "qcbm|photonic": 0.7641594409942627,
+   "qcbm|uniform": -0.08852582424879074,
+   "qcbm|spike": 0.14433933794498444,
+   "qcbm|qcbm_reversed": 0.8072187900543213,
+   "data_hist|gmm": 0.9858610033988953,
+   "data_hist|photonic": 0.8620821833610535,
+   "data_hist|uniform": -0.05469083413481712,
+   "data_hist|spike": 0.13554847240447998,
+   "data_hist|qcbm_reversed": 0.8903802633285522,
+   "gmm|photonic": 0.8586916327476501,
+   "gmm|uniform": -0.0744209811091423,
+   "gmm|spike": 0.17262952029705048,
+   "gmm|qcbm_reversed": 0.8687919974327087,
+   "photonic|uniform": -0.07456731796264648,
+   "photonic|spike": 0.250371515750885,
+   "photonic|qcbm_reversed": 0.7114149928092957,
+   "uniform|spike": -0.05318369343876839,
+   "uniform|qcbm_reversed": -0.06438406556844711,
+   "spike|qcbm_reversed": -0.02925611473619938
+  }
+ },
+ "checkpoint_A1": {
+  "data_grad_norm": 91532.3359375,
+  "per_prior": {
+   "qcbm": {
+    "KL": 0.0023929900489747524,
+    "MMD": 0.06763509660959244,
+    "weighted_prior_grad_over_data_grad": 0.004693455062806606,
+    "cos_original_vs_permuted_rows": -0.028681427240371704,
+    "cos_prior_vs_data": 0.0866621658205986
+   },
+   "data_hist": {
+    "KL": 0.003913328982889652,
+    "MMD": 0.07676834613084793,
+    "weighted_prior_grad_over_data_grad": 0.004765372257679701,
+    "cos_original_vs_permuted_rows": -0.06884532421827316,
+    "cos_prior_vs_data": 0.07092293351888657
+   },
+   "gmm": {
+    "KL": 0.0040211910381913185,
+    "MMD": 0.07847201079130173,
+    "weighted_prior_grad_over_data_grad": 0.004796925932168961,
+    "cos_original_vs_permuted_rows": -0.04546918720006943,
+    "cos_prior_vs_data": 0.032204579561948776
+   },
+   "photonic": {
+    "KL": 0.00215655704960227,
+    "MMD": 0.06207633018493652,
+    "weighted_prior_grad_over_data_grad": 0.004719296004623175,
+    "cos_original_vs_permuted_rows": -0.1771760731935501,
+    "cos_prior_vs_data": 0.06908942759037018
+   },
+   "uniform": {
+    "KL": 7.970898877829313e-06,
+    "MMD": 0.004000574816018343,
+    "weighted_prior_grad_over_data_grad": 0.004640872124582529,
+    "cos_original_vs_permuted_rows": 0.3751959204673767,
+    "cos_prior_vs_data": 0.3043847680091858
+   },
+   "spike": {
+    "KL": 0.032571688294410706,
+    "MMD": 0.701680600643158,
+    "weighted_prior_grad_over_data_grad": 0.0062634749338030815,
+    "cos_original_vs_permuted_rows": -0.10661382973194122,
+    "cos_prior_vs_data": -0.04474650323390961
+   },
+   "qcbm_reversed": {
+    "KL": 0.0023877015337347984,
+    "MMD": 0.06755664944648743,
+    "weighted_prior_grad_over_data_grad": 0.004759631119668484,
+    "cos_original_vs_permuted_rows": -0.0005501921405084431,
+    "cos_prior_vs_data": 0.08985169976949692
+   }
+  },
+  "pairwise_cos": {
+   "qcbm|data_hist": 0.9548391699790955,
+   "qcbm|gmm": 0.9545145034790039,
+   "qcbm|photonic": 0.9060680866241455,
+   "qcbm|uniform": 0.21435461938381195,
+   "qcbm|spike": 0.13482648134231567,
+   "qcbm|qcbm_reversed": 0.9158433675765991,
+   "data_hist|gmm": 0.9891252517700195,
+   "data_hist|photonic": 0.9424100518226624,
+   "data_hist|uniform": 0.17006941139698029,
+   "data_hist|spike": 0.13753600418567657,
+   "data_hist|qcbm_reversed": 0.9504408240318298,
+   "gmm|photonic": 0.9472627639770508,
+   "gmm|uniform": 0.15492205321788788,
+   "gmm|spike": 0.16248486936092377,
+   "gmm|qcbm_reversed": 0.9397587180137634,
+   "photonic|uniform": 0.17654390633106232,
+   "photonic|spike": 0.15471959114074707,
+   "photonic|qcbm_reversed": 0.8921763300895691,
+   "uniform|spike": 0.08471189439296722,
+   "uniform|qcbm_reversed": 0.12872113287448883,
+   "spike|qcbm_reversed": 0.03796617314219475
+  }
+ },
+ "one_adam_step": {
+  "no_prior_step_norm": 0.21115733683109283,
+  "per_prior": {
+   "qcbm": {
+    "param_change_vs_no_prior": 0.0007727201445959508,
+    "val_prediction_rms_diff": 5.326688210516295e-07
+   },
+   "data_hist": {
+    "param_change_vs_no_prior": 0.0007721432484686375,
+    "val_prediction_rms_diff": 5.385988970374456e-07
+   },
+   "gmm": {
+    "param_change_vs_no_prior": 0.0007927844999358058,
+    "val_prediction_rms_diff": 5.385140866565052e-07
+   },
+   "photonic": {
+    "param_change_vs_no_prior": 0.0007177679217420518,
+    "val_prediction_rms_diff": 5.235600042396982e-07
+   },
+   "uniform": {
+    "param_change_vs_no_prior": 0.0010359055595472455,
+    "val_prediction_rms_diff": 1.1390583267711918e-06
+   },
+   "spike": {
+    "param_change_vs_no_prior": 0.0009529312374070287,
+    "val_prediction_rms_diff": 7.753912996122381e-07
+   },
+   "qcbm_reversed": {
+    "param_change_vs_no_prior": 0.0007725870236754417,
+    "val_prediction_rms_diff": 5.879988407286874e-07
+   }
+  }
+ },
+ "data_order": {
+  "historical_first_batch_equals_no_prior_arm": false,
+  "fixed_first_batch_equals_no_prior_arm": true
+ },
+ "prior_builders_global_rng_unchanged": {
+  "qcbm": true,
+  "gmm": true,
+  "photonic": true,
+  "empirical": true,
+  "uniform": true
+ }
+}

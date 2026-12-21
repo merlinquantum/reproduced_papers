@@ -1,0 +1,77 @@
+{
+  "sweep_dir": "papers/cost_function_barren_plateaus/outdir/sweeps/p3_photonic_depth_merlin_20261210-100528",
+  "runs_completed": 54,
+  "runs_expected": 54,
+  "not_completed": [],
+  "n_photons": 6,
+  "trapped_per_depth": {
+    "2": 4,
+    "4": 6,
+    "6": 1,
+    "8": 1,
+    "10": 1,
+    "12": 1
+  },
+  "primary": {
+    "threshold": 0.05,
+    "qualifying_depths": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "seeds_crossing_per_depth": {
+      "2": 5,
+      "4": 3,
+      "6": 8,
+      "8": 8,
+      "10": 8,
+      "12": 8
+    },
+    "log10_slope_per_column": 0.189031088904424,
+    "r_squared": 0.9144957730165081,
+    "growth_factor_per_column": 1.5453650603017486,
+    "growth_factor_per_two_columns": 2.388153169601427,
+    "qubit_growth_per_layer": {
+      "E4 reproduction": 1.45,
+      "paper Fig. 6": 1.38
+    },
+    "spearman_rho": 0.7513512906146042,
+    "spearman_p_one_sided": 1.16017811347477e-08,
+    "crossing_seeds_pooled": 40,
+    "verdict": "trend reproduced"
+  },
+  "secondary": {
+    "threshold": 0.02,
+    "qualifying_depths": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "seeds_crossing_per_depth": {
+      "2": 5,
+      "4": 3,
+      "6": 8,
+      "8": 8,
+      "10": 8,
+      "12": 8
+    },
+    "log10_slope_per_column": 0.20722753853393838,
+    "r_squared": 0.8894348210772964,
+    "growth_factor_per_column": 1.6114897167495406,
+    "growth_factor_per_two_columns": 2.596899107189514,
+    "qubit_growth_per_layer": {
+      "E4 reproduction": 1.45,
+      "paper Fig. 6": 1.38
+    },
+    "spearman_rho": 0.7858983714227444,
+    "spearman_p_one_sided": 9.40504352577773e-10,
+    "crossing_seeds_pooled": 40,
+    "verdict": "trend reproduced"
+  }
+}

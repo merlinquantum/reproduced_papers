@@ -1,0 +1,49 @@
+{
+  "description": "Phase 4 MerLin ADAPTATION of E5/E6 (not the paper's model): photonic projected-kernel GP (PQGP; one mode per customer, 3 photons, FOCK amplitudes, NN beam-splitter ladder, re-uploading, trainable phases; two-mode reduced-state kernel) with the identical GP, recursive rollout and protocol; groups A, B, C; 5 windows; seeds 0-2.",
+  "device": "cpu",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00",
+      "2018-01-10 01:00:00",
+      "2018-01-12 01:00:00",
+      "2018-01-14 01:00:00",
+      "2018-01-16 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "qgp_groups"
+  },
+  "params": {
+    "qgp_groups": {
+      "groups": [
+        "A",
+        "B",
+        "C"
+      ],
+      "models": [
+        "pqgp_merlin"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "pqgp": {
+        "n_photons": 3,
+        "angle_scale": 3.141592653589793,
+        "iterations": 50,
+        "lr_grid": [
+          0.01,
+          0.05
+        ]
+      },
+      "classical_gp": {
+        "iterations": 300,
+        "lr": 0.05,
+        "restarts": 5,
+        "lmc_rank": 2
+      }
+    }
+  }
+}

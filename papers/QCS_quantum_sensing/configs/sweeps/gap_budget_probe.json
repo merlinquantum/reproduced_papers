@@ -1,0 +1,44 @@
+{
+  "sweep_id": "gap_budget_probe",
+  "purpose": "Gap diagnosis: test whether the E1 (Fig. 2, N = L = 64) and E5 (4-class Fig. 3, fixed entanglers) gaps to the paper shrink with more training per restart, all else fixed. Budget per restart rises from 2 x 40 = 80 epochs to 4 x 100 = 400 epochs (E1) or 2 x 100 = 200 epochs (E5). The number of restarts falls to 1 so that the probe stays within about 1 h of wall time.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "common_overrides": {
+    "training": {
+      "num_models": 1
+    },
+    "selection": {
+      "top_k": 1
+    }
+  },
+  "metric_declaration": "E1: bayes_error_val_selected; E5: test_error_val_selected. Each is the error of the validation-selected candidate of a single restart, so the comparison is with the per-restart candidates of the reduced sweeps. Mean and sample std over seeds 0,1,2.",
+  "selection": {
+    "rule": "none",
+    "reason": "diagnostic probe; the hypothesis is supported if the probe mean falls below the reduced-sweep mean by more than the sum of the seed stds."
+  },
+  "candidates": [
+    {
+      "name": "4class_qcs_ent_fixed_long",
+      "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+      "overrides": {
+        "training": {
+          "num_rounds": 2,
+          "epochs_per_round": 100
+        }
+      }
+    },
+    {
+      "name": "L64_S1_long",
+      "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+      "overrides": {
+        "training": {
+          "num_rounds": 4,
+          "epochs_per_round": 100
+        }
+      }
+    }
+  ]
+}

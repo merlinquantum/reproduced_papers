@@ -1,0 +1,41 @@
+{
+  "sweep_id": "tune_slimqfl",
+  "purpose": "Phase 5 learning-rate tuning for SlimQFL (QSNN) (Fair Baseline Plan, Phase 1): SGD lr in {0.003, 0.01, 0.03, 0.1}, ideal channel, seeds 0-2, selection on the validation split. Written 2026-12-07T23:21:42Z, before any Phase 5 run.",
+  "metric": "last10_mean_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {
+    "kind": "argbest",
+    "tie_break": [
+      {
+        "path": "training.lr",
+        "prefer": 0.01
+      },
+      {
+        "path": "training.lr",
+        "prefer": "min"
+      }
+    ]
+  },
+  "groups": [
+    {
+      "config": "configs/a1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "grid": {
+        "training.lr": [
+          0.003,
+          0.01,
+          0.03,
+          0.1
+        ]
+      }
+    }
+  ]
+}

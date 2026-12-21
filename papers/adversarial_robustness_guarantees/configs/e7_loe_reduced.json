@@ -1,0 +1,26 @@
+{
+  "description": "E7 smoke: n=4, depth 0-4, 2 circuits.",
+  "n_qubits": 4,
+  "data": {
+    "kind": "generated",
+    "description": "random hardware-efficient circuits"
+  },
+  "experiment": {
+    "name": "E7_loe_vs_depth",
+    "circuit_family": "hea",
+    "max_layers": 4,
+    "n_circuits": 2,
+    "circuit_chunk": 2,
+    "cuts": "all",
+    "operators": [
+      "W_univ",
+      "Z_U"
+    ]
+  },
+  "selection": {
+    "name": "none (fixed analytic check; no model selection)",
+    "direction": "minimize",
+    "split": "none",
+    "checkpoint": "none"
+  }
+}

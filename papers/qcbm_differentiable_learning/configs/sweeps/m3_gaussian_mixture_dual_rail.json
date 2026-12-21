@@ -1,0 +1,30 @@
+{
+  "sweep_id": "m3_gaussian_mixture_dual_rail",
+  "purpose": "Phase 4 adaptation of E5: MerLin dual-rail photonic Born machine (20 modes, 10 photons) on the Gaussian mixture, Adam lr 0.01, N=20000, 2000 steps.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "lr_0.01",
+      "config": "configs/m3_gaussian_mixture_dual_rail_merlin.json",
+      "flags": []
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_validation",
+    "final.mmd_to_test",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation"
+  ],
+  "selection": {
+    "select": false
+  }
+}

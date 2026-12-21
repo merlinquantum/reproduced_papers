@@ -1,0 +1,87 @@
+{
+  "sweep_id": "e9_adversary",
+  "purpose": "Fig. 2c: trained product-U3 adversaries vs random Haar-brickwork classifiers, adversary lr 0.05 (grid). n=6, 8 paper settings (depths 2-34 step 2, 20 circuits, 32000/10000 states); n=10, 12 RED-tier partial settings.",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "n12",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 12,
+        "data": {
+          "test_size": 2000
+        },
+        "experiment": {
+          "depths": [
+            2,
+            10,
+            18,
+            34
+          ],
+          "n_circuits": 10
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 12,
+        "scope": "partial: depths {2,10,18,34}, 10 circuits, test 2000"
+      }
+    },
+    {
+      "label": "n10",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 10,
+        "data": {
+          "test_size": 2000
+        },
+        "experiment": {
+          "depths": [
+            2,
+            6,
+            10,
+            18,
+            26,
+            34
+          ]
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 10,
+        "scope": "partial: depths {2,6,10,18,26,34}, test 2000"
+      }
+    },
+    {
+      "label": "n8",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 8
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 8,
+        "scope": "paper-accurate"
+      }
+    },
+    {
+      "label": "n6",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "scope": "paper-accurate"
+      }
+    }
+  ]
+}

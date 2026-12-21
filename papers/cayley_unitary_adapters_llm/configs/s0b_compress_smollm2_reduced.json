@@ -1,0 +1,43 @@
+{
+    "description": "S0b: substitute compressed SmolLM2 matched to the paper's degradation instead of its parameter count (user decision 2026-11-26). Truncated SVD of all 210 projections keeping a uniform share rho of each full rank, no healing, bf16; full WikiText-2 test word PPL of original and compressed model. rho is chosen by the sweep configs/sweeps/s0b_rank_fraction.json (closest compressed/original PPL ratio to 35.31/24.10 = 1.4651). Export is off here; the selected run's backbone/ is copied to data/cayley_unitary_adapters_llm/substitute-backbone-smollm2/.",
+    "experiment": {
+        "id": "s0b_compress_smollm2_degradation",
+        "kind": "compress_backbone",
+        "label": "S0b substitute compressed SmolLM2 (truncated SVD, degradation-matched)"
+    },
+    "backbone": {
+        "source": "hf",
+        "path": "cayley_unitary_adapters_llm/smollm2-135m",
+        "compressed_path": null,
+        "torch_dtype": "bfloat16"
+    },
+    "teacher": {
+        "kind": "none"
+    },
+    "adapter": {
+        "type": "none",
+        "sites": []
+    },
+    "compression": {
+        "target_total_params": null,
+        "rank_allocation": "uniform_rank_fraction",
+        "rank_fraction": 0.9,
+        "target_ppl_ratio": 1.4651452282157678,
+        "export_dirname": null
+    },
+    "_comment_target_ppl_ratio": "35.31 / 24.10 (paper Table 1 / ED Table 3 text values).",
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": null,
+        "batch_size": 1,
+        "max_length": null,
+        "before_training": true,
+        "emulation_variants": []
+    },
+    "outputs": {
+        "save_adapter": false
+    }
+}

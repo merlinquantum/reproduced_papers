@@ -1,0 +1,12 @@
+{
+  "description": "E1 (Fig. 2 and warm-up closed forms): gradient variances of the product-RX warm-up costs vs n against (1/8)(3/8)^(n-1) and 1/(8 n^2); Fig. 2 landscapes for n = 4 and 24 with 200 random points.",
+  "experiment": "warmup_variance",
+  "seed": 1,
+  "plot": true,
+  "warmup": {
+    "n_qubits": [2, 4, 6, 8, 10, 12, 16, 20, 24, 32, 40],
+    "samples": 200000,
+    "bootstrap": 1000,
+    "landscape": {"n_qubits": [4, 24], "grid_points": 101, "random_points": 200}
+  }
+}

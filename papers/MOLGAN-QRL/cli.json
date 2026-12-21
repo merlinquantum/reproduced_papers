@@ -1,0 +1,134 @@
+{
+  "description": "Run the MOLGAN-QRL / classical MolGAN molecular generation experiment",
+  "arguments": [
+    {
+      "flags": ["--framework"],
+      "help": "Reward network: molgan (classical RGCN) or molgan_qrl (hybrid VQC)",
+      "type": "str",
+      "choices": ["molgan", "molgan_qrl"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "framework"}
+    },
+    {
+      "flags": ["--mol-data"],
+      "help": "Sparse molecular dataset file name under the data root",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "mol_data"}
+    },
+    {
+      "flags": ["--data-subset"],
+      "help": "Fraction of the dataset splits to load (1.0 = full)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "data_subset"}
+    },
+    {
+      "flags": ["--z-dim"],
+      "help": "Dimension of the latent noise vector z",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "z_dim"}
+    },
+    {
+      "flags": ["-b", "--batch-size"],
+      "help": "Batch size",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "batch_size"}
+    },
+    {
+      "flags": ["-e", "--epochs"],
+      "help": "Number of training epochs",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "epochs"}
+    },
+    {
+      "flags": ["--g-lr"],
+      "help": "Generator (and reward network) learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "g_lr"}
+    },
+    {
+      "flags": ["--d-lr"],
+      "help": "Discriminator learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "d_lr"}
+    },
+    {
+      "flags": ["--lambda-wgan"],
+      "help": "RL/adversarial mixing coefficient lambda (paper: 0.5)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "lambda_wgan"}
+    },
+    {
+      "flags": ["--lambda-gp"],
+      "help": "WGAN-GP gradient penalty coefficient",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "lambda_gp"}
+    },
+    {
+      "flags": ["--n-critic"],
+      "help": "Discriminator updates per generator update",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "n_critic"}
+    },
+    {
+      "flags": ["--post-method"],
+      "help": "Generator output post-processing",
+      "type": "str",
+      "choices": ["softmax", "soft_gumbel", "hard_gumbel"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "post_method"}
+    },
+    {
+      "flags": ["--reward-metric"],
+      "help": "Comma-separated metrics whose normalized product forms the training reward",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "reward_metric"}
+    },
+    {
+      "flags": ["--vqc-trainable"],
+      "help": "molgan_qrl only: let gradients reach the VQC weights (paper description) instead of the released detached semantics",
+      "type": "bool",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "vqc_trainable"}
+    },
+    {
+      "flags": ["--reward-backend"],
+      "help": "molgan_qrl only: substrate of the quantum reward network (pennylane native VQC, the Phase 4 photonic merlin adaptation, or the Phase 5 classical_random control)",
+      "type": "str",
+      "choices": ["pennylane", "merlin", "classical_random"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "reward_backend"}
+    },
+    {
+      "flags": ["--warmup-epochs"],
+      "help": "Epochs before the RL reward starts mixing in (0 = off, as released)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "warmup_epochs"}
+    },
+    {
+      "flags": ["--ramp-epochs"],
+      "help": "Duration of the linear RL ramp (0 = off, as released)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "ramp_epochs"}
+    },
+    {
+      "flags": ["--n-eval-samples"],
+      "help": "Molecules to generate for the final evaluation (default: validation split size)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "n_eval_samples"}
+    }
+  ]
+}

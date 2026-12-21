@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "dtype": "float64",
+  "device": "cpu",
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  },
+  "data_root": "/home/qdmin/runs146/papers/adaptive_linear_optics_qml/data",
+  "description": "E7 (Lemma 2): Gurvits estimator error vs samples on n x n Haar blocks and row-repeated U_{s,t} (m=16, n in {4,6,8}); 3 Haar seeds, 10 repeats.",
+  "outdir": "outdir",
+  "experiment": "gurvits",
+  "instances": {
+    "grid": [
+      [
+        16,
+        8,
+        0
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "family": "full_prefix"
+  },
+  "identities": {
+    "tolerance": 1e-10
+  },
+  "gurvits": {
+    "m": 16,
+    "sizes": [
+      4,
+      6,
+      8
+    ],
+    "samples": [
+      100,
+      1000,
+      10000,
+      100000
+    ],
+    "repeats": 10
+  }
+}

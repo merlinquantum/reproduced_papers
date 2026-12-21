@@ -1,0 +1,69 @@
+{
+  "description": "Reduced E2 smoke run: fig1a_reduced with amplitude-encoded MNIST inputs from a 60-image subset. Not a paper setting.",
+  "experiment": {
+    "name": "gradient_variance"
+  },
+  "circuit": {
+    "num_qubits": [
+      2,
+      4,
+      6
+    ],
+    "num_blocks": 1,
+    "block_depth": 10,
+    "angle_scale": 0.5,
+    "block_order": "forward_then_adjoint"
+  },
+  "arms": [
+    {
+      "name": "identity_block",
+      "structure": "mirrored",
+      "init": "identity_block"
+    },
+    {
+      "name": "random",
+      "structure": "plain",
+      "init": "random"
+    }
+  ],
+  "input_state": {
+    "kind": "mnist_amplitude"
+  },
+  "observable": {
+    "kind": "zz",
+    "qubits": [
+      0,
+      1
+    ]
+  },
+  "trials": 50,
+  "repetitions": 2,
+  "reported_parameters": [
+    {
+      "name": "first_layer",
+      "layer": 0,
+      "qubit": 0
+    },
+    {
+      "name": "block_centre_before",
+      "layer": 9,
+      "qubit": 0
+    },
+    {
+      "name": "block_centre_after",
+      "layer": 10,
+      "qubit": 0
+    },
+    {
+      "name": "last_layer",
+      "layer": 19,
+      "qubit": 0
+    }
+  ],
+  "data": {
+    "dataset": "mnist",
+    "num_images": 60,
+    "subset_seed": 2019,
+    "batch_size": 32
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "sweep_id": "probe_fidelity2",
+  "purpose": "Exploratory single-seed probe 2 (seed 0): near-identity init N(0,0.1^2) with lr, lambda, teacher gradient, alpha 0.1 and 300 rounds. Not evidence; selects the grid of a declared 5-seed sweep.",
+  "seeds": [
+    0
+  ],
+  "workers": 5,
+  "selection": null,
+  "comparisons": [],
+  "candidates": [
+    {
+      "name": "n0.1_lr0.02_lam0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.02
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.05_lam0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.05
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.1_lam0.01",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.1
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.05_lam0.01_teachergrad",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.05,
+          "balance_lambda": 0.01,
+          "teacher_detached": false
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.2_lam0.01_teachergrad",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.2,
+          "balance_lambda": 0.01,
+          "teacher_detached": false
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.05_lam0.5_teachergrad",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.05,
+          "balance_lambda": 0.5,
+          "teacher_detached": false
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.2_lam0.5_teachergrad",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.2,
+          "balance_lambda": 0.5,
+          "teacher_detached": false
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.01_lam0.01_alpha0.1",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.2_lam0.01_alpha0.1",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.2
+        }
+      }
+    },
+    {
+      "name": "n0.1_lr0.01_lam0.01_rounds300",
+      "overrides": {
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        },
+        "model": {
+          "init": "normal",
+          "init_scale": 0.1
+        },
+        "training": {
+          "lr": 0.01,
+          "rounds": 300
+        }
+      }
+    }
+  ]
+}

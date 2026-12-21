@@ -1,0 +1,7 @@
+Independent S=1 Bayes read-out of the stored Fig. 3 QCS models (decision = argmax_c mean_{train,c} p(outcome)); count_bayes stored value in brackets
+binary_qcs_ent_trained_s0: 5.675 % [5.675]
+binary_qcs_ent_trained_s1: 7.385 % [7.385]
+binary_qcs_ent_trained_s2: 5.373 % [5.373]
+4class_qcs_ent_fixed_s0: 9.243 % [9.243]
+4class_qcs_ent_fixed_s1: 9.605 % [9.605]
+4class_qcs_ent_fixed_s2: 9.579 % [9.579]

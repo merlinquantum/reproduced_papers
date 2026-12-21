@@ -1,0 +1,117 @@
+{
+  "sweep_id": "e1_main",
+  "purpose": "E1 (Fig. 6): paper methods (SlimQFL, Vanilla QFL, SlimQFL-Pole, Classical FL MLP 16-3-4) and controls (Classical SlimFL, logistic regression) at sigma^2 -40/-30/-20 dB, u_whole 8, u_small 0.8, Algorithm-2 aggregation, paper hyperparameters (SGD lr 0.01). Report-only.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_pole_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_classical_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_classical_slimfl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_logistic_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    }
+  ]
+}

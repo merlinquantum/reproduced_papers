@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each COMPLETED run dir of p5_c4_final> --sweep-dir outdir/sweeps/p5_c4_final --require-evaluation --require-training
+Logging validation passed: 20 run(s), 1 sweep(s).

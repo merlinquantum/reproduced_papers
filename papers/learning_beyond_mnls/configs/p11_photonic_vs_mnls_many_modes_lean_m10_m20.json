@@ -1,0 +1,64 @@
+{
+  "description": "EXPLORATORY many-modes run, LEAN variant (Amendment 2026-12-08T18:20Z, user decision after the timing probe): 2 photons, Golomb encoding, m in [10, 20], M = 20, 3 repetitions, uniform init only, Adam lr 0.01, <= 5000 steps. The full protocol is kept in p11_photonic_vs_mnls_many_modes.json (reference, not run). Readout mean_n0 (single-photon interference, see the README, 'Superseded: single-photon readout'); superseded by the parity_n0 configs.",
+  "experiment": {
+    "name": "p11_photonic_vs_mnls"
+  },
+  "params": {
+    "p11_photonic_vs_mnls": {
+      "readout": "mean_n0",
+      "cases": [
+        {
+          "encoding": "golomb",
+          "n_photons": 2,
+          "n_modes": 10,
+          "M": 20
+        },
+        {
+          "encoding": "golomb",
+          "n_photons": 2,
+          "n_modes": 20,
+          "M": 20
+        }
+      ],
+      "repetitions": 3,
+      "target": "dense",
+      "inits": [
+        "uniform"
+      ],
+      "init_scale": 0.1,
+      "optimizer": "adam",
+      "lr": 0.01,
+      "max_steps": 5000,
+      "target_mse": 1e-08,
+      "checkpoint_every": 500,
+      "n_test": 10000,
+      "rf_D_factors": [
+        1,
+        4,
+        16
+      ],
+      "rf_draws": 5,
+      "ridge_grid": [
+        0.0,
+        1e-08,
+        1e-07,
+        1e-06,
+        1e-05,
+        0.0001,
+        0.001,
+        0.01,
+        0.1
+      ],
+      "rbf_gamma_grid": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "cv_folds": 5,
+      "n_point_sets": 1,
+      "grid_size": 8192,
+      "n_refine": 5
+    }
+  }
+}

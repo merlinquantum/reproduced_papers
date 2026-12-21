@@ -1,0 +1,9 @@
+{
+  "description": "E3 (Fig. 7) SlimQFL at sigma^2 = -20 dB (only value stated in Fig. 7), L in {2,5,10,20} via --local-iterations.",
+  "federated": {
+    "method": "slimqfl"
+  },
+  "channel": {
+    "noise_power_db": -20.0
+  }
+}

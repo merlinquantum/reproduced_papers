@@ -1,0 +1,66 @@
+{
+  "description": "Phase 2 smoke run: tiny E11 (VQC training, baselines B1-B4, evaluation) to exercise the full logging contract.",
+  "experiment": {
+    "name": "e11_vqc_vs_mnls"
+  },
+  "params": {
+    "e11_vqc_vs_mnls": {
+      "cases": [
+        {
+          "encoding": "ternary",
+          "n": 2,
+          "M": 4,
+          "depths": [
+            1
+          ]
+        },
+        {
+          "encoding": "pauli",
+          "n": 3,
+          "M": 3,
+          "depths": [
+            1
+          ]
+        }
+      ],
+      "repetitions": 1,
+      "target": "dense",
+      "observable": "Z0",
+      "inits": [
+        "small"
+      ],
+      "init_scale": 0.1,
+      "optimizers": [
+        "adam"
+      ],
+      "lr_grid": {
+        "adam": [
+          0.01,
+          0.05
+        ]
+      },
+      "max_steps": 200,
+      "target_mse": 1e-08,
+      "checkpoint_every": 50,
+      "n_test": 500,
+      "rf_D_factors": [
+        1,
+        4
+      ],
+      "rf_draws": 2,
+      "ridge_grid": [
+        0.0,
+        1e-06,
+        0.01
+      ],
+      "rbf_gamma_grid": [
+        1.0,
+        10.0
+      ],
+      "cv_folds": 2,
+      "n_point_sets": 2,
+      "grid_size": 256,
+      "n_refine": 2
+    }
+  }
+}

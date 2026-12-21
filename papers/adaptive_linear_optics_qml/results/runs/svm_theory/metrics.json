@@ -1,0 +1,1181 @@
+{
+  "elapsed_seconds": 80.11984070204198,
+  "experiment": "svm_theory",
+  "records": [
+    {
+      "k": 1,
+      "m": 5,
+      "n": 3,
+      "outcome_probabilities": [
+        0.09716652396802829,
+        0.27244727410840297,
+        0.30900170544401373,
+        0.5274630696965394,
+        0.2276929647295267,
+        0.3298186701970825,
+        0.19357757634813919,
+        0.27552653263030813,
+        0.2353319440380422,
+        0.277053243650873
+      ],
+      "seed": 0,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.25343,
+          "conditional": 0.2529756476220309,
+          "eq24_literal": 0.31002729460999817,
+          "literal_minus_conditional": 0.057051646987967275,
+          "outcome": [
+            0
+          ],
+          "sampled_minus_conditional": 0.00045435237796909167
+        },
+        {
+          "algorithm23_sampled": 0.5199,
+          "conditional": 0.5193039132263391,
+          "eq24_literal": 0.3982951567867299,
+          "literal_minus_conditional": -0.12100875643960918,
+          "outcome": [
+            1
+          ],
+          "sampled_minus_conditional": 0.0005960867736609643
+        },
+        {
+          "algorithm23_sampled": 0.45927,
+          "conditional": 0.4603669355097743,
+          "eq24_literal": 0.505080081661888,
+          "literal_minus_conditional": 0.04471314615211369,
+          "outcome": [
+            2
+          ],
+          "sampled_minus_conditional": -0.0010969355097742994
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.12100875643960918,
+      "t1_max_abs_sampled_gap": 0.0010969355097742994,
+      "t2_overlap": {
+        "diagonal_max": 1.0,
+        "diagonal_min": 0.9999999999999997,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.9452281499785071,
+        "min_eigenvalue_symmetric_part": 0.4693389283799787,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.5274630696965394,
+        "diagonal_min": 0.09716652396802827,
+        "max_asymmetry": 0.14283880120747655,
+        "max_eigenvalue_symmetric_part": 0.6878832156979566,
+        "min_eigenvalue_symmetric_part": 0.08244837742485715,
+        "relative_asymmetry": 0.2520448262769382
+      },
+      "t3_training_vs_prob_times_overlap": 1.1102230246251565e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.14283880120747655,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 1,
+      "m": 5,
+      "n": 3,
+      "outcome_probabilities": [
+        0.26242255811996135,
+        0.25672264129992795,
+        0.3371629825046965,
+        0.33503834543848604,
+        0.2675585189808978,
+        0.27268474092121825,
+        0.19566379605754392,
+        0.3153429650584406,
+        0.256567929932691,
+        0.2537073375101914
+      ],
+      "seed": 1,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.82064,
+          "conditional": 0.8196383604472969,
+          "eq24_literal": 0.5901527739718773,
+          "literal_minus_conditional": -0.2294855864754196,
+          "outcome": [
+            0
+          ],
+          "sampled_minus_conditional": 0.0010016395527031596
+        },
+        {
+          "algorithm23_sampled": 0.20511,
+          "conditional": 0.20326142737509423,
+          "eq24_literal": 0.5823827178195226,
+          "literal_minus_conditional": 0.3791212904444283,
+          "outcome": [
+            1
+          ],
+          "sampled_minus_conditional": 0.0018485726249057588
+        },
+        {
+          "algorithm23_sampled": 0.73035,
+          "conditional": 0.7294614399534466,
+          "eq24_literal": 0.619228855204549,
+          "literal_minus_conditional": -0.11023258474889763,
+          "outcome": [
+            2
+          ],
+          "sampled_minus_conditional": 0.000888560046553466
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.3791212904444283,
+      "t1_max_abs_sampled_gap": 0.0018485726249057588,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000004,
+        "diagonal_min": 0.9999999999999996,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.9125332023623915,
+        "min_eigenvalue_symmetric_part": 0.5092556617786522,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.3371629825046966,
+        "diagonal_min": 0.19566379605754383,
+        "max_asymmetry": 0.030319809979994637,
+        "max_eigenvalue_symmetric_part": 0.5356408461951915,
+        "min_eigenvalue_symmetric_part": 0.1432691115012066,
+        "relative_asymmetry": 0.08369903425722987
+      },
+      "t3_training_vs_prob_times_overlap": 1.6653345369377348e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.030319809979994637,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 1,
+      "m": 5,
+      "n": 3,
+      "outcome_probabilities": [
+        0.414552937218523,
+        0.19805485234780482,
+        0.24391797507809937,
+        0.2868764942248889,
+        0.4054671189654603,
+        0.2730793537771025,
+        0.43991935336547033,
+        0.28276933005193605,
+        0.2736219938327734,
+        0.15580005756421622
+      ],
+      "seed": 2,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.51351,
+          "conditional": 0.5133865966467911,
+          "eq24_literal": 0.5171258443434004,
+          "literal_minus_conditional": 0.0037392476966092714,
+          "outcome": [
+            0
+          ],
+          "sampled_minus_conditional": 0.00012340335320892848
+        },
+        {
+          "algorithm23_sampled": 0.47689,
+          "conditional": 0.4756907724930614,
+          "eq24_literal": 0.4080142967418785,
+          "literal_minus_conditional": -0.06767647575118291,
+          "outcome": [
+            1
+          ],
+          "sampled_minus_conditional": 0.0011992275069385716
+        },
+        {
+          "algorithm23_sampled": 0.07846,
+          "conditional": 0.07831755984078852,
+          "eq24_literal": 0.32912828035244346,
+          "literal_minus_conditional": 0.2508107205116549,
+          "outcome": [
+            2
+          ],
+          "sampled_minus_conditional": 0.0001424401592114849
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.2508107205116549,
+      "t1_max_abs_sampled_gap": 0.0011992275069385716,
+      "t2_overlap": {
+        "diagonal_max": 1.0,
+        "diagonal_min": 0.9999999999999997,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 2.0949562543610707,
+        "min_eigenvalue_symmetric_part": 0.5392818128038321,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.4399193533654703,
+        "diagonal_min": 0.1558000575642161,
+        "max_asymmetry": 0.0728595679513294,
+        "max_eigenvalue_symmetric_part": 0.6817006390181796,
+        "min_eigenvalue_symmetric_part": 0.11127661125163194,
+        "relative_asymmetry": 0.16216913664660362
+      },
+      "t3_training_vs_prob_times_overlap": 1.6653345369377348e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.0728595679513294,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 1,
+      "m": 5,
+      "n": 3,
+      "outcome_probabilities": [
+        0.21458603653116898,
+        0.2984903636902717,
+        0.24279244929194715,
+        0.20472110914273037,
+        0.3212528150537172,
+        0.3983820963559732,
+        0.18011092319004626,
+        0.3162174096031676,
+        0.24996305884397435,
+        0.23646676424878973
+      ],
+      "seed": 3,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.37248,
+          "conditional": 0.3713679778562587,
+          "eq24_literal": 0.4498809341950745,
+          "literal_minus_conditional": 0.07851295633881583,
+          "outcome": [
+            1
+          ],
+          "sampled_minus_conditional": 0.001112022143741287
+        },
+        {
+          "algorithm23_sampled": 0.51157,
+          "conditional": 0.5094757573302607,
+          "eq24_literal": 0.39860468108317293,
+          "literal_minus_conditional": -0.11087107624708781,
+          "outcome": [
+            0
+          ],
+          "sampled_minus_conditional": 0.0020942426697392325
+        },
+        {
+          "algorithm23_sampled": 0.09917,
+          "conditional": 0.09873485718853516,
+          "eq24_literal": 0.38463394745855506,
+          "literal_minus_conditional": 0.2858990902700199,
+          "outcome": [
+            2
+          ],
+          "sampled_minus_conditional": 0.00043514281146483924
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.2858990902700199,
+      "t1_max_abs_sampled_gap": 0.0020942426697392325,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000002,
+        "diagonal_min": 0.9999999999999996,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 2.181742601830562,
+        "min_eigenvalue_symmetric_part": 0.378949859081001,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.39838209635597316,
+        "diagonal_min": 0.18011092319004618,
+        "max_asymmetry": 0.07920716946044007,
+        "max_eigenvalue_symmetric_part": 0.593018467511511,
+        "min_eigenvalue_symmetric_part": 0.08102822971139574,
+        "relative_asymmetry": 0.17784750529974527
+      },
+      "t3_training_vs_prob_times_overlap": 3.885780586188048e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.07920716946044007,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 1,
+      "m": 5,
+      "n": 3,
+      "outcome_probabilities": [
+        0.2642384036951936,
+        0.16209224168123632,
+        0.29846383063661974,
+        0.2547245442663274,
+        0.5755791733317135,
+        0.26269481540836886,
+        0.21272599930594305,
+        0.5344657370472047,
+        0.3154127548040633,
+        0.23855565739607065
+      ],
+      "seed": 4,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.53739,
+          "conditional": 0.5369346438774415,
+          "eq24_literal": 0.4204193409382066,
+          "literal_minus_conditional": -0.1165153029392349,
+          "outcome": [
+            0
+          ],
+          "sampled_minus_conditional": 0.00045535612255853675
+        },
+        {
+          "algorithm23_sampled": 0.89785,
+          "conditional": 0.8979273215645267,
+          "eq24_literal": 0.4357965882664877,
+          "literal_minus_conditional": -0.462130733298039,
+          "outcome": [
+            1
+          ],
+          "sampled_minus_conditional": -7.732156452666672e-05
+        },
+        {
+          "algorithm23_sampled": 0.22003,
+          "conditional": 0.21979022912191765,
+          "eq24_literal": 0.4531186295283698,
+          "literal_minus_conditional": 0.23332840040645214,
+          "outcome": [
+            2
+          ],
+          "sampled_minus_conditional": 0.00023977087808235709
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.462130733298039,
+      "t1_max_abs_sampled_gap": 0.00045535612255853675,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000004,
+        "diagonal_min": 0.9999999999999997,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.9502178033566997,
+        "min_eigenvalue_symmetric_part": 0.525735270401661,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.5755791733317135,
+        "diagonal_min": 0.16209224168123626,
+        "max_asymmetry": 0.0728846822469428,
+        "max_eigenvalue_symmetric_part": 0.7016425332804958,
+        "min_eigenvalue_symmetric_part": 0.12589093826907694,
+        "relative_asymmetry": 0.18451568354911269
+      },
+      "t3_training_vs_prob_times_overlap": 2.220446049250313e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.0728846822469428,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 3,
+      "outcome_probabilities": [
+        0.23927191458410738,
+        0.16709123228493428,
+        0.17725864338484926,
+        0.2198257074026524,
+        0.14554090335545816,
+        0.1980977634472418,
+        0.3231590503179963,
+        0.264403581747509,
+        0.13239695032228066,
+        0.22350071765224633
+      ],
+      "seed": 0,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.54848,
+          "conditional": 0.5481633425001534,
+          "eq24_literal": 0.563167919956826,
+          "literal_minus_conditional": 0.015004577456672608,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": 0.000316657499846551
+        },
+        {
+          "algorithm23_sampled": 0.49548,
+          "conditional": 0.49306514821907294,
+          "eq24_literal": 0.5572565566077426,
+          "literal_minus_conditional": 0.06419140838866971,
+          "outcome": [
+            0,
+            1
+          ],
+          "sampled_minus_conditional": 0.002414851780927041
+        },
+        {
+          "algorithm23_sampled": 0.71173,
+          "conditional": 0.7129457944175501,
+          "eq24_literal": 0.5437517426773577,
+          "literal_minus_conditional": -0.16919405174019242,
+          "outcome": [
+            1,
+            0
+          ],
+          "sampled_minus_conditional": -0.0012157944175501534
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.16919405174019242,
+      "t1_max_abs_sampled_gap": 0.002414851780927041,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000002,
+        "diagonal_min": 0.9999999999999997,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 2.0873349815192435,
+        "min_eigenvalue_symmetric_part": 0.45196936544826494,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.3231590503179964,
+        "diagonal_min": 0.13239695032228058,
+        "max_asymmetry": 0.043291692420838114,
+        "max_eigenvalue_symmetric_part": 0.4591185726622072,
+        "min_eigenvalue_symmetric_part": 0.07550113261529487,
+        "relative_asymmetry": 0.1621219776122898
+      },
+      "t3_training_vs_prob_times_overlap": 2.7755575615628914e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.043291692420838114,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 3,
+      "outcome_probabilities": [
+        0.18373977733188876,
+        0.18442698401811045,
+        0.24383715535544911,
+        0.18911980626482294,
+        0.14483329398685146,
+        0.11922904988334487,
+        0.22905530128778062,
+        0.22137480200481152,
+        0.34159141590826464,
+        0.1701926779993847
+      ],
+      "seed": 1,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.87967,
+          "conditional": 0.8791993333668963,
+          "eq24_literal": 0.5532473318891308,
+          "literal_minus_conditional": -0.3259520014777655,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": 0.00047066663310368906
+        },
+        {
+          "algorithm23_sampled": 0.2493,
+          "conditional": 0.2485747679409095,
+          "eq24_literal": 0.6620865422229903,
+          "literal_minus_conditional": 0.41351177428208086,
+          "outcome": [
+            1,
+            0
+          ],
+          "sampled_minus_conditional": 0.0007252320590905026
+        },
+        {
+          "algorithm23_sampled": 0.55137,
+          "conditional": 0.5535853291831346,
+          "eq24_literal": 0.7525553894465178,
+          "literal_minus_conditional": 0.19897006026338315,
+          "outcome": [
+            0,
+            1
+          ],
+          "sampled_minus_conditional": -0.0022153291831346067
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.41351177428208086,
+      "t1_max_abs_sampled_gap": 0.0022153291831346067,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000004,
+        "diagonal_min": 0.9999999999999993,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 2.2205539813804056,
+        "min_eigenvalue_symmetric_part": 0.29579420688423036,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.34159141590826453,
+        "diagonal_min": 0.11922904988334487,
+        "max_asymmetry": 0.030394522349077607,
+        "max_eigenvalue_symmetric_part": 0.42014536983844797,
+        "min_eigenvalue_symmetric_part": 0.047740598510877565,
+        "relative_asymmetry": 0.13290271116030417
+      },
+      "t3_training_vs_prob_times_overlap": 2.7755575615628914e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.030394522349077607,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 3,
+      "outcome_probabilities": [
+        0.20858600085273787,
+        0.18306805043402233,
+        0.20034739032812138,
+        0.12767905444549482,
+        0.1796938787981092,
+        0.22138308376639038,
+        0.25576823029096823,
+        0.3425884227615868,
+        0.1941671846224876,
+        0.362368934279514
+      ],
+      "seed": 2,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.4989,
+          "conditional": 0.49771935402551326,
+          "eq24_literal": 0.4068204442792066,
+          "literal_minus_conditional": -0.09089890974630666,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": 0.0011806459744867492
+        },
+        {
+          "algorithm23_sampled": 0.30045,
+          "conditional": 0.2994146207722865,
+          "eq24_literal": 0.5012476465053616,
+          "literal_minus_conditional": 0.2018330257330751,
+          "outcome": [
+            0,
+            1
+          ],
+          "sampled_minus_conditional": 0.0010353792277135176
+        },
+        {
+          "algorithm23_sampled": 0.32803,
+          "conditional": 0.3283148393175176,
+          "eq24_literal": 0.4002640010843725,
+          "literal_minus_conditional": 0.0719491617668549,
+          "outcome": [
+            1,
+            0
+          ],
+          "sampled_minus_conditional": -0.0002848393175176045
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.2018330257330751,
+      "t1_max_abs_sampled_gap": 0.0011806459744867492,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000004,
+        "diagonal_min": 0.9999999999999996,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.88227075962578,
+        "min_eigenvalue_symmetric_part": 0.5241144488401763,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.3623689342795139,
+        "diagonal_min": 0.12767905444549477,
+        "max_asymmetry": 0.06086000237214223,
+        "max_eigenvalue_symmetric_part": 0.5055934540425364,
+        "min_eigenvalue_symmetric_part": 0.09932971428444952,
+        "relative_asymmetry": 0.17112518131689614
+      },
+      "t3_training_vs_prob_times_overlap": 1.3877787807814457e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.06086000237214223,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 3,
+      "outcome_probabilities": [
+        0.158514405575129,
+        0.1769943959533109,
+        0.24391547705368127,
+        0.15429360582685758,
+        0.1865428656896566,
+        0.1952042247784903,
+        0.255124472137829,
+        0.19538817881696036,
+        0.2199832264267281,
+        0.2662240781841623
+      ],
+      "seed": 3,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.36597,
+          "conditional": 0.366554351470548,
+          "eq24_literal": 0.23860251243358208,
+          "literal_minus_conditional": -0.12795183903696591,
+          "outcome": [
+            0,
+            1
+          ],
+          "sampled_minus_conditional": -0.0005843514705479724
+        },
+        {
+          "algorithm23_sampled": 0.72089,
+          "conditional": 0.7211085497526921,
+          "eq24_literal": 0.43741928576004824,
+          "literal_minus_conditional": -0.2836892639926439,
+          "outcome": [
+            2,
+            0
+          ],
+          "sampled_minus_conditional": -0.00021854975269208765
+        },
+        {
+          "algorithm23_sampled": 0.55599,
+          "conditional": 0.5548986471478844,
+          "eq24_literal": 0.3849470534529575,
+          "literal_minus_conditional": -0.1699515936949269,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": 0.0010913528521155902
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.2836892639926439,
+      "t1_max_abs_sampled_gap": 0.0010913528521155902,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000004,
+        "diagonal_min": 0.9999999999999998,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 2.040589355177847,
+        "min_eigenvalue_symmetric_part": 0.5057258081512701,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.2662240781841625,
+        "diagonal_min": 0.1542936058268575,
+        "max_asymmetry": 0.025179084778242954,
+        "max_eigenvalue_symmetric_part": 0.4082922163750089,
+        "min_eigenvalue_symmetric_part": 0.09512660118784569,
+        "relative_asymmetry": 0.09472784755568675
+      },
+      "t3_training_vs_prob_times_overlap": 1.6653345369377348e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.025179084778242954,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 3,
+      "outcome_probabilities": [
+        0.20536664156233458,
+        0.3471346149781681,
+        0.1569098701499887,
+        0.19819837427526488,
+        0.24979631513094844,
+        0.23314624837624717,
+        0.2148312425894712,
+        0.20374260940385922,
+        0.17160038824620372,
+        0.17238006661226607
+      ],
+      "seed": 4,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.10116,
+          "conditional": 0.10158669388804588,
+          "eq24_literal": 0.5570420306853474,
+          "literal_minus_conditional": 0.45545533679730155,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": -0.0004266938880458787
+        },
+        {
+          "algorithm23_sampled": 0.12817,
+          "conditional": 0.12683062874062218,
+          "eq24_literal": 0.5933626976280745,
+          "literal_minus_conditional": 0.4665320688874523,
+          "outcome": [
+            0,
+            2
+          ],
+          "sampled_minus_conditional": 0.0013393712593778306
+        },
+        {
+          "algorithm23_sampled": 0.86268,
+          "conditional": 0.8612932926127337,
+          "eq24_literal": 0.5409540362850388,
+          "literal_minus_conditional": -0.3203392563276949,
+          "outcome": [
+            1,
+            0
+          ],
+          "sampled_minus_conditional": 0.0013867073872663171
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.4665320688874523,
+      "t1_max_abs_sampled_gap": 0.0013867073872663171,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000002,
+        "diagonal_min": 0.9999999999999996,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 2.081124134017425,
+        "min_eigenvalue_symmetric_part": 0.368471687615759,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.3471346149781684,
+        "diagonal_min": 0.15690987014998864,
+        "max_asymmetry": 0.031669082850876926,
+        "max_eigenvalue_symmetric_part": 0.44679352390744254,
+        "min_eigenvalue_symmetric_part": 0.06429798313391094,
+        "relative_asymmetry": 0.11807761299403471
+      },
+      "t3_training_vs_prob_times_overlap": 2.7755575615628914e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.031669082850876926,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 4,
+      "outcome_probabilities": [
+        0.19695876157228936,
+        0.2060927018164676,
+        0.24804045177823805,
+        0.1934195384993685,
+        0.1489316471362638,
+        0.17731140152034572,
+        0.1556212400932018,
+        0.1496744248663134,
+        0.12905378447603616,
+        0.11222628478412426
+      ],
+      "seed": 0,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.41123,
+          "conditional": 0.41306464714613494,
+          "eq24_literal": 0.5264214819129244,
+          "literal_minus_conditional": 0.11335683476678943,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": -0.00183464714613496
+        },
+        {
+          "algorithm23_sampled": 0.5171,
+          "conditional": 0.5168898900890182,
+          "eq24_literal": 0.5350068756124325,
+          "literal_minus_conditional": 0.018116985523414342,
+          "outcome": [
+            0,
+            1
+          ],
+          "sampled_minus_conditional": 0.00021010991098180387
+        },
+        {
+          "algorithm23_sampled": 0.45718,
+          "conditional": 0.4564787341255951,
+          "eq24_literal": 0.3142028000846164,
+          "literal_minus_conditional": -0.1422759340409787,
+          "outcome": [
+            0,
+            2
+          ],
+          "sampled_minus_conditional": 0.0007012658744048883
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.1422759340409787,
+      "t1_max_abs_sampled_gap": 0.00183464714613496,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000007,
+        "diagonal_min": 1.0,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.5202166974495914,
+        "min_eigenvalue_symmetric_part": 0.6981622801817442,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.24804045177823802,
+        "diagonal_min": 0.11222628478412423,
+        "max_asymmetry": 0.016133252635648812,
+        "max_eigenvalue_symmetric_part": 0.27781248374453343,
+        "min_eigenvalue_symmetric_part": 0.09492988011579777,
+        "relative_asymmetry": 0.07592606040028367
+      },
+      "t3_training_vs_prob_times_overlap": 2.220446049250313e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.016133252635648812,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 4,
+      "outcome_probabilities": [
+        0.14473094378358572,
+        0.16950274856471664,
+        0.16070163729668452,
+        0.1613259396109745,
+        0.1477257241480617,
+        0.12185342547713071,
+        0.16719980292893483,
+        0.17149453050846158,
+        0.1046515303997714,
+        0.15130158005524066
+      ],
+      "seed": 1,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.44758,
+          "conditional": 0.44922905943672725,
+          "eq24_literal": 0.516095469013369,
+          "literal_minus_conditional": 0.06686640957664175,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": -0.0016490594367272737
+        },
+        {
+          "algorithm23_sampled": 0.8289,
+          "conditional": 0.8310703076320262,
+          "eq24_literal": 0.5987679221234448,
+          "literal_minus_conditional": -0.2323023855085814,
+          "outcome": [
+            0,
+            1
+          ],
+          "sampled_minus_conditional": -0.0021703076320261916
+        },
+        {
+          "algorithm23_sampled": 0.74119,
+          "conditional": 0.742095185392758,
+          "eq24_literal": 0.5360131284280729,
+          "literal_minus_conditional": -0.20608205696468507,
+          "outcome": [
+            1,
+            0
+          ],
+          "sampled_minus_conditional": -0.0009051853927579678
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.2323023855085814,
+      "t1_max_abs_sampled_gap": 0.0021703076320261916,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000007,
+        "diagonal_min": 0.9999999999999998,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.376256880918909,
+        "min_eigenvalue_symmetric_part": 0.8221023007686069,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.1714945305084617,
+        "diagonal_min": 0.10465153039977144,
+        "max_asymmetry": 0.0037430230314789478,
+        "max_eigenvalue_symmetric_part": 0.21448935830750004,
+        "min_eigenvalue_symmetric_part": 0.10331031001122899,
+        "relative_asymmetry": 0.024614192534808205
+      },
+      "t3_training_vs_prob_times_overlap": 1.3877787807814457e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.0037430230314789478,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 4,
+      "outcome_probabilities": [
+        0.19937825035547876,
+        0.1412774115305436,
+        0.14933024094317543,
+        0.13307996214244067,
+        0.18056169812066003,
+        0.13720094020233944,
+        0.22821430140809876,
+        0.2779635993905367,
+        0.1760056701878113,
+        0.2074565639037219
+      ],
+      "seed": 2,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.68069,
+          "conditional": 0.6836656724482515,
+          "eq24_literal": 0.46047584105254025,
+          "literal_minus_conditional": -0.22318983139571125,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": -0.0029756724482514763
+        },
+        {
+          "algorithm23_sampled": 0.4298,
+          "conditional": 0.4308327946852991,
+          "eq24_literal": 0.40742540580312525,
+          "literal_minus_conditional": -0.023407388882173863,
+          "outcome": [
+            1,
+            0
+          ],
+          "sampled_minus_conditional": -0.0010327946852990988
+        },
+        {
+          "algorithm23_sampled": 0.49774,
+          "conditional": 0.4980653025787712,
+          "eq24_literal": 0.44185886096624866,
+          "literal_minus_conditional": -0.05620644161252253,
+          "outcome": [
+            0,
+            1
+          ],
+          "sampled_minus_conditional": -0.0003253025787711694
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.22318983139571125,
+      "t1_max_abs_sampled_gap": 0.0029756724482514763,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000007,
+        "diagonal_min": 1.0,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.5542257208716455,
+        "min_eigenvalue_symmetric_part": 0.7136788720128436,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.2779635993905369,
+        "diagonal_min": 0.13307996214244075,
+        "max_asymmetry": 0.02251304526583965,
+        "max_eigenvalue_symmetric_part": 0.3243246141945735,
+        "min_eigenvalue_symmetric_part": 0.1152886458075584,
+        "relative_asymmetry": 0.07796795112844133
+      },
+      "t3_training_vs_prob_times_overlap": 1.3877787807814457e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.02251304526583965,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 4,
+      "outcome_probabilities": [
+        0.1498178883142804,
+        0.15123701361298006,
+        0.15697677095355284,
+        0.15097000207173797,
+        0.16230208797083306,
+        0.1572038646262275,
+        0.1750586855564718,
+        0.13183537831985429,
+        0.17764575044392406,
+        0.17761964228828575
+      ],
+      "seed": 3,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.49666,
+          "conditional": 0.49741409316454704,
+          "eq24_literal": 0.558849822446632,
+          "literal_minus_conditional": 0.061435729282084905,
+          "outcome": [
+            0,
+            1
+          ],
+          "sampled_minus_conditional": -0.0007540931645470539
+        },
+        {
+          "algorithm23_sampled": 0.2599,
+          "conditional": 0.25886801260265613,
+          "eq24_literal": 0.4316770132659343,
+          "literal_minus_conditional": 0.17280900066327815,
+          "outcome": [
+            2,
+            0
+          ],
+          "sampled_minus_conditional": 0.001031987397343892
+        },
+        {
+          "algorithm23_sampled": 0.644,
+          "conditional": 0.6421366139267896,
+          "eq24_literal": 0.5381964428952213,
+          "literal_minus_conditional": -0.10394017103156827,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": 0.0018633860732104601
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.17280900066327815,
+      "t1_max_abs_sampled_gap": 0.0018633860732104601,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000004,
+        "diagonal_min": 1.0,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.487438139577282,
+        "min_eigenvalue_symmetric_part": 0.7431900630889957,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.17764575044392397,
+        "diagonal_min": 0.13183537831985426,
+        "max_asymmetry": 0.003158497719475059,
+        "max_eigenvalue_symmetric_part": 0.24448530741884186,
+        "min_eigenvalue_symmetric_part": 0.11396367784389787,
+        "relative_asymmetry": 0.020565267663477677
+      },
+      "t3_training_vs_prob_times_overlap": 1.3877787807814457e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.003158497719475059,
+      "t4_prediction_vs_training_transpose": 0.0
+    },
+    {
+      "k": 2,
+      "m": 6,
+      "n": 4,
+      "outcome_probabilities": [
+        0.1768200023802076,
+        0.1526757775979607,
+        0.14825150881075158,
+        0.1565507349497591,
+        0.12233458730951771,
+        0.1777988880264886,
+        0.20190513187072082,
+        0.1643267589582097,
+        0.1673594725605301,
+        0.1291116562479292
+      ],
+      "seed": 4,
+      "t1": [
+        {
+          "algorithm23_sampled": 0.46004,
+          "conditional": 0.45986097099372947,
+          "eq24_literal": 0.5153579092936837,
+          "literal_minus_conditional": 0.05549693829995428,
+          "outcome": [
+            0,
+            0
+          ],
+          "sampled_minus_conditional": 0.00017902900627053686
+        },
+        {
+          "algorithm23_sampled": 0.50261,
+          "conditional": 0.5016907892480978,
+          "eq24_literal": 0.639148693041455,
+          "literal_minus_conditional": 0.1374579037933572,
+          "outcome": [
+            1,
+            0
+          ],
+          "sampled_minus_conditional": 0.0009192107519021553
+        },
+        {
+          "algorithm23_sampled": 0.32326,
+          "conditional": 0.32394524881683934,
+          "eq24_literal": 0.5521664493478072,
+          "literal_minus_conditional": 0.2282212005309679,
+          "outcome": [
+            0,
+            2
+          ],
+          "sampled_minus_conditional": -0.0006852488168393456
+        }
+      ],
+      "t1_eq24_consistent": false,
+      "t1_max_abs_literal_gap": 0.2282212005309679,
+      "t1_max_abs_sampled_gap": 0.0009192107519021553,
+      "t2_overlap": {
+        "diagonal_max": 1.0000000000000002,
+        "diagonal_min": 0.9999999999999993,
+        "max_asymmetry": 0.0,
+        "max_eigenvalue_symmetric_part": 1.5203428538402024,
+        "min_eigenvalue_symmetric_part": 0.7293084152362405,
+        "relative_asymmetry": 0.0
+      },
+      "t2_valid_kernel": true,
+      "t3_training": {
+        "diagonal_max": 0.2019051318707207,
+        "diagonal_min": 0.12233458730951764,
+        "max_asymmetry": 0.006281364722318482,
+        "max_eigenvalue_symmetric_part": 0.2523186760703872,
+        "min_eigenvalue_symmetric_part": 0.11120057053706552,
+        "relative_asymmetry": 0.03812332103537402
+      },
+      "t3_training_vs_prob_times_overlap": 1.1102230246251565e-16,
+      "t3_valid_kernel": false,
+      "t4_consistent": false,
+      "t4_prediction_vs_training": 0.006281364722318482,
+      "t4_prediction_vs_training_transpose": 0.0
+    }
+  ],
+  "summary": {
+    "instances": 15,
+    "t1_eq24_consistent_count": 0,
+    "t1_max_abs_literal_gap": 0.4665320688874523,
+    "t1_max_abs_sampled_gap": 0.0029756724482514763,
+    "t1_median_abs_literal_gap": 0.1374579037933572,
+    "t2_min_eigenvalue": 0.29579420688423036,
+    "t2_valid_kernel_count": 15,
+    "t3_diagonal_range": [
+      0.09716652396802827,
+      0.5755791733317135
+    ],
+    "t3_max_asymmetry": 0.14283880120747655,
+    "t3_max_training_vs_prob_times_overlap": 3.885780586188048e-16,
+    "t3_min_eigenvalue_symmetric_part": 0.047740598510877565,
+    "t3_valid_kernel_count": 0,
+    "t4_consistent_count": 0,
+    "t4_max_prediction_vs_training": 0.14283880120747655,
+    "t4_max_prediction_vs_training_transpose": 0.0
+  }
+}

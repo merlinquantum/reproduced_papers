@@ -1,0 +1,32 @@
+{
+  "description": "P3 (Phase 4 MerLin adaptation, photonic analogue of Fig. 6 / E4): local-cost training at n = 6 photons in 12 modes; mesh depth d set per candidate (2..12) by configs/sweeps/p3_photonic_depth_merlin.json; 9 seeds per depth. Optimizer identical to E4.",
+  "experiment": "photonic_training",
+  "plot": false,
+  "photonic_training": {
+    "n_photons": 6,
+    "depth": 2,
+    "cost": "local",
+    "computation_space": "fock"
+  },
+  "optimizer": {
+    "subspace_dim": 10,
+    "inner_solver": "cobyla",
+    "inner_max_evals": 40,
+    "inner_step": 1.0,
+    "initial_shots": 10,
+    "shot_growth": 1.5,
+    "max_shots": 100000,
+    "patience": 11,
+    "max_iterations": 1000,
+    "target_exact_cost": 0.01
+  },
+  "training_report": {
+    "cost_thresholds": [
+      0.1,
+      0.05,
+      0.02,
+      0.01
+    ]
+  },
+  "_comment_optimizer": "Same as configs/e4_autoencoder_fig6_original.json (target 0.01, 1000 iterations, COBYLA step 1.0 selected by S1)."
+}

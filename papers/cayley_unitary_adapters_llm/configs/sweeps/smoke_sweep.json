@@ -1,0 +1,41 @@
+{
+    "sweep_id": "smoke_sweep",
+    "description": "Coordinator check: smoke config, Cayley vs LoRA r=1, one seed each, 20K tokens, WikiText limited to 1 document. Not a result.",
+    "selection": {
+        "metric": "after_training.wikitext_test.word_perplexity",
+        "direction": "minimize",
+        "group_by": null,
+        "tie_tolerance": 0.005,
+        "tie_break": null
+    },
+    "candidates": [
+        {
+            "name": "cayley",
+            "method": "cayley_bdu",
+            "config": "configs/defaults.json",
+            "overrides": [
+                "--total-tokens",
+                "20000",
+                "--eval-limit",
+                "1"
+            ],
+            "seeds": [
+                0
+            ]
+        },
+        {
+            "name": "lora_r1",
+            "method": "lora",
+            "config": "configs/smoke_lora_classical.json",
+            "overrides": [
+                "--total-tokens",
+                "20000",
+                "--eval-limit",
+                "1"
+            ],
+            "seeds": [
+                0
+            ]
+        }
+    ]
+}

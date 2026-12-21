@@ -1,0 +1,6 @@
+{
+  "description": "Vanilla QFL baseline: fixed-depth rotation+CNOT PQC, one single-message uplink, FedAvg, no sub-models (paper Fig. 5 baseline).",
+  "model": {"architecture": "rotation_cnot"},
+  "training": {"distillation": "none", "loss_depths": "full_only"},
+  "federated": {"scheme": "single_message"}
+}

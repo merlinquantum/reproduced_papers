@@ -1,0 +1,6 @@
+{
+  "description": "Exp4 reduced: MolGAN-QRL (as released), QM9 SMILES 5k, 50 epochs (25% of paper epochs) for multi-seed statistics.",
+  "framework": "molgan_qrl",
+  "epochs": 50,
+  "vqc_trainable": false
+}

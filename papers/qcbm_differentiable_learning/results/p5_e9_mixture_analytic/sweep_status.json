@@ -1,0 +1,318 @@
+{
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "3e8edb40facc68c52d898baaa066b85c5d4278e3c9d7bc1c3e3370598b1cca0b"
+  },
+  "completed_at": "2026-11-23T15:27:06Z",
+  "error": null,
+  "expected_runs": 10,
+  "runs": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_independent_marginal_classical.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/independent_marginal_s0_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"independent_marginal_s0\", \"candidate\": {\"name\": \"independent_marginal\", \"config\": \"configs/e9_gaussian_mixture_independent_marginal_classical.json\", \"flags\": []}, \"repetition\": 0}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_independent_marginal_classical.json",
+        "flags": [],
+        "name": "independent_marginal"
+      },
+      "config_path": "runs/independent_marginal_s0_a1/run_20261123-162640/config_snapshot.json",
+      "metrics_path": "runs/independent_marginal_s0_a1/run_20261123-162640/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": false,
+      "run_dir": "runs/independent_marginal_s0_a1/run_20261123-162640",
+      "run_id": "independent_marginal_s0",
+      "run_log": "runs/independent_marginal_s0_a1/run_20261123-162640/run.log",
+      "run_status": "runs/independent_marginal_s0_a1/run_20261123-162640/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_independent_marginal_classical.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/independent_marginal_s1_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"independent_marginal_s1\", \"candidate\": {\"name\": \"independent_marginal\", \"config\": \"configs/e9_gaussian_mixture_independent_marginal_classical.json\", \"flags\": []}, \"repetition\": 1}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_independent_marginal_classical.json",
+        "flags": [],
+        "name": "independent_marginal"
+      },
+      "config_path": "runs/independent_marginal_s1_a1/run_20261123-162640/config_snapshot.json",
+      "metrics_path": "runs/independent_marginal_s1_a1/run_20261123-162640/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": false,
+      "run_dir": "runs/independent_marginal_s1_a1/run_20261123-162640",
+      "run_id": "independent_marginal_s1",
+      "run_log": "runs/independent_marginal_s1_a1/run_20261123-162640/run.log",
+      "run_status": "runs/independent_marginal_s1_a1/run_20261123-162640/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_independent_marginal_classical.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/independent_marginal_s2_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"independent_marginal_s2\", \"candidate\": {\"name\": \"independent_marginal\", \"config\": \"configs/e9_gaussian_mixture_independent_marginal_classical.json\", \"flags\": []}, \"repetition\": 2}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_independent_marginal_classical.json",
+        "flags": [],
+        "name": "independent_marginal"
+      },
+      "config_path": "runs/independent_marginal_s2_a1/run_20261123-162640/config_snapshot.json",
+      "metrics_path": "runs/independent_marginal_s2_a1/run_20261123-162640/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": false,
+      "run_dir": "runs/independent_marginal_s2_a1/run_20261123-162640",
+      "run_id": "independent_marginal_s2",
+      "run_log": "runs/independent_marginal_s2_a1/run_20261123-162640/run.log",
+      "run_status": "runs/independent_marginal_s2_a1/run_20261123-162640/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_independent_marginal_classical.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/independent_marginal_s3_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"independent_marginal_s3\", \"candidate\": {\"name\": \"independent_marginal\", \"config\": \"configs/e9_gaussian_mixture_independent_marginal_classical.json\", \"flags\": []}, \"repetition\": 3}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_independent_marginal_classical.json",
+        "flags": [],
+        "name": "independent_marginal"
+      },
+      "config_path": "runs/independent_marginal_s3_a1/run_20261123-162640/config_snapshot.json",
+      "metrics_path": "runs/independent_marginal_s3_a1/run_20261123-162640/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": false,
+      "run_dir": "runs/independent_marginal_s3_a1/run_20261123-162640",
+      "run_id": "independent_marginal_s3",
+      "run_log": "runs/independent_marginal_s3_a1/run_20261123-162640/run.log",
+      "run_status": "runs/independent_marginal_s3_a1/run_20261123-162640/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_independent_marginal_classical.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/independent_marginal_s4_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"independent_marginal_s4\", \"candidate\": {\"name\": \"independent_marginal\", \"config\": \"configs/e9_gaussian_mixture_independent_marginal_classical.json\", \"flags\": []}, \"repetition\": 4}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_independent_marginal_classical.json",
+        "flags": [],
+        "name": "independent_marginal"
+      },
+      "config_path": "runs/independent_marginal_s4_a1/run_20261123-162653/config_snapshot.json",
+      "metrics_path": "runs/independent_marginal_s4_a1/run_20261123-162653/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": false,
+      "run_dir": "runs/independent_marginal_s4_a1/run_20261123-162653",
+      "run_id": "independent_marginal_s4",
+      "run_log": "runs/independent_marginal_s4_a1/run_20261123-162653/run.log",
+      "run_status": "runs/independent_marginal_s4_a1/run_20261123-162653/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_uniform_classical.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/uniform_s0_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"uniform_s0\", \"candidate\": {\"name\": \"uniform\", \"config\": \"configs/e9_gaussian_mixture_uniform_classical.json\", \"flags\": []}, \"repetition\": 0}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_uniform_classical.json",
+        "flags": [],
+        "name": "uniform"
+      },
+      "config_path": "runs/uniform_s0_a1/run_20261123-162653/config_snapshot.json",
+      "metrics_path": "runs/uniform_s0_a1/run_20261123-162653/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": false,
+      "run_dir": "runs/uniform_s0_a1/run_20261123-162653",
+      "run_id": "uniform_s0",
+      "run_log": "runs/uniform_s0_a1/run_20261123-162653/run.log",
+      "run_status": "runs/uniform_s0_a1/run_20261123-162653/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_uniform_classical.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/uniform_s1_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"uniform_s1\", \"candidate\": {\"name\": \"uniform\", \"config\": \"configs/e9_gaussian_mixture_uniform_classical.json\", \"flags\": []}, \"repetition\": 1}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_uniform_classical.json",
+        "flags": [],
+        "name": "uniform"
+      },
+      "config_path": "runs/uniform_s1_a1/run_20261123-162653/config_snapshot.json",
+      "metrics_path": "runs/uniform_s1_a1/run_20261123-162653/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": false,
+      "run_dir": "runs/uniform_s1_a1/run_20261123-162653",
+      "run_id": "uniform_s1",
+      "run_log": "runs/uniform_s1_a1/run_20261123-162653/run.log",
+      "run_status": "runs/uniform_s1_a1/run_20261123-162653/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_uniform_classical.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/uniform_s2_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"uniform_s2\", \"candidate\": {\"name\": \"uniform\", \"config\": \"configs/e9_gaussian_mixture_uniform_classical.json\", \"flags\": []}, \"repetition\": 2}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_uniform_classical.json",
+        "flags": [],
+        "name": "uniform"
+      },
+      "config_path": "runs/uniform_s2_a1/run_20261123-162653/config_snapshot.json",
+      "metrics_path": "runs/uniform_s2_a1/run_20261123-162653/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": false,
+      "run_dir": "runs/uniform_s2_a1/run_20261123-162653",
+      "run_id": "uniform_s2",
+      "run_log": "runs/uniform_s2_a1/run_20261123-162653/run.log",
+      "run_status": "runs/uniform_s2_a1/run_20261123-162653/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_uniform_classical.json --seed 3 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/uniform_s3_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"uniform_s3\", \"candidate\": {\"name\": \"uniform\", \"config\": \"configs/e9_gaussian_mixture_uniform_classical.json\", \"flags\": []}, \"repetition\": 3}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_uniform_classical.json",
+        "flags": [],
+        "name": "uniform"
+      },
+      "config_path": "runs/uniform_s3_a1/run_20261123-162704/config_snapshot.json",
+      "metrics_path": "runs/uniform_s3_a1/run_20261123-162704/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 3,
+      "require_training": false,
+      "run_dir": "runs/uniform_s3_a1/run_20261123-162704",
+      "run_id": "uniform_s3",
+      "run_log": "runs/uniform_s3_a1/run_20261123-162704/run.log",
+      "run_status": "runs/uniform_s3_a1/run_20261123-162704/run_status.json",
+      "seed": 3,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e9_gaussian_mixture_uniform_classical.json --seed 4 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_e9_mixture_analytic/runs/uniform_s4_a1 --sweep-context {\"sweep_id\": \"p5_e9_mixture_analytic\", \"run_id\": \"uniform_s4\", \"candidate\": {\"name\": \"uniform\", \"config\": \"configs/e9_gaussian_mixture_uniform_classical.json\", \"flags\": []}, \"repetition\": 4}",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e9_gaussian_mixture_uniform_classical.json",
+        "flags": [],
+        "name": "uniform"
+      },
+      "config_path": "runs/uniform_s4_a1/run_20261123-162704/config_snapshot.json",
+      "metrics_path": "runs/uniform_s4_a1/run_20261123-162704/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 4,
+      "require_training": false,
+      "run_dir": "runs/uniform_s4_a1/run_20261123-162704",
+      "run_id": "uniform_s4",
+      "run_log": "runs/uniform_s4_a1/run_20261123-162704/run.log",
+      "run_status": "runs/uniform_s4_a1/run_20261123-162704/run_status.json",
+      "seed": 4,
+      "status": "COMPLETED"
+    }
+  ],
+  "schema_version": 1,
+  "selected_candidates": [],
+  "started_at": "2026-11-23T15:26:28Z",
+  "status": "COMPLETED",
+  "summary_path": "summary.json",
+  "sweep_id": "p5_e9_mixture_analytic"
+}

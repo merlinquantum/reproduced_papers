@@ -1,0 +1,121 @@
+{
+  "sweep_id": "merlin_e1",
+  "purpose": "Phase 4 MerLin adaptation (reduced-scope validation of E1): photonic QSNN (8 modes, 4 photons, FOCK, PNR) for SlimQFL, Vanilla QFL and SlimQFL-Pole at -40/-30/-20 dB, plus the severe-outage cell u_whole 9 at -20 dB (Vanilla, SlimQFL Algorithm 2, SlimQFL per-group). Report-only; compared with e1_main and s2_severe_outage by the criteria of the Phase 4 Adaptation Plan.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_slimqfl_merlin.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_merlin.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_pole_merlin.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -40.0,
+          -30.0,
+          -20.0
+        ]
+      }
+    },
+    {
+      "config": "configs/e1_vanilla_qfl_merlin.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "channel.u_whole": 9.0
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_merlin.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "channel.u_whole": 9.0
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_merlin.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "channel.u_whole": 9.0,
+        "federated.aggregation": "per_group"
+      }
+    }
+  ]
+}

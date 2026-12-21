@@ -1,0 +1,103 @@
+{
+  "description": "E3, paper setting (Figs. 5, 6): hyperparameter importance studies. n_layers (1..8) and n_qubits (multiples of n_features, at most 15) are tuned together with the other hyperparameters. Regression: Friedman d=5, QFMNIST d=5, NH3-PES; classification: all 19 + 19 datasets.",
+  "experiment": {
+    "name": "importance_original",
+    "sweep_id": "importance_original",
+    "tune_architecture": true
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "YZ_CX",
+    "HighDim",
+    "HZY_CZ",
+    "ChebyshevPQC",
+    "ParamZFeatureMap",
+    "SeparableRx",
+    "HardwareEfficientRx",
+    "ZFeatureMap",
+    "ZZFeatureMap"
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": []
+  },
+  "hpo": {
+    "n_trials": 100
+  },
+  "artifacts": {
+    "save_trials": true
+  }
+}

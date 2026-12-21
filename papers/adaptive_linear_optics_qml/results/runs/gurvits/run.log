@@ -1,0 +1,29 @@
+2026-12-08 17:14:33 | INFO | runtime | Starting adaptive_linear_optics_qml run
+2026-12-08 17:14:33 | INFO | runtime | Python version 3.11.18
+2026-12-08 17:14:33 | INFO | runtime | Perceval version 1.3.1
+2026-12-08 17:14:33 | INFO | runtime | MerLin version 0.4.1
+2026-12-08T17:14:33Z [INFO] RUN_STARTED | run_id=run_20261208-171433 | experiment=gurvits | seeds=[0, 1, 2] | device=cpu
+2026-12-08T17:14:33Z [INFO] DATASET_READY | name=haar_random_adaptive_interferometers | grid_points=1 | seeds=3
+2026-12-08T17:14:33Z [INFO] EVALUATION_STARTED | experiment=gurvits
+2026-12-08T17:14:34Z [INFO] EVAL_UNIT_COMPLETED | unit=1/18 | kind=unitary_block | size=4 | seed=0
+2026-12-08T17:14:35Z [INFO] EVAL_UNIT_COMPLETED | unit=2/18 | kind=repeated_rows | size=4 | seed=0
+2026-12-08T17:14:35Z [INFO] EVAL_UNIT_COMPLETED | unit=3/18 | kind=unitary_block | size=4 | seed=1
+2026-12-08T17:14:35Z [INFO] EVAL_UNIT_COMPLETED | unit=4/18 | kind=repeated_rows | size=4 | seed=1
+2026-12-08T17:14:35Z [INFO] EVAL_UNIT_COMPLETED | unit=5/18 | kind=unitary_block | size=4 | seed=2
+2026-12-08T17:14:35Z [INFO] EVAL_UNIT_COMPLETED | unit=6/18 | kind=repeated_rows | size=4 | seed=2
+2026-12-08T17:14:35Z [INFO] EVAL_UNIT_COMPLETED | unit=7/18 | kind=unitary_block | size=6 | seed=0
+2026-12-08T17:14:35Z [INFO] EVAL_UNIT_COMPLETED | unit=8/18 | kind=repeated_rows | size=6 | seed=0
+2026-12-08T17:14:36Z [INFO] EVAL_UNIT_COMPLETED | unit=9/18 | kind=unitary_block | size=6 | seed=1
+2026-12-08T17:14:36Z [INFO] EVAL_UNIT_COMPLETED | unit=10/18 | kind=repeated_rows | size=6 | seed=1
+2026-12-08T17:14:36Z [INFO] EVAL_UNIT_COMPLETED | unit=11/18 | kind=unitary_block | size=6 | seed=2
+2026-12-08T17:14:36Z [INFO] EVAL_UNIT_COMPLETED | unit=12/18 | kind=repeated_rows | size=6 | seed=2
+2026-12-08T17:14:36Z [INFO] EVAL_UNIT_COMPLETED | unit=13/18 | kind=unitary_block | size=8 | seed=0
+2026-12-08T17:14:37Z [INFO] EVAL_UNIT_COMPLETED | unit=14/18 | kind=repeated_rows | size=8 | seed=0
+2026-12-08T17:14:37Z [INFO] EVAL_UNIT_COMPLETED | unit=15/18 | kind=unitary_block | size=8 | seed=1
+2026-12-08T17:14:37Z [INFO] EVAL_UNIT_COMPLETED | unit=16/18 | kind=repeated_rows | size=8 | seed=1
+2026-12-08T17:14:37Z [INFO] EVAL_UNIT_COMPLETED | unit=17/18 | kind=unitary_block | size=8 | seed=2
+2026-12-08T17:14:37Z [INFO] EVAL_UNIT_COMPLETED | unit=18/18 | kind=repeated_rows | size=8 | seed=2
+2026-12-08T17:14:37Z [INFO] EVALUATION_COMPLETED | experiment=gurvits | records=18 | summary={'instances': 18}
+2026-12-08T17:14:37Z [INFO] METRICS_WRITTEN | path=metrics.json | elapsed_s=4.1
+2026-12-08T17:14:37Z [INFO] RUN_COMPLETED | run_id=run_20261208-171433
+2026-12-08T17:14:37Z [INFO] Finished. Artifacts in: outdir/run_20261208-171433

@@ -1,0 +1,112 @@
+{
+ "sweeps": {
+  "bloch_abs_z_depth": {
+   "directory": "sweep_bloch_abs_z_depth_20261106-111659",
+   "expected_runs": 15,
+   "successful_runs": 15,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "bloch_upper_middle_lower_depth": {
+   "directory": "sweep_bloch_upper_middle_lower_depth_20261106-111659",
+   "expected_runs": 15,
+   "successful_runs": 15,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "classical_bloch_abs_z_depth": {
+   "directory": "sweep_classical_bloch_abs_z_depth_20261106-141700",
+   "expected_runs": 15,
+   "successful_runs": 15,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "classical_bloch_upper_middle_lower_depth": {
+   "directory": "sweep_classical_bloch_upper_middle_lower_depth_20261106-141700",
+   "expected_runs": 15,
+   "successful_runs": 15,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "classical_entanglement_entropy_depth": {
+   "directory": "sweep_classical_entanglement_entropy_depth_20261106-141700",
+   "expected_runs": 20,
+   "successful_runs": 20,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "classical_purity_depth": {
+   "directory": "sweep_classical_purity_depth_20261106-141700",
+   "expected_runs": 20,
+   "successful_runs": 20,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "entanglement_entropy_depth": {
+   "directory": "sweep_entanglement_entropy_depth_20261106-111659",
+   "expected_runs": 20,
+   "successful_runs": 20,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "loss_swap_diagnostic": {
+   "directory": "sweep_loss_swap_diagnostic_20261106-113148",
+   "expected_runs": 10,
+   "successful_runs": 10,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "merlin_bloch_abs_z_depth": {
+   "directory": "sweep_merlin_bloch_abs_z_depth_20261106-114749",
+   "expected_runs": 15,
+   "successful_runs": 15,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "merlin_bloch_upper_middle_lower_depth": {
+   "directory": "sweep_merlin_bloch_upper_middle_lower_depth_20261106-114749",
+   "expected_runs": 15,
+   "successful_runs": 15,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "merlin_long_training_diagnostic": {
+   "directory": "sweep_merlin_long_training_diagnostic_20261106-115124",
+   "expected_runs": 10,
+   "successful_runs": 10,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "polynomial_fitting": {
+   "directory": "sweep_polynomial_fitting_20261106-111659",
+   "expected_runs": 15,
+   "successful_runs": 15,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "purity_depth": {
+   "directory": "sweep_purity_depth_20261106-111659",
+   "expected_runs": 20,
+   "successful_runs": 20,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "purity_depth_plus_state": {
+   "directory": "sweep_purity_depth_plus_state_20261106-111659",
+   "expected_runs": 20,
+   "successful_runs": 20,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  },
+  "purity_regression_depth": {
+   "directory": "sweep_purity_regression_depth_20261106-112802",
+   "expected_runs": 18,
+   "successful_runs": 18,
+   "complete_sweep": true,
+   "coverage": "COMPLETE SWEEP"
+  }
+ },
+ "total_expected_runs": 243,
+ "total_successful_runs": 243,
+ "all_sweeps_complete": true
+}

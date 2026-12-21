@@ -1,0 +1,45 @@
+{
+  "description": "E1 KS, Q-Prior arm, paper-faithful to the RELEASED code (script/train_q_KS.py + QPRIOR_ks_final.py): 87.05M-param MLP Koopman AE, batch 400, 100 epochs, 1,600 training transitions per trajectory, 10-step rollout prior term (V-code), lambda_KL = lambda_MMD = 1000, per-trajectory 10-qubit/8-layer QCBM priors averaged. Uses all 300 local trajectories (paper: 1,200). RED tier (~190 h locally): reference config, not run in Phase 3 without a GPU.",
+  "dataset": {
+    "n_trajectories": 300,
+    "split_fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "t_end": 1800,
+    "train_window": 1600,
+    "batch_size": 400
+  },
+  "prior": {
+    "kind": "qcbm",
+    "n_bins": 1024,
+    "n_qubits": 10,
+    "n_layers": 8,
+    "fit_mode": "per_unit_average",
+    "fit_epochs": 500,
+    "max_units": 240,
+    "log_every": 100
+  },
+  "model": {
+    "hidden": 5120,
+    "latent": 2048
+  },
+  "loss": {
+    "rollout_steps": 10,
+    "target_bins": 128,
+    "lambda_kl": 1000.0,
+    "lambda_mmd": 1000.0
+  },
+  "training": {
+    "epochs": 100
+  },
+  "evaluation": {
+    "horizon": 500,
+    "autocorr_max_lag": 200,
+    "max_trajectories": 30
+  },
+  "output": {
+    "save_checkpoint": true
+  }
+}

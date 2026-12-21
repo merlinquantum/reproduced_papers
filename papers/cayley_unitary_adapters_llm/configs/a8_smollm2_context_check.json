@@ -1,0 +1,28 @@
+{
+    "description": "A8 context-length check: WikiText-2 test word PPL of the original (uncompressed) SmolLM2-135M, float32, no adapter, no training, full test split. Vary lm-eval max_length with --eval-max-length (default here 8,192 = model max, the setting behind our 21.05). Paper reports 24.10 (Table 1) / 24.19 (ED Table 2).",
+    "experiment": {
+        "id": "a8_smollm2_context_check",
+        "kind": "train_adapter",
+        "label": "A8 SmolLM2 original WikiText PPL vs context length"
+    },
+    "adapter": {
+        "type": "none"
+    },
+    "training": {
+        "epochs": 0
+    },
+    "evaluation": {
+        "tasks": [
+            "wikitext"
+        ],
+        "wikitext_split": "test",
+        "limit": null,
+        "batch_size": 1,
+        "max_length": 8192,
+        "before_training": true,
+        "emulation_variants": []
+    },
+    "outputs": {
+        "save_adapter": false
+    }
+}

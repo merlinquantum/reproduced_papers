@@ -1,0 +1,58 @@
+{
+  "sweep_id": "tune_e1_lr_ext",
+  "purpose": "Amendment to tune_e1_lr: adagrad's selected lr (3.0) sat at the grid edge, so lr 10.0 is added for ALL optimizers (equal budget)",
+  "fixed": {
+    "dtype": "float32",
+    "dataset.validation_fraction": 0.1,
+    "dataset.max_train_samples": null,
+    "dataset.max_test_samples": null,
+    "federated.num_clients": 6,
+    "training.steps": 200,
+    "training.eval_every": 20,
+    "dataset.classes": [
+      2,
+      5
+    ],
+    "dataset.name": "mnist_binary_2_5"
+  },
+  "grid": {
+    "training.optimizer": [
+      "fqngd",
+      "sgd",
+      "adagrad",
+      "adam"
+    ],
+    "training.lr": [
+      10.0
+    ]
+  },
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "workers": 4,
+  "max_attempts": 2,
+  "report_metrics": [
+    "final.validation.accuracy",
+    "final.validation.cost",
+    "final.train.accuracy",
+    "final.train.cost",
+    "final.test.accuracy",
+    "final.test.cost"
+  ],
+  "selection": {
+    "metric": "final.validation.accuracy",
+    "direction": "maximize",
+    "tie_tolerance": 0.002,
+    "tie_breaker": {
+      "metric": "final.validation.cost",
+      "direction": "minimize"
+    },
+    "group_by": [
+      "optimizer"
+    ],
+    "candidate_axis": "lr",
+    "note": "Selection uses validation only; test metrics are reported for sensitivity and never used for selection."
+  }
+}

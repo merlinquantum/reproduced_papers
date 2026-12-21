@@ -1,0 +1,49 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Fig. 5 (mnist): Nystrom-trained models, n=1..5, reference landmark grid, 5 repetitions.",
+  "experiment": {
+    "name": "fig5_nystrom_mnist",
+    "kind": "nystrom",
+    "n_runs": 5
+  },
+  "model": {
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "kernel": "boson_indistinguishable",
+    "n_photons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "nystrom": {
+    "landmarks": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90
+    ]
+  }
+}

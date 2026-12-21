@@ -1,0 +1,17 @@
+{
+  "description": "E6 (EXT, Theorems 1-2, Prop. 2, Supp. Note 5): gradient mean/variance on the Haar-block ALA (m = 2) at shallow depth vs n, against F_n(L, l) and G_n(L, l); target block in the first layer, middle position.",
+  "experiment": "haar_variance",
+  "seed": 6,
+  "plot": true,
+  "haar_variance": {
+    "n_qubits": [4, 6, 8, 10, 12, 16, 20, 24, 28, 32, 40],
+    "layers": [1, 2, 3, 4],
+    "layers_per_qubit": null,
+    "target_layer": "first",
+    "target_position": "middle",
+    "samples": 5000,
+    "bootstrap": 1000,
+    "backend": "mps",
+    "statevector_max_qubits": 12
+  }
+}

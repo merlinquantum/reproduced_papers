@@ -1,0 +1,60 @@
+{
+  "experiment": "circuit_counts",
+  "rows": [
+    {
+      "measured_evaluations_last_layer_step": 5,
+      "n_qubits": 8,
+      "paper_parallel_shift": 12,
+      "paper_per_parameter_shift": 48,
+      "parallel_shift_all_layers": 12,
+      "parallel_shift_last_layer": 4,
+      "parameters": 12,
+      "per_parameter_shift": 48
+    },
+    {
+      "measured_evaluations_last_layer_step": 5,
+      "n_qubits": 16,
+      "paper_parallel_shift": 16,
+      "paper_per_parameter_shift": 128,
+      "parallel_shift_all_layers": 16,
+      "parallel_shift_last_layer": 4,
+      "parameters": 32,
+      "per_parameter_shift": 128
+    },
+    {
+      "measured_evaluations_last_layer_step": 5,
+      "n_qubits": 32,
+      "paper_parallel_shift": 20,
+      "paper_per_parameter_shift": 320,
+      "parallel_shift_all_layers": 20,
+      "parallel_shift_last_layer": 4,
+      "parameters": 80,
+      "per_parameter_shift": 320
+    },
+    {
+      "measured_evaluations_last_layer_step": 5,
+      "n_qubits": 64,
+      "paper_parallel_shift": 24,
+      "paper_per_parameter_shift": 768,
+      "parallel_shift_all_layers": 24,
+      "parallel_shift_last_layer": 4,
+      "parameters": 192,
+      "per_parameter_shift": 768
+    },
+    {
+      "measured_evaluations_last_layer_step": 5,
+      "n_qubits": 128,
+      "paper_parallel_shift": 28,
+      "paper_per_parameter_shift": 1792,
+      "parallel_shift_all_layers": 28,
+      "parallel_shift_last_layer": 4,
+      "parameters": 448,
+      "per_parameter_shift": 1792
+    }
+  ],
+  "summary": {
+    "all_parallel_counts_match": true,
+    "all_per_parameter_counts_match": true,
+    "table_rows_compared": 5
+  }
+}

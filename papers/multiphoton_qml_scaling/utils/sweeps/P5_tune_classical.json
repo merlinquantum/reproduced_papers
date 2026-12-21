@@ -1,0 +1,123 @@
+{
+ "sweep_id": "P5_tune_classical",
+ "purpose": "Phase 05 LR tuning, classical metric learner (d, h) in {(6,3),(15,2),(20,1),(20,2)} (63/71/53/86 params vs 68 photonic) on the authors_validation split.",
+ "base_config": "configs/metric_learning_classical.json",
+ "candidates": [
+  {
+   "model.embedding_dimension": 6,
+   "model.hidden_width": 3,
+   "training.lr": 0.3
+  },
+  {
+   "model.embedding_dimension": 6,
+   "model.hidden_width": 3,
+   "training.lr": 0.1
+  },
+  {
+   "model.embedding_dimension": 6,
+   "model.hidden_width": 3,
+   "training.lr": 0.03
+  },
+  {
+   "model.embedding_dimension": 6,
+   "model.hidden_width": 3,
+   "training.lr": 0.01
+  },
+  {
+   "model.embedding_dimension": 15,
+   "model.hidden_width": 2,
+   "training.lr": 0.3
+  },
+  {
+   "model.embedding_dimension": 15,
+   "model.hidden_width": 2,
+   "training.lr": 0.1
+  },
+  {
+   "model.embedding_dimension": 15,
+   "model.hidden_width": 2,
+   "training.lr": 0.03
+  },
+  {
+   "model.embedding_dimension": 15,
+   "model.hidden_width": 2,
+   "training.lr": 0.01
+  },
+  {
+   "model.embedding_dimension": 20,
+   "model.hidden_width": 1,
+   "training.lr": 0.3
+  },
+  {
+   "model.embedding_dimension": 20,
+   "model.hidden_width": 1,
+   "training.lr": 0.1
+  },
+  {
+   "model.embedding_dimension": 20,
+   "model.hidden_width": 1,
+   "training.lr": 0.03
+  },
+  {
+   "model.embedding_dimension": 20,
+   "model.hidden_width": 1,
+   "training.lr": 0.01
+  },
+  {
+   "model.embedding_dimension": 20,
+   "model.hidden_width": 2,
+   "training.lr": 0.3
+  },
+  {
+   "model.embedding_dimension": 20,
+   "model.hidden_width": 2,
+   "training.lr": 0.1
+  },
+  {
+   "model.embedding_dimension": 20,
+   "model.hidden_width": 2,
+   "training.lr": 0.03
+  },
+  {
+   "model.embedding_dimension": 20,
+   "model.hidden_width": 2,
+   "training.lr": 0.01
+  }
+ ],
+ "constant": {
+  "dataset.split": "authors_validation"
+ },
+ "repetitions": {
+  "seed": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119
+  ]
+ },
+ "selection": {
+  "metric": "final validation loss (authors_validation: last 5 of the 26 training samples per class)",
+  "direction": "minimize",
+  "split": "validation (35 samples; test set not evaluated)",
+  "checkpoint": "final epoch",
+  "aggregation": "mean over tuning seeds 100..119",
+  "tie_tolerance": "candidates within 5 % (relative) of the lowest mean are tied",
+  "rule": "per model, lowest mean; among tied, closest to lr 0.1 in log10 distance, then the larger lr (Phase 5 Comparison Plan, 2026-11-24T15:30Z); applied by utils/select_learning_rates.py"
+ }
+}

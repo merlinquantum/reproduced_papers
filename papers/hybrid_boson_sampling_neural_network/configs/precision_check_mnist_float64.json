@@ -1,0 +1,33 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Precision control: MNIST, m=l=12, n=3 and 5, repetition 0, float64/complex128 (compare with table1_mnist_original, float32).",
+  "dtype": "float64",
+  "experiment": {
+    "name": "precision_check_mnist_float64",
+    "kind": "kernel_model",
+    "repetitions": [
+      0
+    ]
+  },
+  "model": {
+    "kernel": "boson_indistinguishable",
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "n_photons": [
+      3,
+      5
+    ]
+  },
+  "training": {
+    "block_size": 512
+  },
+  "evaluation": {
+    "block_size": 512
+  }
+}

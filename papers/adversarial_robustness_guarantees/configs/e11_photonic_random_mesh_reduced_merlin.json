@@ -1,0 +1,31 @@
+{
+  "description": "Reduced smoke version of E11 (MerLin adaptation): 2 photons, depths 1 and 3, 2 meshes, 64 / 32 states. Not a paper setting.",
+  "n_qubits": 2,
+  "data": {
+    "kind": "haar_product",
+    "train_size": 64,
+    "test_size": 32,
+    "batch_size": 32
+  },
+  "experiment": {
+    "name": "E11_photonic_product_adversary_random_meshes",
+    "depths": [
+      1,
+      3
+    ],
+    "n_circuits": 2
+  },
+  "adversary": {
+    "learning_rate": 0.05,
+    "_comment_learning_rate": "Same as E9 (Phase 03 grid choice).",
+    "batch_size": 32,
+    "epochs": 1,
+    "init": "identity",
+    "log_every": 1,
+    "eval_chunk": 16,
+    "parametrisation": "u3",
+    "max_rotation": null,
+    "batch_order": "shared",
+    "_comment_budget": "Photonic adversary: PS-BS.Ry-PS on each mode pair, the U3 analogue; only u3 / no budget / identity start are supported (lib/photonic_merlin.py)."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "description": "MerLin adaptation, SMOKE (not a paper setting): photonic FQK and PQK (threshold clicks C12, Gaussian outer kernel) on Friedman d=5 and two curves diff D=13, PhotonicMesh, 2 photons, 1 layer, 3 Optuna trials, no classical baseline.",
+  "experiment": {
+    "name": "photonic_smoke_merlin",
+    "sweep_id": null,
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "PhotonicMesh"
+  ],
+  "num_photons": [
+    2
+  ],
+  "num_layers": [
+    1
+  ],
+  "kernels": [
+    {
+      "family": "FQK"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C12"
+    }
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": [
+      "gaussian"
+    ]
+  },
+  "hpo": {
+    "n_trials": 3
+  }
+}

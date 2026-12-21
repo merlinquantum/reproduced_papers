@@ -1,0 +1,54 @@
+{
+  "sweep_id": "p5_c9_entangler",
+  "purpose": "C9: entangler layout ablation, BAS, L-BFGS-B exact, depth 10, seeds 0 to 9.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "candidates": [
+    {
+      "name": "chow_liu",
+      "config": "configs/e2_bas_lbfgsb_exact_original.json",
+      "flags": [
+        "--entangler",
+        "chow_liu"
+      ]
+    },
+    {
+      "name": "random_tree",
+      "config": "configs/e2_bas_lbfgsb_exact_original.json",
+      "flags": [
+        "--entangler",
+        "random_tree"
+      ]
+    },
+    {
+      "name": "nearest_neighbor",
+      "config": "configs/e2_bas_lbfgsb_exact_original.json",
+      "flags": [
+        "--entangler",
+        "nearest_neighbor"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": false
+  }
+}

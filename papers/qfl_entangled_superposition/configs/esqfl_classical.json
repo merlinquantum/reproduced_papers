@@ -1,0 +1,5 @@
+{
+  "description": "CLASSICAL control (Phase 5, not the paper's model): 36-parameter ring-residual slimmable network on the Bloch vectors of the gate model's encoded state, same data, SC channel, rounds and lr as eSQFL; in-place KL distillation (IPFD needs a quantum state); near-identity init N(0, 0.1^2). The Phase 5 sweeps set lr from the validation grid. See configs/sweeps/phase5_comparison_PLAN.md.",
+  "model": {"backend": "classical", "architecture": "ring_residual", "init": "normal", "init_scale": 0.1},
+  "training": {"distillation": "kl"}
+}

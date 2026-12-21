@@ -1,0 +1,924 @@
+{
+  "gradient_claims": {
+    "C1": {
+      "label": "C1, Fig. 1(a): product input",
+      "run": "outdir/run_20261202-154342",
+      "ln_slope_per_qubit": {
+        "identity_block": -5.427885640337726e-05,
+        "random": -0.6509225756552071
+      },
+      "largest_size": 12,
+      "variance_at_largest_size": {
+        "identity_block": {
+          "mean": 0.021585108786865856,
+          "sd_rep": 0.0026702640876880355
+        },
+        "random": {
+          "mean": 0.00023318884079965514,
+          "sd_rep": 3.682825231229957e-05
+        }
+      },
+      "repetitions": 3,
+      "wall_clock_seconds": 34.43499689997407,
+      "outcome": "SUPPORTED"
+    },
+    "C2": {
+      "label": "C2, Fig. 1(b): MNIST input",
+      "run": "outdir/jobs/fig1b_original/run_20261202-214600",
+      "ln_slope_per_qubit": {
+        "identity_block": -0.023334751395052773,
+        "random": -0.6792251145261999
+      },
+      "largest_size": 12,
+      "variance_at_largest_size": {
+        "identity_block": {
+          "mean": 0.0074553374215819744,
+          "sd_rep": 0.001067348773890453
+        },
+        "random": {
+          "mean": 0.00018685015655813984,
+          "sd_rep": 2.2778221259424933e-06
+        }
+      },
+      "repetitions": 3,
+      "wall_clock_seconds": 51.15958154760301,
+      "outcome": "SUPPORTED"
+    },
+    "C3": {
+      "label": "C3, Fig. 3: 7-qubit VQE at initialization",
+      "run": "outdir/run_20261202-154605",
+      "fraction_identity_above_largest_random": 0.8246753246753247,
+      "repetitions": 3,
+      "wall_clock_seconds": 3.2542557999840938,
+      "outcome": "SUPPORTED"
+    }
+  },
+  "training_claims": {
+    "C5": {
+      "label": "C5, Fig. 4: 7-qubit Heisenberg VQE (baseline state MISSING_OR_UNFAIR; random arm added)",
+      "run": "outdir/fig4_local/run_20261202-160151",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 200,
+      "iterations": 300,
+      "exact_ground_energy": -12.420717027386775,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "paper-accurate",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -12.38411942363845,
+          "sd_rep": 0.0010118933723210681,
+          "sd_trials": 0.03130007116046137,
+          "resources": "7 qubits, 924 parameters",
+          "wall_clock": "28.1 min for all 3 arms x 3 repetitions (one run)",
+          "gap_to_ground": 0.03659760374832466
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "paper-accurate",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -12.416048196043393,
+          "sd_rep": 0.00028960205371103385,
+          "sd_trials": 0.004900684832358594,
+          "resources": "7 qubits, 924 parameters",
+          "wall_clock": "28.1 min for all 3 arms x 3 repetitions (one run)",
+          "gap_to_ground": 0.0046688313433822515
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "paper-accurate",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -11.668977146498625,
+          "sd_rep": 0.015349599727736031,
+          "sd_trials": 0.2216708570809253,
+          "resources": "7 qubits, 924 parameters",
+          "wall_clock": "28.1 min for all 3 arms x 3 repetitions (one run)",
+          "gap_to_ground": 0.7517398808881506
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": -0.7151422771398259,
+          "tie_tolerance": 0.046048799183208096,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": 0.03192877240494241,
+          "tie_tolerance": 0.0030356801169632045,
+          "verdict": "random better (separated)"
+        }
+      }
+    },
+    "C7": {
+      "label": "C7, Fig. 2: 10-qubit MNIST even/odd QNN (baseline state MISSING_OR_UNFAIR; random arm added)",
+      "run": "outdir/fig2_merged",
+      "metric": "final mean accuracy",
+      "direction": "maximize",
+      "trials": 200,
+      "iterations": 600,
+      "exact_ground_energy": null,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "paper-accurate",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.8080761904761905,
+          "sd_rep": 0.0012308717851481198,
+          "sd_trials": 0.035371920449958544,
+          "resources": "10 qubits, 1320 parameters",
+          "wall_clock": "112.7 to 138.5 min per repetition"
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "paper-accurate",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.8257,
+          "sd_rep": 0.0013591839288267778,
+          "sd_trials": 0.02211485286731234,
+          "resources": "10 qubits, 1320 parameters",
+          "wall_clock": "69.5 to 140.7 min per repetition"
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "paper-accurate",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.6748761904761903,
+          "sd_rep": 0.002769374136258222,
+          "sd_trials": 0.02179685569148702,
+          "resources": "10 qubits, 1320 parameters",
+          "wall_clock": "121.2 to 136.2 min per repetition"
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": 0.1332000000000002,
+          "tie_tolerance": 0.008308122408774666,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -0.017623809523809486,
+          "tie_tolerance": 0.0040775517864803336,
+          "verdict": "random better (separated)"
+        }
+      }
+    },
+    "merlin_fig2": {
+      "label": "MerLin adaptation of Fig. 2: 8-mode, 4-photon classifier (adaptation, not the reproduction)",
+      "run": "outdir/fig2_merlin_mzi_merged",
+      "metric": "final mean accuracy",
+      "direction": "maximize",
+      "trials": 200,
+      "iterations": 600,
+      "exact_ground_energy": null,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "reduced-scope, simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.7657857142857143,
+          "sd_rep": 0.0004663142498271706,
+          "sd_trials": 0.025856691786266473,
+          "resources": "8 modes, 4 photons, 32 mesh columns",
+          "wall_clock": "7.3 to 11.3 min per repetition"
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "reduced-scope, simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.7767952380952381,
+          "sd_rep": 0.0019144130495436043,
+          "sd_trials": 0.03162380152979944,
+          "resources": "8 modes, 4 photons, 32 mesh columns",
+          "wall_clock": "6.8 to 11.5 min per repetition"
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "reduced-scope, simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.73475,
+          "sd_rep": 0.0012786711852543317,
+          "sd_trials": 0.015052789514613203,
+          "resources": "8 modes, 4 photons, 32 mesh columns",
+          "wall_clock": "6.8 to 11.5 min per repetition"
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": 0.031035714285714278,
+          "tie_tolerance": 0.003836013555762995,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -0.011009523809523802,
+          "tie_tolerance": 0.005743239148630813,
+          "verdict": "random better (separated)"
+        }
+      }
+    }
+  },
+  "classical_context": {
+    "qubit_task": 0.80545,
+    "merlin_task": 0.7453952380952381
+  },
+  "scaling_extension": [
+    {
+      "label": "Extension (advantage evidence): Fig. 4 protocol at 10 qubits",
+      "run": "outdir/fig4_scaling_10q_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -18.368829386954516,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials instead of 200; not in the paper)",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -16.35217236263412,
+          "sd_rep": 0.02956457264845566,
+          "sd_trials": 0.39935825541609854,
+          "resources": "10 qubits, 1320 parameters",
+          "wall_clock": "5.2 to 5.5 min per repetition",
+          "gap_to_ground": 2.016657024320395
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials instead of 200; not in the paper)",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -12.430305849729761,
+          "sd_rep": 0.01281588735169691,
+          "sd_trials": 0.45719834489203093,
+          "resources": "10 qubits, 1320 parameters",
+          "wall_clock": "5.1 to 5.6 min per repetition",
+          "gap_to_ground": 5.938523537224755
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials instead of 200; not in the paper)",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -16.650704704291034,
+          "sd_rep": 0.006902394468031082,
+          "sd_trials": 0.26776905211444185,
+          "resources": "10 qubits, 1320 parameters",
+          "wall_clock": "5.5 to 5.9 min per repetition",
+          "gap_to_ground": 1.7181246826634826
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": 0.29853234165691234,
+          "tie_tolerance": 0.08869371794536698,
+          "verdict": "zeros better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -3.9218665129043604,
+          "tie_tolerance": 0.08869371794536698,
+          "verdict": "identity_block better (separated)"
+        }
+      }
+    },
+    {
+      "label": "Extension (advantage evidence): Fig. 4 protocol at 12 qubits",
+      "run": "outdir/fig4_scaling_12q_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -22.126173614969783,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials instead of 200; not in the paper)",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -19.19450755827116,
+          "sd_rep": 0.03677684553668002,
+          "sd_trials": 0.5787665380407562,
+          "resources": "12 qubits, 1584 parameters",
+          "wall_clock": "36.8 to 52.6 min per repetition",
+          "gap_to_ground": 2.9316660566986243
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials instead of 200; not in the paper)",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -6.987211773876026,
+          "sd_rep": 0.06151274047973774,
+          "sd_trials": 0.5463708244711291,
+          "resources": "12 qubits, 1584 parameters",
+          "wall_clock": "31.9 to 51.5 min per repetition",
+          "gap_to_ground": 15.138961841093757
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials instead of 200; not in the paper)",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -19.96618004906397,
+          "sd_rep": 0.013367244575777907,
+          "sd_trials": 0.3069861811469315,
+          "resources": "12 qubits, 1584 parameters",
+          "wall_clock": "31.0 to 52.6 min per repetition",
+          "gap_to_ground": 2.1599935659058147
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": 0.7716724907928096,
+          "tie_tolerance": 0.11033053661004007,
+          "verdict": "zeros better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -12.207295784395132,
+          "tie_tolerance": 0.18453822143921322,
+          "verdict": "identity_block better (separated)"
+        }
+      }
+    }
+  ],
+  "merlin_scaling_extension": [
+    {
+      "label": "Extension (advantage evidence): MerLin classifier at 10 modes, 5 photons",
+      "run": "outdir/fig2_merlin_scaling_10m_merged",
+      "metric": "final mean accuracy",
+      "direction": "maximize",
+      "trials": 100,
+      "iterations": 600,
+      "exact_ground_energy": null,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.7604619047619048,
+          "sd_rep": 0.0011007315646079392,
+          "sd_trials": 0.027772843662487296,
+          "resources": "10 modes, 5 photons, 40 mesh columns",
+          "wall_clock": "80.1 to 131.0 min per repetition"
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.7808095238095238,
+          "sd_rep": 0.0025329484132921246,
+          "sd_trials": 0.03702184421135354,
+          "resources": "10 modes, 5 photons, 40 mesh columns",
+          "wall_clock": "66.5 to 132.6 min per repetition"
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.7447428571428573,
+          "sd_rep": 0.0018690097054086467,
+          "sd_trials": 0.019562952806789515,
+          "resources": "10 modes, 5 photons, 40 mesh columns",
+          "wall_clock": "77.2 to 131.0 min per repetition"
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": 0.01571904761904752,
+          "tie_tolerance": 0.00560702911622594,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -0.02034761904761906,
+          "tie_tolerance": 0.007598845239876374,
+          "verdict": "random better (separated)"
+        }
+      }
+    },
+    {
+      "label": "Extension (advantage evidence): MerLin classifier at 12 modes, 6 photons",
+      "run": "outdir/fig2_merlin_scaling_12m_merged",
+      "metric": "final mean accuracy",
+      "direction": "maximize",
+      "trials": 8,
+      "iterations": 600,
+      "exact_ground_energy": null,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (8 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.7716071428571428,
+          "sd_rep": 0.008300530677240427,
+          "sd_trials": 0.023929851956755763,
+          "resources": "12 modes, 6 photons, 48 mesh columns",
+          "wall_clock": "272.7 to 388.3 min per repetition"
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (8 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.7898214285714286,
+          "sd_rep": 0.006557892373388938,
+          "sd_trials": 0.02246812422466159,
+          "resources": "12 modes, 6 photons, 48 mesh columns",
+          "wall_clock": "335.9 to 392.9 min per repetition"
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (8 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": 0.7581547619047618,
+          "sd_rep": 0.010198219688124848,
+          "sd_trials": 0.02221944936000847,
+          "resources": "12 modes, 6 photons, 48 mesh columns",
+          "wall_clock": "301.6 to 388.1 min per repetition"
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": 0.013452380952380993,
+          "tie_tolerance": 0.030594659064374544,
+          "verdict": "tied"
+        },
+        "identity_block_vs_random": {
+          "difference": -0.01821428571428574,
+          "tie_tolerance": 0.024901592031721282,
+          "verdict": "tied"
+        }
+      }
+    }
+  ],
+  "merlin_vqe_extension": [
+    {
+      "label": "Extension (advantage evidence): MerLin pair-ring energy at 8 modes, 4 photons",
+      "run": "outdir/merlin_vqe_8m_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -4.0,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -3.9651810715066524,
+          "sd_rep": 0.022259167772741197,
+          "sd_trials": 0.12110836901939297,
+          "resources": "8 modes, 4 photons, 32 mesh columns",
+          "wall_clock": "1.0 to 1.0 min per repetition",
+          "gap_to_ground": 0.034818928493347556
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -3.8864734888047345,
+          "sd_rep": 0.01663373123676723,
+          "sd_trials": 0.3055821078414393,
+          "resources": "8 modes, 4 photons, 32 mesh columns",
+          "wall_clock": "0.9 to 1.0 min per repetition",
+          "gap_to_ground": 0.11352651119526547
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -3.812594238198551,
+          "sd_rep": 0.0,
+          "sd_trials": 5.338780795611625e-15,
+          "resources": "8 modes, 4 photons, 32 mesh columns",
+          "wall_clock": "0.9 to 0.9 min per repetition",
+          "gap_to_ground": 0.18740576180144908
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": -0.15258683330810152,
+          "tie_tolerance": 0.06677750331822359,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -0.07870758270191791,
+          "tie_tolerance": 0.06677750331822359,
+          "verdict": "identity_block better (separated)"
+        }
+      }
+    },
+    {
+      "label": "Extension (advantage evidence): MerLin pair-ring energy at 10 modes, 5 photons",
+      "run": "outdir/merlin_vqe_10m_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -3.0,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -2.9862269183361723,
+          "sd_rep": 0.003007775219748331,
+          "sd_trials": 0.027440378731656345,
+          "resources": "10 modes, 5 photons, 40 mesh columns",
+          "wall_clock": "1.7 to 1.7 min per repetition",
+          "gap_to_ground": 0.013773081663827735
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -2.9625237395990762,
+          "sd_rep": 0.006610614568507202,
+          "sd_trials": 0.10381446387417259,
+          "resources": "10 modes, 5 photons, 40 mesh columns",
+          "wall_clock": "1.6 to 1.7 min per repetition",
+          "gap_to_ground": 0.03747626040092378
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -2.5983043170444056,
+          "sd_rep": 0.0,
+          "sd_trials": 2.3617375765208525e-15,
+          "resources": "10 modes, 5 photons, 40 mesh columns",
+          "wall_clock": "1.6 to 1.7 min per repetition",
+          "gap_to_ground": 0.40169568295559444
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": -0.3879226012917667,
+          "tie_tolerance": 0.009023325659244992,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -0.023703178737096042,
+          "tie_tolerance": 0.019831843705521608,
+          "verdict": "identity_block better (separated)"
+        }
+      }
+    },
+    {
+      "label": "Extension (advantage evidence): MerLin pair-ring energy at 12 modes, 6 photons",
+      "run": "outdir/merlin_vqe_12m_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -6.0,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -5.9245133947381845,
+          "sd_rep": 0.05521475256546892,
+          "sd_trials": 0.38690625084021707,
+          "resources": "12 modes, 6 photons, 48 mesh columns",
+          "wall_clock": "2.7 to 2.9 min per repetition",
+          "gap_to_ground": 0.0754866052618155
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -5.972426592645303,
+          "sd_rep": 0.00866299539326983,
+          "sd_trials": 0.10401498093541896,
+          "resources": "12 modes, 6 photons, 48 mesh columns",
+          "wall_clock": "2.7 to 2.9 min per repetition",
+          "gap_to_ground": 0.027573407354696933
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -3.142401986635401,
+          "sd_rep": 4.440892098500626e-16,
+          "sd_trials": 4.8112252263280025e-14,
+          "resources": "12 modes, 6 photons, 48 mesh columns",
+          "wall_clock": "2.7 to 2.8 min per repetition",
+          "gap_to_ground": 2.857598013364599
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": -2.7821114081027836,
+          "tie_tolerance": 0.16564425769640675,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": 0.047913197907118565,
+          "tie_tolerance": 0.16564425769640675,
+          "verdict": "tied"
+        }
+      }
+    },
+    {
+      "label": "Extension (advantage evidence): MerLin pair-ring energy at 14 modes, 7 photons",
+      "run": "outdir/merlin_vqe_14m_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -5.0,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -4.990734015569836,
+          "sd_rep": 0.00042925774366552906,
+          "sd_trials": 0.006470311082015734,
+          "resources": "14 modes, 7 photons, 56 mesh columns",
+          "wall_clock": "5.0 to 5.4 min per repetition",
+          "gap_to_ground": 0.009265984430164131
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -4.97712255725907,
+          "sd_rep": 0.00428434216749516,
+          "sd_trials": 0.061826779369562934,
+          "resources": "14 modes, 7 photons, 56 mesh columns",
+          "wall_clock": "4.8 to 5.3 min per repetition",
+          "gap_to_ground": 0.022877442740930398
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -3.473904871080203,
+          "sd_rep": 4.440892098500626e-16,
+          "sd_trials": 2.1439152550205017e-11,
+          "resources": "14 modes, 7 photons, 56 mesh columns",
+          "wall_clock": "5.0 to 5.4 min per repetition",
+          "gap_to_ground": 1.5260951289197968
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": -1.5168291444896327,
+          "tie_tolerance": 0.0012877732309965872,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -0.013611458310766267,
+          "tie_tolerance": 0.01285302650248548,
+          "verdict": "identity_block better (separated)"
+        }
+      }
+    },
+    {
+      "label": "Extension (advantage evidence): MerLin pair-ring energy at 16 modes, 8 photons",
+      "run": "outdir/merlin_vqe_16m_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -8.0,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -7.219679999422119,
+          "sd_rep": 0.14647342521220777,
+          "sd_trials": 1.5619005171606906,
+          "resources": "16 modes, 8 photons, 64 mesh columns",
+          "wall_clock": "14.4 to 15.5 min per repetition",
+          "gap_to_ground": 0.7803200005778814
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -7.584270755085555,
+          "sd_rep": 0.036308261031121544,
+          "sd_trials": 1.1907462019729171,
+          "resources": "16 modes, 8 photons, 64 mesh columns",
+          "wall_clock": "13.9 to 15.6 min per repetition",
+          "gap_to_ground": 0.41572924491444496
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -7.192858863157405,
+          "sd_rep": 0.0,
+          "sd_trials": 2.4246885103073295e-10,
+          "resources": "16 modes, 8 photons, 64 mesh columns",
+          "wall_clock": "14.9 to 15.7 min per repetition",
+          "gap_to_ground": 0.8071411368425947
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": -0.026821136264713274,
+          "tie_tolerance": 0.43942027563662334,
+          "verdict": "tied"
+        },
+        "identity_block_vs_random": {
+          "difference": 0.36459075566343646,
+          "tie_tolerance": 0.43942027563662334,
+          "verdict": "tied"
+        }
+      }
+    },
+    {
+      "label": "Extension (advantage evidence): MerLin pair-ring energy at 18 modes, 9 photons",
+      "run": "outdir/merlin_vqe_18m_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -7.0,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -6.991103336747055,
+          "sd_rep": 0.0007589761078035483,
+          "sd_trials": 0.004682500133213119,
+          "resources": "18 modes, 9 photons, 72 mesh columns",
+          "wall_clock": "68.8 to 74.4 min per repetition",
+          "gap_to_ground": 0.008896663252945025
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -6.971848831167616,
+          "sd_rep": 0.007872930367469368,
+          "sd_trials": 0.06885038435069725,
+          "resources": "18 modes, 9 photons, 72 mesh columns",
+          "wall_clock": "69.1 to 74.5 min per repetition",
+          "gap_to_ground": 0.028151168832383888
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -6.158148646452354,
+          "sd_rep": 0.0,
+          "sd_trials": 7.023423410862992e-13,
+          "resources": "18 modes, 9 photons, 72 mesh columns",
+          "wall_clock": "67.6 to 74.1 min per repetition",
+          "gap_to_ground": 0.8418513535476464
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": -0.8329546902947014,
+          "tie_tolerance": 0.0022769283234106447,
+          "verdict": "identity_block better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": -0.019254505579438863,
+          "tie_tolerance": 0.023618791102408103,
+          "verdict": "tied"
+        }
+      }
+    },
+    {
+      "label": "Extension (advantage evidence): MerLin pair-ring energy at 20 modes, 10 photons",
+      "run": "outdir/merlin_vqe_20m_merged",
+      "metric": "final mean energy",
+      "direction": "minimize",
+      "trials": 100,
+      "iterations": 300,
+      "exact_ground_energy": -10.0,
+      "rows": {
+        "identity_block": {
+          "role": "method (identity-block initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -8.356292389423915,
+          "sd_rep": 0.026129732893208222,
+          "sd_trials": 1.9682554315195313,
+          "resources": "20 modes, 10 photons, 80 mesh columns",
+          "wall_clock": "278.2 to 289.8 min per repetition",
+          "gap_to_ground": 1.6437076105760848
+        },
+        "random": {
+          "role": "additional baseline (random initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -8.877164377566679,
+          "sd_rep": 0.1223281079132595,
+          "sd_trials": 1.7914839132201485,
+          "resources": "20 modes, 10 photons, 80 mesh columns",
+          "wall_clock": "277.6 to 283.8 min per repetition",
+          "gap_to_ground": 1.1228356224333211
+        },
+        "zeros": {
+          "role": "paper baseline (all-zero initialization)",
+          "provenance": "locally executed (CPU)",
+          "scope": "partial (100 trials; not in the paper), simulator",
+          "successful_runs": 3,
+          "expected_runs": 3,
+          "metric": -9.908240546502991,
+          "sd_rep": 0.0,
+          "sd_trials": 3.612872638814648e-09,
+          "resources": "20 modes, 10 photons, 80 mesh columns",
+          "wall_clock": "281.2 to 288.4 min per repetition",
+          "gap_to_ground": 0.09175945349700854
+        }
+      },
+      "pairwise": {
+        "identity_block_vs_zeros": {
+          "difference": 1.5519481570790763,
+          "tie_tolerance": 0.07838919867962467,
+          "verdict": "zeros better (separated)"
+        },
+        "identity_block_vs_random": {
+          "difference": 0.5208719881427637,
+          "tie_tolerance": 0.3669843237397785,
+          "verdict": "random better (separated)"
+        }
+      }
+    }
+  ]
+}

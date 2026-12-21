@@ -1,0 +1,142 @@
+{
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 15,
+  "metric": "last10_mean_test_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "channel.u_whole": 9.0,
+        "config": "configs/e1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_vanilla_qfl_original channel.noise_power_db=-20.0 channel.u_whole=9.0 model.encoder_layout=column",
+      "last10_test_mean": 0.4588838104402213,
+      "last10_test_std": 0.09180425665601356,
+      "metric_mean": 0.4588838104402213,
+      "metric_std": 0.09180425665601356,
+      "metric_values": [
+        0.5751744046187153,
+        0.35097426028385853,
+        0.5068559057012268,
+        0.3824633148905461,
+        0.4789511667067597
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.46297810921337507,
+      "test_std": 0.08724180171320578,
+      "test_values": [
+        0.5751744046187154,
+        0.3560259802742362,
+        0.5068559057012268,
+        0.397883088765937,
+        0.4789511667067597
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "channel.u_whole": 9.0,
+        "config": "configs/e1_slimqfl_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_slimqfl_original channel.noise_power_db=-20.0 channel.u_whole=9.0 model.encoder_layout=column",
+      "last10_test_mean": 0.46552321385614626,
+      "last10_test_std": 0.09184600425483408,
+      "metric_mean": 0.46552321385614626,
+      "metric_std": 0.09184600425483408,
+      "metric_values": [
+        0.5903295645898484,
+        0.38292037527062783,
+        0.5121481837863844,
+        0.37000240558094777,
+        0.47221554005292277
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.4701948520567717,
+      "test_std": 0.08615416131714251,
+      "test_values": [
+        0.5903295645898484,
+        0.3918691363964397,
+        0.5121481837863844,
+        0.3844118354582632,
+        0.47221554005292277
+      ]
+    },
+    {
+      "candidate": {
+        "channel.noise_power_db": -20.0,
+        "channel.u_whole": 9.0,
+        "config": "configs/e1_slimqfl_original.json",
+        "federated.aggregation": "per_group",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "e1_slimqfl_original channel.noise_power_db=-20.0 channel.u_whole=9.0 federated.aggregation=per_group model.encoder_layout=column",
+      "last10_test_mean": 0.4895645898484483,
+      "last10_test_std": 0.11895618267122496,
+      "metric_mean": 0.4895645898484483,
+      "metric_std": 0.11895618267122496,
+      "metric_values": [
+        0.63456819821987,
+        0.47936011546788543,
+        0.5615347606446958,
+        0.31941303824873707,
+        0.45294683666105373
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.4941544382968487,
+      "test_std": 0.11451821097421096,
+      "test_values": [
+        0.6333894635554487,
+        0.48592735145537647,
+        0.5626653836901612,
+        0.3295645898484484,
+        0.45922540293480874
+      ]
+    }
+  ],
+  "selection": {
+    "kind": "none",
+    "note": "report-only sweep; no selection rule",
+    "selected_candidate": null,
+    "selected_label": null
+  },
+  "split": "test (full test set of the selected classes)",
+  "successful_runs": 15,
+  "sweep_id": "col_s2_severe",
+  "tie_tolerance": 0.0,
+  "verdict": "COMPLETE SWEEP"
+}

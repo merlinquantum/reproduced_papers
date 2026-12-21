@@ -1,0 +1,42 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Fig. 3a: MNIST, l=m, 2<=m<=12, n=1..5 (n<=m), 5 repetitions.",
+  "experiment": {
+    "name": "fig3a_hilbert_mnist",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "model": {
+    "kernel": "boson_indistinguishable",
+    "n_modes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "depth": "equal_modes",
+    "n_photons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "evaluation": {
+    "every_n_epochs": 0
+  }
+}

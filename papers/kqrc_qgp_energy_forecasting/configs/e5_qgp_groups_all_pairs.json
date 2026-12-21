@@ -1,0 +1,50 @@
+{
+  "description": "E5 variant: QGP kernel over all qubit pairs (Eq. 18 as written) instead of the coupled pairs of Sec. II C 4.",
+  "device": "cpu",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00",
+      "2018-01-10 01:00:00",
+      "2018-01-12 01:00:00",
+      "2018-01-14 01:00:00",
+      "2018-01-16 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "qgp_groups"
+  },
+  "params": {
+    "qgp_groups": {
+      "groups": [
+        "A",
+        "B",
+        "C"
+      ],
+      "models": [
+        "qgp"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "qgp": {
+        "angle_scale": 3.141592653589793,
+        "pairs": "all",
+        "simulator": "statevector",
+        "iterations": 50,
+        "lr_grid": [
+          0.01,
+          0.05
+        ]
+      },
+      "classical_gp": {
+        "iterations": 300,
+        "lr": 0.05,
+        "restarts": 5,
+        "lmc_rank": 2
+      }
+    }
+  }
+}

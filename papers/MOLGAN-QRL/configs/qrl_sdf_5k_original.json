@@ -1,0 +1,7 @@
+{
+  "description": "Exp2: MolGAN-QRL (as released: detached VQC), QM9 SDF 5k subset, 200 epochs (paper Table 1, PC setting).",
+  "framework": "molgan_qrl",
+  "mol_data": "gdb9_sample.sparsedataset",
+  "epochs": 200,
+  "vqc_trainable": false
+}

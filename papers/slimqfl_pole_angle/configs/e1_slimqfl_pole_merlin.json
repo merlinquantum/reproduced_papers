@@ -1,0 +1,11 @@
+{
+  "description": "Phase 4 MerLin ADAPTATION (not the paper's model), E1 mini-MNIST; set --noise-db -40/-30/-20. SlimQFL-Pole (processing phases frozen at init) on the photonic QSNN: 8 modes, 4 photons, FOCK space, PNR detection, 36 processing phases + 4 readout beam splitters (Phase 4 adaptation plan).",
+  "federated": {
+    "method": "slimqfl_pole"
+  },
+  "model": {
+    "kind": "qsnn_photonic",
+    "encoding_scale": 3.141592653589793,
+    "_comment_encoding_scale": "Pixel x in [0, 1] -> phase pi * x, the gate model's rotation scale (dataset.feature_scaling unit)."
+  }
+}

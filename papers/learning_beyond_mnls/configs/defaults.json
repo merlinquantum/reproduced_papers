@@ -1,0 +1,27 @@
+{
+  "description": "Defaults for learning_beyond_mnls: a light, runnable E3 smoke. Named configs under configs/ overlay this.",
+  "seed": 42,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "experiment": {
+    "name": "e3_kernel_concentration"
+  },
+  "params": {
+    "e3_kernel_concentration": {
+      "M_list": [
+        5
+      ],
+      "p_list": [
+        10,
+        100
+      ],
+      "n_draws": 10,
+      "target": "dense"
+    }
+  },
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  }
+}

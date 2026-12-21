@@ -1,0 +1,21 @@
+{
+  "description": "E5 (Tables 4-6) Medical MNIST AbdomenCT vs HeadCT; set --noise-db -40/-30/-20. Classical FL (paper baseline; our architecture): MLP 16-3-4 ReLU (67 params), one message at u_whole.",
+  "federated": {
+    "method": "classical_fl"
+  },
+  "model": {
+    "kind": "mlp"
+  },
+  "dataset": {
+    "name": "medical_mnist",
+    "image_side": 4,
+    "split_seed": 0,
+    "train_per_class": 7000,
+    "test_per_class": 3000,
+    "_comment_split": "Paper: 7000 train / 3000 test per class; split procedure not stated, drawn once with split_seed 0.",
+    "classes": [
+      "AbdomenCT",
+      "HeadCT"
+    ]
+  }
+}

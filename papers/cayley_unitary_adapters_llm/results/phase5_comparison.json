@@ -1,0 +1,523 @@
+{
+  "scope": "preliminary (1 training seed) \u00b7 partial (10M of 2B tokens) \u00b7 lr 2.5e-3 for every system (matched AdamW movement allowance) \u00b7 photonic rows simulated (MerLin adaptation)",
+  "tie_points": 0.002,
+  "llama": {
+    "rows": [
+      {
+        "system": "cayley_2q",
+        "role": "paper method (reproduced)",
+        "family": "quantum-compatible",
+        "provenance": "Phase 3 G2 run",
+        "run_dir": "outdir/run_20261203-131612",
+        "status": "COMPLETED",
+        "adapter_type": "cayley_bdu",
+        "site": [
+          "model.layers.7.self_attn.v_proj"
+        ],
+        "lr": 0.0025,
+        "tokens": 9895936,
+        "steps": 151,
+        "seed": 0,
+        "params": 6144,
+        "before": 8.87665385708054,
+        "after": 8.78548165685463,
+        "change": -0.010271009965448497,
+        "noisy": {
+          "heron_r2_noise_8192": {
+            "ppl": 8.795321022750956,
+            "change": -0.00916255557996204
+          }
+        },
+        "tokens_per_second": 655.7928587601025,
+        "train_wall_h": 4.191675884224113,
+        "run_wall_h": 4.2925
+      },
+      {
+        "system": "lora_r1",
+        "role": "fair classical baseline",
+        "family": "classical",
+        "provenance": "Phase 5",
+        "run_dir": "outdir/run_20261207-101354",
+        "status": "COMPLETED",
+        "adapter_type": "lora",
+        "site": [
+          "model.layers.7.self_attn.v_proj"
+        ],
+        "lr": 0.0025,
+        "tokens": 9895936,
+        "steps": 151,
+        "seed": 0,
+        "params": 5120,
+        "before": 8.87665385708054,
+        "after": 8.74663942006421,
+        "change": -0.0146467846003282,
+        "noisy": {},
+        "tokens_per_second": 661.0260885335624,
+        "train_wall_h": 4.158491107679697,
+        "run_wall_h": 4.224166666666667
+      },
+      {
+        "system": "diagonal",
+        "role": "fair classical baseline",
+        "family": "classical",
+        "provenance": "Phase 5",
+        "run_dir": "outdir/run_20261207-143905",
+        "status": "COMPLETED",
+        "adapter_type": "diagonal_scale",
+        "site": [
+          "model.layers.7.self_attn.v_proj"
+        ],
+        "lr": 0.0025,
+        "tokens": 9895936,
+        "steps": 151,
+        "seed": 0,
+        "params": 4096,
+        "before": 8.87665385708054,
+        "after": 8.819911998750472,
+        "change": -0.006392257628116016,
+        "noisy": {},
+        "tokens_per_second": 658.5864528644802,
+        "train_wall_h": 4.173895620165083,
+        "run_wall_h": 4.240277777777778
+      },
+      {
+        "system": "unconstrained",
+        "role": "fair classical baseline",
+        "family": "classical",
+        "provenance": "Phase 5",
+        "run_dir": null,
+        "status": "EVIDENCE_MISSING",
+        "reason": "dropped by amendment: GPU budget, LOG.md amendment 2026-12-07"
+      },
+      {
+        "system": "photonic_n2m8",
+        "role": "MerLin adaptation",
+        "family": "photonic (simulated)",
+        "provenance": "Phase 4",
+        "run_dir": "outdir/run_20261204-103510",
+        "status": "COMPLETED",
+        "adapter_type": "photonic_bdu",
+        "site": [
+          "model.layers.7.self_attn.v_proj"
+        ],
+        "lr": 0.0025,
+        "tokens": 9895936,
+        "steps": 151,
+        "seed": 0,
+        "params": 6370,
+        "before": 8.876816075042194,
+        "after": 8.814378108968171,
+        "change": -0.007033824464333871,
+        "noisy": {
+          "phase_noise_0p01_shots_8192": {
+            "ppl": 8.813477386041548,
+            "change": -0.00713529360811338
+          },
+          "shots_8192": {
+            "ppl": 8.814791119229689,
+            "change": -0.006987297617542576
+          }
+        },
+        "tokens_per_second": 308.230676464236,
+        "train_wall_h": 8.91822690279844,
+        "run_wall_h": 9.245833333333334
+      },
+      {
+        "system": "photonic_n3m8",
+        "role": "MerLin adaptation",
+        "family": "photonic (simulated)",
+        "provenance": "Phase 4",
+        "run_dir": "outdir/run_20261204-195012",
+        "status": "COMPLETED",
+        "adapter_type": "photonic_bdu",
+        "site": [
+          "model.layers.7.self_attn.v_proj"
+        ],
+        "lr": 0.0025,
+        "tokens": 9895936,
+        "steps": 151,
+        "seed": 0,
+        "params": 1922,
+        "before": 8.87681946163022,
+        "after": 8.821486214515389,
+        "change": -0.006233454150330164,
+        "noisy": {
+          "phase_noise_0p01_shots_8192": {
+            "ppl": 8.821898753241701,
+            "change": -0.006186980441126644
+          },
+          "shots_8192": {
+            "ppl": 8.820300524123857,
+            "change": -0.006367025684217653
+          }
+        },
+        "tokens_per_second": 464.7563153286619,
+        "train_wall_h": 5.914650367186923,
+        "run_wall_h": 6.155277777777778
+      }
+    ],
+    "protocol_problems": [],
+    "pairwise_vs_cayley": [
+      {
+        "system": "lora_r1",
+        "reference": "cayley_2q",
+        "gain_difference": 0.004375774634879703,
+        "verdict": "lora_r1 outperforms cayley_2q"
+      },
+      {
+        "system": "diagonal",
+        "reference": "cayley_2q",
+        "gain_difference": -0.0038787523373324806,
+        "verdict": "cayley_2q outperforms diagonal"
+      },
+      {
+        "system": "photonic_n2m8",
+        "reference": "cayley_2q",
+        "gain_difference": -0.0032371855011146256,
+        "verdict": "cayley_2q outperforms photonic_n2m8"
+      },
+      {
+        "system": "photonic_n3m8",
+        "reference": "cayley_2q",
+        "gain_difference": -0.004037555815118332,
+        "verdict": "cayley_2q outperforms photonic_n3m8"
+      }
+    ],
+    "pairwise_vs_classical": {
+      "lora_r1": [
+        {
+          "system": "cayley_2q",
+          "reference": "lora_r1",
+          "gain_difference": -0.004375774634879703,
+          "verdict": "lora_r1 outperforms cayley_2q"
+        },
+        {
+          "system": "diagonal",
+          "reference": "lora_r1",
+          "gain_difference": -0.008254526972212184,
+          "verdict": "lora_r1 outperforms diagonal"
+        },
+        {
+          "system": "photonic_n2m8",
+          "reference": "lora_r1",
+          "gain_difference": -0.007612960135994329,
+          "verdict": "lora_r1 outperforms photonic_n2m8"
+        },
+        {
+          "system": "photonic_n3m8",
+          "reference": "lora_r1",
+          "gain_difference": -0.008413330449998035,
+          "verdict": "lora_r1 outperforms photonic_n3m8"
+        }
+      ],
+      "diagonal": [
+        {
+          "system": "cayley_2q",
+          "reference": "diagonal",
+          "gain_difference": 0.0038787523373324806,
+          "verdict": "cayley_2q outperforms diagonal"
+        },
+        {
+          "system": "lora_r1",
+          "reference": "diagonal",
+          "gain_difference": 0.008254526972212184,
+          "verdict": "lora_r1 outperforms diagonal"
+        },
+        {
+          "system": "photonic_n2m8",
+          "reference": "diagonal",
+          "gain_difference": 0.000641566836217855,
+          "verdict": "no clear separation"
+        },
+        {
+          "system": "photonic_n3m8",
+          "reference": "diagonal",
+          "gain_difference": -0.00015880347778585158,
+          "verdict": "no clear separation"
+        }
+      ],
+      "unconstrained": []
+    },
+    "paper_reported": {
+      "untrained": 8.877,
+      "cayley_2q": 8.752,
+      "cayley_2q_noisy": 8.759
+    }
+  },
+  "smollm2_rescore": {
+    "expected": 20,
+    "observed": 20,
+    "missing": [],
+    "problems": [],
+    "backbone_spread": 0.0,
+    "rows": [
+      {
+        "candidate": "cayley_lr1e-4",
+        "method": "cayley",
+        "lr": 0.0001,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-142752",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-083620/adapter_state.safetensors",
+        "params": 864,
+        "before": 54.4119421521509,
+        "after": 54.40523369153806,
+        "change": -0.00012329022540824575
+      },
+      {
+        "candidate": "cayley_lr3e-4",
+        "method": "cayley",
+        "lr": 0.0003,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-142825",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-090250/adapter_state.safetensors",
+        "params": 864,
+        "before": 54.4119421521509,
+        "after": 54.40337723167032,
+        "change": -0.00015740883603510003
+      },
+      {
+        "candidate": "cayley_lr1e-3",
+        "method": "cayley",
+        "lr": 0.001,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-142858",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-092921/adapter_state.safetensors",
+        "params": 864,
+        "before": 54.4119421521509,
+        "after": 54.405325177114975,
+        "change": -0.00012160887434276013
+      },
+      {
+        "candidate": "cayley_lr3e-3",
+        "method": "cayley",
+        "lr": 0.003,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-142931",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-095551/adapter_state.safetensors",
+        "params": 864,
+        "before": 54.4119421521509,
+        "after": 54.439380535334074,
+        "change": 0.0005042713437144464
+      },
+      {
+        "candidate": "cayley_lr1e-2",
+        "method": "cayley",
+        "lr": 0.01,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143003",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-102221/adapter_state.safetensors",
+        "params": 864,
+        "before": 54.4119421521509,
+        "after": 54.42069147475819,
+        "change": 0.00016079783704148198
+      },
+      {
+        "candidate": "lora_r1_lr1e-4",
+        "method": "lora_r1",
+        "lr": 0.0001,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143036",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-104844/adapter_state.safetensors",
+        "params": 2112,
+        "before": 54.4119421521509,
+        "after": 54.41469798827159,
+        "change": 5.064763380402404e-05
+      },
+      {
+        "candidate": "lora_r1_lr3e-4",
+        "method": "lora_r1",
+        "lr": 0.0003,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143109",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-111443/adapter_state.safetensors",
+        "params": 2112,
+        "before": 54.4119421521509,
+        "after": 54.4769333760415,
+        "change": 0.0011944294086925211
+      },
+      {
+        "candidate": "lora_r1_lr1e-3",
+        "method": "lora_r1",
+        "lr": 0.001,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143142",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-114041/adapter_state.safetensors",
+        "params": 2112,
+        "before": 54.4119421521509,
+        "after": 54.52448949761175,
+        "change": 0.0020684309548468782
+      },
+      {
+        "candidate": "lora_r1_lr3e-3",
+        "method": "lora_r1",
+        "lr": 0.003,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143215",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-120641/adapter_state.safetensors",
+        "params": 2112,
+        "before": 54.4119421521509,
+        "after": 54.50648145328871,
+        "change": 0.0017374733817339116
+      },
+      {
+        "candidate": "lora_r1_lr1e-2",
+        "method": "lora_r1",
+        "lr": 0.01,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143247",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-123241/adapter_state.safetensors",
+        "params": 2112,
+        "before": 54.4119421521509,
+        "after": 54.5662913618276,
+        "change": 0.002836678926936731
+      },
+      {
+        "candidate": "diagonal_lr1e-4",
+        "method": "diagonal",
+        "lr": 0.0001,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143320",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-125844/adapter_state.safetensors",
+        "params": 576,
+        "before": 54.4119421521509,
+        "after": 54.4044980575096,
+        "change": -0.00013680994184117612
+      },
+      {
+        "candidate": "diagonal_lr3e-4",
+        "method": "diagonal",
+        "lr": 0.0003,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143353",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-132458/adapter_state.safetensors",
+        "params": 576,
+        "before": 54.4119421521509,
+        "after": 54.39473131344423,
+        "change": -0.00031630627443035575
+      },
+      {
+        "candidate": "diagonal_lr1e-3",
+        "method": "diagonal",
+        "lr": 0.001,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143425",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-135108/adapter_state.safetensors",
+        "params": 576,
+        "before": 54.4119421521509,
+        "after": 54.492855115242456,
+        "change": 0.0014870442019014884
+      },
+      {
+        "candidate": "diagonal_lr3e-3",
+        "method": "diagonal",
+        "lr": 0.003,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143458",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-141705/adapter_state.safetensors",
+        "params": 576,
+        "before": 54.4119421521509,
+        "after": 54.40886396846268,
+        "change": -5.6571840049590705e-05
+      },
+      {
+        "candidate": "diagonal_lr1e-2",
+        "method": "diagonal",
+        "lr": 0.01,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143530",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-144302/adapter_state.safetensors",
+        "params": 576,
+        "before": 54.4119421521509,
+        "after": 54.40469374977555,
+        "change": -0.00013321344706063165
+      },
+      {
+        "candidate": "unconstrained_lr1e-4",
+        "method": "unconstrained",
+        "lr": 0.0001,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143603",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-150859/adapter_state.safetensors",
+        "params": 2304,
+        "before": 54.4119421521509,
+        "after": 54.42751286100083,
+        "change": 0.00028616344563459073
+      },
+      {
+        "candidate": "unconstrained_lr3e-4",
+        "method": "unconstrained",
+        "lr": 0.0003,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143635",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-153505/adapter_state.safetensors",
+        "params": 2304,
+        "before": 54.4119421521509,
+        "after": 54.45336225098667,
+        "change": 0.0007612317663638901
+      },
+      {
+        "candidate": "unconstrained_lr1e-3",
+        "method": "unconstrained",
+        "lr": 0.001,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143708",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-160125/adapter_state.safetensors",
+        "params": 2304,
+        "before": 54.4119421521509,
+        "after": 54.465544216150256,
+        "change": 0.0009851158014075878
+      },
+      {
+        "candidate": "unconstrained_lr3e-3",
+        "method": "unconstrained",
+        "lr": 0.003,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143740",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-162749/adapter_state.safetensors",
+        "params": 2304,
+        "before": 54.4119421521509,
+        "after": 54.468132757521936,
+        "change": 0.0010326888390403965
+      },
+      {
+        "candidate": "unconstrained_lr1e-2",
+        "method": "unconstrained",
+        "lr": 0.01,
+        "run_dir": "outdir/sweep_s2_lr_tuning_rescore_float32/run_20261207-143813",
+        "adapter": "outdir/sweep_s2_lr_tuning/run_20261130-165410/adapter_state.safetensors",
+        "params": 2304,
+        "before": 54.4119421521509,
+        "after": 54.45131934532647,
+        "change": 0.0007236865955906335
+      }
+    ],
+    "methods": {
+      "cayley": {
+        "n": 5,
+        "params": 864,
+        "best_lr": 0.0003,
+        "best_change": -0.00015740883603510003,
+        "range": [
+          -0.00015740883603510003,
+          0.0005042713437144464
+        ],
+        "gain_below_threshold": false
+      },
+      "diagonal": {
+        "n": 5,
+        "params": 576,
+        "best_lr": 0.0003,
+        "best_change": -0.00031630627443035575,
+        "range": [
+          -0.00031630627443035575,
+          0.0014870442019014884
+        ],
+        "gain_below_threshold": false
+      },
+      "lora_r1": {
+        "n": 5,
+        "params": 2112,
+        "best_lr": 0.0001,
+        "best_change": 5.064763380402404e-05,
+        "range": [
+          5.064763380402404e-05,
+          0.002836678926936731
+        ],
+        "gain_below_threshold": false
+      },
+      "unconstrained": {
+        "n": 5,
+        "params": 2304,
+        "best_lr": 0.0001,
+        "best_change": 0.00028616344563459073,
+        "range": [
+          0.00028616344563459073,
+          0.0010326888390403965
+        ],
+        "gain_below_threshold": false
+      }
+    },
+    "complete": true
+  }
+}

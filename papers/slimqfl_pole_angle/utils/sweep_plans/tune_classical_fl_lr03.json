@@ -1,0 +1,28 @@
+{
+  "sweep_id": "tune_classical_fl_lr03",
+  "purpose": "Predeclared conditional follow-up of tune_classical_fl (Phase 1 plan D6, Phase 5 plan): lr 0.1 was selected, so lr 0.3 is added (seeds 0-2); selection is redone over lr {0.003, 0.01, 0.03, 0.1, 0.3} with the same rule by utils/compare_fair_baselines.py. Written 2026-12-07T23:23:41Z.",
+  "metric": "last10_mean_validation_accuracy",
+  "direction": "maximize",
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean over seeds 0-2",
+  "tie_tolerance": 0.005,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/a1_classical_fl_classical.json",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "grid": {
+        "training.lr": [
+          0.3
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 20,
+  "metric": "last10_mean_test_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/a1_slimqfl_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "a1_slimqfl_original model.encoder_layout=column",
+      "last10_test_mean": 0.71239355304306,
+      "last10_test_std": 0.008088431026670595,
+      "metric_mean": 0.71239355304306,
+      "metric_std": 0.008088431026670595,
+      "metric_values": [
+        0.7072648544623527,
+        0.7171517921578061,
+        0.7035602598027423,
+        0.7101996632186673,
+        0.7237911955737312
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.7126774115949001,
+      "test_std": 0.007968611706485638,
+      "test_values": [
+        0.7072407986528747,
+        0.7171036805388501,
+        0.7048352177050757,
+        0.7098869376954534,
+        0.7243204233822468
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "a1_vanilla_qfl_original model.encoder_layout=column",
+      "last10_test_mean": 0.694520086600914,
+      "last10_test_std": 0.014097929669300074,
+      "metric_mean": 0.694520086600914,
+      "metric_std": 0.014097929669300074,
+      "metric_values": [
+        0.691123406302622,
+        0.671734423863363,
+        0.7007457300938177,
+        0.7081308636035601,
+        0.7008660091412076
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.6945874428674526,
+      "test_std": 0.014191500480719503,
+      "test_values": [
+        0.6906422901130623,
+        0.671878758720231,
+        0.7014674043781574,
+        0.7084435891267741,
+        0.7005051719990377
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_2l_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "a1_vanilla_qfl_2l_original model.encoder_layout=column",
+      "last10_test_mean": 0.7020158768342555,
+      "last10_test_std": 0.011770746265033192,
+      "metric_mean": 0.7020158768342555,
+      "metric_std": 0.011770746265033192,
+      "metric_values": [
+        0.6951888381044022,
+        0.719292759201347,
+        0.7092133750300699,
+        0.6923021409670436,
+        0.6940822708684147
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.702140967043541,
+      "test_std": 0.01220509371635727,
+      "test_values": [
+        0.6949723358191003,
+        0.7199903776762088,
+        0.7096463796006736,
+        0.6916045224921819,
+        0.6944912196295405
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/a1_slimqfl_joint_original.json",
+        "model.encoder_layout": "column"
+      },
+      "expected_runs": 5,
+      "label": "a1_slimqfl_joint_original model.encoder_layout=column",
+      "last10_test_mean": 0.7173057493384654,
+      "last10_test_std": 0.013468478012345514,
+      "metric_mean": 0.7173057493384654,
+      "metric_std": 0.013468478012345514,
+      "metric_values": [
+        0.7071205196054848,
+        0.7269906182343037,
+        0.7144334856867933,
+        0.7029588645657927,
+        0.7350252585999519
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.7176329083473659,
+      "test_std": 0.013480271217848777,
+      "test_values": [
+        0.7074813567476546,
+        0.7272071205196055,
+        0.7149386576858311,
+        0.7031513110416165,
+        0.7353860957421218
+      ]
+    }
+  ],
+  "selection": {
+    "kind": "none",
+    "note": "report-only sweep; no selection rule",
+    "selected_candidate": null,
+    "selected_label": null
+  },
+  "split": "test (full test set of the selected classes)",
+  "successful_runs": 20,
+  "sweep_id": "col_a1_ideal",
+  "tie_tolerance": 0.0,
+  "verdict": "COMPLETE SWEEP"
+}

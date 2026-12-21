@@ -1,0 +1,19 @@
+{
+  "description": "E1 + E2: paper Fig. 2c (QFIM rank vs K, m = 6, L = 1, n = 1..5) and Fig. S1 (DQFIM rank vs K, m = 6, n = 2, L = 1..3), with the authors' 5 random circuits per point and K up to 80.",
+  "experiment": "capacity",
+  "capacity": {
+    "mode": "rank_vs_params",
+    "n_modes": 6,
+    "cases": [
+      {"n_photons": 1, "n_data": 1},
+      {"n_photons": 2, "n_data": 1},
+      {"n_photons": 3, "n_data": 1},
+      {"n_photons": 4, "n_data": 1},
+      {"n_photons": 5, "n_data": 1},
+      {"n_photons": 2, "n_data": 2},
+      {"n_photons": 2, "n_data": 3}
+    ],
+    "mzi_counts": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 25, 30, 35, 40],
+    "circuits_per_point": 5
+  }
+}

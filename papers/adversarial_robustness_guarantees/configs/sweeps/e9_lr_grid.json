@@ -1,0 +1,175 @@
+{
+  "sweep_id": "e9_lr_grid",
+  "purpose": "Adversary learning rate (not stated in the paper) for E9/E10: n=8, depths {6,18,34}, 8 random Haar-brickwork circuits, 1000 Adam steps. Seeds 100-101 are used only here.",
+  "workers": 2,
+  "selection": {
+    "rule": "max_mean",
+    "metric": [
+      "success",
+      "mean"
+    ],
+    "reduce": "mean_over_list",
+    "group_by": [
+      "adversary_lr"
+    ],
+    "tie_tolerance": 0.01
+  },
+  "runs": [
+    {
+      "label": "lr0.001_s100",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 8,
+        "data": {
+          "test_size": 2000
+        },
+        "experiment": {
+          "depths": [
+            6,
+            18,
+            34
+          ],
+          "n_circuits": 8
+        },
+        "adversary": {
+          "learning_rate": 0.001
+        }
+      },
+      "seed": 100,
+      "repetition": 0,
+      "candidate": {
+        "adversary_lr": 0.001
+      }
+    },
+    {
+      "label": "lr0.001_s101",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 8,
+        "data": {
+          "test_size": 2000
+        },
+        "experiment": {
+          "depths": [
+            6,
+            18,
+            34
+          ],
+          "n_circuits": 8
+        },
+        "adversary": {
+          "learning_rate": 0.001
+        }
+      },
+      "seed": 101,
+      "repetition": 1,
+      "candidate": {
+        "adversary_lr": 0.001
+      }
+    },
+    {
+      "label": "lr0.01_s100",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 8,
+        "data": {
+          "test_size": 2000
+        },
+        "experiment": {
+          "depths": [
+            6,
+            18,
+            34
+          ],
+          "n_circuits": 8
+        },
+        "adversary": {
+          "learning_rate": 0.01
+        }
+      },
+      "seed": 100,
+      "repetition": 0,
+      "candidate": {
+        "adversary_lr": 0.01
+      }
+    },
+    {
+      "label": "lr0.01_s101",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 8,
+        "data": {
+          "test_size": 2000
+        },
+        "experiment": {
+          "depths": [
+            6,
+            18,
+            34
+          ],
+          "n_circuits": 8
+        },
+        "adversary": {
+          "learning_rate": 0.01
+        }
+      },
+      "seed": 101,
+      "repetition": 1,
+      "candidate": {
+        "adversary_lr": 0.01
+      }
+    },
+    {
+      "label": "lr0.05_s100",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 8,
+        "data": {
+          "test_size": 2000
+        },
+        "experiment": {
+          "depths": [
+            6,
+            18,
+            34
+          ],
+          "n_circuits": 8
+        },
+        "adversary": {
+          "learning_rate": 0.05
+        }
+      },
+      "seed": 100,
+      "repetition": 0,
+      "candidate": {
+        "adversary_lr": 0.05
+      }
+    },
+    {
+      "label": "lr0.05_s101",
+      "config": "configs/e9_adversary_original.json",
+      "overrides": {
+        "n_qubits": 8,
+        "data": {
+          "test_size": 2000
+        },
+        "experiment": {
+          "depths": [
+            6,
+            18,
+            34
+          ],
+          "n_circuits": 8
+        },
+        "adversary": {
+          "learning_rate": 0.05
+        }
+      },
+      "seed": 101,
+      "repetition": 1,
+      "candidate": {
+        "adversary_lr": 0.05
+      }
+    }
+  ]
+}

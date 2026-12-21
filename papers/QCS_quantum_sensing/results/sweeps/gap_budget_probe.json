@@ -1,0 +1,169 @@
+{
+  "plan": {
+    "candidates": [
+      {
+        "base_config": "configs/fig3_logspirals_4class_qcs_reduced.json",
+        "name": "4class_qcs_ent_fixed_long",
+        "overrides": {
+          "training": {
+            "epochs_per_round": 100,
+            "num_rounds": 2
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig2_single_qubit_qcs_reduced.json",
+        "name": "L64_S1_long",
+        "overrides": {
+          "training": {
+            "epochs_per_round": 100,
+            "num_rounds": 4
+          }
+        }
+      }
+    ],
+    "common_overrides": {
+      "selection": {
+        "top_k": 1
+      },
+      "training": {
+        "num_models": 1
+      }
+    },
+    "metric_declaration": "E1: bayes_error_val_selected; E5: test_error_val_selected. Each is the error of the validation-selected candidate of a single restart, so the comparison is with the per-restart candidates of the reduced sweeps. Mean and sample std over seeds 0,1,2.",
+    "purpose": "Gap diagnosis: test whether the E1 (Fig. 2, N = L = 64) and E5 (4-class Fig. 3, fixed entanglers) gaps to the paper shrink with more training per restart, all else fixed. Budget per restart rises from 2 x 40 = 80 epochs to 4 x 100 = 400 epochs (E1) or 2 x 100 = 200 epochs (E5). The number of restarts falls to 1 so that the probe stays within about 1 h of wall time.",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": {
+      "reason": "diagnostic probe; the hypothesis is supported if the probe mean falls below the reduced-sweep mean by more than the sum of the seed stds.",
+      "rule": "none"
+    },
+    "sweep_id": "gap_budget_probe"
+  },
+  "summary": {
+    "sweep_id": "gap_budget_probe",
+    "complete_sweep": true,
+    "label": "COMPLETE SWEEP",
+    "expected_runs": 6,
+    "successful_runs": 6,
+    "missing_runs": [],
+    "problems": [],
+    "code_commit": [
+      "bd0976559f98f9710419b79a9ce1d1f60205f4b5"
+    ],
+    "paper_code_sha256": "bc7d0bc7f6b6f63e41341a80edc27c8329fd9f67b6c8b73d35c01045d7082876",
+    "selected_candidates": [],
+    "selection_note": "diagnostic probe; the hypothesis is supported if the probe mean falls below the reduced-sweep mean by more than the sum of the seed stds.",
+    "candidates": {
+      "4class_qcs_ent_fixed_long": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 26.480555555555554,
+            "std": 5.291885384806244,
+            "n": 3,
+            "values": [
+              20.466666666666665,
+              30.425,
+              28.549999999999997
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 26.480555555555554,
+            "std": 5.291885384806244,
+            "n": 3,
+            "values": [
+              20.466666666666665,
+              30.425,
+              28.549999999999997
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 26.45277777777778,
+            "std": 5.237527070556753,
+            "n": 3,
+            "values": [
+              20.658333333333335,
+              30.85,
+              27.849999999999998
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "L64_S1_long": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 18.606317594634476,
+            "std": 3.134926881143692,
+            "n": 3,
+            "values": [
+              15.0286439178278,
+              19.91770826137994,
+              20.87260060469569
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 18.606317594634476,
+            "std": 3.134926881143692,
+            "n": 3,
+            "values": [
+              15.0286439178278,
+              19.91770826137994,
+              20.87260060469569
+            ]
+          },
+          "test_error_authors": {
+            "mean": 18.71666666666667,
+            "std": 3.0205660801320713,
+            "n": 3,
+            "values": [
+              15.29166666666667,
+              19.858333333333334,
+              20.999999999999996
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 18.71666666666667,
+            "std": 3.0205660801320713,
+            "n": 3,
+            "values": [
+              15.29166666666667,
+              19.858333333333334,
+              20.999999999999996
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 18.49166666666667,
+            "std": 3.2740244518193724,
+            "n": 3,
+            "values": [
+              14.73333333333333,
+              20.016666666666673,
+              20.725000000000005
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      }
+    }
+  }
+}

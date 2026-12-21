@@ -1,0 +1,17 @@
+{
+  "dc_score": 0.44590686078991115,
+  "diversity": 0.9998213557993781,
+  "framework": "molgan",
+  "n_generated": 500,
+  "n_valid_molecules": 500,
+  "novelty_percent": 100.0,
+  "np_score": 0.8363608548388805,
+  "nvu": 0,
+  "qed": 0.5594997562727149,
+  "sa_score": 0.612269384266288,
+  "seed": 1,
+  "training_seconds": 261.39510321617126,
+  "uniqueness_percent": 0.4,
+  "validity_percent": 100.0,
+  "vqc_trainable": null
+}

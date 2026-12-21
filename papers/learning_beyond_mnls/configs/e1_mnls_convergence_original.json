@@ -1,0 +1,41 @@
+{
+  "description": "E1 (Thm. 7): GD, heavy-ball momentum and Adam from beta_0 = 0, and KRR (ridge 0), vs beta_MNLS on S1 Fourier data (d = 1). Paper setting.",
+  "experiment": {
+    "name": "e1_mnls_convergence"
+  },
+  "params": {
+    "e1_mnls_convergence": {
+      "grid": [
+        {
+          "M": 20,
+          "p": 400
+        },
+        {
+          "M": 50,
+          "p": 2500
+        },
+        {
+          "M": 100,
+          "p": 4000
+        },
+        {
+          "M": 200,
+          "p": 4000
+        }
+      ],
+      "repetitions": 5,
+      "target": "dense",
+      "methods": [
+        "gd",
+        "momentum",
+        "adam"
+      ],
+      "lr_times_inv_lambda_max": 1.0,
+      "momentum": 0.9,
+      "adam_lr": 0.001,
+      "max_steps": 200000,
+      "tol": 1e-12,
+      "checkpoint_every": 20000
+    }
+  }
+}

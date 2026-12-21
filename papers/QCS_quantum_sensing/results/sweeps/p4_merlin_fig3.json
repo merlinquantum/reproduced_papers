@@ -1,0 +1,224 @@
+{
+  "plan": {
+    "candidates": [
+      {
+        "base_config": "configs/fig3_logspirals_4class_merlin.json",
+        "name": "4class_merlin_qcs_L64_S1"
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_merlin.json",
+        "name": "binary_merlin_qcs_L32_S1"
+      },
+      {
+        "base_config": "configs/fig3_logspirals_4class_qs_merlin.json",
+        "name": "4class_merlin_qs_L1_S64"
+      },
+      {
+        "base_config": "configs/fig3_logspirals_binary_qs_merlin.json",
+        "name": "binary_merlin_qs_L1_S32"
+      }
+    ],
+    "common_overrides": {},
+    "metric_declaration": "test_error_val_selected (test error % of the validation-best candidate of the single restart), minimize, mean and sample std over seeds 0,1,2. Compared with the qubit per-restart reference of e4e5_fig3_entangled (see the LOG Phase 4 Adaptation Plan).",
+    "purpose": "Phase 4 MerLin ADAPTATION (mapping M3, PARTIAL_MERLIN_TRANSLATION): photonic QCS vs photonic QS on binary (N = 32) and 4-class (N = 64) Logspirals; 2 photons, 4 modes, PNR detection; reduced-scope validation (1 restart x 2 rounds x 40 epochs, top-1).",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": {
+      "reason": "comparison of photonic QCS and QS at equal N; no hyperparameter is chosen.",
+      "rule": "none"
+    },
+    "sweep_id": "p4_merlin_fig3"
+  },
+  "summary": {
+    "sweep_id": "p4_merlin_fig3",
+    "complete_sweep": true,
+    "label": "COMPLETE SWEEP",
+    "expected_runs": 12,
+    "successful_runs": 12,
+    "missing_runs": [],
+    "problems": [],
+    "code_commit": [
+      "bd0976559f98f9710419b79a9ce1d1f60205f4b5"
+    ],
+    "paper_code_sha256": "6a60d05071304d2b960baf5cae87fcc589bea3950c7773e62ef35e91cd6b1e60",
+    "selected_candidates": [],
+    "selection_note": "comparison of photonic QCS and QS at equal N; no hyperparameter is chosen.",
+    "candidates": {
+      "4class_merlin_qcs_L64_S1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 16.777777777777775,
+            "std": 0.3764170756153537,
+            "n": 3,
+            "values": [
+              17.05833333333333,
+              16.925,
+              16.349999999999998
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 16.777777777777775,
+            "std": 0.3764170756153537,
+            "n": 3,
+            "values": [
+              17.05833333333333,
+              16.925,
+              16.349999999999998
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 17.13611111111111,
+            "std": 1.4507740590355105,
+            "n": 3,
+            "values": [
+              18.733333333333334,
+              16.774999999999995,
+              15.900000000000002
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_merlin_qcs_L32_S1": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 12.800000000000002,
+            "std": 1.0333333333333306,
+            "n": 3,
+            "values": [
+              13.83333333333333,
+              11.76666666666667,
+              12.8
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 12.800000000000002,
+            "std": 1.0333333333333306,
+            "n": 3,
+            "values": [
+              13.83333333333333,
+              11.76666666666667,
+              12.8
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 12.652777777777779,
+            "std": 0.9361688079812531,
+            "n": 3,
+            "values": [
+              13.39166666666667,
+              11.6,
+              12.96666666666667
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "4class_merlin_qs_L1_S64": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 25.313888888888886,
+            "std": 1.8946256837384707,
+            "n": 3,
+            "values": [
+              27.45833333333333,
+              23.86666666666667,
+              24.616666666666664
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 25.313888888888886,
+            "std": 1.8946256837384707,
+            "n": 3,
+            "values": [
+              27.45833333333333,
+              23.86666666666667,
+              24.616666666666664
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 25.741666666666664,
+            "std": 1.600260395477347,
+            "n": 3,
+            "values": [
+              27.358333333333327,
+              24.15833333333334,
+              25.708333333333332
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "binary_merlin_qs_L1_S32": {
+        "description": "",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "test_error_authors": {
+            "mean": 34.30277777777778,
+            "std": 1.9079026685322795,
+            "n": 3,
+            "values": [
+              34.75833333333333,
+              35.94166666666667,
+              32.208333333333336
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 34.30277777777778,
+            "std": 1.9079026685322795,
+            "n": 3,
+            "values": [
+              34.75833333333333,
+              35.94166666666667,
+              32.208333333333336
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 34.43611111111111,
+            "std": 1.6778030719211874,
+            "n": 3,
+            "values": [
+              35.56666666666667,
+              35.23333333333334,
+              32.508333333333326
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      }
+    }
+  }
+}

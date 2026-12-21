@@ -1,0 +1,1002 @@
+{
+  "analytic": [
+    {
+      "claim": "C2 Thm. 1: ||f_RF - f_MNLS|| decays as D^-1/2",
+      "result": "log-log slopes -0.521, -0.523, -0.683, -0.681, -0.512, -0.508; 95% CI contains -1/2 in 5/6 groups",
+      "run": "outdir/run_20261207-133030",
+      "scope": "synthetic-data; paper setting; multi-seed"
+    },
+    {
+      "claim": "C3 Thm. 2 / Lemma 8: kernel concentration and ||beta_MNLS|| = O(M)",
+      "result": "Lemma 8 s^2 within CI in 28/32 groups; Rademacher ||beta|| <= sqrt(2M) given lambda_min > 1/2: min fraction 1.00",
+      "run": "outdir/run_20261207-144009",
+      "scope": "synthetic-data; paper setting; multi-seed"
+    },
+    {
+      "claim": "C4 Thms. 4/10/11: E||beta_Q||^2 = p/(N+1)",
+      "result": "p_full/(N+1) inside the 95% CI in 28/28 (encoding, observable, n) groups",
+      "run": "outdir/run_20261207-132522",
+      "scope": "synthetic-data; paper setting; multi-seed"
+    }
+  ],
+  "systems": [
+    {
+      "system": "VQC (E11, qubit)",
+      "extension_label": "advantage evidence (B1-B4 ran under identical conditions)",
+      "run": "outdir/run_20261207-163420",
+      "scope": "synthetic-data; partial RED-tier run (extension, reduced grid, lr not tuned)",
+      "fits": 360,
+      "baseline_rows": 30,
+      "expected": [
+        360,
+        30
+      ],
+      "wall_clock_seconds": 27328.567009651102,
+      "rows": [
+        {
+          "case": [
+            "pauli",
+            4
+          ],
+          "fits": 60,
+          "interpolating": 5,
+          "n_parameters": [
+            8,
+            16,
+            32
+          ],
+          "n_features": 9,
+          "M": 6,
+          "groups": 12,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": 0.8060838110276473,
+          "interpolating_rel_distance_range": [
+            0.697826902070922,
+            1.3379507945143874
+          ],
+          "interpolating_norm_ratio_min": 1.219352190714712,
+          "interpolating_test_mse": {
+            "mean": 0.06301391722832476,
+            "se": 0.007340338489167097,
+            "n": 5
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": 0.03355240547469377,
+            "se": 0.006874534401106335,
+            "n": 5
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.026955037634639866,
+              "se": 0.007565648455605896,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.02841946541156124,
+              "se": 0.007851242178013276,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.02702869237606396,
+              "se": 0.007613510518398789,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 1.4744399642006776,
+              "se": 1.4086513345861724,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": null
+        },
+        {
+          "case": [
+            "pauli",
+            6
+          ],
+          "fits": 60,
+          "interpolating": 0,
+          "n_parameters": [
+            12,
+            24,
+            48
+          ],
+          "n_features": 13,
+          "M": 8,
+          "groups": 12,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.023469176524551473,
+              "se": 0.0073733988974720695,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.0235839927249202,
+              "se": 0.007018588058659594,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.026458754439033606,
+              "se": 0.006640813033059035,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.04368815084871727,
+              "se": 0.007654951959666476,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": null
+        },
+        {
+          "case": [
+            "ternary",
+            2
+          ],
+          "fits": 60,
+          "interpolating": 23,
+          "n_parameters": [
+            4,
+            8,
+            16
+          ],
+          "n_features": 8,
+          "M": 4,
+          "groups": 12,
+          "eligible_groups": 2,
+          "far_from_mnls_groups": 2,
+          "eligible_test_mse_vs_mnls": {
+            "(4, 'small', 'adam')": {
+              "mean": 0.0542981711732578,
+              "se": 0.018366818861404018,
+              "n": 5,
+              "exceeds_2se": true
+            },
+            "(4, 'uniform', 'adam')": {
+              "mean": 0.07018086712895018,
+              "se": 0.01229866623267313,
+              "n": 5,
+              "exceeds_2se": true
+            }
+          },
+          "interpolating_rel_distance_median": 1.296685786089242,
+          "interpolating_rel_distance_range": [
+            0.6062545565914753,
+            2.4415635357834473
+          ],
+          "interpolating_norm_ratio_min": 1.1693282773603781,
+          "interpolating_test_mse": {
+            "mean": 0.1307381759476316,
+            "se": 0.015060434355049166,
+            "n": 23
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": 0.08001873922073548,
+            "se": 0.01595105841873358,
+            "n": 23
+          },
+          "interpolating_closer_to_target_than_mnls": 1,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.05066195535629533,
+              "se": 0.004103762120564227,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.05086601953819899,
+              "se": 0.004203937680259517,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.05066195535629535,
+              "se": 0.004103762120564256,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 39.26592313608852,
+              "se": 38.20109062227041,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": null
+        },
+        {
+          "case": [
+            "ternary",
+            3
+          ],
+          "fits": 60,
+          "interpolating": 11,
+          "n_parameters": [
+            6,
+            12,
+            24
+          ],
+          "n_features": 26,
+          "M": 10,
+          "groups": 12,
+          "eligible_groups": 2,
+          "far_from_mnls_groups": 2,
+          "eligible_test_mse_vs_mnls": {
+            "(4, 'small', 'adam')": {
+              "mean": 0.03475379501678065,
+              "se": 0.005292956103076239,
+              "n": 5,
+              "exceeds_2se": true
+            },
+            "(4, 'uniform', 'adam')": {
+              "mean": 0.07480607894980593,
+              "se": 0.022613709394672936,
+              "n": 5,
+              "exceeds_2se": true
+            }
+          },
+          "interpolating_rel_distance_median": 1.9556055445756835,
+          "interpolating_rel_distance_range": [
+            1.3994362318487656,
+            3.476517098331258
+          ],
+          "interpolating_norm_ratio_min": 1.7157297942889569,
+          "interpolating_test_mse": {
+            "mean": 0.06850200770760022,
+            "se": 0.011215033854332104,
+            "n": 11
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": 0.05493909985012734,
+            "se": 0.011599825613322847,
+            "n": 11
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.01376737040526908,
+              "se": 0.0014595230379697464,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.014658970317912984,
+              "se": 0.0012460367100796427,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.014091440629045623,
+              "se": 0.001581099505852502,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.046286094877157756,
+              "se": 0.021947431359113066,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": null
+        },
+        {
+          "case": [
+            "ternary",
+            4
+          ],
+          "fits": 60,
+          "interpolating": 0,
+          "n_parameters": [
+            8,
+            16,
+            32
+          ],
+          "n_features": 80,
+          "M": 20,
+          "groups": 12,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.005905590835526079,
+              "se": 0.00031408796245994215,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.0060841419109798275,
+              "se": 0.00033612198075736106,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.006170000717032875,
+              "se": 0.00025127429871674395,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.007401214350616486,
+              "se": 0.00034976034892144774,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": null
+        },
+        {
+          "case": [
+            "ternary",
+            5
+          ],
+          "fits": 60,
+          "interpolating": 0,
+          "n_parameters": [
+            10,
+            20,
+            40
+          ],
+          "n_features": 242,
+          "M": 40,
+          "groups": 12,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.0023421584805410987,
+              "se": 6.761402011336365e-05,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.002416927100408369,
+              "se": 6.595803595191337e-05,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.002349556905701762,
+              "se": 6.541644483393602e-05,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.0030697193201710575,
+              "se": 0.00021866406371326655,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": null
+        }
+      ]
+    },
+    {
+      "system": "photonic, parity (P11, MerLin adaptation)",
+      "extension_label": "advantage evidence (B1-B4 ran under identical conditions)",
+      "run": "outdir/run_20261208-194031",
+      "scope": "photonic adaptation (MerLin, simulated, lossless PNR); synthetic-data; reduced-scope validation, lr not tuned",
+      "fits": 50,
+      "baseline_rows": 25,
+      "expected": [
+        50,
+        25
+      ],
+      "wall_clock_seconds": 5356.1593913491815,
+      "rows": [
+        {
+          "case": [
+            "exponential",
+            2,
+            3
+          ],
+          "fits": 10,
+          "interpolating": 2,
+          "n_parameters": [
+            12
+          ],
+          "n_features": 13,
+          "M": 6,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": 1.939919488904972,
+          "interpolating_rel_distance_range": [
+            1.3752586973322303,
+            2.5045802804777137
+          ],
+          "interpolating_norm_ratio_min": 1.6976145589901521,
+          "interpolating_test_mse": {
+            "mean": 0.0848611122918475,
+            "se": 0.009028514483339667,
+            "n": 2
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": 0.039909190285086896,
+            "se": 0.005099485916895699,
+            "n": 2
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.03313011563096375,
+              "se": 0.006386837278393666,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.03348661933642485,
+              "se": 0.0062142952538499765,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.03626130262481869,
+              "se": 0.005715891254301241,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.051499438088421556,
+              "se": 0.008799459140901212,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 617.9926662109792
+        },
+        {
+          "case": [
+            "exponential",
+            2,
+            4
+          ],
+          "fits": 10,
+          "interpolating": 3,
+          "n_parameters": [
+            24
+          ],
+          "n_features": 35,
+          "M": 10,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": 2.287456019867172,
+          "interpolating_rel_distance_range": [
+            1.5748484628352863,
+            3.8252469854860482
+          ],
+          "interpolating_norm_ratio_min": 1.8656185538936632,
+          "interpolating_test_mse": {
+            "mean": 0.051021045124051624,
+            "se": 0.01842829746136067,
+            "n": 3
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": 0.03390774101151229,
+            "se": 0.019698572398020187,
+            "n": 3
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.015810881819105838,
+              "se": 0.0006926070410903291,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.016318689193552616,
+              "se": 0.0006097427915755897,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.015901374820479965,
+              "se": 0.0006832750802119152,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.01908618767655122,
+              "se": 0.0019143549302890746,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 1058.0570074431598
+        },
+        {
+          "case": [
+            "exponential",
+            3,
+            4
+          ],
+          "fits": 10,
+          "interpolating": 0,
+          "n_parameters": [
+            24
+          ],
+          "n_features": 91,
+          "M": 16,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.00607883073333987,
+              "se": 0.00015002615152900505,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.006242576940580487,
+              "se": 0.0001596943571448074,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.006121539780431422,
+              "se": 0.0001395514690876718,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.007574069565708112,
+              "se": 0.0007534070788582804,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 1368.9484409382567
+        },
+        {
+          "case": [
+            "photon_number",
+            3,
+            4
+          ],
+          "fits": 10,
+          "interpolating": 5,
+          "n_parameters": [
+            24
+          ],
+          "n_features": 7,
+          "M": 4,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": 1.0248843782937123,
+          "interpolating_rel_distance_range": [
+            0.5901456768402088,
+            1.2672996155083243
+          ],
+          "interpolating_norm_ratio_min": 1.1550837116689934,
+          "interpolating_test_mse": {
+            "mean": 0.11245076331757427,
+            "se": 0.010300258893324471,
+            "n": 5
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": 0.08077674673245325,
+            "se": 0.008478193527344026,
+            "n": 5
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.03884354816484383,
+              "se": 0.008099683446417805,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.03949174850118239,
+              "se": 0.008472621635851217,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.03884354816484376,
+              "se": 0.00809968344641779,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 1.264560412241461,
+              "se": 1.0039156114376997,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 747.3806360159069
+        },
+        {
+          "case": [
+            "photon_number",
+            4,
+            5
+          ],
+          "fits": 10,
+          "interpolating": 2,
+          "n_parameters": [
+            40
+          ],
+          "n_features": 9,
+          "M": 5,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": 0.9062635852584877,
+          "interpolating_rel_distance_range": [
+            0.5410113624904943,
+            1.2715158080264812
+          ],
+          "interpolating_norm_ratio_min": 1.1368674229895472,
+          "interpolating_test_mse": {
+            "mean": 0.048760741488333786,
+            "se": 0.012838882732729736,
+            "n": 2
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": 0.014731603371013337,
+            "se": 0.012838882732729736,
+            "n": 2
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.030079257998890115,
+              "se": 0.0033243679484698343,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.02982760827767795,
+              "se": 0.0031820589216770166,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.03747605774007638,
+              "se": 0.00234370942462799,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.11262189489795134,
+              "se": 0.05502504673001586,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 1561.867306961678
+        }
+      ]
+    },
+    {
+      "system": "photonic, mean_n0 (P11, superseded)",
+      "extension_label": "superseded; not used for any outcome",
+      "run": "outdir/run_20261208-152734",
+      "scope": "photonic adaptation (MerLin, simulated, lossless PNR); synthetic-data; reduced-scope validation, lr not tuned; superseded readout",
+      "fits": 50,
+      "baseline_rows": 25,
+      "expected": [
+        50,
+        25
+      ],
+      "wall_clock_seconds": 8099.894983729348,
+      "rows": [
+        {
+          "case": [
+            "exponential",
+            2,
+            3
+          ],
+          "fits": 10,
+          "interpolating": 0,
+          "n_parameters": [
+            12
+          ],
+          "n_features": 13,
+          "M": 6,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.03313011563096375,
+              "se": 0.006386837278393666,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.03348661933642485,
+              "se": 0.0062142952538499765,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.03626130262481869,
+              "se": 0.005715891254301241,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.051499438088421556,
+              "se": 0.008799459140901212,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 794.657125341706
+        },
+        {
+          "case": [
+            "exponential",
+            2,
+            4
+          ],
+          "fits": 10,
+          "interpolating": 0,
+          "n_parameters": [
+            24
+          ],
+          "n_features": 35,
+          "M": 10,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.015810881819105838,
+              "se": 0.0006926070410903291,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.016318689193552616,
+              "se": 0.0006097427915755897,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.015901374820479965,
+              "se": 0.0006832750802119152,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.01908618767655122,
+              "se": 0.0019143549302890746,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 1365.3005402022973
+        },
+        {
+          "case": [
+            "exponential",
+            3,
+            4
+          ],
+          "fits": 10,
+          "interpolating": 0,
+          "n_parameters": [
+            24
+          ],
+          "n_features": 91,
+          "M": 16,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.00607883073333987,
+              "se": 0.00015002615152900505,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.006242576940580487,
+              "se": 0.0001596943571448074,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.006121539780431422,
+              "se": 0.0001395514690876718,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.007574069565708112,
+              "se": 0.0007534070788582804,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 1796.4487248836085
+        },
+        {
+          "case": [
+            "photon_number",
+            3,
+            4
+          ],
+          "fits": 10,
+          "interpolating": 0,
+          "n_parameters": [
+            24
+          ],
+          "n_features": 7,
+          "M": 4,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.03884354816484383,
+              "se": 0.008099683446417805,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.03949174850118239,
+              "se": 0.008472621635851217,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.03884354816484376,
+              "se": 0.00809968344641779,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 1.264560412241461,
+              "se": 1.0039156114376997,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 1690.359138354659
+        },
+        {
+          "case": [
+            "photon_number",
+            4,
+            5
+          ],
+          "fits": 10,
+          "interpolating": 0,
+          "n_parameters": [
+            40
+          ],
+          "n_features": 9,
+          "M": 5,
+          "groups": 2,
+          "eligible_groups": 0,
+          "far_from_mnls_groups": 0,
+          "eligible_test_mse_vs_mnls": {},
+          "interpolating_rel_distance_median": null,
+          "interpolating_rel_distance_range": null,
+          "interpolating_norm_ratio_min": null,
+          "interpolating_test_mse": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_test_mse_minus_mnls": {
+            "mean": NaN,
+            "se": NaN,
+            "n": 0
+          },
+          "interpolating_closer_to_target_than_mnls": 0,
+          "baselines": {
+            "B1 MNLS": {
+              "mean": 0.030079257998890115,
+              "se": 0.0033243679484698343,
+              "n": 5
+            },
+            "B2 RF (D = 16M)": {
+              "mean": 0.02982760827767795,
+              "se": 0.0031820589216770166,
+              "n": 5
+            },
+            "B3 ridge-CV": {
+              "mean": 0.03747605774007638,
+              "se": 0.00234370942462799,
+              "n": 5
+            },
+            "B4 RBF-CV": {
+              "mean": 0.11262189489795134,
+              "se": 0.05502504673001586,
+              "n": 5
+            }
+          },
+          "fit_seconds_total": 2450.803992097266
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "description": "E8 smoke.",
+  "n_qubits": 4,
+  "data": {
+    "kind": "generated",
+    "description": "Haar-random input states"
+  },
+  "experiment": {
+    "name": "E8_approximate_universal_attack",
+    "circuit_family": "hea",
+    "depth": 4,
+    "n_circuits": 2,
+    "attacks_per_distance": 2,
+    "distances": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "n_states": 200,
+    "state_chunk": 100,
+    "state_ensemble": "haar",
+    "n_probe_states": 16
+  },
+  "selection": {
+    "name": "none (fixed analytic check; no model selection)",
+    "direction": "minimize",
+    "split": "none",
+    "checkpoint": "none"
+  }
+}

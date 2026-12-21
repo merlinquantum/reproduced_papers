@@ -1,0 +1,44 @@
+{
+  "description": "E2 (Fig. 2e-g): transfer of N=200 models to SSH (v=1, w=0.25..1.75); 5 seeds. Substitute-data V4.",
+  "experiment": "regression",
+  "variant": "e2_original",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "analyses": [
+    "ssh_transfer"
+  ],
+  "label_sources": [
+    "mitigated",
+    "exact"
+  ],
+  "model": {
+    "kernels": [
+      "gaussian",
+      "dirichlet",
+      "ntk"
+    ],
+    "ntk_depths": [
+      1,
+      2,
+      3
+    ],
+    "n_train_grid": [
+      200
+    ]
+  },
+  "data": {
+    "cache": true,
+    "regression": {
+      "n_train": 200,
+      "n_validation": 1000,
+      "n_test": 10000,
+      "shots": 20000,
+      "n_trajectories": 32
+    }
+  }
+}

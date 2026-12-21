@@ -1,0 +1,53 @@
+{
+  "sweep_id": "s1c_adam_exact_lr",
+  "purpose": "Added 2026-11-23 after the Adam diagnostic: sensitivity of exact-gradient Adam on 3x3 BAS, depth 10, to the learning rate (paper: 0.1), 10 seeds each. Sensitivity analysis only; no selection.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "candidates": [
+    {
+      "name": "adam_exact_lr0.01",
+      "config": "configs/e2_bas_adam_exact_original.json",
+      "flags": [
+        "--lr",
+        "0.01"
+      ]
+    },
+    {
+      "name": "adam_exact_lr0.03",
+      "config": "configs/e2_bas_adam_exact_original.json",
+      "flags": [
+        "--lr",
+        "0.03"
+      ]
+    },
+    {
+      "name": "adam_exact_lr0.1",
+      "config": "configs/e2_bas_adam_exact_original.json",
+      "flags": [
+        "--lr",
+        "0.1"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate"
+  ],
+  "selection": {
+    "select": false
+  }
+}

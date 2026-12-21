@@ -1,0 +1,21 @@
+{
+  "description": "Tiny smoke version of e10_lipschitz (code path check only, not evidence).",
+  "experiment": {
+    "name": "e10_lipschitz"
+  },
+  "params": {
+    "e10_lipschitz": {
+      "M": 5,
+      "p": 10,
+      "repetitions": 1,
+      "target": "dense",
+      "null_scales": [
+        0.5,
+        2.0
+      ],
+      "n_point_sets": 3,
+      "grid_size": 256,
+      "n_refine": 2
+    }
+  }
+}

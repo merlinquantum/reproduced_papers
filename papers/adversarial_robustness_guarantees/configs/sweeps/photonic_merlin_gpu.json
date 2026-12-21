@@ -1,0 +1,225 @@
+{
+  "sweep_id": "photonic_merlin_gpu",
+  "purpose": "Phase 04 MerLin adaptation (pre-registered 2026-11-27): E11 Fig. 2c analogue n = 2-6 photons, E12 Fig. 2d analogue n = 2, 4, 6, E13 LOE n = 2-4.",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "e11_n6",
+      "config": "configs/e11_photonic_random_mesh_merlin.json",
+      "overrides": {
+        "n_qubits": 6
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E11",
+        "n_qubits": 6,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e11_n5",
+      "config": "configs/e11_photonic_random_mesh_merlin.json",
+      "overrides": {
+        "n_qubits": 5
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E11",
+        "n_qubits": 5,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e11_n4",
+      "config": "configs/e11_photonic_random_mesh_merlin.json",
+      "overrides": {
+        "n_qubits": 4
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E11",
+        "n_qubits": 4,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e11_n3",
+      "config": "configs/e11_photonic_random_mesh_merlin.json",
+      "overrides": {
+        "n_qubits": 3
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E11",
+        "n_qubits": 3,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e11_n2",
+      "config": "configs/e11_photonic_random_mesh_merlin.json",
+      "overrides": {
+        "n_qubits": 2
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E11",
+        "n_qubits": 2,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e12_n6",
+      "config": "configs/e12_photonic_mnist_merlin.json",
+      "overrides": {
+        "n_qubits": 6,
+        "experiment": {
+          "depths": [
+            1,
+            2,
+            6,
+            12,
+            24
+          ]
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E12",
+        "n_qubits": 6,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e12_n4",
+      "config": "configs/e12_photonic_mnist_merlin.json",
+      "overrides": {
+        "n_qubits": 4,
+        "experiment": {
+          "depths": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ]
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E12",
+        "n_qubits": 4,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e12_n2",
+      "config": "configs/e12_photonic_mnist_merlin.json",
+      "overrides": {
+        "n_qubits": 2,
+        "experiment": {
+          "depths": [
+            1,
+            2,
+            4,
+            8
+          ]
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E12",
+        "n_qubits": 2,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": [
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "label": "e13_n4",
+      "config": "configs/e13_photonic_loe_merlin.json",
+      "overrides": {
+        "n_qubits": 4
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E13",
+        "n_qubits": 4,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": []
+    },
+    {
+      "label": "e13_n3",
+      "config": "configs/e13_photonic_loe_merlin.json",
+      "overrides": {
+        "n_qubits": 3
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E13",
+        "n_qubits": 3,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": []
+    },
+    {
+      "label": "e13_n2",
+      "config": "configs/e13_photonic_loe_merlin.json",
+      "overrides": {
+        "n_qubits": 2
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "experiment": "E13",
+        "n_qubits": 2,
+        "scope": "reduced-scope adaptation"
+      },
+      "cli": []
+    }
+  ]
+}

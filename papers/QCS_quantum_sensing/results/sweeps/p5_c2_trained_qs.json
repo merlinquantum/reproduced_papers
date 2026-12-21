@@ -1,0 +1,969 @@
+{
+  "plan": {
+    "candidates": [
+      {
+        "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 1.",
+        "name": "R1_equal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 1
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 2.",
+        "name": "R2_equal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 2
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 3.",
+        "name": "R3_equal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 3
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 4.",
+        "name": "R4_equal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 4
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 5.",
+        "name": "R5_equal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 5
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 6.",
+        "name": "R6_equal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 6
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 1.",
+        "name": "R1_unequal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 1
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 2.",
+        "name": "R2_unequal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 2
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 3.",
+        "name": "R3_unequal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 3
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 4.",
+        "name": "R4_unequal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 4
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 5.",
+        "name": "R5_unequal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 5
+          }
+        }
+      },
+      {
+        "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 6.",
+        "name": "R6_unequal_qs_trained_L1_S64",
+        "overrides": {
+          "model": {
+            "num_layers": 1,
+            "num_shots": 64
+          },
+          "task": {
+            "num_regions": 6
+          }
+        }
+      }
+    ],
+    "common_overrides": {
+      "selection": {
+        "top_k": 3
+      },
+      "training": {
+        "epochs_per_round": 40,
+        "num_models": 3,
+        "num_rounds": 2
+      }
+    },
+    "metric_declaration": "bayes_error_val_selected (exact Bayes error % of the validation-selected top-3), minimize, mean and sample std over seeds 0,1,2. Compared with the E2/E3 QCS L = 64 and the Ramsey QS at the same R. Separation: A beats B when mean_B - mean_A > std_A + std_B.",
+    "purpose": "Phase 5 control B-C2 (LOG.md, Phase 5 Comparison Plan; Phase 1 plan item (b)): trained L = 1 QS at N = 64 across task complexity R, same budget as the E2/E3 QCS.",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": {
+      "reason": "control evaluation; no hyperparameter is chosen.",
+      "rule": "none"
+    },
+    "sweep_id": "p5_c2_trained_qs"
+  },
+  "summary": {
+    "sweep_id": "p5_c2_trained_qs",
+    "complete_sweep": true,
+    "label": "COMPLETE SWEEP",
+    "expected_runs": 36,
+    "successful_runs": 36,
+    "missing_runs": [],
+    "problems": [],
+    "code_commit": [
+      "bd0976559f98f9710419b79a9ce1d1f60205f4b5"
+    ],
+    "paper_code_sha256": "ccb6a611e418b38d02b505beb684a537b4c60f1c281a57a2b2a10112fba0bfae",
+    "selected_candidates": [],
+    "selection_note": "control evaluation; no hyperparameter is chosen.",
+    "candidates": {
+      "R1_equal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 1.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 6.34813734733488,
+            "std": 0.000370784564520678,
+            "n": 3,
+            "values": [
+              6.348026818179102,
+              6.3478343959547505,
+              6.348550827870787
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 6.344063590749772,
+            "std": 0.004548926805149775,
+            "n": 3,
+            "values": [
+              6.345344969819293,
+              6.3478343959547505,
+              6.3390114064752705
+            ]
+          },
+          "test_error_authors": {
+            "mean": 6.339814814814815,
+            "std": 0.13631881355867065,
+            "n": 3,
+            "values": [
+              6.261111111111106,
+              6.261111111111106,
+              6.4972222222222324
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 6.4611111111111095,
+            "std": 0.2817493851801313,
+            "n": 3,
+            "values": [
+              6.338888888888894,
+              6.261111111111106,
+              6.78333333333333
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 6.467592592592589,
+            "std": 0.3067191648569396,
+            "n": 3,
+            "values": [
+              6.124999999999991,
+              6.71666666666667,
+              6.5611111111111065
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R2_equal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 2.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 18.973517541755395,
+            "std": 0.004657706003562369,
+            "n": 3,
+            "values": [
+              18.9686227087301,
+              18.977894901908794,
+              18.974035014627287
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 18.975109372797107,
+            "std": 0.006590450278444893,
+            "n": 3,
+            "values": [
+              18.9686227087301,
+              18.98179892403925,
+              18.974906485621975
+            ]
+          },
+          "test_error_authors": {
+            "mean": 19.206481481481486,
+            "std": 0.24809977416835027,
+            "n": 3,
+            "values": [
+              19.44166666666667,
+              18.947222222222226,
+              19.23055555555555
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 19.268518518518523,
+            "std": 0.19084633898212755,
+            "n": 3,
+            "values": [
+              19.44166666666667,
+              19.06388888888889,
+              19.300000000000004
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 19.182407407407407,
+            "std": 0.23421350746314595,
+            "n": 3,
+            "values": [
+              19.452777777777776,
+              19.041666666666668,
+              19.052777777777774
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R3_equal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 3.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 30.76797338833819,
+            "std": 0.09716617011655253,
+            "n": 3,
+            "values": [
+              30.714524474516796,
+              30.70926556315597,
+              30.880130127341804
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 30.76797338833819,
+            "std": 0.09716617011655253,
+            "n": 3,
+            "values": [
+              30.714524474516796,
+              30.70926556315597,
+              30.880130127341804
+            ]
+          },
+          "test_error_authors": {
+            "mean": 33.61666666666667,
+            "std": 2.0614985410055224,
+            "n": 3,
+            "values": [
+              35.133333333333326,
+              31.26944444444444,
+              34.447222222222216
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 33.61666666666667,
+            "std": 2.0614985410055224,
+            "n": 3,
+            "values": [
+              35.133333333333326,
+              31.26944444444444,
+              34.447222222222216
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 33.40925925925925,
+            "std": 1.4398815037550743,
+            "n": 3,
+            "values": [
+              34.33055555555554,
+              31.74999999999999,
+              34.147222222222226
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R4_equal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 4.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 39.22901326547058,
+            "std": 0.014361659925745555,
+            "n": 3,
+            "values": [
+              39.21386489510989,
+              39.230743442404474,
+              39.24243145889736
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 39.22915700179016,
+            "std": 0.014389764556991484,
+            "n": 3,
+            "values": [
+              39.21386489510989,
+              39.231174651363254,
+              39.24243145889736
+            ]
+          },
+          "test_error_authors": {
+            "mean": 42.85648148148149,
+            "std": 0.22786809410875675,
+            "n": 3,
+            "values": [
+              42.86388888888889,
+              43.080555555555556,
+              42.625
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 42.894444444444446,
+            "std": 0.2859492530303962,
+            "n": 3,
+            "values": [
+              42.86388888888889,
+              43.19444444444444,
+              42.625
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 42.9,
+            "std": 0.2820231143666,
+            "n": 3,
+            "values": [
+              42.97222222222222,
+              43.138888888888886,
+              42.58888888888889
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R5_equal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 5.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 43.789083808973935,
+            "std": 0.006752260887156387,
+            "n": 3,
+            "values": [
+              43.7850610517802,
+              43.78531106313331,
+              43.79687931200829
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 43.78554066159389,
+            "std": 0.0013226933313782681,
+            "n": 3,
+            "values": [
+              43.78643087805439,
+              43.78617033410359,
+              43.78402077262369
+            ]
+          },
+          "test_error_authors": {
+            "mean": 45.0574074074074,
+            "std": 0.05488015375088102,
+            "n": 3,
+            "values": [
+              45.04722222222222,
+              45.116666666666674,
+              45.00833333333334
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 45.12037037037036,
+            "std": 0.08820629112619328,
+            "n": 3,
+            "values": [
+              45.06944444444444,
+              45.22222222222222,
+              45.06944444444444
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 44.75925925925926,
+            "std": 0.18678016831484082,
+            "n": 3,
+            "values": [
+              44.88333333333333,
+              44.85,
+              44.544444444444444
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R6_equal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 6.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 45.56457813897777,
+            "std": 0.014232812627570653,
+            "n": 3,
+            "values": [
+              45.57060440349894,
+              45.54832355448444,
+              45.57480645894994
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 45.564577116309884,
+            "std": 0.016962036363311034,
+            "n": 3,
+            "values": [
+              45.57060440349894,
+              45.54542455904541,
+              45.57770238638528
+            ]
+          },
+          "test_error_authors": {
+            "mean": 46.15462962962963,
+            "std": 0.18534946417055892,
+            "n": 3,
+            "values": [
+              46.330555555555556,
+              46.172222222222224,
+              45.96111111111111
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 46.197222222222216,
+            "std": 0.16814162167135413,
+            "n": 3,
+            "values": [
+              46.330555555555556,
+              46.25277777777777,
+              46.008333333333326
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 45.824074074074076,
+            "std": 0.15271042286310343,
+            "n": 3,
+            "values": [
+              45.96388888888888,
+              45.84722222222223,
+              45.66111111111111
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R1_unequal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 1.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 6.34813734733488,
+            "std": 0.000370784564520678,
+            "n": 3,
+            "values": [
+              6.348026818179102,
+              6.3478343959547505,
+              6.348550827870787
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 6.344063590749772,
+            "std": 0.004548926805149775,
+            "n": 3,
+            "values": [
+              6.345344969819293,
+              6.3478343959547505,
+              6.3390114064752705
+            ]
+          },
+          "test_error_authors": {
+            "mean": 6.339814814814815,
+            "std": 0.13631881355867065,
+            "n": 3,
+            "values": [
+              6.261111111111106,
+              6.261111111111106,
+              6.4972222222222324
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 6.4611111111111095,
+            "std": 0.2817493851801313,
+            "n": 3,
+            "values": [
+              6.338888888888894,
+              6.261111111111106,
+              6.78333333333333
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 6.467592592592589,
+            "std": 0.3067191648569396,
+            "n": 3,
+            "values": [
+              6.124999999999991,
+              6.71666666666667,
+              6.5611111111111065
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R2_unequal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 2.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 8.859021885562974,
+            "std": 0.005695164201934758,
+            "n": 3,
+            "values": [
+              8.85727125722202,
+              8.865386860068654,
+              8.85440753939825
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 8.844900659769197,
+            "std": 0.0017990118929916384,
+            "n": 3,
+            "values": [
+              8.8458625344762,
+              8.846014257325049,
+              8.842825187506342
+            ]
+          },
+          "test_error_authors": {
+            "mean": 8.9,
+            "std": 0.08611111111110858,
+            "n": 3,
+            "values": [
+              8.900000000000007,
+              8.986111111111105,
+              8.813888888888888
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 8.950925925925928,
+            "std": 0.07078338834672178,
+            "n": 3,
+            "values": [
+              8.997222222222224,
+              8.986111111111105,
+              8.869444444444452
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 9.284259259259256,
+            "std": 0.1715113764838176,
+            "n": 3,
+            "values": [
+              9.12222222222222,
+              9.463888888888883,
+              9.266666666666667
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R3_unequal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 3.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 21.220232313788532,
+            "std": 0.014236246248761027,
+            "n": 3,
+            "values": [
+              21.23417681008497,
+              21.205721234528376,
+              21.220798896752257
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 21.22001624913672,
+            "std": 0.01422826424425384,
+            "n": 3,
+            "values": [
+              21.23417681008497,
+              21.205721234528376,
+              21.22015070279682
+            ]
+          },
+          "test_error_authors": {
+            "mean": 21.435185185185187,
+            "std": 0.21093438021621236,
+            "n": 3,
+            "values": [
+              21.56111111111111,
+              21.552777777777766,
+              21.191666666666677
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 21.487962962962957,
+            "std": 0.11955206176913676,
+            "n": 3,
+            "values": [
+              21.56111111111111,
+              21.552777777777766,
+              21.34999999999999
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 21.416666666666668,
+            "std": 0.14753635249876726,
+            "n": 3,
+            "values": [
+              21.363888888888884,
+              21.583333333333332,
+              21.30277777777779
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R4_unequal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 4.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 30.24888499951315,
+            "std": 0.0069554767440232,
+            "n": 3,
+            "values": [
+              30.25651414300129,
+              30.24289654093562,
+              30.247244314602543
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 30.24973825588326,
+            "std": 0.010603926903828177,
+            "n": 3,
+            "values": [
+              30.261953228901756,
+              30.24289654093562,
+              30.244364997812394
+            ]
+          },
+          "test_error_authors": {
+            "mean": 30.161111111111115,
+            "std": 0.12493825635582391,
+            "n": 3,
+            "values": [
+              30.302777777777777,
+              30.066666666666674,
+              30.113888888888894
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 30.23703703703704,
+            "std": 0.15331555184068257,
+            "n": 3,
+            "values": [
+              30.36388888888889,
+              30.066666666666674,
+              30.280555555555555
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 30.39814814814814,
+            "std": 0.28322892048513404,
+            "n": 3,
+            "values": [
+              30.24444444444444,
+              30.72499999999999,
+              30.225
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R5_unequal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 5.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 36.76151676390806,
+            "std": 0.016444632464368187,
+            "n": 3,
+            "values": [
+              36.74291345350303,
+              36.76752242633622,
+              36.77411441188494
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 36.7522110257496,
+            "std": 0.01573543814807366,
+            "n": 3,
+            "values": [
+              36.73608332611913,
+              36.76752242633622,
+              36.75302732479347
+            ]
+          },
+          "test_error_authors": {
+            "mean": 37.864814814814814,
+            "std": 0.4462492291148492,
+            "n": 3,
+            "values": [
+              37.702777777777776,
+              37.522222222222226,
+              38.36944444444445
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 37.89351851851852,
+            "std": 0.45227761513506887,
+            "n": 3,
+            "values": [
+              37.7611111111111,
+              37.522222222222226,
+              38.397222222222226
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 37.88055555555555,
+            "std": 0.3290465087769055,
+            "n": 3,
+            "values": [
+              37.56944444444444,
+              37.84722222222222,
+              38.224999999999994
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "R6_unequal_qs_trained_L1_S64": {
+        "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 6.",
+        "successful_runs": 3,
+        "expected_runs": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 41.025266906008206,
+            "std": 0.05400953071100865,
+            "n": 3,
+            "values": [
+              40.99259505712383,
+              41.087607635911134,
+              40.99559802498965
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 41.00374822303802,
+            "std": 0.013306431893297195,
+            "n": 3,
+            "values": [
+              40.99731178034074,
+              41.019049088293706,
+              40.99488380047962
+            ]
+          },
+          "test_error_authors": {
+            "mean": 42.099074074074075,
+            "std": 0.046508771684715844,
+            "n": 3,
+            "values": [
+              42.15277777777777,
+              42.07222222222222,
+              42.07222222222222
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 42.193518518518516,
+            "std": 0.09711634446446678,
+            "n": 3,
+            "values": [
+              42.305555555555564,
+              42.141666666666666,
+              42.13333333333333
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 41.7287037037037,
+            "std": 0.13558097818680281,
+            "n": 3,
+            "values": [
+              41.57222222222222,
+              41.81111111111111,
+              41.80277777777778
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      }
+    }
+  }
+}

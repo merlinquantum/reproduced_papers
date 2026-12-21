@@ -1,0 +1,67 @@
+2026-11-23T14:16:45Z [INFO] SWEEP_STARTED | sweep_id=p5_tune_c4_adam | expected_runs=3 | workers=4 | commit=5e087d37b1 | dirty=True
+2026-11-23T14:16:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 0% done · time left unknown
+2026-11-23T14:16:45Z [INFO] CANDIDATE_STARTED | run_id=lr_0.01_s5 | seed=5
+2026-11-23T14:16:45Z [INFO] CANDIDATE_STARTED | run_id=lr_0.03_s5 | seed=5
+2026-11-23T14:16:45Z [INFO] CANDIDATE_STARTED | run_id=lr_0.1_s5 | seed=5
+2026-11-23T14:16:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 0% done · time left unknown
+2026-11-23T14:16:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 0% done · time left unknown
+2026-11-23T14:16:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 0% done · time left unknown
+2026-11-23T14:17:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 2% done · about 18m left
+2026-11-23T14:17:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 4% done · about 9m left
+2026-11-23T14:17:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 6% done · about 6m left
+2026-11-23T14:17:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 8% done · about 8m left
+2026-11-23T14:17:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 10% done · about 6m left
+2026-11-23T14:17:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 13% done · about 5m left
+2026-11-23T14:17:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 15% done · about 6m left
+2026-11-23T14:17:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 17% done · about 5m left
+2026-11-23T14:17:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 19% done · about 5m left
+2026-11-23T14:18:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 22% done · about 5m left
+2026-11-23T14:18:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 24% done · about 5m left
+2026-11-23T14:18:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 26% done · about 4m left
+2026-11-23T14:18:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 28% done · about 5m left
+2026-11-23T14:18:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 31% done · about 4m left
+2026-11-23T14:18:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 33% done · about 4m left
+2026-11-23T14:18:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 35% done · about 4m left
+2026-11-23T14:18:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 37% done · about 4m left
+2026-11-23T14:18:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 39% done · about 4m left
+2026-11-23T14:19:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 40% done · about 4m left
+2026-11-23T14:19:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 42% done · about 4m left
+2026-11-23T14:19:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 44% done · about 3m left
+2026-11-23T14:19:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 46% done · about 4m left
+2026-11-23T14:19:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 48% done · about 3m left
+2026-11-23T14:19:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 50% done · about 3m left
+2026-11-23T14:19:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 51% done · about 3m left
+2026-11-23T14:19:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 53% done · about 3m left
+2026-11-23T14:19:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 55% done · about 3m left
+2026-11-23T14:20:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 57% done · about 3m left
+2026-11-23T14:20:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 59% done · about 3m left
+2026-11-23T14:20:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 61% done · about 3m left
+2026-11-23T14:20:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 62% done · about 3m left
+2026-11-23T14:20:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 64% done · about 3m left
+2026-11-23T14:20:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 66% done · about 2m left
+2026-11-23T14:20:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 67% done · about 2m left
+2026-11-23T14:20:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 69% done · about 2m left
+2026-11-23T14:20:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 71% done · about 2m left
+2026-11-23T14:21:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 73% done · about 2m left
+2026-11-23T14:21:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 74% done · about 2m left
+2026-11-23T14:21:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 76% done · about 2m left
+2026-11-23T14:21:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 78% done · about 2m left
+2026-11-23T14:21:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 80% done · about 2m left
+2026-11-23T14:21:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 82% done · about 2m left
+2026-11-23T14:21:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 83% done · about 2m left
+2026-11-23T14:21:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 85% done · about <1m left
+2026-11-23T14:21:45Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 86% done · about <1m left
+2026-11-23T14:22:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 88% done · about <1m left
+2026-11-23T14:22:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 89% done · about <1m left
+2026-11-23T14:22:05Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 91% done · about <1m left
+2026-11-23T14:22:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 92% done · about <1m left
+2026-11-23T14:22:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 94% done · about <1m left
+2026-11-23T14:22:25Z [INFO] SWEEP_PROGRESS | 0/3 runs completed · 96% done · about <1m left
+2026-11-23T14:22:36Z [INFO] SWEEP_PROGRESS | 1/3 runs completed · 96% done · about <1m left
+2026-11-23T14:22:36Z [INFO] CANDIDATE_COMPLETED | run_id=lr_0.1_s5 | metrics=runs/lr_0.1_s5_a1/run_20261123-151648/metrics.json
+2026-11-23T14:22:41Z [INFO] SWEEP_PROGRESS | 2/3 runs completed · 98% done · about <1m left
+2026-11-23T14:22:41Z [INFO] CANDIDATE_COMPLETED | run_id=lr_0.03_s5 | metrics=runs/lr_0.03_s5_a1/run_20261123-151648/metrics.json
+2026-11-23T14:22:45Z [INFO] SWEEP_PROGRESS | 2/3 runs completed · 100% done · about <1m left
+2026-11-23T14:22:48Z [INFO] SWEEP_PROGRESS | 3/3 runs completed · 100% done · about <1m left
+2026-11-23T14:22:48Z [INFO] CANDIDATE_COMPLETED | run_id=lr_0.01_s5 | metrics=runs/lr_0.01_s5_a1/run_20261123-151648/metrics.json
+2026-11-23T14:22:48Z [INFO] SWEEP_COMPLETED | summary=summary.json | selected=['lr_0.1']

@@ -1,0 +1,54 @@
+{
+  "description": "Hybrid boson sampling-neural network kernel (Sharifian & Bayat, arXiv:2510.13332) reproduction runner",
+  "arguments": [
+    {
+      "flags": ["--dataset"],
+      "help": "Dataset name (ionosphere, spambase, mnist, fashion_mnist)",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "dataset.name"}
+    },
+    {
+      "flags": ["--n-modes"],
+      "help": "Number of optical modes m in the TBU mesh",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.n_modes"}
+    },
+    {
+      "flags": ["--kernel"],
+      "help": "Kernel: boson_indistinguishable (paper), boson_distinguishable, boson_partial, gaussian_embedding, merlin_fidelity (Phase 4 MerLin adaptation)",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.kernel"}
+    },
+    {
+      "flags": ["--n-photons"],
+      "help": "Number of input photons n (input state |1,...,1,0,...,0>)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "model.n_photons"}
+    },
+    {
+      "flags": ["--epochs"],
+      "help": "Override number of embedding-network training epochs",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.epochs"}
+    },
+    {
+      "flags": ["--lr"],
+      "help": "Override embedding-network learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.lr"}
+    },
+    {
+      "flags": ["--n-runs"],
+      "help": "Number of independent runs (seeds) to aggregate",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "experiment.n_runs"}
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+4class_merlin_qcs_L64_S1_s0 {"outcomes": 10, "max_abs_sum_minus_1": 2.786659791809143e-14, "mlp_test_error_selected": 17.05833333333333, "bayes_test_error": 17.22690292656005}
+4class_merlin_qcs_L64_S1_s1 {"outcomes": 10, "max_abs_sum_minus_1": 2.7533531010703882e-14, "mlp_test_error_selected": 16.925, "bayes_test_error": 17.127035198161835}
+4class_merlin_qcs_L64_S1_s2 {"outcomes": 10, "max_abs_sum_minus_1": 2.7422508708241367e-14, "mlp_test_error_selected": 16.349999999999998, "bayes_test_error": 15.880598589316685}
+4class_merlin_qs_L1_S64_s0 {"outcomes": 10, "max_abs_sum_minus_1": 1.3322676295501878e-15, "mlp_test_error_selected": 27.45833333333333, "bayes_test_error_mc": [21.383333333333333, 0.5293213247308433], "harmonic_weight_2u": 0.10237781166753365, "harmonic_weight_4u": 0.04074727726710239, "harmonic_weight_6u_plus": 2.7755575615628914e-17}
+4class_merlin_qs_L1_S64_s1 {"outcomes": 10, "max_abs_sum_minus_1": 1.6653345369377348e-15, "mlp_test_error_selected": 23.86666666666667, "bayes_test_error_mc": [20.200000000000003, 0.5183242228566981]}
+4class_merlin_qs_L1_S64_s2 {"outcomes": 10, "max_abs_sum_minus_1": 1.7763568394002505e-15, "mlp_test_error_selected": 24.616666666666664, "bayes_test_error_mc": [18.033333333333335, 0.4963419893282961]}
+binary_merlin_qcs_L32_S1_s0 {"outcomes": 10, "max_abs_sum_minus_1": 1.5654144647214707e-14, "mlp_test_error_selected": 13.83333333333333, "bayes_test_error": 13.328832375513356}
+binary_merlin_qcs_L32_S1_s1 {"outcomes": 10, "max_abs_sum_minus_1": 1.4654943925052066e-14, "mlp_test_error_selected": 11.76666666666667, "bayes_test_error": 11.36343024121147}
+binary_merlin_qcs_L32_S1_s2 {"outcomes": 10, "max_abs_sum_minus_1": 1.3766765505351941e-14, "mlp_test_error_selected": 12.8, "bayes_test_error": 12.616711717883843}
+binary_merlin_qs_L1_S32_s0 {"outcomes": 10, "max_abs_sum_minus_1": 1.4432899320127035e-15, "mlp_test_error_selected": 34.75833333333333, "bayes_test_error_mc": [28.78333333333333, 0.5845016474963316], "harmonic_weight_2u": 0.14954346833711402, "harmonic_weight_4u": 0.06440343083374046, "harmonic_weight_6u_plus": 4.0429017892631255e-17}
+binary_merlin_qs_L1_S32_s1 {"outcomes": 10, "max_abs_sum_minus_1": 2.220446049250313e-15, "mlp_test_error_selected": 35.94166666666667, "bayes_test_error_mc": [29.133333333333333, 0.5865978494991582]}
+binary_merlin_qs_L1_S32_s2 {"outcomes": 10, "max_abs_sum_minus_1": 1.5543122344752192e-15, "mlp_test_error_selected": 32.208333333333336, "bayes_test_error_mc": [28.78333333333333, 0.5845016474963316]}

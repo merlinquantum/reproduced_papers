@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each run dir of p4r_m1_bas_dual_rail> --sweep-dir outdir/sweeps/p4r_m1_bas_dual_rail --require-evaluation --require-training
+Logging validation passed: 20 run(s), 1 sweep(s).

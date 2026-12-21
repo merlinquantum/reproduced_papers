@@ -1,0 +1,34 @@
+{
+  "description": "E1 / Thm. 1: bound check |y - y'| <= ||psi - psi'||_1 with random unitary perturbations of increasing strength, with and without global depolarising noise.",
+  "n_qubits": 6,
+  "data": {
+    "kind": "generated",
+    "description": "Haar-random input states"
+  },
+  "experiment": {
+    "name": "E1_theorem1_check",
+    "circuit_family": "hea",
+    "depth": 12,
+    "n_circuits": 5,
+    "n_states": 2000,
+    "strengths": [
+      0.01,
+      0.05,
+      0.1,
+      0.3,
+      1.0,
+      3.0
+    ],
+    "depolarizing": [
+      0.0,
+      0.1,
+      0.5
+    ]
+  },
+  "selection": {
+    "name": "none (fixed analytic check; no model selection)",
+    "direction": "minimize",
+    "split": "none",
+    "checkpoint": "none"
+  }
+}

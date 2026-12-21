@@ -1,0 +1,87 @@
+{
+  "sweep_id": "ambiguity_lambda_aggregation",
+  "purpose": "Resolve two paper contradictions by a controlled comparison: lambda on CE (Eq. 12) vs on IPFD (Sec. VI-B text), and aggregation rule (Alg. 2 prose vs per-depth). alpha=0.1, 17 dB, u'=2.0, L=3, defaults otherwise.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 5,
+  "selection": {
+    "metric": "final_validation.accuracy[-1]",
+    "direction": "maximize",
+    "tie_tolerance": 0.01,
+    "groups": {
+      "lambda_on_x_aggregation": [
+        "lambda_on_cross_entropy__all_depths_nonempty",
+        "lambda_on_cross_entropy__per_depth",
+        "lambda_on_distillation__all_depths_nonempty",
+        "lambda_on_distillation__per_depth"
+      ]
+    },
+    "tie_handling": "Report all tied candidates. A tie within tolerance does not select; keep the literal paper reading (lambda_on cross_entropy, aggregation all_depths_nonempty) only if it is among the tied candidates, otherwise choose the tied candidate with fewest deviations and log it."
+  },
+  "comparisons": [
+    {
+      "name": "lambda_on_distillation_vs_cross_entropy (prose aggregation)",
+      "a": "lambda_on_distillation__all_depths_nonempty",
+      "b": "lambda_on_cross_entropy__all_depths_nonempty",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "per_depth_vs_prose_aggregation (lambda on distillation)",
+      "a": "lambda_on_distillation__per_depth",
+      "b": "lambda_on_distillation__all_depths_nonempty",
+      "metric": "final_test.accuracy[-1]"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "lambda_on_cross_entropy__all_depths_nonempty",
+      "overrides": {
+        "training": {
+          "lambda_on": "cross_entropy"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        }
+      }
+    },
+    {
+      "name": "lambda_on_cross_entropy__per_depth",
+      "overrides": {
+        "training": {
+          "lambda_on": "cross_entropy"
+        },
+        "federated": {
+          "aggregation_rule": "per_depth"
+        }
+      }
+    },
+    {
+      "name": "lambda_on_distillation__all_depths_nonempty",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        }
+      }
+    },
+    {
+      "name": "lambda_on_distillation__per_depth",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation"
+        },
+        "federated": {
+          "aggregation_rule": "per_depth"
+        }
+      }
+    }
+  ],
+  "expected_runs": 20
+}

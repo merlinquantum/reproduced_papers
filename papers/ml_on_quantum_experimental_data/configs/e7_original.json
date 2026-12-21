@@ -1,0 +1,26 @@
+{
+  "description": "E7 (Fig. 3g): z2z2 classifier trained on S2 (all 40 states) applied to 40 DMRG cluster-Ising ground states (chi=100, 44 sites, OBC), 10 repeats with fresh shadows. Substitute-data V4.",
+  "experiment": "cluster_ising",
+  "variant": "e7_original",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "cluster_ising_seed": 0,
+  "kernel_variant": {
+    "name": "shadow_normalized_inductive",
+    "normalized": true,
+    "pca_mode": "inductive"
+  },
+  "data": {
+    "cache": true
+  }
+}

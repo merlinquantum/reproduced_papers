@@ -1,0 +1,197 @@
+{
+  "description": "QIML spatiotemporal chaos reproduction (E1: Kuramoto-Sivashinsky). Prior arms: none (A0), qcbm (A1), empirical (A2), gmm (A3), uniform (A5).",
+  "arguments": [
+    {
+      "flags": [
+        "--epochs"
+      ],
+      "help": "Override number of predictor training epochs",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.epochs"
+      }
+    },
+    {
+      "flags": [
+        "--batch-size"
+      ],
+      "help": "Override training batch size",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "dataset.batch_size"
+      }
+    },
+    {
+      "flags": [
+        "--lr"
+      ],
+      "help": "Override predictor learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "training.lr"
+      }
+    },
+    {
+      "flags": [
+        "--prior-kind"
+      ],
+      "help": "Prior arm: none, qcbm, empirical, gmm, uniform or photonic (MerLin adaptation)",
+      "type": "str",
+      "choices": [
+        "none",
+        "qcbm",
+        "empirical",
+        "gmm",
+        "uniform",
+        "photonic"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "prior.kind"
+      }
+    },
+    {
+      "flags": [
+        "--prior-variant"
+      ],
+      "help": "Prior-loss formulation: code (released) or fixed (paper text)",
+      "type": "str",
+      "choices": [
+        "code",
+        "fixed"
+      ],
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "loss.prior_variant"
+      }
+    },
+    {
+      "flags": [
+        "--detach-prior-input"
+      ],
+      "help": "Detach the prior-loss input as in the released KF/TCF scripts (true/false)",
+      "type": "bool",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "loss.detach_prior_input"
+      }
+    },
+    {
+      "flags": [
+        "--lambda-kl"
+      ],
+      "help": "Weight of the KL prior term",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "loss.lambda_kl"
+      }
+    },
+    {
+      "flags": [
+        "--lambda-mmd"
+      ],
+      "help": "Weight of the MMD (released: L2) prior term",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "loss.lambda_mmd"
+      }
+    },
+    {
+      "flags": [
+        "--lambda-peak"
+      ],
+      "help": "Weight of the peak prior term",
+      "type": "float",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "loss.lambda_peak"
+      }
+    },
+    {
+      "flags": [
+        "--soft-hist-max-values"
+      ],
+      "help": "Number of predicted values sampled for the V-fixed soft histogram (omit to keep the config value; config null uses all)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "loss.soft_hist_max_values"
+      }
+    },
+    {
+      "flags": [
+        "--n-trajectories"
+      ],
+      "help": "Number of leading KS trajectories to use",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "dataset.n_trajectories"
+      }
+    },
+    {
+      "flags": [
+        "--prior-fit-epochs"
+      ],
+      "help": "Adam steps for fitting a generative prior (qcbm, gmm)",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "prior.fit_epochs"
+      }
+    },
+    {
+      "flags": [
+        "--sweep-id"
+      ],
+      "help": "Sweep identifier recorded in run_status.json",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "run.sweep_id"
+      }
+    },
+    {
+      "flags": [
+        "--candidate"
+      ],
+      "help": "Candidate label recorded in run_status.json",
+      "type": "str",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "run.candidate"
+      }
+    },
+    {
+      "flags": [
+        "--repetition"
+      ],
+      "help": "Repetition index recorded in run_status.json",
+      "type": "int",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "run.repetition"
+      }
+    }
+  ]
+}

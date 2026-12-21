@@ -1,0 +1,11 @@
+{
+  "description": "E4: check of Eq. 6 beyond the paper's figures, maximal DQFIM rank over m = 3..8, all n < m, L = 1..m+1 (2 Haar draws per point).",
+  "experiment": "capacity",
+  "capacity": {
+    "mode": "rank_vs_data",
+    "n_modes_list": [3, 4, 5, 6, 7, 8],
+    "n_photons_list": [1, 2, 3, 4, 5, 6, 7],
+    "max_data": 9,
+    "maximal_seeds": 2
+  }
+}

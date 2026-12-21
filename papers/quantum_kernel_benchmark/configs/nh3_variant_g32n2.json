@@ -1,0 +1,42 @@
+{
+  "description": "Sensitivity check for the ambiguous NH3 file: the performance grid on the alternative file g32n2-1M (the primary runs use g32n-1M).",
+  "experiment": {
+    "name": "nh3_variant_g32n2",
+    "sweep_id": "nh3_variant_g32n2",
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n2-1M"
+    }
+  ],
+  "circuits": [
+    "YZ_CX",
+    "HighDim",
+    "HZY_CZ",
+    "ChebyshevPQC",
+    "ParamZFeatureMap",
+    "SeparableRx",
+    "HardwareEfficientRx",
+    "ZFeatureMap",
+    "ZZFeatureMap"
+  ],
+  "num_layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "hpo": {
+    "n_trials": 100
+  }
+}

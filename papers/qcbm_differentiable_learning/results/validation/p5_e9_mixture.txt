@@ -1,0 +1,3 @@
+cmd: validate_logging.py <each rbm_* run dir of p5_e9_mixture> --sweep-dir outdir/sweeps/p5_e9_mixture --require-evaluation --require-training
+note: the 20 marginal/uniform planned runs failed both attempts (validator required training events); superseded by p5_e9_mixture_analytic. Sweep status PARTIAL.
+Logging validation passed: 10 run(s), 1 sweep(s).

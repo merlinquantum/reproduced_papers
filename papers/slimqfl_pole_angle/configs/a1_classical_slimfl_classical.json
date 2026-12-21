@@ -1,0 +1,12 @@
+{
+  "description": "A1 ideal channel (every message received), mini-MNIST. Classical SlimFL control (added): MLP 16-3-4, head (16) trained first and sent at u_small, body (51) at u_whole.",
+  "federated": {
+    "method": "classical_slimfl"
+  },
+  "model": {
+    "kind": "mlp"
+  },
+  "channel": {
+    "kind": "ideal"
+  }
+}

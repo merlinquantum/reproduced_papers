@@ -1,0 +1,22 @@
+{
+  "description": "Calibrate s_topo: raw d=5 |0_L> stabilizer mean ~ 0.733 (SI 5.3.2).",
+  "experiment": "calibration",
+  "variant": "calibration_topological",
+  "calibration": {
+    "family": "topological",
+    "target": 0.733,
+    "tolerance": 0.001,
+    "grid": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6
+    ],
+    "seed": 999,
+    "distance": 5
+  }
+}

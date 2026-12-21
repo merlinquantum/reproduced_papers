@@ -1,0 +1,257 @@
+{
+  "sweep_id": "regularizer_lambda",
+  "purpose": "E4/E6: lambda grid {0, 0.001, 0.01, 1} for IPFD at alpha 0.1 and 10 (Fig. 8) and IPFD vs IPKD (Fig. 7). 17 dB, u'=2.0, L=3. lambda semantics and aggregation rule fixed by the ambiguity sweep.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 5,
+  "selection": {
+    "metric": "final_validation.accuracy[-1]",
+    "direction": "maximize",
+    "tie_tolerance": 0.01,
+    "groups": {
+      "lambda_alpha0.1": [
+        "ipfd_lambda0_a0.1",
+        "ipfd_lambda0.001_a0.1",
+        "ipfd_lambda0.01_a0.1",
+        "ipfd_lambda1_a0.1"
+      ],
+      "lambda_alpha10": [
+        "ipfd_lambda0_a10",
+        "ipfd_lambda0.001_a10",
+        "ipfd_lambda0.01_a10",
+        "ipfd_lambda1_a10"
+      ]
+    },
+    "tie_handling": "Report all tied candidates; no winner is declared within tolerance."
+  },
+  "comparisons": [
+    {
+      "name": "ipfd_vs_ipkd_a0.1_accuracy_L1",
+      "a": "ipfd_lambda0.01_a0.1",
+      "b": "ipkd_lambda0.01_a0.1",
+      "metric": "final_test.accuracy[0]"
+    },
+    {
+      "name": "ipfd_vs_ipkd_a0.1_accuracy_L2",
+      "a": "ipfd_lambda0.01_a0.1",
+      "b": "ipkd_lambda0.01_a0.1",
+      "metric": "final_test.accuracy[1]"
+    },
+    {
+      "name": "ipfd_vs_ipkd_a0.1_accuracy_L3",
+      "a": "ipfd_lambda0.01_a0.1",
+      "b": "ipkd_lambda0.01_a0.1",
+      "metric": "final_test.accuracy[2]"
+    },
+    {
+      "name": "ipfd_vs_ipkd_a0.1_fidelity_L1",
+      "a": "ipfd_lambda0.01_a0.1",
+      "b": "ipkd_lambda0.01_a0.1",
+      "metric": "final_test.fidelity_to_full[0]"
+    },
+    {
+      "name": "ipfd_lambda0.01_vs_lambda0_a0.1_L3",
+      "a": "ipfd_lambda0.01_a0.1",
+      "b": "ipfd_lambda0_a0.1",
+      "metric": "final_test.accuracy[-1]"
+    },
+    {
+      "name": "ipfd_vs_ipkd_a10_accuracy_L1",
+      "a": "ipfd_lambda0.01_a10",
+      "b": "ipkd_lambda0.01_a10",
+      "metric": "final_test.accuracy[0]"
+    },
+    {
+      "name": "ipfd_vs_ipkd_a10_accuracy_L2",
+      "a": "ipfd_lambda0.01_a10",
+      "b": "ipkd_lambda0.01_a10",
+      "metric": "final_test.accuracy[1]"
+    },
+    {
+      "name": "ipfd_vs_ipkd_a10_accuracy_L3",
+      "a": "ipfd_lambda0.01_a10",
+      "b": "ipkd_lambda0.01_a10",
+      "metric": "final_test.accuracy[2]"
+    },
+    {
+      "name": "ipfd_vs_ipkd_a10_fidelity_L1",
+      "a": "ipfd_lambda0.01_a10",
+      "b": "ipkd_lambda0.01_a10",
+      "metric": "final_test.fidelity_to_full[0]"
+    },
+    {
+      "name": "ipfd_lambda0.01_vs_lambda0_a10_L3",
+      "a": "ipfd_lambda0.01_a10",
+      "b": "ipfd_lambda0_a10",
+      "metric": "final_test.accuracy[-1]"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "ipfd_lambda0_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 0.0,
+          "distillation": "fidelity"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "ipfd_lambda0.001_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 0.001,
+          "distillation": "fidelity"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "ipfd_lambda0.01_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 0.01,
+          "distillation": "fidelity"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "ipfd_lambda1_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 1.0,
+          "distillation": "fidelity"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "ipkd_lambda0.01_a0.1",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 0.01,
+          "distillation": "kl"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 0.1
+        }
+      }
+    },
+    {
+      "name": "ipfd_lambda0_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 0.0,
+          "distillation": "fidelity"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "ipfd_lambda0.001_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 0.001,
+          "distillation": "fidelity"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "ipfd_lambda0.01_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 0.01,
+          "distillation": "fidelity"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "ipfd_lambda1_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 1.0,
+          "distillation": "fidelity"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    },
+    {
+      "name": "ipkd_lambda0.01_a10",
+      "overrides": {
+        "training": {
+          "lambda_on": "distillation",
+          "balance_lambda": 0.01,
+          "distillation": "kl"
+        },
+        "federated": {
+          "aggregation_rule": "all_depths_nonempty"
+        },
+        "dataset": {
+          "dirichlet_alpha": 10.0
+        }
+      }
+    }
+  ],
+  "expected_runs": 50
+}

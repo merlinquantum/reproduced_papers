@@ -1,0 +1,45 @@
+{
+  "description": "Reduced smoke version of E12 (MerLin adaptation): 2 photons, depth 2, 1 epoch, 2 adversaries trained for 1 epoch on the MNIST 0/1 split. Not a paper setting.",
+  "n_qubits": 2,
+  "data": {
+    "kind": "mnist_pca",
+    "digits": [
+      0,
+      1
+    ],
+    "angle_max": 3.141592653589793,
+    "feature_scaling": "per_component_minmax",
+    "feature_placement": "pc1_on_measured",
+    "_comment_feature_mapping": "Same preprocessing as E10: PC1 on pair 0, the measured pair.",
+    "validation_fraction": 0.1,
+    "batch_size": 32
+  },
+  "training": {
+    "epochs": 1,
+    "learning_rate": 0.01,
+    "batch_size": 512,
+    "_comment": "Same optimiser settings as E10. Mesh start: Haar-random U(2) blocks (analogue of the Phase 03 Haar start)."
+  },
+  "experiment": {
+    "name": "E12_photonic_mnist_attack",
+    "depths": [
+      2
+    ],
+    "classifier_seeds": [
+      0
+    ],
+    "n_adversaries": 2
+  },
+  "adversary": {
+    "learning_rate": 0.05,
+    "batch_size": 1024,
+    "epochs": 1,
+    "init": "identity",
+    "log_every": 4,
+    "eval_chunk": 1024,
+    "parametrisation": "u3",
+    "max_rotation": null,
+    "batch_order": "per_adversary",
+    "_comment_budget": "per_adversary batch order: all 20 adversaries share one classifier, so shared batches would make them identical (Phase 03 defect fix)."
+  }
+}

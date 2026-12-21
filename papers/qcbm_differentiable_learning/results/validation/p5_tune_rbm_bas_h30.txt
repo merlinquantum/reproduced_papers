@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each COMPLETED run dir of p5_tune_rbm_bas_h30> --sweep-dir outdir/sweeps/p5_tune_rbm_bas_h30 --require-evaluation --require-training
+Logging validation passed: 18 run(s), 1 sweep(s).

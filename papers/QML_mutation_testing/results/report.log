@@ -1,0 +1,8 @@
+2026-12-07T15:28:08Z [INFO] REPORT_STARTED | run_dir=/home/qdmin/pr115_qml_mutation_testing/papers/QML_mutation_testing/outdir/run_20261207-151647 | run_id=iris-photonic-85734d0d
+2026-12-07T15:28:08Z [INFO] KILL_STRENGTH_READ | operators=10 | seeds={'ADD': 3, 'DELETE': 3, 'CHANGE': 3, 'APC': 3, 'DFC': 3, 'APGC': 3, 'LS': 3, 'ILS': 3, 'ALA': 3, 'ALD': 3}
+2026-12-07T15:28:08Z [INFO] PAIR_SCORES_READ | families=['baseline', 'new']
+2026-12-07T15:28:08Z [INFO] ARTIFACT_WRITTEN | path=mutation_scores.csv | rows=10
+2026-12-07T15:28:08Z [INFO] ARTIFACT_WRITTEN | path=comparison.csv | rows=17
+2026-12-07T15:28:08Z [INFO] ARTIFACT_WRITTEN | path=accuracy.csv | rows=4
+2026-12-07T15:28:08Z [INFO] ARTIFACT_WRITTEN | path=mutation_scores.png
+2026-12-07T15:28:08Z [INFO] REPORT_COMPLETED | results_dir=outdir/report_layer

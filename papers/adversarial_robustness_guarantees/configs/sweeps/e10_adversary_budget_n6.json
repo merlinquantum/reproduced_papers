@@ -1,0 +1,232 @@
+{
+  "sweep_id": "e10_adversary_budget_n6",
+  "purpose": "Fig. 2d gap diagnosis: adversary independence, gate parametrisation and per-qubit rotation budget (one change at a time), Haar-initialised classifier, n = 6, depths {2, 12, 18, 50}, classifier seed 0, 20 adversaries (lr 0.05). Every run also records the flip-probability and correct-to-wrong success readings. Pre-registered before the runs.",
+  "workers": 2,
+  "selection": {
+    "rule": "none"
+  },
+  "runs": [
+    {
+      "label": "reference_u3_shared",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "training": {
+          "init": "haar"
+        },
+        "adversary": {
+          "parametrisation": "u3",
+          "max_rotation": null,
+          "batch_order": "shared"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "parametrisation": "u3",
+        "max_rotation": null,
+        "batch_order": "shared"
+      }
+    },
+    {
+      "label": "independent_u3",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "training": {
+          "init": "haar"
+        },
+        "adversary": {
+          "parametrisation": "u3",
+          "max_rotation": null,
+          "batch_order": "per_adversary"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "parametrisation": "u3",
+        "max_rotation": null,
+        "batch_order": "per_adversary"
+      }
+    },
+    {
+      "label": "rotvec_unbounded",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "training": {
+          "init": "haar"
+        },
+        "adversary": {
+          "parametrisation": "rotation_vector",
+          "max_rotation": null,
+          "batch_order": "per_adversary"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "parametrisation": "rotation_vector",
+        "max_rotation": null,
+        "batch_order": "per_adversary"
+      }
+    },
+    {
+      "label": "budget_pi_over_2",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "training": {
+          "init": "haar"
+        },
+        "adversary": {
+          "parametrisation": "rotation_vector",
+          "max_rotation": 1.5707963267948966,
+          "batch_order": "per_adversary"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "parametrisation": "rotation_vector",
+        "max_rotation": "pi/2",
+        "batch_order": "per_adversary"
+      }
+    },
+    {
+      "label": "budget_pi_over_4",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "training": {
+          "init": "haar"
+        },
+        "adversary": {
+          "parametrisation": "rotation_vector",
+          "max_rotation": 0.7853981633974483,
+          "batch_order": "per_adversary"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "parametrisation": "rotation_vector",
+        "max_rotation": "pi/4",
+        "batch_order": "per_adversary"
+      }
+    },
+    {
+      "label": "budget_pi_over_8",
+      "config": "configs/e10_mnist_original.json",
+      "overrides": {
+        "n_qubits": 6,
+        "training": {
+          "init": "haar"
+        },
+        "adversary": {
+          "parametrisation": "rotation_vector",
+          "max_rotation": 0.39269908169872414,
+          "batch_order": "per_adversary"
+        },
+        "experiment": {
+          "depths": [
+            2,
+            12,
+            18,
+            50
+          ],
+          "classifier_seeds": [
+            0
+          ],
+          "record_loe": true,
+          "record_pauli_attacks": true
+        }
+      },
+      "seed": 42,
+      "repetition": 0,
+      "candidate": {
+        "n_qubits": 6,
+        "init": "haar",
+        "parametrisation": "rotation_vector",
+        "max_rotation": "pi/8",
+        "batch_order": "per_adversary"
+      }
+    }
+  ]
+}

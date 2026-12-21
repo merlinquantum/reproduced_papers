@@ -1,0 +1,115 @@
+{
+  "lowest_aggregate": 0.008931217247351853,
+  "rows": [
+    {
+      "aggregate": 0.2081994055813276,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 32697454.333333332,
+      "mean_final_global": 0.30177337697499446,
+      "mean_final_local": 0.11462543418766076,
+      "optimizer.inner_solver": "cobyla",
+      "optimizer.inner_step": 0.1,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    },
+    {
+      "aggregate": 0.08040757868294356,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 22334373.666666668,
+      "mean_final_global": 0.13939849944311244,
+      "mean_final_local": 0.021416657922774657,
+      "optimizer.inner_solver": "cobyla",
+      "optimizer.inner_step": 0.3,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    },
+    {
+      "aggregate": 0.008931217247351853,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 12299148.166666666,
+      "mean_final_global": 0.011435631315493078,
+      "mean_final_local": 0.006426803179210627,
+      "optimizer.inner_solver": "cobyla",
+      "optimizer.inner_step": 1.0,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    },
+    {
+      "aggregate": 0.36186484494803756,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 22619780.0,
+      "mean_final_global": 0.5525789816562733,
+      "mean_final_local": 0.17115070823980183,
+      "optimizer.inner_solver": "nelder-mead",
+      "optimizer.inner_step": 0.1,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    },
+    {
+      "aggregate": 0.07813560532703231,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 6906720.0,
+      "mean_final_global": 0.1304986841451851,
+      "mean_final_local": 0.02577252650887955,
+      "optimizer.inner_solver": "nelder-mead",
+      "optimizer.inner_step": 0.3,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    },
+    {
+      "aggregate": 0.031389436377702085,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 17483120.0,
+      "mean_final_global": 0.044869830266816346,
+      "mean_final_local": 0.017909042488587823,
+      "optimizer.inner_solver": "nelder-mead",
+      "optimizer.inner_step": 1.0,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    },
+    {
+      "aggregate": 0.2804172452958776,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 11465056.833333334,
+      "mean_final_global": 0.5139518611332168,
+      "mean_final_local": 0.04688262945853842,
+      "optimizer.inner_solver": "powell",
+      "optimizer.inner_step": 0.1,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    },
+    {
+      "aggregate": 0.028341717285142825,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 10373500.166666666,
+      "mean_final_global": 0.0418705868363319,
+      "mean_final_local": 0.014812847733953749,
+      "optimizer.inner_solver": "powell",
+      "optimizer.inner_step": 0.3,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    },
+    {
+      "aggregate": 0.11757973284960165,
+      "expected_runs": 6,
+      "mean_cumulative_shots": 9173059.833333334,
+      "mean_final_global": 0.21589528507401543,
+      "mean_final_local": 0.019264180625187866,
+      "optimizer.inner_solver": "powell",
+      "optimizer.inner_step": 1.0,
+      "status": "COMPLETE",
+      "valid_runs": 6
+    }
+  ],
+  "selected": {
+    "optimizer.inner_solver": "cobyla",
+    "optimizer.inner_step": 1.0
+  },
+  "sweep_complete": true,
+  "tied": [
+    {
+      "optimizer.inner_solver": "cobyla",
+      "optimizer.inner_step": 1.0
+    }
+  ]
+}

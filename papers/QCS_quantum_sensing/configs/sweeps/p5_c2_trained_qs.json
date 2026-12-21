@@ -1,0 +1,194 @@
+{
+  "sweep_id": "p5_c2_trained_qs",
+  "purpose": "Phase 5 control B-C2 (Phase 5 Comparison Plan; Phase 1 plan item (b)): trained L = 1 QS at N = 64 across task complexity R, same budget as the E2/E3 QCS.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "common_overrides": {
+    "training": {
+      "num_models": 3,
+      "num_rounds": 2,
+      "epochs_per_round": 40
+    },
+    "selection": {
+      "top_k": 3
+    }
+  },
+  "metric_declaration": "bayes_error_val_selected (exact Bayes error % of the validation-selected top-3), minimize, mean and sample std over seeds 0,1,2. Compared with the E2/E3 QCS L = 64 and the Ramsey QS at the same R. Separation: A beats B when mean_B - mean_A > std_A + std_B.",
+  "selection": {
+    "rule": "none",
+    "reason": "control evaluation; no hyperparameter is chosen."
+  },
+  "candidates": [
+    {
+      "name": "R1_equal_qs_trained_L1_S64",
+      "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 1
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 1."
+    },
+    {
+      "name": "R2_equal_qs_trained_L1_S64",
+      "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 2
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 2."
+    },
+    {
+      "name": "R3_equal_qs_trained_L1_S64",
+      "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 3
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 3."
+    },
+    {
+      "name": "R4_equal_qs_trained_L1_S64",
+      "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 4
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 4."
+    },
+    {
+      "name": "R5_equal_qs_trained_L1_S64",
+      "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 5
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 5."
+    },
+    {
+      "name": "R6_equal_qs_trained_L1_S64",
+      "base_config": "configs/fig12_task_complexity_equal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 6
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, equal regions, R = 6."
+    },
+    {
+      "name": "R1_unequal_qs_trained_L1_S64",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 1
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 1."
+    },
+    {
+      "name": "R2_unequal_qs_trained_L1_S64",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 2
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 2."
+    },
+    {
+      "name": "R3_unequal_qs_trained_L1_S64",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 3
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 3."
+    },
+    {
+      "name": "R4_unequal_qs_trained_L1_S64",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 4
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 4."
+    },
+    {
+      "name": "R5_unequal_qs_trained_L1_S64",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 5
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 5."
+    },
+    {
+      "name": "R6_unequal_qs_trained_L1_S64",
+      "base_config": "configs/fig13_task_complexity_unequal_qcs_original.json",
+      "overrides": {
+        "task": {
+          "num_regions": 6
+        },
+        "model": {
+          "num_layers": 1,
+          "num_shots": 64
+        }
+      },
+      "description": "Trained single-sensing-use QS (L = 1, S = 64, trainable pre/post rotations) with exact Bayes, unequal regions, R = 6."
+    }
+  ]
+}

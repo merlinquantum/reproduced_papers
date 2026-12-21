@@ -1,0 +1,172 @@
+{
+  "description": "MerLin adaptation, photonic counterpart of pqk_design_original.json (paper Table 1, Figs. 9, G19-G22, Table G1): PQK design sweep on the same datasets (Friedman d=10, QFMNIST d=8, NH3-PES, two curves diff D=13, hidden manifold diff m=13). 3 outer kernels (Gaussian, Matern 3/2, RationalQuadratic) x 6 photonic measurements (threshold C1, C2, C12; PNR N1, N2, N12: one-body, two-body, both) x PhotonicMesh / PhotonicBeamSplitter x 2..5 photons x 1..8 layers, n_modes = n_features + 1, SVR / SVC, 100 Optuna trials. Training Gram matrices are saved for the Fig. 9 distance analysis. 5,760 studies.",
+  "experiment": {
+    "name": "photonic_pqk_design_merlin",
+    "sweep_id": "photonic_pqk_design_merlin",
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        10
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        8
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "PhotonicMesh",
+    "PhotonicBeamSplitter"
+  ],
+  "num_photons": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "num_layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "kernels": [
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "N12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "C1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "C2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "C12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "N1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "N2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "matern",
+      "measurement": "N12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "C1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "C2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "C12"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "N1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "N2"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "rationalquadratic",
+      "measurement": "N12"
+    }
+  ],
+  "methods": [
+    "SVR",
+    "SVC"
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": []
+  },
+  "hpo": {
+    "n_trials": 100
+  },
+  "artifacts": {
+    "save_gram_matrices": true
+  }
+}

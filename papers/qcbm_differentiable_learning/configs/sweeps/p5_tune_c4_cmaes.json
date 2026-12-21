@@ -1,0 +1,49 @@
+{
+  "sweep_id": "p5_tune_c4_cmaes",
+  "purpose": "Phase 5 tuning for C4: CMA-ES sigma0 grid, N=2000, population 50, 10^4 generations, seed 5; selection on final exact MMD to the target.",
+  "workers": 4,
+  "seeds": [
+    5
+  ],
+  "candidates": [
+    {
+      "name": "sigma_0.1",
+      "config": "configs/e3_bas_cmaes_n2000_original.json",
+      "flags": [
+        "--cmaes-sigma",
+        "0.1"
+      ]
+    },
+    {
+      "name": "sigma_0.3",
+      "config": "configs/e3_bas_cmaes_n2000_original.json",
+      "flags": [
+        "--cmaes-sigma",
+        "0.3"
+      ]
+    },
+    {
+      "name": "sigma_1.0",
+      "config": "configs/e3_bas_cmaes_n2000_original.json",
+      "flags": [
+        "--cmaes-sigma",
+        "1.0"
+      ]
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate",
+    "total_measurements"
+  ],
+  "selection": {
+    "select": true,
+    "metric": "final.mmd_to_target",
+    "direction": "minimize",
+    "split": "training",
+    "relative_tie_tolerance": 0.05
+  }
+}

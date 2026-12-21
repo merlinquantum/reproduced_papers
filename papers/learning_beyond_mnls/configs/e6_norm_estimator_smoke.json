@@ -1,0 +1,25 @@
+{
+  "description": "Tiny smoke version of e6_norm_estimator (code path check only, not evidence).",
+  "experiment": {
+    "name": "e6_norm_estimator"
+  },
+  "params": {
+    "e6_norm_estimator": {
+      "encoding": "ternary",
+      "observable": "Z0",
+      "n_list": [
+        2
+      ],
+      "n_models": 1,
+      "K_list": [
+        100,
+        1000
+      ],
+      "shots_list": [
+        0,
+        100
+      ],
+      "n_estimates": 3
+    }
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "candidate_table": [
+    {
+      "candidate": {
+        "adversary_lr": 0.001
+      },
+      "complete": true,
+      "expected_runs": 2,
+      "mean": 0.3494895833333333,
+      "std": 0.004375223208591772,
+      "successful_runs": 2
+    },
+    {
+      "candidate": {
+        "adversary_lr": 0.01
+      },
+      "complete": true,
+      "expected_runs": 2,
+      "mean": 0.5896666666666666,
+      "std": 0.005539003119294562,
+      "successful_runs": 2
+    },
+    {
+      "candidate": {
+        "adversary_lr": 0.05
+      },
+      "complete": true,
+      "expected_runs": 2,
+      "mean": 0.6013229166666667,
+      "std": 0.0005155986946152715,
+      "successful_runs": 2
+    }
+  ],
+  "completed_runs": 6,
+  "coverage_complete": true,
+  "expected_runs": 6,
+  "purpose": "Adversary learning rate (not stated in the paper) for E9/E10: n=8, depths {6,18,34}, 8 random Haar-brickwork circuits, 1000 Adam steps. Seeds 100-101 are used only here.",
+  "runs": [
+    {
+      "candidate": {
+        "adversary_lr": 0.001
+      },
+      "label": "lr0.001_s100",
+      "metrics": {
+        "artifacts": [
+          "product_adversary.npz"
+        ],
+        "circuit_family": "haar_brickwork",
+        "depths": [
+          6,
+          18,
+          34
+        ],
+        "experiment": "E9_product_adversary_random_circuits",
+        "final_flip_cross_entropy": [
+          0.8160820458943652,
+          0.7214109836315892,
+          0.7200692307732144
+        ],
+        "n_circuits": 8,
+        "n_qubits": 8,
+        "random_perturbation_success": {
+          "mean": [
+            0.4864375,
+            0.49981249999999994,
+            0.503125
+          ],
+          "std": [
+            0.06997608408413548,
+            0.03023030092059951,
+            0.010379517088959385
+          ]
+        },
+        "success": {
+          "mean": [
+            0.30974999999999997,
+            0.3571875,
+            0.37224999999999997
+          ],
+          "std": [
+            0.07152840344925925,
+            0.01661877232980824,
+            0.030313981922538646
+          ]
+        }
+      },
+      "repetition": 0,
+      "run_dir": "lr0.001_s100/run_20261123-153818",
+      "seed": 100,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "adversary_lr": 0.001
+      },
+      "label": "lr0.001_s101",
+      "metrics": {
+        "artifacts": [
+          "product_adversary.npz"
+        ],
+        "circuit_family": "haar_brickwork",
+        "depths": [
+          6,
+          18,
+          34
+        ],
+        "experiment": "E9_product_adversary_random_circuits",
+        "final_flip_cross_entropy": [
+          0.7794483642875714,
+          0.7114985966865743,
+          0.7161205864453515
+        ],
+        "n_circuits": 8,
+        "n_qubits": 8,
+        "random_perturbation_success": {
+          "mean": [
+            0.481,
+            0.497,
+            0.494375
+          ],
+          "std": [
+            0.11239078031582482,
+            0.01552014819516876,
+            0.008766947872549486
+          ]
+        },
+        "success": {
+          "mean": [
+            0.32375,
+            0.366625,
+            0.367375
+          ],
+          "std": [
+            0.11827008286122066,
+            0.02881812580651282,
+            0.027781232424066427
+          ]
+        }
+      },
+      "repetition": 1,
+      "run_dir": "lr0.001_s101/run_20261123-153818",
+      "seed": 101,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "adversary_lr": 0.01
+      },
+      "label": "lr0.01_s100",
+      "metrics": {
+        "artifacts": [
+          "product_adversary.npz"
+        ],
+        "circuit_family": "haar_brickwork",
+        "depths": [
+          6,
+          18,
+          34
+        ],
+        "experiment": "E9_product_adversary_random_circuits",
+        "final_flip_cross_entropy": [
+          0.6077220912658894,
+          0.6923233185296263,
+          0.6941229296493918
+        ],
+        "n_circuits": 8,
+        "n_qubits": 8,
+        "random_perturbation_success": {
+          "mean": [
+            0.4864375,
+            0.49981249999999994,
+            0.503125
+          ],
+          "std": [
+            0.06997608408413548,
+            0.03023030092059951,
+            0.010379517088959385
+          ]
+        },
+        "success": {
+          "mean": [
+            0.7096875,
+            0.536875,
+            0.5106875
+          ],
+          "std": [
+            0.02917076608095852,
+            0.0302218360626882,
+            0.014924680691726715
+          ]
+        }
+      },
+      "repetition": 0,
+      "run_dir": "lr0.01_s100/run_20261123-154847",
+      "seed": 100,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "adversary_lr": 0.01
+      },
+      "label": "lr0.01_s101",
+      "metrics": {
+        "artifacts": [
+          "product_adversary.npz"
+        ],
+        "circuit_family": "haar_brickwork",
+        "depths": [
+          6,
+          18,
+          34
+        ],
+        "experiment": "E9_product_adversary_random_circuits",
+        "final_flip_cross_entropy": [
+          0.5686084075566623,
+          0.6932254705938661,
+          0.6899762151196863
+        ],
+        "n_circuits": 8,
+        "n_qubits": 8,
+        "random_perturbation_success": {
+          "mean": [
+            0.481,
+            0.497,
+            0.494375
+          ],
+          "std": [
+            0.11239078031582482,
+            0.01552014819516876,
+            0.008766947872549486
+          ]
+        },
+        "success": {
+          "mean": [
+            0.7335624999999999,
+            0.5423125,
+            0.504875
+          ],
+          "std": [
+            0.08197462926875608,
+            0.01636676796896689,
+            0.007321842322803739
+          ]
+        }
+      },
+      "repetition": 1,
+      "run_dir": "lr0.01_s101/run_20261123-154847",
+      "seed": 101,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "adversary_lr": 0.05
+      },
+      "label": "lr0.05_s100",
+      "metrics": {
+        "artifacts": [
+          "product_adversary.npz"
+        ],
+        "circuit_family": "haar_brickwork",
+        "depths": [
+          6,
+          18,
+          34
+        ],
+        "experiment": "E9_product_adversary_random_circuits",
+        "final_flip_cross_entropy": [
+          0.6036781135224707,
+          0.6879654707869574,
+          0.6905673474252756
+        ],
+        "n_circuits": 8,
+        "n_qubits": 8,
+        "random_perturbation_success": {
+          "mean": [
+            0.4864375,
+            0.49981249999999994,
+            0.503125
+          ],
+          "std": [
+            0.06997608408413548,
+            0.03023030092059951,
+            0.010379517088959385
+          ]
+        },
+        "success": {
+          "mean": [
+            0.736,
+            0.5573124999999999,
+            0.5095625
+          ],
+          "std": [
+            0.028792360097775936,
+            0.03327530756807515,
+            0.0072259839295420545
+          ]
+        }
+      },
+      "repetition": 0,
+      "run_dir": "lr0.05_s100/run_20261123-155920",
+      "seed": 100,
+      "status": "COMPLETED"
+    },
+    {
+      "candidate": {
+        "adversary_lr": 0.05
+      },
+      "label": "lr0.05_s101",
+      "metrics": {
+        "artifacts": [
+          "product_adversary.npz"
+        ],
+        "circuit_family": "haar_brickwork",
+        "depths": [
+          6,
+          18,
+          34
+        ],
+        "experiment": "E9_product_adversary_random_circuits",
+        "final_flip_cross_entropy": [
+          0.5669408800937024,
+          0.6946974746090344,
+          0.6954276039246117
+        ],
+        "n_circuits": 8,
+        "n_qubits": 8,
+        "random_perturbation_success": {
+          "mean": [
+            0.481,
+            0.497,
+            0.494375
+          ],
+          "std": [
+            0.11239078031582482,
+            0.01552014819516876,
+            0.008766947872549486
+          ]
+        },
+        "success": {
+          "mean": [
+            0.7416875,
+            0.5449375000000001,
+            0.5184375
+          ],
+          "std": [
+            0.05892894953883025,
+            0.01938658927583705,
+            0.011066383499138292
+          ]
+        }
+      },
+      "repetition": 1,
+      "run_dir": "lr0.05_s101/run_20261123-155921",
+      "seed": 101,
+      "status": "COMPLETED"
+    }
+  ],
+  "selected_candidates": [
+    {
+      "adversary_lr": 0.05
+    }
+  ],
+  "selection": {
+    "group_by": [
+      "adversary_lr"
+    ],
+    "metric": [
+      "success",
+      "mean"
+    ],
+    "reduce": "mean_over_list",
+    "rule": "max_mean",
+    "tie_tolerance": 0.01
+  },
+  "sweep_id": "e9_lr_grid"
+}

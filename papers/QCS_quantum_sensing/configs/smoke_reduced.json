@@ -1,0 +1,28 @@
+{
+  "description": "CI smoke run: tiny data and training, finishes in seconds.",
+  "task": {
+    "name": "interval_1d",
+    "num_regions": 6,
+    "num_samples_per_class": 100,
+    "start_spacing": 0.05,
+    "permutation_index": 0,
+    "equal_spacing": false
+  },
+  "model": {
+    "sensor": "qcs",
+    "num_qubits": 1,
+    "num_layers": 4,
+    "num_shots": 2
+  },
+  "training": {
+    "num_models": 2,
+    "num_rounds": 2,
+    "epochs_per_round": 1
+  },
+  "selection": {
+    "top_k": 2
+  },
+  "bayes": {
+    "grid_points": 501
+  }
+}

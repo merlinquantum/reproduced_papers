@@ -1,0 +1,60 @@
+{
+  "name": "purity_depth_plus_state",
+  "description": "Ambiguity study: the purity sweep of E1 repeated with the signal qubit starting in |+> (Sec. 3.1) instead of |0> (Sec. 5); same seeds, so data and initial parameters pair with purity_depth.",
+  "candidates": [
+    {
+      "label": "L1",
+      "config": "configs/purity_original.json",
+      "args": [
+        "--layers",
+        "1",
+        "--initial-state",
+        "plus"
+      ]
+    },
+    {
+      "label": "L2",
+      "config": "configs/purity_original.json",
+      "args": [
+        "--layers",
+        "2",
+        "--initial-state",
+        "plus"
+      ]
+    },
+    {
+      "label": "L3",
+      "config": "configs/purity_original.json",
+      "args": [
+        "--layers",
+        "3",
+        "--initial-state",
+        "plus"
+      ]
+    },
+    {
+      "label": "L4",
+      "config": "configs/purity_original.json",
+      "args": [
+        "--layers",
+        "4",
+        "--initial-state",
+        "plus"
+      ]
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "paper_test_accuracy": {
+    "L1": 0.51,
+    "L2": 0.61,
+    "L3": 0.95,
+    "L4": 0.98
+  },
+  "selection": "none; descriptive sweep, no candidate is selected"
+}

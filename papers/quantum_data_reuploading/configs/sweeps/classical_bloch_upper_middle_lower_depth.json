@@ -1,0 +1,38 @@
+{
+  "name": "classical_bloch_upper_middle_lower_depth",
+  "description": "Phase 5 classical control on bloch_upper_middle_lower: parameter-matched tanh network on exact features, parameter budget of the gate model at L = [1, 2, 3], seeds 0-4 paired with the gate-model sweep; oracle-feature context, not an advantage test.",
+  "candidates": [
+    {
+      "label": "L1",
+      "config": "configs/bloch_upper_middle_lower_classical.json",
+      "args": [
+        "--layers",
+        "1"
+      ]
+    },
+    {
+      "label": "L2",
+      "config": "configs/bloch_upper_middle_lower_classical.json",
+      "args": [
+        "--layers",
+        "2"
+      ]
+    },
+    {
+      "label": "L3",
+      "config": "configs/bloch_upper_middle_lower_classical.json",
+      "args": [
+        "--layers",
+        "3"
+      ]
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": "none; descriptive sweep, no candidate is selected"
+}

@@ -1,0 +1,50 @@
+{
+  "description": "Smoke (not evidence): PKQRC with 4 modes, 2 photons, 64 shots, triplet B, one window, one seed.",
+  "device": "cuda",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "kqrc_benchmark"
+  },
+  "params": {
+    "kqrc_benchmark": {
+      "triplets": [
+        "B"
+      ],
+      "models": [
+        "pkqrc_merlin"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0
+      ],
+      "warmup_hours": 0,
+      "pkqrc": {
+        "n_modes": 4,
+        "n_photons": 2,
+        "angle_scale": 3.141592653589793,
+        "phi_grid": [
+          0.0
+        ],
+        "coupling": "chain",
+        "shots": 64,
+        "readout_mode": "stacked"
+      },
+      "readout_grid": {
+        "window_lengths": [
+          1,
+          2
+        ],
+        "gamma_factors": [
+          1.0
+        ],
+        "lambdas": [
+          0.01
+        ]
+      }
+    }
+  }
+}

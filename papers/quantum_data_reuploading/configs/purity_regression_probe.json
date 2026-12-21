@@ -1,0 +1,13 @@
+{
+  "description": "Representability probe for Observation 1 (Sec. 5.2, Appendix E): fit the continuous purity tr(rho^2) of 1000 Bloch-ball states with the full re-uploading model, 1500 epochs, Adam lr 1e-2. Training fit only, not generalization. Sweep L = 2, 3, 4 with --layers; the seed changes both the states and the initialization.",
+  "dataset": {
+    "task": "purity_regression",
+    "train_size": 1000
+  },
+  "model": {
+    "layers": 2
+  },
+  "training": {
+    "epochs": 1500
+  }
+}

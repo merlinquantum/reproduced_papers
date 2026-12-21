@@ -1,0 +1,36 @@
+{
+  "description": "E4 / Thm. 2: empirical probability that a local Haar attack on the qubit farthest from the measured one changes y by delta, vs the OTOC bound, across depth.",
+  "n_qubits": 8,
+  "data": {
+    "kind": "generated",
+    "description": "Haar-random input states"
+  },
+  "experiment": {
+    "name": "E4_theorem2_check",
+    "circuit_family": "hea",
+    "depths": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "n_circuits": 5,
+    "attack_qubit": 7,
+    "n_states": 2000,
+    "deltas": [
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "selection": {
+    "name": "none (fixed analytic check; no model selection)",
+    "direction": "minimize",
+    "split": "none",
+    "checkpoint": "none"
+  }
+}

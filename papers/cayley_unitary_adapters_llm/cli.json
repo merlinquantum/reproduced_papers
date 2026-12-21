@@ -1,0 +1,151 @@
+{
+  "description": "Quantum-enhanced LLMs via Cayley unitary adapters (Aizpurua et al., arXiv:2605.05914) reproduction runner",
+  "arguments": [
+    {
+      "flags": ["--epochs"],
+      "help": "Override number of training epochs over the packed training mix",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.epochs"}
+    },
+    {
+      "flags": ["--batch-size"],
+      "help": "Override the training micro-batch size (sequences per forward pass)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.micro_batch_size"}
+    },
+    {
+      "flags": ["--grad-accum"],
+      "help": "Override gradient accumulation steps (effective batch = batch-size x grad-accum)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.grad_accumulation_steps"}
+    },
+    {
+      "flags": ["--lr"],
+      "help": "Override the adapter learning rate",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.lr"}
+    },
+    {
+      "flags": ["--warmup-steps"],
+      "help": "Override linear warmup steps",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "training.warmup_steps"}
+    },
+    {
+      "flags": ["--rank-fraction"],
+      "help": "Compress-backbone runs: retained share of each projection's full rank (compression.rank_fraction, uniform_rank_fraction allocation)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "compression.rank_fraction"}
+    },
+    {
+      "flags": ["--total-tokens"],
+      "help": "Override the training-mix token budget (data.total_tokens)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "data.total_tokens"}
+    },
+    {
+      "flags": ["--adapter-type"],
+      "help": "Adapter type: cayley_bdu, unconstrained_bdu, fixed_bdu, lora, diagonal_scale, none",
+      "type": "str",
+      "choices": ["cayley_bdu", "unconstrained_bdu", "fixed_bdu", "lora", "diagonal_scale", "none"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adapter.type"}
+    },
+    {
+      "flags": ["--block-size"],
+      "help": "Block size of block-diagonal adapters (integer, e.g. 4 = 2 qubits, or 'full')",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adapter.block_size"}
+    },
+    {
+      "flags": ["--readout"],
+      "help": "Block adapter readout: sign (QPU compatible, eq. 5), linear (unitary regime), abs",
+      "type": "str",
+      "choices": ["sign", "linear", "abs"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adapter.readout"}
+    },
+    {
+      "flags": ["--fixed-kind"],
+      "help": "Untrained control for adapter type fixed_bdu (ED Table 2)",
+      "type": "str",
+      "choices": ["identity", "signed_permutation", "random_gaussian", "random_orthogonal", "random_permutation"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adapter.fixed_kind"}
+    },
+    {
+      "flags": ["--fixed-seed"],
+      "help": "Seed of the random fixed control blocks",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adapter.fixed_seed"}
+    },
+    {
+      "flags": ["--lora-rank"],
+      "help": "LoRA rank for adapter type lora",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adapter.rank"}
+    },
+    {
+      "flags": ["--sites"],
+      "help": "Adapter sites: module names (e.g. model.layers.9.mlp.up_proj) or groups all_projections / all_except_down_proj",
+      "type": "str",
+      "nargs": "+",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adapter.sites"}
+    },
+    {
+      "flags": ["--eval-tasks"],
+      "help": "lm-eval tasks: wikitext lambada_openai boolq hellaswag mmlu triviaqa gsm8k",
+      "type": "str",
+      "nargs": "+",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "evaluation.tasks"}
+    },
+    {
+      "flags": ["--eval-limit"],
+      "help": "Limit lm-eval to this many documents per task (full tasks: set evaluation.limit to null in the config)",
+      "type": "int_or_none",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "evaluation.limit"}
+    },
+    {
+      "flags": ["--eval-max-length"],
+      "help": "lm-eval context window in tokens (rolling windows for WikiText); omitted = the config's evaluation.max_length",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "evaluation.max_length"}
+    },
+    {
+      "flags": ["--adapter-state"],
+      "help": "Load a saved adapter_state.safetensors (path relative to the paper folder, where the runtime runs) after the before-training evaluation and evaluate it without training (requires --epochs 0); omitted = the config's adapter.load_state_path",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "adapter.load_state_path"}
+    },
+    {
+      "flags": ["--wikitext-split"],
+      "help": "WikiText split: test (reported numbers) or validation (selection)",
+      "type": "str",
+      "choices": ["test", "validation"],
+      "default": null,
+      "apply": {"kind": "config_path", "path": "evaluation.wikitext_split"}
+    },
+    {
+      "flags": ["--experiment-id"],
+      "help": "Override experiment.id recorded in the run status and metrics",
+      "type": "str",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "experiment.id"}
+    }
+  ]
+}

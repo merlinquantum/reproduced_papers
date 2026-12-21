@@ -1,0 +1,169 @@
+rule,system,group,family,method,task,n_datasets,quantum_better,tie,classical_better,median_effect,q25_effect,q75_effect,wilcoxon_p,holm_p,decision
+matched_k3,gate FQK,gate,friedman,KRR,regression,11,4,4,3,-0.03676487062268635,-0.060403739546798674,0.031821629776747504,0.51953125,1.0,no clear difference
+matched_k3,gate FQK,gate,friedman,SVR,regression,11,3,2,6,0.07110572958764376,-0.027286902251041405,0.18474096312546737,0.1015625,0.7109375,no clear difference
+matched_k3,gate FQK,gate,qfmnist,KRR,regression,14,0,4,10,0.11248980038091982,0.04565279256692928,0.16793063662117189,0.000244140625,0.002685546875,classical advantage
+matched_k3,gate FQK,gate,qfmnist,SVR,regression,14,0,9,5,0.018363275349708462,0.0018249216636450777,0.1736901780526544,0.0166015625,0.1328125,no clear difference
+matched_k3,gate FQK,gate,nh3_pes,KRR,regression,1,0,0,1,2.79050653798406,2.79050653798406,2.79050653798406,,,no clear difference
+matched_k3,gate FQK,gate,nh3_pes,SVR,regression,1,0,0,1,1.8107445383122922,1.8107445383122922,1.8107445383122922,,,no clear difference
+matched_k3,gate FQK,gate,two_curves_diff,SVC,classification,19,0,8,11,-0.04332024777511945,-0.08056023385399541,-0.002846966858622957,0.000209808349609375,0.0025177001953125,classical advantage
+matched_k3,gate FQK,gate,hidden_manifold_diff,SVC,classification,19,1,16,2,0.00017584185125574248,-0.010877684220590322,0.009684277407206954,0.8905677795410156,1.0,no clear difference
+matched_k3,gate PQK,gate,friedman,KRR,regression,11,8,1,2,-0.23107690996127192,-0.29922513203348744,-0.08492526462109859,0.013671875,0.123046875,no clear difference
+matched_k3,gate PQK,gate,friedman,SVR,regression,11,7,1,3,-0.14886060944060353,-0.21513773854931423,0.1257597160182662,0.7001953125,1.0,no clear difference
+matched_k3,gate PQK,gate,qfmnist,KRR,regression,14,5,3,6,0.00797635390861036,-0.05592334784899741,0.10778339269227809,0.5830078125,1.0,no clear difference
+matched_k3,gate PQK,gate,qfmnist,SVR,regression,14,9,1,4,-0.07875690241229313,-0.11435901294874945,0.03429664522629174,0.118896484375,0.71337890625,no clear difference
+matched_k3,gate PQK,gate,nh3_pes,KRR,regression,1,0,0,1,0.8534498007288882,0.8534498007288882,0.8534498007288882,,,no clear difference
+matched_k3,gate PQK,gate,nh3_pes,SVR,regression,1,0,0,1,1.9325941760903607,1.9325941760903607,1.9325941760903607,,,no clear difference
+matched_k3,gate PQK,gate,two_curves_diff,SVC,classification,19,0,16,3,-0.0054892946854279145,-0.015482778950305476,-0.0002436383223329841,0.005329132080078125,0.05329132080078125,no clear difference
+matched_k3,gate PQK,gate,hidden_manifold_diff,SVC,classification,19,2,11,6,-0.008066511788565878,-0.02989902101064773,0.006037974248845501,0.21011734008789062,1.0,no clear difference
+matched_k3,photonic FQK,photonic,friedman,KRR,regression,11,1,2,8,0.1997535597865214,0.047249859361673426,0.34343547159660603,0.009765625,0.107421875,no clear difference
+matched_k3,photonic FQK,photonic,friedman,SVR,regression,11,1,2,8,0.313836590813993,0.04787837319824229,0.5587313156639926,0.013671875,0.13671875,no clear difference
+matched_k3,photonic FQK,photonic,qfmnist,KRR,regression,14,0,2,12,0.14272904407237588,0.061908346135797085,0.18576120677909136,0.0001220703125,0.00341796875,classical advantage
+matched_k3,photonic FQK,photonic,qfmnist,SVR,regression,14,0,8,6,0.020885545074963208,0.002854536234759414,0.20285242164906275,0.0052490234375,0.06298828125,no clear difference
+matched_k3,photonic FQK,photonic,nh3_pes,KRR,regression,1,0,0,1,0.16250443585485985,0.16250443585485985,0.16250443585485985,,,no clear difference
+matched_k3,photonic FQK,photonic,nh3_pes,SVR,regression,1,0,0,1,5.129882753696256,5.129882753696256,5.129882753696256,,,no clear difference
+matched_k3,photonic FQK,photonic,two_curves_diff,SVC,classification,19,0,8,11,-0.044888559185919163,-0.13206592941636813,0.0,0.0041838683298923394,0.054390288288600416,no clear difference
+matched_k3,photonic FQK,photonic,hidden_manifold_diff,SVC,classification,19,3,12,4,0.00027600431611163323,-0.014126725539005958,0.007046853825130428,0.8287849426269531,1.0,no clear difference
+matched_k3,photonic PQK C1,photonic,friedman,KRR,regression,11,0,0,11,0.7194677312263636,0.4688490684677692,1.2404575968683171,0.0009765625,0.0224609375,classical advantage
+matched_k3,photonic PQK C1,photonic,friedman,SVR,regression,11,0,0,11,0.8346833861792906,0.5234216756031136,1.4128196644811282,0.0009765625,0.0224609375,classical advantage
+matched_k3,photonic PQK C1,photonic,qfmnist,KRR,regression,14,0,2,12,0.1600127516594506,0.08021214589389046,0.2125924992870172,0.0001220703125,0.00341796875,classical advantage
+matched_k3,photonic PQK C1,photonic,qfmnist,SVR,regression,14,0,9,5,0.00733593935850257,-0.006667986601898603,0.20119855503071143,0.13525390625,1.0,no clear difference
+matched_k3,photonic PQK C1,photonic,nh3_pes,KRR,regression,1,0,0,1,1.0310486640656995,1.0310486640656995,1.0310486640656995,,,no clear difference
+matched_k3,photonic PQK C1,photonic,nh3_pes,SVR,regression,1,0,0,1,4.006203697751538,4.006203697751538,4.006203697751538,,,no clear difference
+matched_k3,photonic PQK C1,photonic,two_curves_diff,SVC,classification,19,0,7,12,-0.07722060396514985,-0.13663110701598813,-0.0051694476410895085,5.340576171875e-05,0.00154876708984375,classical advantage
+matched_k3,photonic PQK C1,photonic,hidden_manifold_diff,SVC,classification,19,3,7,9,-0.016613761834706198,-0.029686938086753267,0.00338763056775232,0.1336212158203125,1.0,no clear difference
+matched_k3,photonic PQK C12,photonic,friedman,KRR,regression,11,0,0,11,0.4960471744264079,0.17853175084956258,0.7841444667589432,0.0009765625,0.0224609375,classical advantage
+matched_k3,photonic PQK C12,photonic,friedman,SVR,regression,11,0,0,11,0.5740174049184764,0.25797574769075426,0.9239841538002611,0.0009765625,0.0224609375,classical advantage
+matched_k3,photonic PQK C12,photonic,qfmnist,KRR,regression,14,0,1,13,0.1569697344395558,0.07926697103023514,0.19928307977066326,0.0001220703125,0.00341796875,classical advantage
+matched_k3,photonic PQK C12,photonic,qfmnist,SVR,regression,14,0,9,5,-0.012615630692858502,-0.02363378182770393,0.15677187793446024,0.625732421875,1.0,no clear difference
+matched_k3,photonic PQK C12,photonic,nh3_pes,KRR,regression,1,0,0,1,0.3021895979979256,0.3021895979979256,0.3021895979979256,,,no clear difference
+matched_k3,photonic PQK C12,photonic,nh3_pes,SVR,regression,1,0,0,1,1.171109994902592,1.171109994902592,1.171109994902592,,,no clear difference
+matched_k3,photonic PQK C12,photonic,two_curves_diff,SVC,classification,19,0,7,12,-0.049584263492974845,-0.10723190844836983,-0.0012974045021861835,0.0010088325774685678,0.0224609375,classical advantage
+matched_k3,photonic PQK C12,photonic,hidden_manifold_diff,SVC,classification,19,3,8,8,-0.014966946761122202,-0.028959109642515857,0.01065037703057542,0.25792694091796875,1.0,no clear difference
+matched_k3,photonic PQK N1,photonic,friedman,KRR,regression,11,0,0,11,0.7973820510953917,0.5150783930683811,1.3108309054084621,0.0009765625,0.0224609375,classical advantage
+matched_k3,photonic PQK N1,photonic,friedman,SVR,regression,11,0,0,11,0.9262518077796371,0.5554662495078705,1.488215264003285,0.0009765625,0.0224609375,classical advantage
+matched_k3,photonic PQK N1,photonic,qfmnist,KRR,regression,14,0,1,13,0.16689155465275185,0.08539422333481807,0.20398073972769903,0.0001220703125,0.00341796875,classical advantage
+matched_k3,photonic PQK N1,photonic,qfmnist,SVR,regression,14,0,9,5,0.006496058908562258,-0.0061979101907982835,0.20399178495971895,0.172607421875,1.0,no clear difference
+matched_k3,photonic PQK N1,photonic,nh3_pes,KRR,regression,1,0,0,1,1.2034522842690158,1.2034522842690158,1.2034522842690158,,,no clear difference
+matched_k3,photonic PQK N1,photonic,nh3_pes,SVR,regression,1,0,0,1,2.712884172610209,2.712884172610209,2.712884172610209,,,no clear difference
+matched_k3,photonic PQK N1,photonic,two_curves_diff,SVC,classification,19,0,4,15,-0.09455096783591244,-0.15221415772389185,-0.021992121622591454,3.814697265625e-06,0.00011444091796875,classical advantage
+matched_k3,photonic PQK N1,photonic,hidden_manifold_diff,SVC,classification,19,2,7,10,-0.031252870039077396,-0.05108508326205702,-0.0074296341831554535,0.0289306640625,0.2603759765625,no clear difference
+matched_k3,photonic PQK N12,photonic,friedman,KRR,regression,11,0,0,11,0.49373926178958794,0.19114412025356609,0.7814421137878305,0.0009765625,0.0224609375,classical advantage
+matched_k3,photonic PQK N12,photonic,friedman,SVR,regression,11,0,0,11,0.5710980638005441,0.263221973138121,0.9018259355980422,0.0009765625,0.0224609375,classical advantage
+matched_k3,photonic PQK N12,photonic,qfmnist,KRR,regression,14,0,1,13,0.16171616140505057,0.07675917717280117,0.19730371192190516,0.0001220703125,0.00341796875,classical advantage
+matched_k3,photonic PQK N12,photonic,qfmnist,SVR,regression,14,1,8,5,-0.01438325243560596,-0.027178663218282887,0.12937297881324364,0.625732421875,1.0,no clear difference
+matched_k3,photonic PQK N12,photonic,nh3_pes,KRR,regression,1,0,0,1,0.3825127889201321,0.3825127889201321,0.3825127889201321,,,no clear difference
+matched_k3,photonic PQK N12,photonic,nh3_pes,SVR,regression,1,0,0,1,2.345433237766736,2.345433237766736,2.345433237766736,,,no clear difference
+matched_k3,photonic PQK N12,photonic,two_curves_diff,SVC,classification,19,0,7,12,-0.041583876051048296,-0.10037972352366265,-0.0002705312183360342,0.0015918239652689542,0.0224609375,classical advantage
+matched_k3,photonic PQK N12,photonic,hidden_manifold_diff,SVC,classification,19,3,8,8,-0.0157971756466051,-0.026362711241030623,0.010161150764798843,0.25792694091796875,1.0,no clear difference
+full_pool_cv,gate FQK,gate,friedman,KRR,regression,11,11,0,0,-0.3665485600605436,-0.4641176436928536,-0.22048066891611273,0.0009765625,0.009765625,quantum advantage
+full_pool_cv,gate FQK,gate,friedman,SVR,regression,11,10,0,1,-0.327943333518218,-0.40701916936936045,-0.27799135543083003,0.0029296875,0.0205078125,quantum advantage
+full_pool_cv,gate FQK,gate,qfmnist,KRR,regression,14,0,3,11,0.08096331112260291,0.050438688184438134,0.12372404128503832,0.000244140625,0.0029296875,classical advantage
+full_pool_cv,gate FQK,gate,qfmnist,SVR,regression,14,4,4,6,0.011723631250478865,-0.04756435821318796,0.166267277041221,0.2412109375,0.7236328125,no clear difference
+full_pool_cv,gate FQK,gate,nh3_pes,KRR,regression,1,1,0,0,-0.5379900405749666,-0.5379900405749666,-0.5379900405749666,,,no clear difference
+full_pool_cv,gate FQK,gate,nh3_pes,SVR,regression,1,1,0,0,-0.22576527735958885,-0.22576527735958885,-0.22576527735958885,,,no clear difference
+full_pool_cv,gate FQK,gate,two_curves_diff,SVC,classification,19,2,9,8,-0.005561735261401579,-0.07897664071190214,0.0,0.017378363446698287,0.08689181723349143,no clear difference
+full_pool_cv,gate FQK,gate,hidden_manifold_diff,SVC,classification,19,2,12,5,0.0,-0.025059465874781528,0.0033426277212775246,0.2667689558251569,0.7236328125,no clear difference
+full_pool_cv,gate PQK,gate,friedman,KRR,regression,11,11,0,0,-1.1244703025323821,-1.3957993247282592,-0.9882358971924606,0.0009765625,0.009765625,quantum advantage
+full_pool_cv,gate PQK,gate,friedman,SVR,regression,11,11,0,0,-1.142200723296224,-1.2353665159821465,-0.9463376966543682,0.0009765625,0.009765625,quantum advantage
+full_pool_cv,gate PQK,gate,qfmnist,KRR,regression,14,9,3,2,-0.21835003097847805,-0.5540548764351179,0.011333431571607731,0.008544921875,0.05126953125,no clear difference
+full_pool_cv,gate PQK,gate,qfmnist,SVR,regression,14,11,2,1,-0.2714209020154428,-0.36506171199551096,-0.06479117144836591,0.0008544921875,0.0093994140625,quantum advantage
+full_pool_cv,gate PQK,gate,nh3_pes,KRR,regression,1,0,0,1,0.042466140912807315,0.042466140912807315,0.042466140912807315,,,no clear difference
+full_pool_cv,gate PQK,gate,nh3_pes,SVR,regression,1,0,0,1,3.104110143017561,3.104110143017561,3.104110143017561,,,no clear difference
+full_pool_cv,gate PQK,gate,two_curves_diff,SVC,classification,19,5,8,6,0.0,-0.0219688542825362,0.01473859844271408,0.569429749876758,0.7236328125,no clear difference
+full_pool_cv,gate PQK,gate,hidden_manifold_diff,SVC,classification,19,2,8,9,-0.016968325791855254,-0.07123740457073796,0.004464285714285698,0.05816656898450356,0.23266627593801423,no clear difference
+full_pool_cv,photonic FQK,photonic,friedman,KRR,regression,11,4,4,3,0.0003727801916874351,-0.06353594362739598,0.07654434043430175,0.9658203125,1.0,no clear difference
+full_pool_cv,photonic FQK,photonic,friedman,SVR,regression,11,5,1,5,0.011959655755834925,-0.09143113741042973,0.16303362626538626,0.6376953125,1.0,no clear difference
+full_pool_cv,photonic FQK,photonic,qfmnist,KRR,regression,14,1,4,9,0.10136639413826692,0.031025190866043155,0.1588902887475625,0.001708984375,0.039306640625,classical advantage
+full_pool_cv,photonic FQK,photonic,qfmnist,SVR,regression,14,6,4,4,-0.021932002562218646,-0.05427654388668665,0.08320954822132712,0.7608642578125,1.0,no clear difference
+full_pool_cv,photonic FQK,photonic,nh3_pes,KRR,regression,1,0,0,1,0.21858787665747673,0.21858787665747673,0.21858787665747673,,,no clear difference
+full_pool_cv,photonic FQK,photonic,nh3_pes,SVR,regression,1,0,0,1,0.16481496458423908,0.16481496458423908,0.16481496458423908,,,no clear difference
+full_pool_cv,photonic FQK,photonic,two_curves_diff,SVC,classification,19,1,7,11,-0.0500556173526141,-0.11262513904338156,0.0,0.0027077077180259045,0.05415415436051809,no clear difference
+full_pool_cv,photonic FQK,photonic,hidden_manifold_diff,SVC,classification,19,4,10,5,-0.0033482142857141906,-0.017691798941798897,0.0027845920069918817,0.32411679150980166,1.0,no clear difference
+full_pool_cv,photonic PQK C1,photonic,friedman,KRR,regression,11,0,0,11,0.24429242990495872,0.16517448921568512,0.28998812625156434,0.0009765625,0.02734375,classical advantage
+full_pool_cv,photonic PQK C1,photonic,friedman,SVR,regression,11,0,0,11,0.3936547812959948,0.16416083968808753,0.7596524242010383,0.0009765625,0.02734375,classical advantage
+full_pool_cv,photonic PQK C1,photonic,qfmnist,KRR,regression,14,0,4,10,0.0765788093206457,0.017008473181544612,0.16367831828338736,0.0023193359375,0.0487060546875,classical advantage
+full_pool_cv,photonic PQK C1,photonic,qfmnist,SVR,regression,14,4,6,4,-0.02589416965483364,-0.04638036379185041,0.04744785301201983,0.7608642578125,1.0,no clear difference
+full_pool_cv,photonic PQK C1,photonic,nh3_pes,KRR,regression,1,1,0,0,-0.09334067539764751,-0.09334067539764751,-0.09334067539764751,,,no clear difference
+full_pool_cv,photonic PQK C1,photonic,nh3_pes,SVR,regression,1,0,0,1,5.334277090138945,5.334277090138945,5.334277090138945,,,no clear difference
+full_pool_cv,photonic PQK C1,photonic,two_curves_diff,SVC,classification,19,0,9,10,-0.02280311457174644,-0.08092324805339263,0.0,0.003477538027353976,0.06607322251972554,no clear difference
+full_pool_cv,photonic PQK C1,photonic,hidden_manifold_diff,SVC,classification,19,3,7,9,-0.010575793184488869,-0.049585104481169595,0.0039025256237088524,0.104156494140625,1.0,no clear difference
+full_pool_cv,photonic PQK C12,photonic,friedman,KRR,regression,11,3,0,8,0.050231025775940456,-0.011119914673876491,0.16990999172504812,0.1474609375,1.0,no clear difference
+full_pool_cv,photonic PQK C12,photonic,friedman,SVR,regression,11,3,1,7,0.2547567220955486,-0.01919906971102687,0.30419345079416665,0.0537109375,0.8056640625,no clear difference
+full_pool_cv,photonic PQK C12,photonic,qfmnist,KRR,regression,14,0,5,9,0.09631763479915889,0.03891428422712172,0.15861361872683105,0.000244140625,0.00732421875,classical advantage
+full_pool_cv,photonic PQK C12,photonic,qfmnist,SVR,regression,14,5,4,5,-0.029731369671506004,-0.08442647897627922,0.07988736122515264,1.0,1.0,no clear difference
+full_pool_cv,photonic PQK C12,photonic,nh3_pes,KRR,regression,1,1,0,0,-0.17562902641709516,-0.17562902641709516,-0.17562902641709516,,,no clear difference
+full_pool_cv,photonic PQK C12,photonic,nh3_pes,SVR,regression,1,0,0,1,0.5662144659104167,0.5662144659104167,0.5662144659104167,,,no clear difference
+full_pool_cv,photonic PQK C12,photonic,two_curves_diff,SVC,classification,19,2,6,11,-0.02614015572858741,-0.08648498331479432,0.0,0.011285575373529618,0.1918547813500035,no clear difference
+full_pool_cv,photonic PQK C12,photonic,hidden_manifold_diff,SVC,classification,19,4,6,9,-0.017857142857142905,-0.035667731010646686,0.0084075210141209,0.18408369354964227,1.0,no clear difference
+full_pool_cv,photonic PQK N1,photonic,friedman,KRR,regression,11,0,1,10,0.3037204960761278,0.2824998238653509,0.4960619070337265,0.0009765625,0.02734375,classical advantage
+full_pool_cv,photonic PQK N1,photonic,friedman,SVR,regression,11,0,0,11,0.3185770475207094,0.2608982918068942,0.6413686566770511,0.0009765625,0.02734375,classical advantage
+full_pool_cv,photonic PQK N1,photonic,qfmnist,KRR,regression,14,1,3,10,0.11179453901626944,0.031023652340855228,0.15613937453971324,0.001708984375,0.039306640625,classical advantage
+full_pool_cv,photonic PQK N1,photonic,qfmnist,SVR,regression,14,4,5,5,-0.0058408839486511765,-0.05505864542637905,0.07772111621271716,0.8077392578125,1.0,no clear difference
+full_pool_cv,photonic PQK N1,photonic,nh3_pes,KRR,regression,1,1,0,0,-0.04818330209879311,-0.04818330209879311,-0.04818330209879311,,,no clear difference
+full_pool_cv,photonic PQK N1,photonic,nh3_pes,SVR,regression,1,0,0,1,1.3135357223873982,1.3135357223873982,1.3135357223873982,,,no clear difference
+full_pool_cv,photonic PQK N1,photonic,two_curves_diff,SVC,classification,19,0,7,12,-0.06229143492769751,-0.12124582869855399,-0.0038932146829809833,0.0011841930356640954,0.02842063285593829,classical advantage
+full_pool_cv,photonic PQK N1,photonic,hidden_manifold_diff,SVC,classification,19,4,5,10,-0.025583982202447175,-0.0686383928571429,0.0022246941045606095,0.019794512393375596,0.31671219829400954,no clear difference
+full_pool_cv,photonic PQK N12,photonic,friedman,KRR,regression,11,2,4,5,0.020903312087693294,-0.009435970432718694,0.11141364591333852,0.2060546875,1.0,no clear difference
+full_pool_cv,photonic PQK N12,photonic,friedman,SVR,regression,11,4,1,6,0.16154939544403707,-0.054219616554589505,0.36574391285618923,0.2060546875,1.0,no clear difference
+full_pool_cv,photonic PQK N12,photonic,qfmnist,KRR,regression,14,0,3,11,0.10663624968940953,0.05440731207226301,0.18203752619534913,0.0006103515625,0.0177001953125,classical advantage
+full_pool_cv,photonic PQK N12,photonic,qfmnist,SVR,regression,14,4,6,4,-0.02733750806578729,-0.06048796019860351,0.05619957656283464,0.855224609375,1.0,no clear difference
+full_pool_cv,photonic PQK N12,photonic,nh3_pes,KRR,regression,1,1,0,0,-0.4371373700647391,-0.4371373700647391,-0.4371373700647391,,,no clear difference
+full_pool_cv,photonic PQK N12,photonic,nh3_pes,SVR,regression,1,0,0,1,0.09486138715950322,0.09486138715950322,0.09486138715950322,,,no clear difference
+full_pool_cv,photonic PQK N12,photonic,two_curves_diff,SVC,classification,19,2,7,10,-0.026696329254727535,-0.09816462736373749,0.0,0.009725523541639646,0.17505942374951364,no clear difference
+full_pool_cv,photonic PQK N12,photonic,hidden_manifold_diff,SVC,classification,19,5,7,7,0.0,-0.039560945693627836,0.02002224694104565,0.5277266198659963,1.0,no clear difference
+rbf_only,gate FQK,gate,friedman,KRR,regression,11,11,0,0,-0.3665485600605436,-0.4755316308471881,-0.22583539025058694,0.0009765625,0.009765625,quantum advantage
+rbf_only,gate FQK,gate,friedman,SVR,regression,11,10,0,1,-0.327943333518218,-0.4066264151425882,-0.2851613477645195,0.0029296875,0.0205078125,quantum advantage
+rbf_only,gate FQK,gate,qfmnist,KRR,regression,14,7,6,1,-0.04306402325644427,-0.07578196808433507,-0.0027825217198534794,0.0579833984375,0.347900390625,no clear difference
+rbf_only,gate FQK,gate,qfmnist,SVR,regression,14,5,3,6,-0.006179657388783885,-0.05359037595857043,0.1763592925024402,0.2957763671875,0.972613067597337,no clear difference
+rbf_only,gate FQK,gate,nh3_pes,KRR,regression,1,1,0,0,-0.5379900405749666,-0.5379900405749666,-0.5379900405749666,,,no clear difference
+rbf_only,gate FQK,gate,nh3_pes,SVR,regression,1,1,0,0,-0.22576527735958885,-0.22576527735958885,-0.22576527735958885,,,no clear difference
+rbf_only,gate FQK,gate,two_curves_diff,SVC,classification,19,4,7,8,0.0,-0.07897664071190214,0.015016685205784253,0.07873081119613402,0.3936540559806701,no clear difference
+rbf_only,gate FQK,gate,hidden_manifold_diff,SVC,classification,19,3,12,4,0.0011123470522803602,-0.00838619328202661,0.003936550581771114,0.7112498505312588,1.0,no clear difference
+rbf_only,gate PQK,gate,friedman,KRR,regression,11,11,0,0,-1.1244703025323821,-1.4011540460627336,-0.9882358971924606,0.0009765625,0.009765625,quantum advantage
+rbf_only,gate PQK,gate,friedman,SVR,regression,11,11,0,0,-1.142200723296224,-1.2349737617553742,-0.9229305637253775,0.0009765625,0.009765625,quantum advantage
+rbf_only,gate PQK,gate,qfmnist,KRR,regression,14,13,1,0,-0.38288015627889466,-0.6644031328351601,-0.14608242437775976,0.0001220703125,0.00146484375,quantum advantage
+rbf_only,gate PQK,gate,qfmnist,SVR,regression,14,12,1,1,-0.2714209020154428,-0.36506171199551096,-0.11388572241856804,0.0008544921875,0.0093994140625,quantum advantage
+rbf_only,gate PQK,gate,nh3_pes,KRR,regression,1,0,0,1,0.042466140912807315,0.042466140912807315,0.042466140912807315,,,no clear difference
+rbf_only,gate PQK,gate,nh3_pes,SVR,regression,1,0,0,1,3.104110143017561,3.104110143017561,3.104110143017561,,,no clear difference
+rbf_only,gate PQK,gate,two_curves_diff,SVC,classification,19,6,9,4,0.0,-0.01195773081201329,0.020856507230255783,0.6981044008653201,1.0,no clear difference
+rbf_only,gate PQK,gate,hidden_manifold_diff,SVC,classification,19,3,8,8,-0.0011123470522801382,-0.04191775622995503,0.008577094174920252,0.24315326689933425,0.972613067597337,no clear difference
+rbf_only,photonic FQK,photonic,friedman,KRR,regression,11,4,4,3,0.0003727801916874351,-0.08294600327863824,0.07150527551686334,0.9658203125,1.0,no clear difference
+rbf_only,photonic FQK,photonic,friedman,SVR,regression,11,5,1,5,0.011959655755834925,-0.09068570240847121,0.16303362626538626,0.5771484375,1.0,no clear difference
+rbf_only,photonic FQK,photonic,qfmnist,KRR,regression,14,5,7,2,-0.009926016736371161,-0.08499053166597915,0.019253764128294125,0.463134765625,1.0,no clear difference
+rbf_only,photonic FQK,photonic,qfmnist,SVR,regression,14,7,3,4,-0.03635658040425738,-0.062152738224260054,0.08030176590929633,0.71484375,1.0,no clear difference
+rbf_only,photonic FQK,photonic,nh3_pes,KRR,regression,1,0,0,1,0.21858787665747673,0.21858787665747673,0.21858787665747673,,,no clear difference
+rbf_only,photonic FQK,photonic,nh3_pes,SVR,regression,1,0,0,1,0.16481496458423908,0.16481496458423908,0.16481496458423908,,,no clear difference
+rbf_only,photonic FQK,photonic,two_curves_diff,SVC,classification,19,1,7,11,-0.022246941045606206,-0.10928809788654059,0.0,0.0037774157629176528,0.09443539407294133,no clear difference
+rbf_only,photonic FQK,photonic,hidden_manifold_diff,SVC,classification,19,4,10,5,-0.0033370411568409697,-0.017113095238095177,0.009482882766566114,0.5412178039550781,1.0,no clear difference
+rbf_only,photonic PQK C1,photonic,friedman,KRR,regression,11,0,0,11,0.22146445559628974,0.15981976788121088,0.2766794054084496,0.0009765625,0.029296875,classical advantage
+rbf_only,photonic PQK C1,photonic,friedman,SVR,regression,11,0,0,11,0.39444028974953926,0.18863867749406663,0.7524824318673488,0.0009765625,0.029296875,classical advantage
+rbf_only,photonic PQK C1,photonic,qfmnist,KRR,regression,14,6,7,1,-0.03150068131501998,-0.05012652610698004,0.01318926201837809,0.118896484375,1.0,no clear difference
+rbf_only,photonic PQK C1,photonic,qfmnist,SVR,regression,14,5,5,4,-0.028567725469042522,-0.05833690581645748,0.057539868473239004,0.6697998046875,1.0,no clear difference
+rbf_only,photonic PQK C1,photonic,nh3_pes,KRR,regression,1,1,0,0,-0.09334067539764751,-0.09334067539764751,-0.09334067539764751,,,no clear difference
+rbf_only,photonic PQK C1,photonic,nh3_pes,SVR,regression,1,0,0,1,5.334277090138945,5.334277090138945,5.334277090138945,,,no clear difference
+rbf_only,photonic PQK C1,photonic,two_curves_diff,SVC,classification,19,1,8,10,-0.02280311457174644,-0.06924360400444934,0.0,0.01306396083306817,0.31353505999363607,no clear difference
+rbf_only,photonic PQK C1,photonic,hidden_manifold_diff,SVC,classification,19,4,7,8,-0.010011123470522798,-0.031235691391941434,0.005022321428571397,0.4180412292480469,1.0,no clear difference
+rbf_only,photonic PQK C12,photonic,friedman,KRR,regression,11,3,1,7,0.04872611077908377,-0.025992401282533606,0.16990999172504812,0.1748046875,1.0,no clear difference
+rbf_only,photonic PQK C12,photonic,friedman,SVR,regression,11,3,1,7,0.2547567220955486,-0.025298357167727853,0.3045862050209389,0.0673828125,1.0,no clear difference
+rbf_only,photonic PQK C12,photonic,qfmnist,KRR,regression,14,6,6,2,-0.02669176984901469,-0.060061412491610386,0.01477025406388761,0.2412109375,1.0,no clear difference
+rbf_only,photonic PQK C12,photonic,qfmnist,SVR,regression,14,5,4,5,-0.029731369671506004,-0.08616009578017929,0.07988736122515264,0.9515380859375,1.0,no clear difference
+rbf_only,photonic PQK C12,photonic,nh3_pes,KRR,regression,1,1,0,0,-0.17562902641709516,-0.17562902641709516,-0.17562902641709516,,,no clear difference
+rbf_only,photonic PQK C12,photonic,nh3_pes,SVR,regression,1,0,0,1,0.5662144659104167,0.5662144659104167,0.5662144659104167,,,no clear difference
+rbf_only,photonic PQK C12,photonic,two_curves_diff,SVC,classification,19,3,8,8,-0.010011123470522798,-0.08481646273637383,0.0008342602892102424,0.04373288761671472,0.9621235275677238,no clear difference
+rbf_only,photonic PQK C12,photonic,hidden_manifold_diff,SVC,classification,19,5,6,8,-0.004700352526439522,-0.035804906898656896,0.019571959676126294,0.499656379643342,1.0,no clear difference
+rbf_only,photonic PQK N1,photonic,friedman,KRR,regression,11,0,1,10,0.3037204960761278,0.2638363816877619,0.4960619070337265,0.0009765625,0.029296875,classical advantage
+rbf_only,photonic PQK N1,photonic,friedman,SVR,regression,11,0,0,11,0.3207184572746864,0.25372829947320474,0.6413686566770511,0.0009765625,0.029296875,classical advantage
+rbf_only,photonic PQK N1,photonic,qfmnist,KRR,regression,14,4,8,2,-0.023650022669473664,-0.053113222437923185,-0.008010978290770118,0.13525390625,1.0,no clear difference
+rbf_only,photonic PQK N1,photonic,qfmnist,SVR,regression,14,4,5,5,-0.021385087788143967,-0.056834983981893926,0.07772111621271716,1.0,1.0,no clear difference
+rbf_only,photonic PQK N1,photonic,nh3_pes,KRR,regression,1,1,0,0,-0.04818330209879311,-0.04818330209879311,-0.04818330209879311,,,no clear difference
+rbf_only,photonic PQK N1,photonic,nh3_pes,SVR,regression,1,0,0,1,1.3135357223873982,1.3135357223873982,1.3135357223873982,,,no clear difference
+rbf_only,photonic PQK N1,photonic,two_curves_diff,SVC,classification,19,0,7,12,-0.04560622914349288,-0.10456062291434931,-0.0005561735261401246,0.0011841930356640954,0.03078901892726648,classical advantage
+rbf_only,photonic PQK N1,photonic,hidden_manifold_diff,SVC,classification,19,5,5,9,-0.019079685746352437,-0.055706737645002447,0.017500839815488944,0.09356448662042705,1.0,no clear difference
+rbf_only,photonic PQK N12,photonic,friedman,KRR,regression,11,2,4,5,0.01957456652785232,-0.023491308749486753,0.0981049250702238,0.365234375,1.0,no clear difference
+rbf_only,photonic PQK N12,photonic,friedman,SVR,regression,11,4,0,7,0.16154939544403707,-0.06031890401129051,0.36613666708296155,0.1748046875,1.0,no clear difference
+rbf_only,photonic PQK N12,photonic,qfmnist,KRR,regression,14,4,6,4,-0.01907499929296396,-0.043503076516461785,0.04305405700060151,0.8077392578125,1.0,no clear difference
+rbf_only,photonic PQK N12,photonic,qfmnist,SVR,regression,14,4,6,4,-0.030341951489403822,-0.06129988726548271,0.05619957656283464,0.71484375,1.0,no clear difference
+rbf_only,photonic PQK N12,photonic,nh3_pes,KRR,regression,1,1,0,0,-0.4371373700647391,-0.4371373700647391,-0.4371373700647391,,,no clear difference
+rbf_only,photonic PQK N12,photonic,nh3_pes,SVR,regression,1,0,0,1,0.09486138715950322,0.09486138715950322,0.09486138715950322,,,no clear difference
+rbf_only,photonic PQK N12,photonic,two_curves_diff,SVC,classification,19,2,7,10,-0.026696329254727535,-0.0862068965517242,0.0038932146829810943,0.019970875425605675,0.45933013478893053,no clear difference
+rbf_only,photonic PQK N12,photonic,hidden_manifold_diff,SVC,classification,19,6,7,6,0.0,-0.039560945693627836,0.020613802041951457,0.8446284810712963,1.0,no clear difference

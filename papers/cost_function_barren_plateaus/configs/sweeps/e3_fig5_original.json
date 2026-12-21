@@ -1,0 +1,11 @@
+{
+  "sweep_name": "e3_fig5_original",
+  "description": "E3 (Fig. 5): global vs local cost training for every n_B panel of Fig. 5, 5 evaluation seeds each; paired seeds share the initial parameters across costs.",
+  "base_config": "configs/e3_autoencoder_fig5_original.json",
+  "grid": {
+    "autoencoder.n_b": [10, 15, 20, 25, 30, 35, 50, 60, 70, 80, 90, 100],
+    "autoencoder.cost": ["global", "local"]
+  },
+  "seeds": [1, 2, 3, 4, 5],
+  "fixed": {}
+}

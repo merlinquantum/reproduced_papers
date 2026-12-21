@@ -1,0 +1,25 @@
+{
+  "description": "E4 entangled-probe QS with the paper's sensing convention (angle factor 2, same as the QSP sensor). Fairness check for the angle-convention discrepancy described in the README.",
+  "task": {
+    "name": "logspirals",
+    "num_samples_per_class": 6000
+  },
+  "model": {
+    "sensor": "qs_general",
+    "num_qubits": 2,
+    "num_layers": 1,
+    "num_shots": 32,
+    "angle_factor": 2.0
+  },
+  "training": {
+    "num_models": 10,
+    "num_rounds": 5,
+    "epochs_per_round": 250,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 5
+  }
+}

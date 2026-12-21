@@ -1,0 +1,24 @@
+{
+  "name": "merlin_long_training_diagnostic",
+  "description": "Diagnostic: MerLin dual-rail adaptation trained for 5000 epochs instead of 1000, rule (a) at L = 2 and rule (b) at L = 3, seeds 0-4 paired with the 1000-epoch adaptation sweeps and the gate-model sweeps.",
+  "candidates": [
+    {
+      "label": "rule_a_L2_5000ep",
+      "config": "configs/bloch_abs_z_merlin_long.json",
+      "args": []
+    },
+    {
+      "label": "rule_b_L3_5000ep",
+      "config": "configs/bloch_upper_middle_lower_merlin_long.json",
+      "args": []
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": "none; descriptive diagnostic, no candidate is selected"
+}

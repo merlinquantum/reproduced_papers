@@ -1,0 +1,201 @@
+{
+  "photonic_sweep": "p4_merlin",
+  "gate_sweeps": [
+    "a1_main",
+    "e1_main",
+    "s1_main"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "sweep_verdict": "COMPLETE SWEEP",
+  "missing_runs": [],
+  "rows": [
+    {
+      "setting": "ideal channel",
+      "photonic": {
+        "complete": true,
+        "slimqfl": {
+          "mean": 0.5997033116831048,
+          "std": 0.014235315324464088,
+          "n": 3
+        },
+        "vanilla_qfl": {
+          "mean": 0.5937615267420415,
+          "std": 0.014463450839666245,
+          "n": 3
+        },
+        "paired_difference": {
+          "mean": 0.00594178494106327,
+          "std": 0.0003004569640797706,
+          "n": 3,
+          "ci_low": 0.0051954084658346975,
+          "ci_high": 0.006688161416291843,
+          "p_value": 0.0008512451000055953
+        },
+        "significant": true
+      },
+      "gate": {
+        "complete": true,
+        "slimqfl": {
+          "mean": 0.6856707561542779,
+          "std": 0.03640445481093213,
+          "n": 3
+        },
+        "vanilla_qfl": {
+          "mean": 0.6819100312725523,
+          "std": 0.027798119456087473,
+          "n": 3
+        },
+        "paired_difference": {
+          "mean": 0.003760724881725593,
+          "std": 0.013424269706460911,
+          "n": 3,
+          "ci_low": -0.029587009748801494,
+          "ci_high": 0.03710845951225268,
+          "p_value": 0.6754662516800963
+        },
+        "significant": false
+      },
+      "preserved": true,
+      "preservation_detail": {
+        "same_significance_class": false,
+        "within_tolerance": true,
+        "difference_of_differences": 0.002181060059337677
+      }
+    },
+    {
+      "setting": "-20 dB, u_whole 8",
+      "photonic": {
+        "complete": true,
+        "slimqfl": {
+          "mean": 0.5493464838425146,
+          "std": 0.03765142520695058,
+          "n": 3
+        },
+        "vanilla_qfl": {
+          "mean": 0.502966883168952,
+          "std": 0.060810827914365144,
+          "n": 3
+        },
+        "paired_difference": {
+          "mean": 0.046379600673562636,
+          "std": 0.024284825187810364,
+          "n": 3,
+          "ci_low": -0.013947249398741382,
+          "ci_high": 0.10670645074586665,
+          "p_value": 0.08050722453706496
+        },
+        "significant": false
+      },
+      "gate": {
+        "complete": true,
+        "slimqfl": {
+          "mean": 0.6300136316253709,
+          "std": 0.04276452024863181,
+          "n": 3
+        },
+        "vanilla_qfl": {
+          "mean": 0.6376633790393713,
+          "std": 0.031909633060129367,
+          "n": 3
+        },
+        "paired_difference": {
+          "mean": -0.007649747414000411,
+          "std": 0.010914261531074469,
+          "n": 3,
+          "ci_low": -0.034762276079248394,
+          "ci_high": 0.019462781251247573,
+          "p_value": 0.34865142354874
+        },
+        "significant": false
+      },
+      "preserved": true,
+      "preservation_detail": {
+        "same_significance_class": true,
+        "within_tolerance": false,
+        "difference_of_differences": 0.054029348087563045
+      }
+    },
+    {
+      "setting": "-20 dB, u_whole 10",
+      "photonic": {
+        "complete": true,
+        "slimqfl": {
+          "mean": 0.37300938176569637,
+          "std": 0.09470860177780252,
+          "n": 3
+        },
+        "vanilla_qfl": {
+          "mean": 0.2697458102798493,
+          "std": 0.07870564339119066,
+          "n": 3
+        },
+        "paired_difference": {
+          "mean": 0.1032635714858472,
+          "std": 0.018952563549286358,
+          "n": 3,
+          "ci_low": 0.056182793638720266,
+          "ci_high": 0.15034434933297414,
+          "p_value": 0.01104281825398556
+        },
+        "significant": true
+      },
+      "gate": {
+        "complete": true,
+        "slimqfl": {
+          "mean": 0.4168791596503889,
+          "std": 0.0776827657037865,
+          "n": 3
+        },
+        "vanilla_qfl": {
+          "mean": 0.2950044102317377,
+          "std": 0.15305513900302858,
+          "n": 3
+        },
+        "paired_difference": {
+          "mean": 0.12187474941865124,
+          "std": 0.09932719569077526,
+          "n": 3,
+          "ci_low": -0.12486768319920848,
+          "ci_high": 0.36861718203651095,
+          "p_value": 0.1674786155026507
+        },
+        "significant": false
+      },
+      "preserved": true,
+      "preservation_detail": {
+        "same_significance_class": false,
+        "within_tolerance": true,
+        "difference_of_differences": -0.01861117793280405
+      }
+    }
+  ],
+  "run_wall_clock_minutes": {
+    "p4_merlin-c00_s0": 5.766666666666667,
+    "p4_merlin-c00_s1": 5.766666666666667,
+    "p4_merlin-c00_s2": 5.766666666666667,
+    "p4_merlin-c02_s0": 5.75,
+    "p4_merlin-c02_s1": 6.383333333333334,
+    "p4_merlin-c02_s2": 6.383333333333334,
+    "p4_merlin-c04_s0": 6.4,
+    "p4_merlin-c04_s1": 6.383333333333334,
+    "p4_merlin-c04_s2": 5.15,
+    "p4_merlin-c01_s0": 3.45,
+    "p4_merlin-c01_s1": 3.45,
+    "p4_merlin-c01_s2": 3.433333333333333,
+    "p4_merlin-c03_s0": 3.433333333333333,
+    "p4_merlin-c03_s1": 3.433333333333333,
+    "p4_merlin-c03_s2": 3.4166666666666665,
+    "p4_merlin-c05_s0": 3.3333333333333335,
+    "p4_merlin-c05_s1": 3.216666666666667,
+    "p4_merlin-c05_s2": 3.2333333333333334
+  },
+  "wall_clock_minutes_range": [
+    3.216666666666667,
+    6.4
+  ],
+  "preservation_rule": "preserved iff the photonic paired difference has the same significance class (95 % CI excludes 0 or not) as the gate model, or lies within 0.05 of it (LOG.md Phase 4 Adaptation Plan)"
+}

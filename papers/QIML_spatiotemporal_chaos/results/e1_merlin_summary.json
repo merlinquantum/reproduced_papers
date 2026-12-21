@@ -1,0 +1,680 @@
+{
+  "prior_fit": [
+    {
+      "seed": 0,
+      "photonic_js_test": 0.07350442808453103,
+      "qcbm_js_test": 0.06273386343309253,
+      "ratio": 1.1716866148842502,
+      "within_tolerance": true
+    },
+    {
+      "seed": 1,
+      "photonic_js_test": 0.09225770505267167,
+      "qcbm_js_test": 0.061819197829920916,
+      "ratio": 1.4923795243428135,
+      "within_tolerance": true
+    },
+    {
+      "seed": 2,
+      "photonic_js_test": 0.06722891621680754,
+      "qcbm_js_test": 0.06303239333675974,
+      "ratio": 1.0665772416038095,
+      "within_tolerance": true
+    }
+  ],
+  "prior_fit_within_tolerance": true,
+  "metrics": {
+    "mse_first_k": {
+      "values": {
+        "A1P_photonic": {
+          "0": 8.815827456735592,
+          "1": 8.507325278740641,
+          "2": 11.392905654189924
+        },
+        "A1_qcbm": {
+          "0": 7.99220045379558,
+          "1": 10.387637703981365,
+          "2": 12.518171393121518
+        },
+        "A0_none": {
+          "0": 9.367809440082953,
+          "1": 7.535582352346538,
+          "2": 10.204090870795426
+        },
+        "A2_empirical": {
+          "0": 7.321841446932981,
+          "1": 8.275330522879065,
+          "2": 9.151485675416076
+        },
+        "A5_uniform": {
+          "0": 7.3465689223097685,
+          "1": 9.881134601843346,
+          "2": 11.5631019236354
+        }
+      },
+      "paired": {
+        "A1P_photonic - A1_qcbm": {
+          "differences": [
+            0.8236270029400119,
+            -1.8803124252407244,
+            -1.1252657389315939
+          ],
+          "mean_difference": -0.7273170537441022,
+          "sd_difference": 1.395204097918807,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A0_none": {
+          "differences": [
+            -0.5519819833473605,
+            0.9717429263941026,
+            1.1888147833944984
+          ],
+          "mean_difference": 0.5361919088137469,
+          "sd_difference": 0.9486157612338043,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A2_empirical": {
+          "differences": [
+            1.4939860098026108,
+            0.23199475586157625,
+            2.2414199787738482
+          ],
+          "mean_difference": 1.3224669148126784,
+          "sd_difference": 1.0156335616641627,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A5_uniform": {
+          "differences": [
+            1.4692585344258235,
+            -1.373809323102705,
+            -0.1701962694454764
+          ],
+          "mean_difference": -0.024915686040785978,
+          "sd_difference": 1.4270909384351687,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        }
+      }
+    },
+    "spectrum_log_mse": {
+      "values": {
+        "A1P_photonic": {
+          "0": 74.01815338598189,
+          "1": 107.98364213117635,
+          "2": 144.52187357307108
+        },
+        "A1_qcbm": {
+          "0": 69.99664366837834,
+          "1": 88.34272830936303,
+          "2": 105.19219810838693
+        },
+        "A0_none": {
+          "0": 83.92447855284362,
+          "1": 69.07194954295394,
+          "2": 91.71532300411327
+        },
+        "A2_empirical": {
+          "0": 70.87306682217513,
+          "1": 94.77870252784557,
+          "2": 88.55144986961878
+        },
+        "A5_uniform": {
+          "0": 64.03052903246433,
+          "1": 98.23533913530903,
+          "2": 91.70034758085949
+        }
+      },
+      "paired": {
+        "A1P_photonic - A1_qcbm": {
+          "differences": [
+            4.02150971760355,
+            19.640913821813328,
+            39.32967546468414
+          ],
+          "mean_difference": 20.99736633470034,
+          "sd_difference": 17.6931233723901,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A0_none": {
+          "differences": [
+            -9.906325166861734,
+            38.91169258822241,
+            52.8065505689578
+          ],
+          "mean_difference": 27.27063933010616,
+          "sd_difference": 32.93724011636084,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A2_empirical": {
+          "differences": [
+            3.145086563806757,
+            13.204939603330786,
+            55.9704237034523
+          ],
+          "mean_difference": 24.106816623529948,
+          "sd_difference": 28.049371702445733,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A5_uniform": {
+          "differences": [
+            9.98762435351756,
+            9.74830299586732,
+            52.82152599221159
+          ],
+          "mean_difference": 24.185817780532158,
+          "sd_difference": 24.799539456739726,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        }
+      }
+    },
+    "pdf_js": {
+      "values": {
+        "A1P_photonic": {
+          "0": 0.35429822676153344,
+          "1": 0.3734290201957584,
+          "2": 0.41105853255963576
+        },
+        "A1_qcbm": {
+          "0": 0.33859026319145435,
+          "1": 0.37490283805762803,
+          "2": 0.4136416475332939
+        },
+        "A0_none": {
+          "0": 0.38169629035678904,
+          "1": 0.33679917989713565,
+          "2": 0.38639226086308537
+        },
+        "A2_empirical": {
+          "0": 0.33269595745283226,
+          "1": 0.36813033771802417,
+          "2": 0.38173331200382266
+        },
+        "A5_uniform": {
+          "0": 0.3165094032058411,
+          "1": 0.37511983863529375,
+          "2": 0.40169108364352113
+        }
+      },
+      "paired": {
+        "A1P_photonic - A1_qcbm": {
+          "differences": [
+            0.015707963570079087,
+            -0.0014738178618696196,
+            -0.0025831149736581516
+          ],
+          "mean_difference": 0.0038836769115171053,
+          "sd_difference": 0.010255142673724278,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A0_none": {
+          "differences": [
+            -0.027398063595255595,
+            0.03662984029862276,
+            0.02466627169655039
+          ],
+          "mean_difference": 0.011299349466639186,
+          "sd_difference": 0.03404260678453255,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A2_empirical": {
+          "differences": [
+            0.021602269308701183,
+            0.00529868247773424,
+            0.029325220555813103
+          ],
+          "mean_difference": 0.018742057447416176,
+          "sd_difference": 0.012265979044614416,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A5_uniform": {
+          "differences": [
+            0.03778882355569235,
+            -0.0016908184395353354,
+            0.009367448916114629
+          ],
+          "mean_difference": 0.015155151344090548,
+          "sd_difference": 0.02036623817900437,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        }
+      }
+    },
+    "pdf_w1": {
+      "values": {
+        "A1P_photonic": {
+          "0": 4.2422074348958185,
+          "1": 4.569039752604151,
+          "2": 4.965392382812482
+        },
+        "A1_qcbm": {
+          "0": 4.071308124999986,
+          "1": 4.558291471354151,
+          "2": 4.987823749999984
+        },
+        "A0_none": {
+          "0": 4.581686809895817,
+          "1": 4.037369270833318,
+          "2": 4.689392434895816
+        },
+        "A2_empirical": {
+          "0": 4.011228372395819,
+          "1": 4.483159856770817,
+          "2": 4.60848592447915
+        },
+        "A5_uniform": {
+          "0": 3.7482515885416534,
+          "1": 4.573643372395818,
+          "2": 4.834333138020815
+        }
+      },
+      "paired": {
+        "A1P_photonic - A1_qcbm": {
+          "differences": [
+            0.1708993098958329,
+            0.010748281249999714,
+            -0.022431367187501827
+          ],
+          "mean_difference": 0.053072074652776934,
+          "sd_difference": 0.10338116507070273,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A0_none": {
+          "differences": [
+            -0.33947937499999803,
+            0.5316704817708322,
+            0.2759999479166657
+          ],
+          "mean_difference": 0.1560636848958333,
+          "sd_difference": 0.4477879505173305,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A2_empirical": {
+          "differences": [
+            0.23097906249999944,
+            0.085879895833334,
+            0.3569064583333317
+          ],
+          "mean_difference": 0.2245884722222217,
+          "sd_difference": 0.1356262479323789,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A5_uniform": {
+          "differences": [
+            0.4939558463541651,
+            -0.004603619791667235,
+            0.13105924479166653
+          ],
+          "mean_difference": 0.20680382378472148,
+          "sd_difference": 0.2577660106686502,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        }
+      }
+    },
+    "tail_prob_abs_error": {
+      "values": {
+        "A1P_photonic": {
+          "0": 0.6366904947916666,
+          "1": 0.6789079427083334,
+          "2": 0.7346207031249999
+        },
+        "A1_qcbm": {
+          "0": 0.6131053385416666,
+          "1": 0.6790653645833336,
+          "2": 0.7391130208333333
+        },
+        "A0_none": {
+          "0": 0.6835809895833335,
+          "1": 0.6087335937499999,
+          "2": 0.6971890625
+        },
+        "A2_empirical": {
+          "0": 0.6030341145833334,
+          "1": 0.6673540364583335,
+          "2": 0.6864700520833333
+        },
+        "A5_uniform": {
+          "0": 0.5678313802083335,
+          "1": 0.680641015625,
+          "2": 0.7182167968750001
+        }
+      },
+      "paired": {
+        "A1P_photonic - A1_qcbm": {
+          "differences": [
+            0.023585156250000017,
+            -0.00015742187500011884,
+            -0.00449231770833336
+          ],
+          "mean_difference": 0.006311805555555512,
+          "sd_difference": 0.015115366804395198,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A0_none": {
+          "differences": [
+            -0.04689049479166685,
+            0.07017434895833352,
+            0.03743164062499993
+          ],
+          "mean_difference": 0.020238498263888866,
+          "sd_difference": 0.060396585323510416,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A2_empirical": {
+          "differences": [
+            0.03365638020833317,
+            0.011553906249999968,
+            0.0481506510416666
+          ],
+          "mean_difference": 0.031120312499999914,
+          "sd_difference": 0.018429708676550825,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A5_uniform": {
+          "differences": [
+            0.06885911458333316,
+            -0.0017330729166665781,
+            0.016403906249999878
+          ],
+          "mean_difference": 0.027843315972222154,
+          "sd_difference": 0.03666005053329079,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        }
+      }
+    },
+    "autocorr_rel_error": {
+      "values": {
+        "A1P_photonic": {
+          "0": 0.3344761730089847,
+          "1": 0.5233970249709803,
+          "2": 0.4981386293838626
+        },
+        "A1_qcbm": {
+          "0": 0.3021145299590895,
+          "1": 0.47254004623237467,
+          "2": 0.48157132280921144
+        },
+        "A0_none": {
+          "0": 0.44667447077302913,
+          "1": 0.36907821342870023,
+          "2": 0.40340951447493417
+        },
+        "A2_empirical": {
+          "0": 0.34373926482945255,
+          "1": 0.5070034034479945,
+          "2": 0.5016339996076464
+        },
+        "A5_uniform": {
+          "0": 0.279753556327127,
+          "1": 0.4627329062371394,
+          "2": 0.4668056555752338
+        }
+      },
+      "paired": {
+        "A1P_photonic - A1_qcbm": {
+          "differences": [
+            0.032361643049895195,
+            0.05085697873860562,
+            0.016567306574651164
+          ],
+          "mean_difference": 0.03326197612105066,
+          "sd_difference": 0.01716255674446935,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A0_none": {
+          "differences": [
+            -0.11219829776404444,
+            0.15431881154228005,
+            0.09472911490892844
+          ],
+          "mean_difference": 0.04561654289572135,
+          "sd_difference": 0.1398816497456481,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A2_empirical": {
+          "differences": [
+            -0.009263091820467861,
+            0.016393621522985735,
+            -0.0034953702237838224
+          ],
+          "mean_difference": 0.0012117198262446838,
+          "sd_difference": 0.013460470179430787,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A5_uniform": {
+          "differences": [
+            0.05472261668185768,
+            0.060664118733840866,
+            0.03133297380862882
+          ],
+          "mean_difference": 0.04890656974144245,
+          "sd_difference": 0.015506412130656889,
+          "same_sign": true,
+          "separated": true,
+          "verdict": "separation: first arm higher (worse)"
+        }
+      }
+    },
+    "mse_full": {
+      "values": {
+        "A1P_photonic": {
+          "0": 6832.6450111826525,
+          "1": 19081899.358753476,
+          "2": 19063987535.37196
+        },
+        "A1_qcbm": {
+          "0": 1336.9289901545662,
+          "1": 64719.58152219218,
+          "2": 5158620.734168599
+        },
+        "A0_none": {
+          "0": 31442.364424864056,
+          "1": 1367.5795217574193,
+          "2": 6905322.685599744
+        },
+        "A2_empirical": {
+          "0": 1585.8828969208794,
+          "1": 699496.9648360104,
+          "2": 83706.91264979352
+        },
+        "A5_uniform": {
+          "0": 486.6004203297938,
+          "1": 2700527.4295060174,
+          "2": 1424707.2619650036
+        }
+      },
+      "paired": {
+        "A1P_photonic - A1_qcbm": {
+          "differences": [
+            5495.716021028086,
+            19017179.777231283,
+            19058828914.63779
+          ],
+          "mean_difference": 6359283863.377014,
+          "sd_difference": 10998132738.914558,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A0_none": {
+          "differences": [
+            -24609.719413681403,
+            19080531.77923172,
+            19057082212.68636
+          ],
+          "mean_difference": 6358712711.582059,
+          "sd_difference": 10997114723.48724,
+          "same_sign": false,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A2_empirical": {
+          "differences": [
+            5246.762114261774,
+            18382402.393917467,
+            19063903828.45931
+          ],
+          "mean_difference": 6360763825.87178,
+          "sd_difference": 11001245787.36276,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        },
+        "A1P_photonic - A5_uniform": {
+          "differences": [
+            6346.044590852859,
+            16381371.92924746,
+            19062562828.109993
+          ],
+          "mean_difference": 6359650182.027944,
+          "sd_difference": 11001048100.33397,
+          "same_sign": true,
+          "separated": false,
+          "verdict": "no clear separation"
+        }
+      }
+    }
+  },
+  "hardware": {
+    "computation_space": "unbunched",
+    "detector_model": "threshold",
+    "input_state": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "measurement_strategy": "MeasurementStrategy.probs(computation_space=UNBUNCHED)",
+    "n_modes": 13,
+    "n_outcomes": 1287,
+    "n_photons": 5,
+    "pooling": "contiguous: outcome k -> bin floor(k * n_bins / n_outcomes)",
+    "simulator": "MerLin 0.4.1 exact (shots=0)"
+  },
+  "prior_trainable_params": 156,
+  "train_seconds": {
+    "0": 4191.829784542031,
+    "1": 2295.548563999997,
+    "2": 2501.7300785830002
+  },
+  "runs": {
+    "0": {
+      "run_dir": "outdir/sweeps/e1_merlin_20261110-155442/A1P_photonic/seed0/run_20261110-155447",
+      "code": {
+        "commit": "bd0976559f98f9710419b79a9ce1d1f60205f4b5",
+        "dirty": true
+      },
+      "started_at": "2026-11-10T14:54:47Z",
+      "completed_at": "2026-11-11T21:00:53Z"
+    },
+    "1": {
+      "run_dir": "outdir/sweeps/e1_merlin_20261110-155442/A1P_photonic/seed1/run_20261111-220100",
+      "code": {
+        "commit": "bd0976559f98f9710419b79a9ce1d1f60205f4b5",
+        "dirty": true
+      },
+      "started_at": "2026-11-11T21:01:00Z",
+      "completed_at": "2026-11-11T21:40:03Z"
+    },
+    "2": {
+      "run_dir": "outdir/sweeps/e1_merlin_seed2_20261112-103614/A1P_photonic/seed2/run_20261112-103617",
+      "code": {
+        "commit": "bd0976559f98f9710419b79a9ce1d1f60205f4b5",
+        "dirty": true
+      },
+      "started_at": "2026-11-12T09:36:17Z",
+      "completed_at": "2026-11-12T10:18:50Z"
+    }
+  },
+  "excluded_attempts": [
+    {
+      "run_dir": "outdir/sweeps/e1_merlin_20261110-155442/A1P_photonic/seed2/run_20261111-224017",
+      "seed": 2,
+      "status": "RUNNING"
+    }
+  ],
+  "paper_text_loss_seed0": {
+    "DP3_A1P_fixed_l1e4": {
+      "run_dir": "outdir/sweeps/e1_merlin_diag_20261112-111925/DP3_A1P_fixed_l1e4/seed0/run_20261112-111927",
+      "test": {
+        "mse_first_k": 14032848462.350775,
+        "spectrum_log_mse": 4276.823313980115
+      },
+      "n_diverged": 0,
+      "prior_vs_test_hist_js": 0.07350442808453103,
+      "train_seconds": 3515.058007625
+    },
+    "D3_A1_fixed_l1e4": {
+      "run_dir": "outdir/sweeps/e1_gap_diag_20261109-103509/D3_A1_fixed_l1e4/seed0/run_20261109-124534",
+      "test": {
+        "mse_first_k": 4731183.908619433,
+        "spectrum_log_mse": 1213.8112519543038
+      },
+      "n_diverged": 0,
+      "prior_vs_test_hist_js": 0.06273386343309253,
+      "train_seconds": 3352.291170957964
+    },
+    "D4_A2_fixed_l1e4": {
+      "run_dir": "outdir/sweeps/e1_gap_diag_20261109-103509/D4_A2_fixed_l1e4/seed0/run_20261109-134355",
+      "test": {
+        "mse_first_k": 3.6084519215381894,
+        "spectrum_log_mse": 49.2933530780947
+      },
+      "n_diverged": 0,
+      "prior_vs_test_hist_js": 8.64674695236361e-06,
+      "train_seconds": 7822.462663499988
+    }
+  }
+}

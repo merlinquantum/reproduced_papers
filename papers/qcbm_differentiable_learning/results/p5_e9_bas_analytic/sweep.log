@@ -1,0 +1,43 @@
+2026-11-23T15:25:47Z [INFO] SWEEP_STARTED | sweep_id=p5_e9_bas_analytic | expected_runs=10 | workers=4 | commit=5e087d37b1 | dirty=True
+2026-11-23T15:25:47Z [INFO] SWEEP_PROGRESS | 0/10 runs completed · 0% done · time left unknown
+2026-11-23T15:25:47Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s0 | seed=0
+2026-11-23T15:25:47Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s1 | seed=1
+2026-11-23T15:25:47Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s2 | seed=2
+2026-11-23T15:25:47Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s3 | seed=3
+2026-11-23T15:25:47Z [INFO] SWEEP_PROGRESS | 0/10 runs completed · 0% done · time left unknown
+2026-11-23T15:25:47Z [INFO] SWEEP_PROGRESS | 0/10 runs completed · 0% done · time left unknown
+2026-11-23T15:25:47Z [INFO] SWEEP_PROGRESS | 0/10 runs completed · 0% done · time left unknown
+2026-11-23T15:25:47Z [INFO] SWEEP_PROGRESS | 0/10 runs completed · 0% done · time left unknown
+2026-11-23T15:26:03Z [INFO] SWEEP_PROGRESS | 1/10 runs completed · 10% done · about 3m left
+2026-11-23T15:26:03Z [INFO] CANDIDATE_COMPLETED | run_id=independent_marginal_s1 | metrics=runs/independent_marginal_s1_a1/run_20261123-162600/metrics.json
+2026-11-23T15:26:03Z [INFO] CANDIDATE_STARTED | run_id=independent_marginal_s4 | seed=4
+2026-11-23T15:26:03Z [INFO] SWEEP_PROGRESS | 2/10 runs completed · 20% done · about 2m left
+2026-11-23T15:26:03Z [INFO] CANDIDATE_COMPLETED | run_id=independent_marginal_s3 | metrics=runs/independent_marginal_s3_a1/run_20261123-162600/metrics.json
+2026-11-23T15:26:03Z [INFO] CANDIDATE_STARTED | run_id=uniform_s0 | seed=0
+2026-11-23T15:26:03Z [INFO] SWEEP_PROGRESS | 3/10 runs completed · 30% done · about <1m left
+2026-11-23T15:26:03Z [INFO] CANDIDATE_COMPLETED | run_id=independent_marginal_s2 | metrics=runs/independent_marginal_s2_a1/run_20261123-162600/metrics.json
+2026-11-23T15:26:03Z [INFO] CANDIDATE_STARTED | run_id=uniform_s1 | seed=1
+2026-11-23T15:26:03Z [INFO] SWEEP_PROGRESS | 3/10 runs completed · 30% done · about <1m left
+2026-11-23T15:26:03Z [INFO] SWEEP_PROGRESS | 4/10 runs completed · 40% done · about <1m left
+2026-11-23T15:26:03Z [INFO] CANDIDATE_COMPLETED | run_id=independent_marginal_s0 | metrics=runs/independent_marginal_s0_a1/run_20261123-162600/metrics.json
+2026-11-23T15:26:03Z [INFO] CANDIDATE_STARTED | run_id=uniform_s2 | seed=2
+2026-11-23T15:26:03Z [INFO] SWEEP_PROGRESS | 4/10 runs completed · 40% done · about <1m left
+2026-11-23T15:26:03Z [INFO] SWEEP_PROGRESS | 4/10 runs completed · 40% done · about <1m left
+2026-11-23T15:26:03Z [INFO] SWEEP_PROGRESS | 4/10 runs completed · 40% done · about <1m left
+2026-11-23T15:26:13Z [INFO] SWEEP_PROGRESS | 5/10 runs completed · 50% done · about <1m left
+2026-11-23T15:26:13Z [INFO] CANDIDATE_COMPLETED | run_id=independent_marginal_s4 | metrics=runs/independent_marginal_s4_a1/run_20261123-162612/metrics.json
+2026-11-23T15:26:13Z [INFO] CANDIDATE_STARTED | run_id=uniform_s3 | seed=3
+2026-11-23T15:26:13Z [INFO] SWEEP_PROGRESS | 6/10 runs completed · 60% done · about <1m left
+2026-11-23T15:26:13Z [INFO] CANDIDATE_COMPLETED | run_id=uniform_s2 | metrics=runs/uniform_s2_a1/run_20261123-162612/metrics.json
+2026-11-23T15:26:13Z [INFO] CANDIDATE_STARTED | run_id=uniform_s4 | seed=4
+2026-11-23T15:26:13Z [INFO] SWEEP_PROGRESS | 7/10 runs completed · 70% done · about <1m left
+2026-11-23T15:26:13Z [INFO] CANDIDATE_COMPLETED | run_id=uniform_s1 | metrics=runs/uniform_s1_a1/run_20261123-162612/metrics.json
+2026-11-23T15:26:13Z [INFO] SWEEP_PROGRESS | 7/10 runs completed · 70% done · about <1m left
+2026-11-23T15:26:13Z [INFO] SWEEP_PROGRESS | 8/10 runs completed · 80% done · about <1m left
+2026-11-23T15:26:13Z [INFO] CANDIDATE_COMPLETED | run_id=uniform_s0 | metrics=runs/uniform_s0_a1/run_20261123-162612/metrics.json
+2026-11-23T15:26:13Z [INFO] SWEEP_PROGRESS | 8/10 runs completed · 80% done · about <1m left
+2026-11-23T15:26:22Z [INFO] SWEEP_PROGRESS | 9/10 runs completed · 90% done · about <1m left
+2026-11-23T15:26:22Z [INFO] CANDIDATE_COMPLETED | run_id=uniform_s3 | metrics=runs/uniform_s3_a1/run_20261123-162621/metrics.json
+2026-11-23T15:26:22Z [INFO] SWEEP_PROGRESS | 10/10 runs completed · 100% done · about <1m left
+2026-11-23T15:26:22Z [INFO] CANDIDATE_COMPLETED | run_id=uniform_s4 | metrics=runs/uniform_s4_a1/run_20261123-162621/metrics.json
+2026-11-23T15:26:22Z [INFO] SWEEP_COMPLETED | summary=summary.json | selected=[]

@@ -1,0 +1,4 @@
+unequal_R6 L=16 S=4: scan 27.98 % | lib QSPSensor exact (16001) 27.98 % | Monte Carlo 27.83 +- 0.07 %
+equal_R4 L=16 S=4: scan 12.92 % | lib QSPSensor exact (16001) 12.88 % | Monte Carlo 12.79 +- 0.05 %
+equal_R2 L=8 S=8: scan 9.09 % | lib QSPSensor exact (16001) 9.06 % | Monte Carlo 9.03 +- 0.05 %
+unequal_R6 L=1 S=64: scan 40.30 % | lib QSPSensor exact (16001) 40.30 % | Monte Carlo 40.24 +- 0.08 %

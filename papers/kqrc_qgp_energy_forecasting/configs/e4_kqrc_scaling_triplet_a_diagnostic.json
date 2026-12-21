@@ -1,0 +1,81 @@
+{
+  "description": "Phase 3 gap diagnostic (not the paper setting): E4 on triplet A, whose persistence relative error (0.55) is far above triplet B (0.10), to test whether the absent qubit-scaling trend is due to the easy triplet.",
+  "device": "cuda",
+  "protocol": {
+    "window_starts": [
+      "2018-01-08 01:00:00",
+      "2018-01-10 01:00:00",
+      "2018-01-12 01:00:00",
+      "2018-01-14 01:00:00",
+      "2018-01-16 01:00:00"
+    ]
+  },
+  "experiment": {
+    "name": "kqrc_scaling"
+  },
+  "params": {
+    "kqrc_scaling": {
+      "triplet": "A",
+      "n_qubits_list": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "couplings": [
+        "chain",
+        "none"
+      ],
+      "horizons": 5,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "warmup_hours": 0,
+      "kqrc": {
+        "n_qubits": 15,
+        "angle_scale": 3.141592653589793,
+        "phi_grid": [
+          0.0,
+          0.7853981633974483
+        ],
+        "coupling": "chain",
+        "coupling_order": "before_measure",
+        "intra": "none",
+        "shots": 4096,
+        "chunk": 1024,
+        "readout_mode": "stacked"
+      },
+      "readout_grid": {
+        "window_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "gamma_factors": [
+          0.1,
+          1.0,
+          10.0
+        ],
+        "lambdas": [
+          1e-06,
+          0.0001,
+          0.01,
+          1.0
+        ]
+      }
+    }
+  }
+}

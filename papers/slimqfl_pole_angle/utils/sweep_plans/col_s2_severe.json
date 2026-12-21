@@ -1,0 +1,79 @@
+{
+  "sweep_id": "col_s2_severe",
+  "purpose": "Column-layout rerun (2026-12-08): severe-outage cell u_whole 9, -20 dB: Vanilla QFL, SlimQFL Algorithm 2, SlimQFL per-group. Report-only.",
+  "metric": "last10_mean_test_accuracy",
+  "direction": "maximize",
+  "split": "test (full test set of the selected classes)",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e1_vanilla_qfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.u_whole": [
+          9.0
+        ],
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.u_whole": [
+          9.0
+        ],
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column"
+      }
+    },
+    {
+      "config": "configs/e1_slimqfl_original.json",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "grid": {
+        "channel.u_whole": [
+          9.0
+        ],
+        "channel.noise_power_db": [
+          -20.0
+        ]
+      },
+      "overrides": {
+        "model.encoder_layout": "column",
+        "federated.aggregation": "per_group"
+      }
+    }
+  ]
+}

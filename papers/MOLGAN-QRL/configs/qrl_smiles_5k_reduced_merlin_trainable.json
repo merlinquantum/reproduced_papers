@@ -1,0 +1,7 @@
+{
+  "description": "Exp4 reduced, Phase 5: MolGAN-QRL with the photonic (MerLin) reward module actually trained (gradients into the MZI mesh), QM9 SMILES 5k, 50 epochs, matching the frozen-MerLin Phase 4 runs for seeds 1/2/3.",
+  "framework": "molgan_qrl",
+  "reward_backend": "merlin",
+  "epochs": 50,
+  "vqc_trainable": true
+}

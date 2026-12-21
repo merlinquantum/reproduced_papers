@@ -1,0 +1,16 @@
+{
+  "description": "Reduced E6 smoke run: 2 to 4 qubits, 5000 Haar samples each. Not a paper setting.",
+  "experiment": {
+    "name": "haar_check"
+  },
+  "circuit": {
+    "num_qubits": [
+      2,
+      3,
+      4
+    ]
+  },
+  "haar": {
+    "num_samples": 5000
+  }
+}

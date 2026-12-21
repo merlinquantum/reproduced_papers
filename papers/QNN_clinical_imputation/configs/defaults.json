@@ -1,0 +1,30 @@
+{
+    "description": "Defaults: lightweight E1 gradient check at 8 qubits (no data needed). Named configs overlay this file.",
+
+    "experiment": "gradient_check",
+    "seed": 42,
+    "sweep_id": null,
+    "run_id": null,
+    "dtype": "float64",
+    "outdir": "outdir",
+    "device": "cpu",
+    "gradient_check": {
+        "n_qubits": [8],
+        "batch_size": 8,
+        "angle_scale": 3.141592653589793,
+        "dependence_threshold": 1e-9
+    },
+    "dataset": {
+        "name": "mimic3_processed",
+        "relative_path": "QNN_clinical_imputation/mimic_iii_processed/MIMIC_rand_sub.csv",
+        "missing_rate": 0.3,
+        "n_folds": 3,
+        "batch_size": 64
+    },
+    "downstream": {"name": "xgboost", "n_jobs": 1},
+    "one_feature": {
+        "base_method": "missforest",
+        "target": {"selection": "gini", "n_estimators": 100, "n_jobs": 1}
+    },
+    "logging": {"level": "info", "save_config_snapshot": true}
+}

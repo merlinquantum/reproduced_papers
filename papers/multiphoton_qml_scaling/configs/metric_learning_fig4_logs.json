@@ -1,0 +1,7 @@
+{
+  "description": "E8/E9 as the stored Fig. 4b / S7 logs were produced: metric_learning_original with ReduceLROnPlateau patience 30 (not the released code's 20) and a 500-epoch cap (released code: 300). Established 2026-11-23 by replaying the scheduler on the stored minibatch losses (patience 30 reproduces 395/400 stored schedules; 20, 40, 50 reproduce none). Figures are read at the 300-epoch horizon as in fig4b.py.",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "quantum", "ansatz": "simulation", "n_photons": 2, "input_state": "leading_ones", "bunching": false},
+  "training": {"optimizer": "adam", "epochs": 500, "threshold": 0.9, "lr": 0.1, "plateau_factor": 0.1, "plateau_patience": 30, "min_lr": 0.0005}
+}

@@ -1,0 +1,17 @@
+{
+  "description": "E6 variant: same as e6_haar_variance_original but the differentiated block is in the last layer (l = L), where Theorem 1's F_n(L, l) is tightest.",
+  "experiment": "haar_variance",
+  "seed": 61,
+  "plot": true,
+  "haar_variance": {
+    "n_qubits": [4, 6, 8, 10, 12, 16, 20, 24, 28, 32, 40],
+    "layers": [1, 2, 3, 4],
+    "layers_per_qubit": null,
+    "target_layer": "last",
+    "target_position": "middle",
+    "samples": 5000,
+    "bootstrap": 1000,
+    "backend": "mps",
+    "statevector_max_qubits": 12
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "description": "Smoke run: E1-E3 identity checks on three tiny instances (seconds on a laptop).",
+  "seed": 42,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "experiment": "identities",
+  "logging": {
+    "level": "info",
+    "save_config_snapshot": true
+  },
+  "instances": {
+    "grid": [
+      [
+        3,
+        2,
+        0
+      ],
+      [
+        4,
+        2,
+        1
+      ],
+      [
+        4,
+        3,
+        2
+      ]
+    ],
+    "seeds": [
+      0,
+      1
+    ],
+    "family": "full_prefix"
+  },
+  "identities": {
+    "tolerance": 1e-10
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "description": "ml_on_quantum_experimental_data runner (see configs/ for experiments)",
+  "arguments": [
+    {
+      "flags": [
+        "--seeds"
+      ],
+      "help": "Override the list of data seeds / instances / repeats",
+      "type": "int",
+      "nargs": "+",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "seeds"
+      }
+    },
+    {
+      "flags": [
+        "--cache"
+      ],
+      "help": "Cache generated datasets under the data root (true/false)",
+      "type": "bool",
+      "default": null,
+      "apply": {
+        "kind": "config_path",
+        "path": "data.cache"
+      }
+    }
+  ]
+}

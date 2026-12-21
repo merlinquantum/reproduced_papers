@@ -1,0 +1,7 @@
+{
+  "description": "Smoke run: tiny autoencoder training (n_B = 4, local cost, 5 iterations) to exercise the optimizer, logging and artifacts.",
+  "experiment": "autoencoder_training",
+  "plot": true,
+  "autoencoder": {"n_b": 4, "cost": "local"},
+  "optimizer": {"max_iterations": 5}
+}

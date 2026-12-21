@@ -1,0 +1,56 @@
+{
+  "aggregation": "mean over seeds 0-2",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 3,
+  "metric": "last10_mean_validation_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/a1_vanilla_qfl_original.json",
+        "model.encoder_layout": "column",
+        "training.lr": 0.3
+      },
+      "expected_runs": 3,
+      "label": "a1_vanilla_qfl_original model.encoder_layout=column training.lr=0.3",
+      "last10_test_mean": 0.7252425627455698,
+      "last10_test_std": 0.016203874937166598,
+      "metric_mean": 0.7248666666666667,
+      "metric_std": 0.03561493132568601,
+      "metric_values": [
+        0.7399,
+        0.7505,
+        0.6842
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 3,
+      "test_mean": 0.7248817256033999,
+      "test_std": 0.015764051736877876,
+      "test_values": [
+        0.7243204233822468,
+        0.7409189319220592,
+        0.7094058215058937
+      ]
+    }
+  ],
+  "selection": {
+    "kind": "none",
+    "note": "report-only sweep; no selection rule",
+    "selected_candidate": null,
+    "selected_label": null
+  },
+  "split": "validation (1,000 training-pool images disjoint from device data)",
+  "successful_runs": 3,
+  "sweep_id": "tune_vanilla_qfl_column_lr03",
+  "tie_tolerance": 0.005,
+  "verdict": "COMPLETE SWEEP"
+}

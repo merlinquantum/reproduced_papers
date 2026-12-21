@@ -1,0 +1,876 @@
+{
+  "qubit_reference": {
+    "run": "outdir/run_20261202-154342",
+    "ln_slope_per_qubit": {
+      "identity_block": -5.427885640337726e-05,
+      "random": -0.6509225756552071
+    }
+  },
+  "runs": {
+    "unbunched": {
+      "run": "outdir/jobs_merlin_mzi/fig1a_merlin/run_20261203-131601",
+      "criteria": {
+        "identity_ln_slope_per_mode": -2.029387026866635e-17,
+        "random_ln_slope_per_mode": -0.29766763187467316,
+        "criterion_identity_flat_met": true,
+        "criterion_random_slope_met": true,
+        "criterion_random_monotonic_met": false,
+        "random_increases": [
+          {
+            "from_modes": 12,
+            "to_modes": 14,
+            "increase": 0.00012325095060029042,
+            "std_across_repetitions_at_to": 0.00033184360868306783
+          }
+        ]
+      },
+      "arms": {
+        "identity_block": {
+          "reported_by_mode_count": {
+            "10": {
+              "mean_square": 0.25,
+              "mean_square_per_repetition": [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "mean_square_std_across_repetitions": 0.0,
+              "parameter_index": 287,
+              "variance": 2.1966827892323477e-31
+            },
+            "12": {
+              "mean_square": 0.25,
+              "mean_square_per_repetition": [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "mean_square_std_across_repetitions": 0.0,
+              "parameter_index": 351,
+              "variance": 2.162770937347258e-31
+            },
+            "14": {
+              "mean_square": 0.25000000000000006,
+              "mean_square_per_repetition": [
+                0.25000000000000006,
+                0.25000000000000006,
+                0.25
+              ],
+              "mean_square_std_across_repetitions": 3.204937810639273e-17,
+              "parameter_index": 415,
+              "variance": 2.067848721796756e-31
+            },
+            "16": {
+              "mean_square": 0.25,
+              "mean_square_per_repetition": [
+                0.25000000000000006,
+                0.25,
+                0.25
+              ],
+              "mean_square_std_across_repetitions": 3.204937810639273e-17,
+              "parameter_index": 479,
+              "variance": 2.1260718099647634e-31
+            },
+            "4": {
+              "mean_square": 0.25,
+              "mean_square_per_repetition": [
+                0.25,
+                0.25000000000000006,
+                0.25
+              ],
+              "mean_square_std_across_repetitions": 3.204937810639273e-17,
+              "parameter_index": 95,
+              "variance": 2.1578673971203427e-31
+            },
+            "6": {
+              "mean_square": 0.25,
+              "mean_square_per_repetition": [
+                0.25,
+                0.25,
+                0.25000000000000006
+              ],
+              "mean_square_std_across_repetitions": 3.204937810639273e-17,
+              "parameter_index": 159,
+              "variance": 1.8213296889151892e-31
+            },
+            "8": {
+              "mean_square": 0.25,
+              "mean_square_per_repetition": [
+                0.25,
+                0.25000000000000006,
+                0.25000000000000006
+              ],
+              "mean_square_std_across_repetitions": 4.5324665183683945e-17,
+              "parameter_index": 223,
+              "variance": 2.2103094694418817e-31
+            }
+          },
+          "map_summary": {
+            "10": {
+              "min": 5.899221975993226e-34,
+              "median": 0.0050744720147983015,
+              "max": 0.25000000000000006,
+              "fraction_nonzero": 0.7638888888888888
+            },
+            "12": {
+              "min": 8.182093755634474e-34,
+              "median": 0.0017552243708532397,
+              "max": 0.25,
+              "fraction_nonzero": 0.7045454545454546
+            },
+            "14": {
+              "min": 1.1887272032449244e-33,
+              "median": 0.00042606913998128514,
+              "max": 0.25000000000000006,
+              "fraction_nonzero": 0.6442307692307693
+            },
+            "16": {
+              "min": 8.769599120124362e-34,
+              "median": 5.587324635917568e-05,
+              "max": 0.25000000000000006,
+              "fraction_nonzero": 0.5833333333333334
+            },
+            "4": {
+              "min": 1.1776264554691428e-31,
+              "median": 0.04810575064754168,
+              "max": 0.25,
+              "fraction_nonzero": 0.9166666666666666
+            },
+            "6": {
+              "min": 1.2595581836292493e-33,
+              "median": 0.02293839406506283,
+              "max": 0.25,
+              "fraction_nonzero": 0.875
+            },
+            "8": {
+              "min": 6.424557586555779e-34,
+              "median": 0.01137927062002296,
+              "max": 0.25,
+              "fraction_nonzero": 0.8214285714285714
+            }
+          }
+        },
+        "random": {
+          "reported_by_mode_count": {
+            "10": {
+              "mean_square": 0.0033211737255017643,
+              "mean_square_per_repetition": [
+                0.0031360559638340356,
+                0.003704298525349861,
+                0.0031231666873213952
+              ],
+              "mean_square_std_across_repetitions": 0.00027096124268517085,
+              "parameter_index": 286,
+              "variance": 0.0033001402350623884
+            },
+            "12": {
+              "mean_square": 0.0023715543704933037,
+              "mean_square_per_repetition": [
+                0.002380488767979491,
+                0.0027237017233492805,
+                0.0020104726201511398
+              ],
+              "mean_square_std_across_repetitions": 0.000291243089767565,
+              "parameter_index": 350,
+              "variance": 0.002372136617068843
+            },
+            "14": {
+              "mean_square": 0.002494805321093594,
+              "mean_square_per_repetition": [
+                0.002337490286742615,
+                0.002190553898818639,
+                0.0029563717777195283
+              ],
+              "mean_square_std_across_repetitions": 0.00033184360868306783,
+              "parameter_index": 414,
+              "variance": 0.0024986673739644995
+            },
+            "16": {
+              "mean_square": 0.001763097991364599,
+              "mean_square_per_repetition": [
+                0.0019501416373186448,
+                0.0016802656124542432,
+                0.00165888672432091
+              ],
+              "mean_square_std_across_repetitions": 0.00013254749672800595,
+              "parameter_index": 478,
+              "variance": 0.0017580964281648274
+            },
+            "4": {
+              "mean_square": 0.08768945063040746,
+              "mean_square_per_repetition": [
+                0.1006510020380463,
+                0.0876793240407069,
+                0.0747380258124692
+              ],
+              "mean_square_std_across_repetitions": 0.010578930668320413,
+              "parameter_index": 94,
+              "variance": 0.08735646262379086
+            },
+            "6": {
+              "mean_square": 0.017656217924160205,
+              "mean_square_per_repetition": [
+                0.019948146605715596,
+                0.017770503805802484,
+                0.015250003360962544
+              ],
+              "mean_square_std_across_repetitions": 0.0019197106438404977,
+              "parameter_index": 158,
+              "variance": 0.01773087779257405
+            },
+            "8": {
+              "mean_square": 0.006679151743413147,
+              "mean_square_per_repetition": [
+                0.007583094348457421,
+                0.006775287200259918,
+                0.005679073681522103
+              ],
+              "mean_square_std_across_repetitions": 0.0007802799474447429,
+              "parameter_index": 222,
+              "variance": 0.006696435206704091
+            }
+          },
+          "map_summary": {
+            "10": {
+              "min": 3.4851417181775013e-34,
+              "median": 0.0017795222043380402,
+              "max": 0.003413407009973782,
+              "fraction_nonzero": 0.9826388888888888
+            },
+            "12": {
+              "min": 3.5667386123531478e-34,
+              "median": 0.0008286471668838521,
+              "max": 0.002580143003159023,
+              "fraction_nonzero": 0.9829545454545454
+            },
+            "14": {
+              "min": 4.204492308556977e-34,
+              "median": 0.000382906988897163,
+              "max": 0.002494805321093594,
+              "fraction_nonzero": 0.9831730769230769
+            },
+            "16": {
+              "min": 7.3923141555605955e-34,
+              "median": 0.00019846503622966672,
+              "max": 0.0023308486396565937,
+              "fraction_nonzero": 0.9833333333333333
+            },
+            "4": {
+              "min": 2.059585966511338e-33,
+              "median": 0.09477275091934775,
+              "max": 0.12890157042788267,
+              "fraction_nonzero": 0.9791666666666666
+            },
+            "6": {
+              "min": 9.657230640788678e-34,
+              "median": 0.017204971483628314,
+              "max": 0.020429961783834733,
+              "fraction_nonzero": 0.98125
+            },
+            "8": {
+              "min": 5.685790684262064e-34,
+              "median": 0.005044668976508455,
+              "max": 0.00702359773647514,
+              "fraction_nonzero": 0.9821428571428571
+            }
+          }
+        }
+      },
+      "hardware": {
+        "10": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.UNBUNCHED); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 10,
+          "number_of_outputs": 252,
+          "photon_number": 5,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 2.1810369212180376
+        },
+        "12": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.UNBUNCHED); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 12,
+          "number_of_outputs": 924,
+          "photon_number": 6,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 3.6966176070272923
+        },
+        "14": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.UNBUNCHED); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 14,
+          "number_of_outputs": 3432,
+          "photon_number": 7,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 8.095306368544698
+        },
+        "16": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.UNBUNCHED); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 16,
+          "number_of_outputs": 12870,
+          "photon_number": 8,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 29.330429330468178
+        },
+        "4": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.UNBUNCHED); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 4,
+          "number_of_outputs": 6,
+          "photon_number": 2,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 0.48303233459591866
+        },
+        "6": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.UNBUNCHED); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 6,
+          "number_of_outputs": 20,
+          "photon_number": 3,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 0.9033924248069525
+        },
+        "8": {
+          "block_depth_columns": 16,
+          "computation_space": "UNBUNCHED",
+          "detector_model": "threshold (click / no click)",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.UNBUNCHED); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 8,
+          "number_of_outputs": 70,
+          "photon_number": 4,
+          "postselection": "collision-free outcomes only; MerLin renormalizes the probabilities over them",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 1.251392861828208
+        }
+      },
+      "identity_block_profile": {
+        "modes": 10,
+        "boundary_columns_mean": 0.05,
+        "centre_columns_mean": 0.0107854679848128
+      }
+    },
+    "fock": {
+      "run": "outdir/jobs_merlin_mzi/fig1a_merlin_fock/run_20261203-131601",
+      "criteria": {
+        "identity_ln_slope_per_mode": -1.478812316214257e-15,
+        "random_ln_slope_per_mode": -0.2241276153917158,
+        "criterion_identity_flat_met": true,
+        "criterion_random_slope_met": true,
+        "criterion_random_monotonic_met": true,
+        "random_increases": []
+      },
+      "arms": {
+        "identity_block": {
+          "reported_by_mode_count": {
+            "10": {
+              "mean_square": 0.2499999999999969,
+              "mean_square_per_repetition": [
+                0.24999999999999692,
+                0.24999999999999692,
+                0.24999999999999678
+              ],
+              "mean_square_std_across_repetitions": 6.798699777552591e-17,
+              "parameter_index": 287,
+              "variance": 8.351503249630949e-31
+            },
+            "12": {
+              "mean_square": 0.24999999999999614,
+              "mean_square_per_repetition": [
+                0.24999999999999617,
+                0.2499999999999961,
+                0.24999999999999617
+              ],
+              "mean_square_std_across_repetitions": 3.925231146709438e-17,
+              "parameter_index": 351,
+              "variance": 9.890543870114545e-31
+            },
+            "4": {
+              "mean_square": 0.24999999999999897,
+              "mean_square_per_repetition": [
+                0.2499999999999989,
+                0.24999999999999897,
+                0.24999999999999897
+              ],
+              "mean_square_std_across_repetitions": 4.8074067159589095e-17,
+              "parameter_index": 95,
+              "variance": 4.981893638120395e-31
+            },
+            "6": {
+              "mean_square": 0.2499999999999983,
+              "mean_square_per_repetition": [
+                0.2499999999999983,
+                0.24999999999999822,
+                0.2499999999999983
+              ],
+              "mean_square_std_across_repetitions": 4.8074067159589095e-17,
+              "parameter_index": 159,
+              "variance": 5.403288400357645e-31
+            },
+            "8": {
+              "mean_square": 0.24999999999999753,
+              "mean_square_per_repetition": [
+                0.24999999999999756,
+                0.24999999999999759,
+                0.24999999999999747
+              ],
+              "mean_square_std_across_repetitions": 4.8074067159589095e-17,
+              "parameter_index": 223,
+              "variance": 8.006810179785241e-31
+            }
+          },
+          "map_summary": {
+            "10": {
+              "min": 1.5382200890967574e-33,
+              "median": 0.005074472014798234,
+              "max": 0.2499999999999969,
+              "fraction_nonzero": 0.7638888888888888
+            },
+            "12": {
+              "min": 2.0082970612802982e-33,
+              "median": 0.0017552243708532115,
+              "max": 0.24999999999999614,
+              "fraction_nonzero": 0.7045454545454546
+            },
+            "4": {
+              "min": 1.1401800867679612e-31,
+              "median": 0.04810575064754148,
+              "max": 0.24999999999999897,
+              "fraction_nonzero": 0.9166666666666666
+            },
+            "6": {
+              "min": 3.705240943718806e-33,
+              "median": 0.02293839406506268,
+              "max": 0.2499999999999983,
+              "fraction_nonzero": 0.875
+            },
+            "8": {
+              "min": 2.1234751950271636e-33,
+              "median": 0.011379270620022855,
+              "max": 0.24999999999999756,
+              "fraction_nonzero": 0.8214285714285714
+            }
+          }
+        },
+        "random": {
+          "reported_by_mode_count": {
+            "10": {
+              "mean_square": 0.006793266495962534,
+              "mean_square_per_repetition": [
+                0.006740476062714147,
+                0.006568467357636606,
+                0.007070856067536849
+              ],
+              "mean_square_std_across_repetitions": 0.00020846858490864909,
+              "parameter_index": 286,
+              "variance": 0.006786993476151282
+            },
+            "12": {
+              "mean_square": 0.005908775004818071,
+              "mean_square_per_repetition": [
+                0.006321627391761492,
+                0.005902100859808508,
+                0.005502596762884212
+              ],
+              "mean_square_std_across_repetitions": 0.0003344011572133932,
+              "parameter_index": 350,
+              "variance": 0.00591801346829273
+            },
+            "4": {
+              "mean_square": 0.033436779279861654,
+              "mean_square_per_repetition": [
+                0.03821908380847835,
+                0.030960913096411708,
+                0.031130340934694915
+              ],
+              "mean_square_std_across_repetitions": 0.0033823072895502473,
+              "parameter_index": 94,
+              "variance": 0.033438857288403616
+            },
+            "6": {
+              "mean_square": 0.018766030324196156,
+              "mean_square_per_repetition": [
+                0.019974919924914146,
+                0.01908960974658721,
+                0.01723356130108711
+              ],
+              "mean_square_std_across_repetitions": 0.0011423045443470577,
+              "parameter_index": 158,
+              "variance": 0.018841314351678965
+            },
+            "8": {
+              "mean_square": 0.00988633154579848,
+              "mean_square_per_repetition": [
+                0.010344887957511269,
+                0.009272138960482883,
+                0.010041967719401284
+              ],
+              "mean_square_std_across_repetitions": 0.00045156362900233935,
+              "parameter_index": 222,
+              "variance": 0.009908321494140178
+            }
+          },
+          "map_summary": {
+            "10": {
+              "min": 2.658097928747773e-34,
+              "median": 0.0025619351428476395,
+              "max": 0.008237323728593851,
+              "fraction_nonzero": 0.9305555555555556
+            },
+            "12": {
+              "min": 4.873271629654932e-34,
+              "median": 0.0013958626934278463,
+              "max": 0.0071413589683036495,
+              "fraction_nonzero": 0.9034090909090909
+            },
+            "4": {
+              "min": 9.601177916086562e-34,
+              "median": 0.034114891622988745,
+              "max": 0.045122621118275974,
+              "fraction_nonzero": 0.9791666666666666
+            },
+            "6": {
+              "min": 1.1005112667319414e-34,
+              "median": 0.01107670673372299,
+              "max": 0.018766030324196156,
+              "fraction_nonzero": 0.975
+            },
+            "8": {
+              "min": 1.6713501802988538e-34,
+              "median": 0.004731728964576657,
+              "max": 0.011394712411955422,
+              "fraction_nonzero": 0.9553571428571429
+            }
+          }
+        }
+      },
+      "hardware": {
+        "10": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.FOCK); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 10,
+          "number_of_outputs": 2002,
+          "photon_number": 5,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 2.584401573985815
+        },
+        "12": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.FOCK); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 12,
+          "number_of_outputs": 12376,
+          "photon_number": 6,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 10.226616820320487
+        },
+        "4": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.FOCK); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 4,
+          "number_of_outputs": 10,
+          "photon_number": 2,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 0.4795700255781412
+        },
+        "6": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.FOCK); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 6,
+          "number_of_outputs": 56,
+          "photon_number": 3,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 0.936927380040288
+        },
+        "8": {
+          "block_depth_columns": 16,
+          "computation_space": "FOCK",
+          "detector_model": "photon-number resolving",
+          "encoding": "none (no data); fixed preparation column of MZIs (internal phase 0.785398) on mode pairs (0,1), (2,3), ...",
+          "gradients": "exact, torch autograd through the simulation",
+          "input_state": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "measurement_strategy": "MeasurementStrategy.probs(ComputationSpace.FOCK); observable (n0-n1)(n2-n3) from the probabilities",
+          "number_of_blocks": 1,
+          "number_of_modes": 8,
+          "number_of_outputs": 330,
+          "photon_number": 4,
+          "postselection": "none",
+          "seeds": [
+            1903,
+            2903,
+            3903
+          ],
+          "shot_count": "n/a (analytic)",
+          "simulator_or_qpu": "MerLin simulator (analytic probabilities, no QPU)",
+          "wall_clock_seconds": 1.2880180347710848
+        }
+      },
+      "identity_block_profile": {
+        "modes": 8,
+        "boundary_columns_mean": 0.062499999999999375,
+        "centre_columns_mean": 0.014846324725567649
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "description": "E10 smoke: n=4, depth 2, one seed, one epoch, 2 adversaries.",
+  "n_qubits": 4,
+  "data": {
+    "kind": "mnist_pca",
+    "digits": [
+      0,
+      1
+    ],
+    "angle_max": 3.141592653589793,
+    "_comment_angle_max": "PCA-to-angle scaling is not stated in the paper; min-max to [0, pi] is our assumption.",
+    "feature_scaling": "per_component_minmax",
+    "feature_placement": "pc1_on_measured",
+    "_comment_feature_mapping": "Not stated in the paper. feature_scaling: per_component_minmax | global_minmax | standardise; feature_placement: pc1_on_measured (PC k on qubit k) | reversed (PC k on qubit n-1-k). See lib/data.py.",
+    "validation_fraction": 0.1,
+    "batch_size": 32
+  },
+  "training": {
+    "epochs": 1,
+    "learning_rate": 0.01,
+    "batch_size": 256,
+    "init_scale": 0.1,
+    "init": "gaussian",
+    "_comment_init": "Classifier start: 'gaussian' (generators N(0, init_scale^2); 0.1 = near identity, used for the main E10 sweep) or 'haar' (Fig. 2c random circuit; Phase 03 Haar-init follow-up).",
+    "_comment": "Classifier training is not specified in the paper; these values are our assumption and are checked on the validation split in Phase 03."
+  },
+  "experiment": {
+    "name": "E10_mnist_classifier_attack",
+    "model_family": "quantum",
+    "depths": [
+      2
+    ],
+    "classifier_seeds": [
+      0
+    ],
+    "n_adversaries": 2,
+    "n_haar_states": 100,
+    "classical_budget": 3.141592653589793
+  },
+  "adversary": {
+    "learning_rate": 0.05,
+    "_comment_learning_rate": "Not stated in the paper; 0.05 selected by the predeclared Phase 03 grid {1e-3, 1e-2, 5e-2} (sweep e9_lr_grid, n=8).",
+    "batch_size": 32,
+    "epochs": 1,
+    "init": "identity",
+    "log_every": 100,
+    "eval_chunk": 500,
+    "parametrisation": "u3",
+    "max_rotation": null,
+    "batch_order": "shared",
+    "_comment_budget": "parametrisation u3 (Eq. 106) | rotation_vector (exp(-i r.sigma/2), needed for max_rotation, a per-qubit Bloch-angle budget; null = unbounded). batch_order shared (one shuffle for all adversaries, used by every run before the Phase 03 budget test; makes identity-initialised adversaries identical) | per_adversary. See lib/adversary.py."
+  },
+  "selection": {
+    "name": "universal_attack_success_fraction",
+    "direction": "maximize",
+    "split": "test",
+    "checkpoint": "final adversary after the configured epochs (no selection)"
+  }
+}

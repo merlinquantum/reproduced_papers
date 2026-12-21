@@ -1,0 +1,18 @@
+{
+  "description": "Phase 04 MerLin adaptation smoke run: photonic S1 data (6 photons, 12 modes, FOCK), tiny sizes. MerLin adaptation, not the paper reproduction.",
+  "experiment": "regression",
+  "variant": "merlin_smoke",
+  "seeds": [
+    0
+  ],
+  "data": {
+    "cache": false,
+    "regression": {
+      "platform": "photonic_merlin",
+      "photonic": {
+        "angle_error": 0.05,
+        "shots": 2000
+      }
+    }
+  }
+}

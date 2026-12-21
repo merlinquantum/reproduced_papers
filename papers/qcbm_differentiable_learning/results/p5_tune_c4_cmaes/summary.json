@@ -1,0 +1,214 @@
+{
+  "candidates": [
+    {
+      "candidate": "sigma_0.1",
+      "expected_runs": 1,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": 0.904539149896681,
+          "mean": 0.904539149896681,
+          "min": 0.904539149896681,
+          "per_seed": [
+            0.904539149896681
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_target": {
+          "max": 0.03512612018501701,
+          "mean": 0.03512612018501701,
+          "min": 0.03512612018501701,
+          "per_seed": [
+            0.03512612018501701
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_training": {
+          "max": 0.03512612018501701,
+          "mean": 0.03512612018501701,
+          "min": 0.03512612018501701,
+          "per_seed": [
+            0.03512612018501701
+          ],
+          "std": NaN
+        },
+        "final.total_variation": {
+          "max": 0.5560494665429074,
+          "mean": 0.5560494665429074,
+          "min": 0.5560494665429074,
+          "per_seed": [
+            0.5560494665429074
+          ],
+          "std": NaN
+        },
+        "final.valid_rate": {
+          "max": 0.4439505334570934,
+          "mean": 0.4439505334570934,
+          "min": 0.4439505334570934,
+          "per_seed": [
+            0.4439505334570934
+          ],
+          "std": NaN
+        },
+        "total_measurements": {
+          "max": 1000000000.0,
+          "mean": 1000000000.0,
+          "min": 1000000000.0,
+          "per_seed": [
+            1000000000.0
+          ],
+          "std": NaN
+        }
+      },
+      "status": "COMPLETE",
+      "successful_runs": 1
+    },
+    {
+      "candidate": "sigma_0.3",
+      "expected_runs": 1,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": 0.13275824593684166,
+          "mean": 0.13275824593684166,
+          "min": 0.13275824593684166,
+          "per_seed": [
+            0.13275824593684166
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_target": {
+          "max": 0.0022917779626025394,
+          "mean": 0.0022917779626025394,
+          "min": 0.0022917779626025394,
+          "per_seed": [
+            0.0022917779626025394
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_training": {
+          "max": 0.0022917779626025394,
+          "mean": 0.0022917779626025394,
+          "min": 0.0022917779626025394,
+          "per_seed": [
+            0.0022917779626025394
+          ],
+          "std": NaN
+        },
+        "final.total_variation": {
+          "max": 0.12292321213569317,
+          "mean": 0.12292321213569317,
+          "min": 0.12292321213569317,
+          "per_seed": [
+            0.12292321213569317
+          ],
+          "std": NaN
+        },
+        "final.valid_rate": {
+          "max": 0.8770767878643071,
+          "mean": 0.8770767878643071,
+          "min": 0.8770767878643071,
+          "per_seed": [
+            0.8770767878643071
+          ],
+          "std": NaN
+        },
+        "total_measurements": {
+          "max": 1000000000.0,
+          "mean": 1000000000.0,
+          "min": 1000000000.0,
+          "per_seed": [
+            1000000000.0
+          ],
+          "std": NaN
+        }
+      },
+      "status": "COMPLETE",
+      "successful_runs": 1
+    },
+    {
+      "candidate": "sigma_1.0",
+      "expected_runs": 1,
+      "metrics": {
+        "final.kl_target_to_model": {
+          "max": 0.09864951799184254,
+          "mean": 0.09864951799184254,
+          "min": 0.09864951799184254,
+          "per_seed": [
+            0.09864951799184254
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_target": {
+          "max": 0.001009918951208591,
+          "mean": 0.001009918951208591,
+          "min": 0.001009918951208591,
+          "per_seed": [
+            0.001009918951208591
+          ],
+          "std": NaN
+        },
+        "final.mmd_to_training": {
+          "max": 0.001009918951208591,
+          "mean": 0.001009918951208591,
+          "min": 0.001009918951208591,
+          "per_seed": [
+            0.001009918951208591
+          ],
+          "std": NaN
+        },
+        "final.total_variation": {
+          "max": 0.09365237328792006,
+          "mean": 0.09365237328792006,
+          "min": 0.09365237328792006,
+          "per_seed": [
+            0.09365237328792006
+          ],
+          "std": NaN
+        },
+        "final.valid_rate": {
+          "max": 0.9063476267120795,
+          "mean": 0.9063476267120795,
+          "min": 0.9063476267120795,
+          "per_seed": [
+            0.9063476267120795
+          ],
+          "std": NaN
+        },
+        "total_measurements": {
+          "max": 1000000000.0,
+          "mean": 1000000000.0,
+          "min": 1000000000.0,
+          "per_seed": [
+            1000000000.0
+          ],
+          "std": NaN
+        }
+      },
+      "status": "COMPLETE",
+      "successful_runs": 1
+    }
+  ],
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "3e8edb40facc68c52d898baaa066b85c5d4278e3c9d7bc1c3e3370598b1cca0b"
+  },
+  "completed_runs": 3,
+  "coverage": "COMPLETE SWEEP",
+  "planned_runs": 3,
+  "purpose": "Phase 5 tuning for C4: CMA-ES sigma0 grid, N=2000, population 50, 10^4 generations, seed 5; selection on final exact MMD to the target.",
+  "seeds": [
+    5
+  ],
+  "selected_candidates": [
+    "sigma_1.0"
+  ],
+  "selection_note": "",
+  "selection_rule": {
+    "direction": "minimize",
+    "metric": "final.mmd_to_target",
+    "relative_tie_tolerance": 0.05,
+    "select": true,
+    "split": "training"
+  },
+  "sweep_id": "p5_tune_c4_cmaes"
+}

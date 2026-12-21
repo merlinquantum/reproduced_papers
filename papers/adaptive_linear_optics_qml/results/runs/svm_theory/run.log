@@ -1,0 +1,26 @@
+2026-12-08 17:57:44 | INFO | runtime | Starting adaptive_linear_optics_qml run
+2026-12-08 17:57:44 | INFO | runtime | Python version 3.11.18
+2026-12-08 17:57:44 | INFO | runtime | Perceval version 1.3.1
+2026-12-08 17:57:44 | INFO | runtime | MerLin version 0.4.1
+2026-12-08T17:57:44Z [INFO] RUN_STARTED | run_id=run_20261208-175744 | experiment=svm_theory | seeds=[0, 1, 2, 3, 4] | device=cpu
+2026-12-08T17:57:44Z [INFO] DATASET_READY | name=haar_random_adaptive_interferometers | grid_points=3 | seeds=5
+2026-12-08T17:57:44Z [INFO] EVALUATION_STARTED | experiment=svm_theory
+2026-12-08T17:57:45Z [INFO] EVAL_UNIT_COMPLETED | unit=1/15 | m=5 | n=3 | k=1 | seed=0
+2026-12-08T17:57:45Z [INFO] EVAL_UNIT_COMPLETED | unit=2/15 | m=5 | n=3 | k=1 | seed=1
+2026-12-08T17:57:46Z [INFO] EVAL_UNIT_COMPLETED | unit=3/15 | m=5 | n=3 | k=1 | seed=2
+2026-12-08T17:57:47Z [INFO] EVAL_UNIT_COMPLETED | unit=4/15 | m=5 | n=3 | k=1 | seed=3
+2026-12-08T17:57:48Z [INFO] EVAL_UNIT_COMPLETED | unit=5/15 | m=5 | n=3 | k=1 | seed=4
+2026-12-08T17:57:51Z [INFO] EVAL_UNIT_COMPLETED | unit=6/15 | m=6 | n=3 | k=2 | seed=0
+2026-12-08T17:57:54Z [INFO] EVAL_UNIT_COMPLETED | unit=7/15 | m=6 | n=3 | k=2 | seed=1
+2026-12-08T17:57:57Z [INFO] EVAL_UNIT_COMPLETED | unit=8/15 | m=6 | n=3 | k=2 | seed=2
+2026-12-08T17:57:59Z [INFO] EVAL_UNIT_COMPLETED | unit=9/15 | m=6 | n=3 | k=2 | seed=3
+2026-12-08T17:58:02Z [INFO] EVAL_UNIT_COMPLETED | unit=10/15 | m=6 | n=3 | k=2 | seed=4
+2026-12-08T17:58:15Z [INFO] EVAL_UNIT_COMPLETED | unit=11/15 | m=6 | n=4 | k=2 | seed=0
+2026-12-08T17:58:27Z [INFO] EVAL_UNIT_COMPLETED | unit=12/15 | m=6 | n=4 | k=2 | seed=1
+2026-12-08T17:58:39Z [INFO] EVAL_UNIT_COMPLETED | unit=13/15 | m=6 | n=4 | k=2 | seed=2
+2026-12-08T17:58:52Z [INFO] EVAL_UNIT_COMPLETED | unit=14/15 | m=6 | n=4 | k=2 | seed=3
+2026-12-08T17:59:04Z [INFO] EVAL_UNIT_COMPLETED | unit=15/15 | m=6 | n=4 | k=2 | seed=4
+2026-12-08T17:59:04Z [INFO] EVALUATION_COMPLETED | experiment=svm_theory | records=15 | summary={'instances': 15, 't1_eq24_consistent_count': 0, 't1_max_abs_literal_gap': 0.4665320688874523, 't1_median_abs_literal_gap': 0.1374579037933572, 't1_max_abs_sampled_gap': 0.0029756724482514763, 't2_valid_kernel_count': 15, 't2_min_eigenvalue': 0.29579420688423036, 't3_valid_kernel_count': 0, 't3_max_asymmetry': 0.14283880120747655, 't3_diagonal_range': [0.09716652396802827, 0.5755791733317135], 't3_min_eigenvalue_symmetric_part': 0.047740598510877565, 't3_max_training_vs_prob_times_overlap': 3.885780586188048e-16, 't4_consistent_count': 0, 't4_max_prediction_vs_training': 0.14283880120747655, 't4_max_prediction_vs_training_transpose': 0.0}
+2026-12-08T17:59:04Z [INFO] METRICS_WRITTEN | path=metrics.json | elapsed_s=80.1
+2026-12-08T17:59:04Z [INFO] RUN_COMPLETED | run_id=run_20261208-175744
+2026-12-08T17:59:04Z [INFO] Finished. Artifacts in: outdir/run_20261208-175744

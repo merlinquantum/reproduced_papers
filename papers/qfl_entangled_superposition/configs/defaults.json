@@ -1,0 +1,56 @@
+{
+  "description": "eSQFL with the paper's Table I settings (alpha=0.1, 17 dB). Original-style run; unspecified values are documented assumptions (README, Deviations and assumptions).",
+  "seed": 42,
+  "dtype": "float32",
+  "outdir": "outdir",
+  "device": "cpu",
+  "dataset": {
+    "name": "mnist_4x4_classes_0_3",
+    "root": "data",
+    "classes": [0, 1, 2, 3],
+    "image_size": 4,
+    "num_devices": 10,
+    "samples_per_device": 128,
+    "dirichlet_alpha": 0.1,
+    "validation_size": 1000,
+    "batch_size": 32
+  },
+  "model": {
+    "backend": "statevector",
+    "_comment_backend": "statevector: gate-model reproduction (lib/model.py). merlin: Phase 4 photonic adaptation (lib/model_merlin.py; architectures mzi_mesh, phase_fixed_mixing). classical: Phase 5 classical control (lib/model_classical.py; architecture ring_residual).",
+    "architecture": "cu",
+    "num_qubits": 4,
+    "num_layers": 3,
+    "observable_scale": 2.0,
+    "init": "uniform",
+    "init_scale": 6.283185307179586,
+    "_comment_init": "Paper states no initialisation. uniform: U[0, init_scale); normal: N(0, init_scale^2).",
+    "encoding_scale": 3.141592653589793,
+    "_comment_encoding_scale": "Phase per unit pixel value. MerLin backend only; the gate model fixes pi and refuses other values.",
+    "pixel_mapping": "rows",
+    "readout": "z_per_qubit",
+    "_comment_encoder_readout": "Paper states neither. pixel_mapping: rows (qubit q = image row q) or quadrants (qubit q = 2x2 block q). readout: z_per_qubit (V_c = Z_c) or two_qubit_projectors (V_c = |c><c| on qubits 0,1)."
+  },
+  "training": {
+    "rounds": 100,
+    "local_iterations": 10,
+    "lr": 0.01,
+    "lr_decay": 0.001,
+    "balance_lambda": 0.01,
+    "lambda_on": "distillation",
+    "distillation": "fidelity",
+    "teacher_detached": true,
+    "loss_depths": "all"
+  },
+  "federated": {
+    "scheme": "superposition_coding",
+    "aggregation_rule": "all_depths_nonempty",
+    "power_allocation": "optimal",
+    "channel": {
+      "avg_snr_db": 17.0,
+      "rate_threshold_sinr": 2.0
+    },
+    "_comment_channel": "Paper gives no P, d, beta, W or u; rate_threshold_sinr (u') = 2.0 is a channel-only choice (smallest round value in Corollary 1's regime u' >= 1.618; see results/power_allocation_check.json)."
+  },
+  "logging": {"level": "info", "save_config_snapshot": true}
+}

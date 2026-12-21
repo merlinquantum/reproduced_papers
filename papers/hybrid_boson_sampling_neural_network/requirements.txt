@@ -1,0 +1,16 @@
+# Dependencies for the hybrid boson sampling-neural network reproduction.
+# Pinned to versions that install and pass on Python 3.11, as CI uses (tested
+# 2026-12-08). The evidence was produced on the remote GPU with Python 3.12,
+# numpy 2.5.5 and scipy 1.18.1, which need Python 3.12 or later.
+numpy==2.4.6
+scipy==1.17.1
+torch==2.12.1
+scikit-learn==1.9.1
+pandas==3.1.2
+matplotlib==3.11.2
+merlinquantum==0.4.2
+perceval-quandela==1.3.2
+pytest==9.2.0
+# Executing notebook.ipynb (Phase 7).
+ipykernel==7.4.0
+nbconvert==7.17.2

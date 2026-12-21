@@ -1,0 +1,7 @@
+{
+  "description": "E8 (Fig. 4b): simulated metric learning on vowels, BQNN_simulation ansatz, n photons in the leading modes (--n-photons 1..5), collision-free outputs, threshold 0.9, Adam lr 0.1, ReduceLROnPlateau factor 0.1 patience 20, stop at lr < 5e-4 or 300 epochs; authors' split and global min-max scaling. Seeds 0..99 via --seed.",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "quantum", "ansatz": "simulation", "n_photons": 2, "input_state": "leading_ones", "bunching": false},
+  "training": {"optimizer": "adam", "epochs": 300, "threshold": 0.9, "lr": 0.1, "plateau_factor": 0.1, "plateau_patience": 20, "min_lr": 0.0005}
+}

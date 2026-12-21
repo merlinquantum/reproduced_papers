@@ -1,0 +1,59 @@
+{
+  "sweep_id": "p5_e9_mixture",
+  "purpose": "Classical baselines on mixture: tuned RBMs matched to the qubit circuit and to the MerLin circuit by parameter count, independent marginals and uniform sampler.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "rbm_h27",
+      "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.01",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    },
+    {
+      "name": "rbm_h34",
+      "config": "configs/e9_gaussian_mixture_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "34",
+        "--rbm-lr",
+        "0.1",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    },
+    {
+      "name": "independent_marginal",
+      "config": "configs/e9_gaussian_mixture_independent_marginal_classical.json",
+      "flags": []
+    },
+    {
+      "name": "uniform",
+      "config": "configs/e9_gaussian_mixture_uniform_classical.json",
+      "flags": []
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_validation",
+    "final.mmd_to_test",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation"
+  ],
+  "selection": {
+    "select": false
+  }
+}

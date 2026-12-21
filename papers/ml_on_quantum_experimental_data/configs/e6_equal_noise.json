@@ -1,0 +1,15 @@
+{
+  "description": "E6 ablation (diagnosis): both phases get the SPT-circuit noise level, removing noise strength as a label-correlated feature. 5 instances per case; otherwise as e6_original. Substitute-data V4.",
+  "experiment": "spt_classification",
+  "variant": "e6_equal_noise",
+  "seeds": [0, 1, 2, 3, 4],
+  "cases": ["z2z2", "trs", "none"],
+  "n_train_per_phase": 10,
+  "sop_samples": 300,
+  "kernel_variants": [
+    {"name": "shadow_normalized_inductive", "normalized": true, "pca_mode": "inductive"},
+    {"name": "shadow_raw_inductive", "normalized": false, "pca_mode": "inductive"},
+    {"name": "shadow_normalized_transductive", "normalized": true, "pca_mode": "transductive"}
+  ],
+  "data": {"cache": true, "spt": {"noise_mode": "equal"}}
+}

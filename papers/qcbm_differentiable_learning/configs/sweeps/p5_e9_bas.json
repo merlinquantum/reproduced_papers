@@ -1,0 +1,58 @@
+{
+  "sweep_id": "p5_e9_bas",
+  "purpose": "Classical baselines on bas: tuned RBMs matched to the qubit circuit and to the MerLin circuit by parameter count, independent marginals and uniform sampler.",
+  "workers": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "candidates": [
+    {
+      "name": "rbm_h27",
+      "config": "configs/e9_bas_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "27",
+        "--rbm-lr",
+        "0.01",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    },
+    {
+      "name": "rbm_h30",
+      "config": "configs/e9_bas_rbm_classical.json",
+      "flags": [
+        "--hidden-units",
+        "30",
+        "--rbm-lr",
+        "0.01",
+        "--rbm-beta1",
+        "0.9"
+      ]
+    },
+    {
+      "name": "independent_marginal",
+      "config": "configs/e9_bas_independent_marginal_classical.json",
+      "flags": []
+    },
+    {
+      "name": "uniform",
+      "config": "configs/e9_bas_uniform_classical.json",
+      "flags": []
+    }
+  ],
+  "reported_metrics": [
+    "final.mmd_to_training",
+    "final.mmd_to_target",
+    "final.kl_target_to_model",
+    "final.total_variation",
+    "final.valid_rate"
+  ],
+  "selection": {
+    "select": false
+  }
+}

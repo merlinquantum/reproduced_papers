@@ -1,0 +1,13 @@
+{
+  "description": "Training-length diagnostic for the MerLin dual-rail adaptation, rule (b), L = 3: identical to the 1000-epoch adaptation config except 5000 epochs. Diagnostic only: it tests whether the shortfall against the gate model is optimization speed.",
+  "dataset": {
+    "task": "bloch_upper_middle_lower"
+  },
+  "model": {
+    "name": "merlin_dual_rail",
+    "layers": 3
+  },
+  "training": {
+    "epochs": 5000
+  }
+}

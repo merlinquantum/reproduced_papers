@@ -1,0 +1,1205 @@
+{
+  "runs": {
+    "e1": "outdir/run_20261210-172611",
+    "e2": "outdir/run_20261210-175021",
+    "e6": "outdir/run_20261210-175504",
+    "e6_equal_noise": "outdir/run_20261211-103753",
+    "e7": "outdir/run_20261210-180306",
+    "e8": "outdir/run_20261210-175507",
+    "e10": "outdir/run_20261211-103920",
+    "merlin_e1": "outdir/run_20261211-111052",
+    "merlin_e2": "outdir/run_20261211-110955",
+    "timing": "outdir/run_20261211-120618"
+  },
+  "tie_rule": {
+    "ci": "max CI95",
+    "classification_absolute": 0.05
+  },
+  "comparisons": [
+    {
+      "claim": "C1/C2",
+      "method": "KRR Gaussian mitigated",
+      "method_mean": 0.022321238596914626,
+      "method_ci95": 0.00026953584091923155,
+      "baseline": "mean predictor (floor)",
+      "baseline_mean": 0.0625537011664631,
+      "baseline_ci95": 5.930873755802642e-05,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C1/C2",
+      "method": "KRR Gaussian mitigated",
+      "method_mean": 0.022321238596914626,
+      "method_ci95": 0.00026953584091923155,
+      "baseline": "KRR Gaussian raw labels",
+      "baseline_mean": 0.03336645405529713,
+      "baseline_ci95": 0.0002069717020014254,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C1/C2",
+      "method": "KRR Gaussian mitigated",
+      "method_mean": 0.022321238596914626,
+      "method_ci95": 0.00026953584091923155,
+      "baseline": "KRR Gaussian exact labels (ceiling)",
+      "baseline_mean": 0.021636718765162842,
+      "baseline_ci95": 0.0002658571084080305,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "baseline better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C9",
+      "method": "KRR Gaussian",
+      "method_mean": 0.022321238596914626,
+      "method_ci95": 0.00026953584091923155,
+      "baseline": "KRR Dirichlet",
+      "baseline_mean": 0.05944130152812873,
+      "baseline_ci95": 0.0007035964318120775,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C9",
+      "method": "KRR NTK(2)",
+      "method_mean": 0.02066105424135096,
+      "method_ci95": 0.00014463883871262102,
+      "baseline": "KRR Dirichlet",
+      "baseline_mean": 0.05944130152812873,
+      "baseline_ci95": 0.0007035964318120775,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "MerLin",
+      "method": "MerLin-data KRR Gaussian",
+      "method_mean": 0.02570923380662622,
+      "method_ci95": 0.0002579666655820267,
+      "baseline": "qubit-model KRR Gaussian",
+      "baseline_mean": 0.022321238596914626,
+      "baseline_ci95": 0.00026953584091923155,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "baseline better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "MerLin",
+      "method": "MerLin-data KRR NTK(2)",
+      "method_mean": 0.02221292365136517,
+      "method_ci95": 0.00010462320902128367,
+      "baseline": "qubit-model KRR NTK(2)",
+      "baseline_mean": 0.02066105424135096,
+      "baseline_ci95": 0.00014463883871262102,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "baseline better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C3",
+      "method": "SSH gaussian mitigated",
+      "method_mean": 0.014556833061308542,
+      "method_ci95": 0.0021808874958416245,
+      "baseline": "SSH Dirichlet",
+      "baseline_mean": 0.04976816488367745,
+      "baseline_ci95": 0.0071342134429117875,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "MerLin",
+      "method": "MerLin-data SSH gaussian",
+      "method_mean": 0.02114421302089308,
+      "method_ci95": 0.0020259416571257317,
+      "baseline": "qubit-model SSH gaussian",
+      "baseline_mean": 0.014556833061308542,
+      "baseline_ci95": 0.0021808874958416245,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "baseline better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C3",
+      "method": "SSH ntk_depth2 mitigated",
+      "method_mean": 0.009380811001665934,
+      "method_ci95": 0.0011367342392029365,
+      "baseline": "SSH Dirichlet",
+      "baseline_mean": 0.04976816488367745,
+      "baseline_ci95": 0.0071342134429117875,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "MerLin",
+      "method": "MerLin-data SSH ntk_depth2",
+      "method_mean": 0.011029877191298906,
+      "method_ci95": 0.0012947715385657251,
+      "baseline": "qubit-model SSH ntk_depth2",
+      "baseline_mean": 0.009380811001665934,
+      "baseline_ci95": 0.0011367342392029365,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "baseline better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [z2z2]",
+      "method_mean": 0.0,
+      "method_ci95": 0.0,
+      "baseline": "sop_threshold [z2z2]",
+      "baseline_mean": 0.13999999999999999,
+      "baseline_ci95": 0.05018348555274156,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [z2z2]",
+      "method_mean": 0.0,
+      "method_ci95": 0.0,
+      "baseline": "pauli_linear [z2z2]",
+      "baseline_mean": 0.0,
+      "baseline_ci95": 0.0,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [z2z2]",
+      "method_mean": 0.0,
+      "method_ci95": 0.0,
+      "baseline": "pauli_rbf [z2z2]",
+      "baseline_mean": 0.0,
+      "baseline_ci95": 0.0,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [trs]",
+      "method_mean": 0.015000000000000003,
+      "method_ci95": 0.014969747270189078,
+      "baseline": "sop_threshold [trs]",
+      "baseline_mean": 0.015000000000000003,
+      "baseline_ci95": 0.01496974727018908,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [trs]",
+      "method_mean": 0.015000000000000003,
+      "method_ci95": 0.014969747270189078,
+      "baseline": "pauli_linear [trs]",
+      "baseline_mean": 0.41000000000000003,
+      "baseline_ci95": 0.03200666597236687,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [trs]",
+      "method_mean": 0.015000000000000003,
+      "method_ci95": 0.014969747270189078,
+      "baseline": "pauli_rbf [trs]",
+      "baseline_mean": 0.005,
+      "baseline_ci95": 0.009799999999999998,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [none]",
+      "method_mean": 0.465,
+      "method_ci95": 0.02939999999999999,
+      "baseline": "sop_threshold [none]",
+      "baseline_mean": 0.43,
+      "baseline_ci95": 0.08289870659760354,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [none]",
+      "method_mean": 0.465,
+      "method_ci95": 0.02939999999999999,
+      "baseline": "pauli_linear [none]",
+      "baseline_mean": 0.4800000000000001,
+      "baseline_ci95": 0.04183374501789462,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (primary)",
+      "method": "shadow kernel [none]",
+      "method_mean": 0.465,
+      "method_ci95": 0.02939999999999999,
+      "baseline": "pauli_rbf [none]",
+      "baseline_mean": 0.005,
+      "baseline_ci95": 0.009799999999999998,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "minimize",
+      "decision": "baseline better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [z2z2]",
+      "method_mean": 0.0,
+      "method_ci95": 0.0,
+      "baseline": "sop_threshold [z2z2]",
+      "baseline_mean": 0.15000000000000002,
+      "baseline_ci95": 0.05367681063550628,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [z2z2]",
+      "method_mean": 0.0,
+      "method_ci95": 0.0,
+      "baseline": "pauli_linear [z2z2]",
+      "baseline_mean": 0.0,
+      "baseline_ci95": 0.0,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [z2z2]",
+      "method_mean": 0.0,
+      "method_ci95": 0.0,
+      "baseline": "pauli_rbf [z2z2]",
+      "baseline_mean": 0.0,
+      "baseline_ci95": 0.0,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [trs]",
+      "method_mean": 0.030000000000000006,
+      "method_ci95": 0.039200000000000006,
+      "baseline": "sop_threshold [trs]",
+      "baseline_mean": 0.01,
+      "baseline_ci95": 0.0196,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [trs]",
+      "method_mean": 0.030000000000000006,
+      "method_ci95": 0.039200000000000006,
+      "baseline": "pauli_linear [trs]",
+      "baseline_mean": 0.44000000000000006,
+      "baseline_ci95": 0.03666824239038461,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [trs]",
+      "method_mean": 0.030000000000000006,
+      "method_ci95": 0.039200000000000006,
+      "baseline": "pauli_rbf [trs]",
+      "baseline_mean": 0.0,
+      "baseline_ci95": 0.0,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [none]",
+      "method_mean": 0.47000000000000003,
+      "method_ci95": 0.024004999479275136,
+      "baseline": "sop_threshold [none]",
+      "baseline_mean": 0.36,
+      "baseline_ci95": 0.1134432016473442,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [none]",
+      "method_mean": 0.47000000000000003,
+      "method_ci95": 0.024004999479275136,
+      "baseline": "pauli_linear [none]",
+      "baseline_mean": 0.44000000000000006,
+      "baseline_ci95": 0.06500584589096585,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C4 (equal-noise ablation)",
+      "method": "shadow kernel [none]",
+      "method_mean": 0.47000000000000003,
+      "method_ci95": 0.024004999479275136,
+      "baseline": "pauli_rbf [none]",
+      "baseline_mean": 0.02,
+      "baseline_ci95": 0.024004999479275143,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "baseline better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C5",
+      "method": "shadow classifier",
+      "method_mean": 0.9599999999999997,
+      "method_ci95": 0.008001666493091723,
+      "baseline": "Pauli linear SVM",
+      "baseline_mean": 0.97,
+      "baseline_ci95": 0.006533333333333339,
+      "n": [
+        10,
+        10
+      ],
+      "direction": "maximize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C6",
+      "method": "surface code AUC d_LU=0",
+      "method_mean": 1.0,
+      "method_ci95": 0.0,
+      "baseline": "control AUC d_LU=0",
+      "baseline_mean": 0.9964999999999999,
+      "baseline_ci95": 0.004800999895855013,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "maximize",
+      "decision": "tie within variability",
+      "status": "PARTIALLY_COMMENSURABLE (control construction [U])"
+    },
+    {
+      "claim": "C6",
+      "method": "surface code AUC d_LU=1",
+      "method_mean": 1.0,
+      "method_ci95": 0.0,
+      "baseline": "control AUC d_LU=1",
+      "baseline_mean": 0.5645,
+      "baseline_ci95": 0.02451959216626572,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "maximize",
+      "decision": "method better",
+      "status": "PARTIALLY_COMMENSURABLE (control construction [U])"
+    },
+    {
+      "claim": "C6",
+      "method": "surface code AUC d_LU=2",
+      "method_mean": 0.625,
+      "method_ci95": 0.04025760797662969,
+      "baseline": "control AUC d_LU=2",
+      "baseline_mean": 0.598,
+      "baseline_ci95": 0.05375279899688942,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "maximize",
+      "decision": "tie within variability",
+      "status": "PARTIALLY_COMMENSURABLE (control construction [U])"
+    },
+    {
+      "claim": "C6",
+      "method": "surface code AUC d_LU=3",
+      "method_mean": 0.5895,
+      "method_ci95": 0.05955868870282493,
+      "baseline": "control AUC d_LU=3",
+      "baseline_mean": 0.6120000000000001,
+      "baseline_ci95": 0.07468924554445569,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "maximize",
+      "decision": "tie within variability",
+      "status": "PARTIALLY_COMMENSURABLE (control construction [U])"
+    },
+    {
+      "claim": "C6",
+      "method": "surface code AUC d_LU=4",
+      "method_mean": 0.5455,
+      "method_ci95": 0.026359996206373013,
+      "baseline": "control AUC d_LU=4",
+      "baseline_mean": 0.6475,
+      "baseline_ci95": 0.13611067555485862,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "maximize",
+      "decision": "tie within variability",
+      "status": "PARTIALLY_COMMENSURABLE (control construction [U])"
+    },
+    {
+      "claim": "C6",
+      "method": "surface code AUC d_LU=5",
+      "method_mean": 0.6125,
+      "method_ci95": 0.06998599859971995,
+      "baseline": "control AUC d_LU=5",
+      "baseline_mean": 0.7064999999999999,
+      "baseline_ci95": 0.08336626775860843,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "maximize",
+      "decision": "baseline better",
+      "status": "PARTIALLY_COMMENSURABLE (control construction [U])"
+    },
+    {
+      "claim": "C12",
+      "method": "ML linear SVM (MEM)",
+      "method_mean": 0.01831433333333333,
+      "method_ci95": 0.011722361377234914,
+      "baseline": "R\u00e9nyi-2 TEE (paper weights)",
+      "baseline_mean": 0.2404916666666667,
+      "baseline_ci95": 0.0005517708477660398,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C12",
+      "method": "paper's printed ML weights",
+      "method_mean": 0.042014,
+      "method_ci95": 0.00019213610291781336,
+      "baseline": "R\u00e9nyi-2 TEE (paper weights)",
+      "baseline_mean": 0.2404916666666667,
+      "baseline_ci95": 0.0005517708477660398,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "method better",
+      "status": "COMMENSURABLE"
+    },
+    {
+      "claim": "C13",
+      "method": "ML on MEM data",
+      "method_mean": 0.01831433333333333,
+      "method_ci95": 0.011722361377234914,
+      "baseline": "ML on raw data",
+      "baseline_mean": 0.043837,
+      "baseline_ci95": 0.024083606515916817,
+      "n": [
+        5,
+        5
+      ],
+      "direction": "minimize",
+      "decision": "tie within variability",
+      "status": "COMMENSURABLE"
+    }
+  ],
+  "systems": [
+    {
+      "system": "KRR Gaussian, mitigated labels (paper method)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.022321238596914626,
+      "ci95": 0.00026953584091923155,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": 0.05224183400423499
+    },
+    {
+      "system": "KRR NTK(2), mitigated labels (paper method)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.02066105424135096,
+      "ci95": 0.00014463883871262102,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": 0.4055811250000261
+    },
+    {
+      "system": "KRR Dirichlet, mitigated labels (paper)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.05944130152812873,
+      "ci95": 0.0007035964318120775,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": 1.16209974999947
+    },
+    {
+      "system": "KRR Gaussian, raw labels (control)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.03336645405529713,
+      "ci95": 0.0002069717020014254,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": 0.05224183400423499
+    },
+    {
+      "system": "KRR Gaussian, exact labels (ceiling)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.021636718765162842,
+      "ci95": 0.0002658571084080305,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": 0.05224183400423499
+    },
+    {
+      "system": "Mean predictor (floor)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.0625537011664631,
+      "ci95": 5.930873755802642e-05,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": null
+    },
+    {
+      "system": "Training data itself, mitigated (paper red line)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.005779838312902635,
+      "ci95": 3.492571535782318e-05,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": null
+    },
+    {
+      "system": "MerLin data: KRR Gaussian, mitigated (adaptation)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local (MerLin adaptation)",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.02570923380662622,
+      "ci95": 0.0002579666655820267,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": 0.05224183400423499
+    },
+    {
+      "system": "MerLin data: KRR NTK(2), mitigated (adaptation)",
+      "task": "E1 test RMSE vs ED, N=200 (minimize)",
+      "provenance": "local (MerLin adaptation)",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.02221292365136517,
+      "ci95": 0.00010462320902128367,
+      "n": 5,
+      "matching": "same x, N, \u03bb protocol, splits; label source differs",
+      "seconds": 0.4055811250000261
+    },
+    {
+      "system": "shadow_normalized_inductive [z2z2, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 3.4736647363364077
+    },
+    {
+      "system": "pauli_linear [z2z2, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.10241341633324434
+    },
+    {
+      "system": "pauli_rbf [z2z2, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.10248580566743233
+    },
+    {
+      "system": "sop_threshold [z2z2, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.13999999999999999,
+      "ci95": 0.05018348555274156,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.004051069665971833
+    },
+    {
+      "system": "shadow_normalized_inductive [trs, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.015000000000000003,
+      "ci95": 0.014969747270189078,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 3.424904471998161
+    },
+    {
+      "system": "pauli_linear [trs, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.41000000000000003,
+      "ci95": 0.03200666597236687,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.10322323599878776
+    },
+    {
+      "system": "pauli_rbf [trs, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.005,
+      "ci95": 0.009799999999999998,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.10186591700039571
+    },
+    {
+      "system": "sop_threshold [trs, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.015000000000000003,
+      "ci95": 0.01496974727018908,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.004133777666235498
+    },
+    {
+      "system": "shadow_normalized_inductive [none, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.465,
+      "ci95": 0.02939999999999999,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 3.5194219443316492
+    },
+    {
+      "system": "pauli_linear [none, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.4800000000000001,
+      "ci95": 0.04183374501789462,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.10744256966669734
+    },
+    {
+      "system": "pauli_rbf [none, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.005,
+      "ci95": 0.009799999999999998,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.103341152665962
+    },
+    {
+      "system": "sop_threshold [none, primary]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "10/10",
+      "mean": 0.43,
+      "ci95": 0.08289870659760354,
+      "n": 10,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": 0.004799291333862736
+    },
+    {
+      "system": "shadow_normalized_inductive [z2z2, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "pauli_linear [z2z2, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "pauli_rbf [z2z2, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "sop_threshold [z2z2, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.15000000000000002,
+      "ci95": 0.05367681063550628,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "shadow_normalized_inductive [trs, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.030000000000000006,
+      "ci95": 0.039200000000000006,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "pauli_linear [trs, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.44000000000000006,
+      "ci95": 0.03666824239038461,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "pauli_rbf [trs, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "sop_threshold [trs, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.01,
+      "ci95": 0.0196,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "shadow_normalized_inductive [none, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.47000000000000003,
+      "ci95": 0.024004999479275136,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "pauli_linear [none, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.44000000000000006,
+      "ci95": 0.06500584589096585,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "pauli_rbf [none, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.02,
+      "ci95": 0.024004999479275143,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    },
+    {
+      "system": "sop_threshold [none, equal-noise ablation]",
+      "task": "E6 SPT test error (minimize)",
+      "provenance": "local",
+      "scope": "substitute-data V4",
+      "runs": "5/5",
+      "mean": 0.36,
+      "ci95": 0.1134432016473442,
+      "n": 5,
+      "matching": "same shadows (T=100), splits, C grid by LOO",
+      "seconds": null
+    }
+  ],
+  "timing": {
+    "classification_seconds": {
+      "none": {
+        "pauli_linear_svm": {
+          "ci95_halfwidth": 0.005890345019570805,
+          "mean": 0.10744256966669734,
+          "n": 3,
+          "std": 0.005205294310207616,
+          "values": [
+            0.10602175000531133,
+            0.10309520899318159,
+            0.11321075000159908
+          ]
+        },
+        "pauli_rbf_svm": {
+          "ci95_halfwidth": 0.0024843488345916895,
+          "mean": 0.103341152665962,
+          "n": 3,
+          "std": 0.002195417553692518,
+          "values": [
+            0.1033429579983931,
+            0.10114483300276333,
+            0.10553566699672956
+          ]
+        },
+        "shadow_kernel_pca_svm": {
+          "ci95_halfwidth": 0.2713303293529615,
+          "mean": 3.5194219443316492,
+          "n": 3,
+          "std": 0.239774446976391,
+          "values": [
+            3.366736457996012,
+            3.395746832997247,
+            3.795782542001689
+          ]
+        },
+        "sop_threshold": {
+          "ci95_halfwidth": 0.0014234450924618018,
+          "mean": 0.004799291333862736,
+          "n": 3,
+          "std": 0.0012578975622083769,
+          "values": [
+            0.006250208003621083,
+            0.00401520800369326,
+            0.004132457994273864
+          ]
+        }
+      },
+      "trs": {
+        "pauli_linear_svm": {
+          "ci95_halfwidth": 0.002462360104738091,
+          "mean": 0.10322323599878776,
+          "n": 3,
+          "std": 0.002175986126498467,
+          "values": [
+            0.10414762499567587,
+            0.10073766700224951,
+            0.10478441599843791
+          ]
+        },
+        "pauli_rbf_svm": {
+          "ci95_halfwidth": 0.001501262407165979,
+          "mean": 0.10186591700039571,
+          "n": 3,
+          "std": 0.0013266646758697096,
+          "values": [
+            0.10337300000537653,
+            0.10087454199674539,
+            0.10135020899906522
+          ]
+        },
+        "shadow_kernel_pca_svm": {
+          "ci95_halfwidth": 0.056997390710665084,
+          "mean": 3.424904471998161,
+          "n": 3,
+          "std": 0.05036855949475831,
+          "values": [
+            3.40271345799556,
+            3.3894418330019107,
+            3.482558124997013
+          ]
+        },
+        "sop_threshold": {
+          "ci95_halfwidth": 4.662888784000826e-05,
+          "mean": 0.004133777666235498,
+          "n": 3,
+          "std": 4.120591981598209e-05,
+          "values": [
+            0.004102792001503985,
+            0.004117999997106381,
+            0.004180541000096127
+          ]
+        }
+      },
+      "z2z2": {
+        "pauli_linear_svm": {
+          "ci95_halfwidth": 0.002255293352489433,
+          "mean": 0.10241341633324434,
+          "n": 3,
+          "std": 0.0019930013635122666,
+          "values": [
+            0.1046994159987662,
+            0.1010408330039354,
+            0.10149999999703141
+          ]
+        },
+        "pauli_rbf_svm": {
+          "ci95_halfwidth": 0.003467367693673823,
+          "mean": 0.10248580566743233,
+          "n": 3,
+          "std": 0.0030641107214112147,
+          "values": [
+            0.10561495800357079,
+            0.10235129200009396,
+            0.09949116699863225
+          ]
+        },
+        "shadow_kernel_pca_svm": {
+          "ci95_halfwidth": 0.14426547995849529,
+          "mean": 3.4736647363364077,
+          "n": 3,
+          "std": 0.1274873168706242,
+          "values": [
+            3.5981291249991045,
+            3.343355542005156,
+            3.479509542004962
+          ]
+        },
+        "sop_threshold": {
+          "ci95_halfwidth": 9.69607385341182e-05,
+          "mean": 0.004051069665971833,
+          "n": 3,
+          "std": 8.568414565331336e-05,
+          "values": [
+            0.00412020899966592,
+            0.004077791003510356,
+            0.003955208994739223
+          ]
+        }
+      }
+    },
+    "data_generation_seconds_per_point": {
+      "photonic_merlin": 0.22166318750023492,
+      "qubit_noise_model": 0.41511737090040696
+    },
+    "evidence_level": "V4 substitute-data",
+    "experiment": "timing_benchmark",
+    "hardware": {
+      "machine": "arm64",
+      "note": "single process; no other jobs launched during the run",
+      "processor": "arm",
+      "python": "3.13.7"
+    },
+    "regression_seconds": {
+      "dirichlet": 1.16209974999947,
+      "gaussian": 0.05224183400423499,
+      "ntk_depth1": 0.2505803339954582,
+      "ntk_depth2": 0.4055811250000261,
+      "ntk_depth3": 0.5464635419994011
+    },
+    "repeats": 3,
+    "variant": "fair_timing"
+  }
+}

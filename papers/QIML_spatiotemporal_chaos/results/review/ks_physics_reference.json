@@ -1,0 +1,36 @@
+{
+ "trajectories": [
+  250,
+  255,
+  260,
+  265,
+  270,
+  275,
+  280,
+  285,
+  290,
+  295
+ ],
+ "perturbed_exact_solver": {
+  "0.0145": {
+   "field_mse_1_100_mean": 0.02264875135737998,
+   "field_mse_1_100_min": 0.0005341476607607981,
+   "field_mse_1_100_max": 0.10527478089696694,
+   "valid_prediction_time_median_steps": 153.0
+  },
+  "0.037": {
+   "field_mse_1_100_mean": 0.039017236019300114,
+   "field_mse_1_100_min": 0.005922056572403838,
+   "field_mse_1_100_max": 0.155380422592381,
+   "valid_prediction_time_median_steps": 128.0
+  },
+  "0.073": {
+   "field_mse_1_100_mean": 0.14249624674883668,
+   "field_mse_1_100_min": 0.03885827057558607,
+   "field_mse_1_100_max": 0.2798832737791862,
+   "valid_prediction_time_median_steps": 86.5
+  }
+ },
+ "other_trajectory_mse_1_100": 3.562696427108204,
+ "zero_field_mse_1_100": 1.7452166848536688
+}

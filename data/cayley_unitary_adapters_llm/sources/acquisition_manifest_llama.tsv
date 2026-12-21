@@ -1,0 +1,14 @@
+slug	kind	repo	revision	path	size	hash_type	hash
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	LICENSE	7627	gitsha1	a7c3ca16cee30425ed6ad841a809590f2bcbf290
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	README.md	41844	gitsha1	71ce2f59177b48e3da2ac1b559393f4fcd9b3ea1
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	USE_POLICY.md	4691	gitsha1	81ebb55902285e8dd5804ccf423d17ffb2a622ee
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	config.json	855	gitsha1	0bb6fd75b3ad2fe988565929f329945262c2814e
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	generation_config.json	184	gitsha1	cc7276afd599de091142c6ed3005faf8a74aa257
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	model-00001-of-00004.safetensors	4976698672	sha256	2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	model-00002-of-00004.safetensors	4999802720	sha256	09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	model-00003-of-00004.safetensors	4915916176	sha256	fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	model-00004-of-00004.safetensors	1168138808	sha256	92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	model.safetensors.index.json	23950	gitsha1	0fd8120f1c6acddc268ebc2583058efaf699a771
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	special_tokens_map.json	296	gitsha1	02ee80b6196926a5ad790a004d9efd6ab1ba6542
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	tokenizer.json	9085657	gitsha1	5cc5f00a5b203e90a27a3bd60d1ec393b07971e8
+llama-3.1-8b-instruct	models	NousResearch/Meta-Llama-3.1-8B-Instruct	d10aef7999a2b5ba950ab3974312feeedbfe0b77	tokenizer_config.json	50870	gitsha1	421cda369d1e01e742b01d82e3a39c7cc82a8586

@@ -1,0 +1,129 @@
+{
+  "plan": {
+    "candidates": [
+      {
+        "base_config": "configs/defaults.json",
+        "name": "L8_S8"
+      },
+      {
+        "base_config": "configs/fig2_ramsey_bayes_curve_original.json",
+        "name": "ramsey_N64",
+        "overrides": {
+          "bayes": {
+            "sensing_periods": [
+              64
+            ]
+          }
+        },
+        "seeds": [
+          0
+        ]
+      }
+    ],
+    "common_overrides": {},
+    "metric_declaration": "test_error_val_selected (%), minimize; validation-ranked top-k; mean and sample std over seeds",
+    "purpose": "Infrastructure check of utils/run_sweep.py on the lightweight default (V5, not evidence).",
+    "seeds": [
+      0,
+      1
+    ],
+    "selection": {
+      "reason": "infrastructure check",
+      "rule": "none"
+    },
+    "sweep_id": "smoke_sweep"
+  },
+  "summary": {
+    "sweep_id": "smoke_sweep",
+    "complete_sweep": true,
+    "label": "COMPLETE SWEEP",
+    "expected_runs": 3,
+    "successful_runs": 3,
+    "missing_runs": [],
+    "problems": [],
+    "code_commit": [
+      "bd0976559f98f9710419b79a9ce1d1f60205f4b5"
+    ],
+    "paper_code_sha256": "3e663ddab0768484c2e0d7b0a14c781fa9f43f3c8fbcbf246bcbe8053ad486e9",
+    "selected_candidates": [],
+    "selection_note": "infrastructure check",
+    "candidates": {
+      "L8_S8": {
+        "description": "",
+        "successful_runs": 2,
+        "expected_runs": 2,
+        "seeds": [
+          0,
+          1
+        ],
+        "metrics": {
+          "bayes_error_authors": {
+            "mean": 45.153448816743364,
+            "std": 3.4276568198994646,
+            "n": 2,
+            "values": [
+              47.577168197674595,
+              42.72972943581214
+            ]
+          },
+          "bayes_error_val_selected": {
+            "mean": 45.153448816743364,
+            "std": 3.4276568198994646,
+            "n": 2,
+            "values": [
+              47.577168197674595,
+              42.72972943581214
+            ]
+          },
+          "test_error_authors": {
+            "mean": 48.7,
+            "std": 1.9091883092036752,
+            "n": 2,
+            "values": [
+              50.05,
+              47.35
+            ]
+          },
+          "test_error_val_selected": {
+            "mean": 48.7,
+            "std": 1.9091883092036752,
+            "n": 2,
+            "values": [
+              50.05,
+              47.35
+            ]
+          },
+          "validation_error_val_selected": {
+            "mean": 48.64999999999999,
+            "std": 1.979898987322336,
+            "n": 2,
+            "values": [
+              50.05,
+              47.24999999999999
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      },
+      "ramsey_N64": {
+        "description": "",
+        "successful_runs": 1,
+        "expected_runs": 1,
+        "seeds": [
+          0
+        ],
+        "metrics": {
+          "bayes_error_ramsey_N64": {
+            "mean": 40.97219475343342,
+            "std": null,
+            "n": 1,
+            "values": [
+              40.97219475343342
+            ]
+          }
+        },
+        "status": "COMPLETE"
+      }
+    }
+  }
+}

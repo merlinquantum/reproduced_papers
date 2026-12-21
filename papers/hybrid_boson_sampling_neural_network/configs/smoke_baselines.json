@@ -1,0 +1,58 @@
+{
+  "description": "Smoke run of every classical baseline on Ionosphere (tiny NN budget, one-point grids).",
+  "experiment": {
+    "name": "smoke_baselines",
+    "kind": "classical_baselines",
+    "n_runs": 1
+  },
+  "baselines": {
+    "include": [
+      "paper_linear",
+      "paper_sigmoid",
+      "paper_nn",
+      "tuned_linear",
+      "tuned_rbf",
+      "tuned_sigmoid",
+      "tuned_nn"
+    ],
+    "paper_nn": {
+      "epochs": 2,
+      "lr": 0.001
+    },
+    "svm_grids": {
+      "linear": {
+        "C": [
+          1
+        ]
+      },
+      "rbf": {
+        "C": [
+          1
+        ],
+        "gamma": [
+          "scale"
+        ]
+      },
+      "sigmoid": {
+        "C": [
+          1
+        ],
+        "gamma": [
+          "scale"
+        ],
+        "coef0": [
+          1
+        ]
+      }
+    },
+    "tuned_nn": {
+      "lr_grid": [
+        0.001
+      ],
+      "max_epochs": 3,
+      "patience": 2,
+      "batch_size": 64,
+      "validation_fraction": 0.2
+    }
+  }
+}

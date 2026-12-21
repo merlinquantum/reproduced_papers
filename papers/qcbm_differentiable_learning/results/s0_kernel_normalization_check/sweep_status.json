@@ -1,0 +1,216 @@
+{
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "f441c2022d6be86909733fd9f8ee74baaa2e9da89b10ba8a9c5b67d46d57f14a"
+  },
+  "completed_at": "2026-11-23T09:53:32Z",
+  "error": null,
+  "expected_runs": 6,
+  "runs": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_exact_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s0_kernel_normalization_check/runs/adam_exact_sum_s0_a1 --sweep-context {\"sweep_id\": \"s0_kernel_normalization_check\", \"run_id\": \"adam_exact_sum_s0\", \"candidate\": {\"name\": \"adam_exact_sum\", \"config\": \"configs/e2_bas_adam_exact_original.json\", \"flags\": [\"--kernel-normalization\", \"sum\"]}, \"repetition\": 0} --kernel-normalization sum",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_exact_original.json",
+        "flags": [
+          "--kernel-normalization",
+          "sum"
+        ],
+        "name": "adam_exact_sum"
+      },
+      "config_path": "runs/adam_exact_sum_s0_a1/run_20261123-105309/config_snapshot.json",
+      "metrics_path": "runs/adam_exact_sum_s0_a1/run_20261123-105309/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/adam_exact_sum_s0_a1/run_20261123-105309",
+      "run_id": "adam_exact_sum_s0",
+      "run_log": "runs/adam_exact_sum_s0_a1/run_20261123-105309/run.log",
+      "run_status": "runs/adam_exact_sum_s0_a1/run_20261123-105309/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_exact_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s0_kernel_normalization_check/runs/adam_exact_sum_s1_a1 --sweep-context {\"sweep_id\": \"s0_kernel_normalization_check\", \"run_id\": \"adam_exact_sum_s1\", \"candidate\": {\"name\": \"adam_exact_sum\", \"config\": \"configs/e2_bas_adam_exact_original.json\", \"flags\": [\"--kernel-normalization\", \"sum\"]}, \"repetition\": 1} --kernel-normalization sum",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_exact_original.json",
+        "flags": [
+          "--kernel-normalization",
+          "sum"
+        ],
+        "name": "adam_exact_sum"
+      },
+      "config_path": "runs/adam_exact_sum_s1_a1/run_20261123-105309/config_snapshot.json",
+      "metrics_path": "runs/adam_exact_sum_s1_a1/run_20261123-105309/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/adam_exact_sum_s1_a1/run_20261123-105309",
+      "run_id": "adam_exact_sum_s1",
+      "run_log": "runs/adam_exact_sum_s1_a1/run_20261123-105309/run.log",
+      "run_status": "runs/adam_exact_sum_s1_a1/run_20261123-105309/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_exact_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s0_kernel_normalization_check/runs/adam_exact_sum_s2_a1 --sweep-context {\"sweep_id\": \"s0_kernel_normalization_check\", \"run_id\": \"adam_exact_sum_s2\", \"candidate\": {\"name\": \"adam_exact_sum\", \"config\": \"configs/e2_bas_adam_exact_original.json\", \"flags\": [\"--kernel-normalization\", \"sum\"]}, \"repetition\": 2} --kernel-normalization sum",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_exact_original.json",
+        "flags": [
+          "--kernel-normalization",
+          "sum"
+        ],
+        "name": "adam_exact_sum"
+      },
+      "config_path": "runs/adam_exact_sum_s2_a1/run_20261123-105309/config_snapshot.json",
+      "metrics_path": "runs/adam_exact_sum_s2_a1/run_20261123-105309/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/adam_exact_sum_s2_a1/run_20261123-105309",
+      "run_id": "adam_exact_sum_s2",
+      "run_log": "runs/adam_exact_sum_s2_a1/run_20261123-105309/run.log",
+      "run_status": "runs/adam_exact_sum_s2_a1/run_20261123-105309/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_exact_original.json --seed 0 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s0_kernel_normalization_check/runs/adam_exact_mean_s0_a1 --sweep-context {\"sweep_id\": \"s0_kernel_normalization_check\", \"run_id\": \"adam_exact_mean_s0\", \"candidate\": {\"name\": \"adam_exact_mean\", \"config\": \"configs/e2_bas_adam_exact_original.json\", \"flags\": [\"--kernel-normalization\", \"mean\"]}, \"repetition\": 0} --kernel-normalization mean",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_exact_original.json",
+        "flags": [
+          "--kernel-normalization",
+          "mean"
+        ],
+        "name": "adam_exact_mean"
+      },
+      "config_path": "runs/adam_exact_mean_s0_a1/run_20261123-105309/config_snapshot.json",
+      "metrics_path": "runs/adam_exact_mean_s0_a1/run_20261123-105309/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/adam_exact_mean_s0_a1/run_20261123-105309",
+      "run_id": "adam_exact_mean_s0",
+      "run_log": "runs/adam_exact_mean_s0_a1/run_20261123-105309/run.log",
+      "run_status": "runs/adam_exact_mean_s0_a1/run_20261123-105309/run_status.json",
+      "seed": 0,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_exact_original.json --seed 1 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s0_kernel_normalization_check/runs/adam_exact_mean_s1_a1 --sweep-context {\"sweep_id\": \"s0_kernel_normalization_check\", \"run_id\": \"adam_exact_mean_s1\", \"candidate\": {\"name\": \"adam_exact_mean\", \"config\": \"configs/e2_bas_adam_exact_original.json\", \"flags\": [\"--kernel-normalization\", \"mean\"]}, \"repetition\": 1} --kernel-normalization mean",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_exact_original.json",
+        "flags": [
+          "--kernel-normalization",
+          "mean"
+        ],
+        "name": "adam_exact_mean"
+      },
+      "config_path": "runs/adam_exact_mean_s1_a1/run_20261123-105324/config_snapshot.json",
+      "metrics_path": "runs/adam_exact_mean_s1_a1/run_20261123-105324/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 1,
+      "require_training": true,
+      "run_dir": "runs/adam_exact_mean_s1_a1/run_20261123-105324",
+      "run_id": "adam_exact_mean_s1",
+      "run_log": "runs/adam_exact_mean_s1_a1/run_20261123-105324/run.log",
+      "run_status": "runs/adam_exact_mean_s1_a1/run_20261123-105324/run_status.json",
+      "seed": 1,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_exact_original.json --seed 2 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/s0_kernel_normalization_check/runs/adam_exact_mean_s2_a1 --sweep-context {\"sweep_id\": \"s0_kernel_normalization_check\", \"run_id\": \"adam_exact_mean_s2\", \"candidate\": {\"name\": \"adam_exact_mean\", \"config\": \"configs/e2_bas_adam_exact_original.json\", \"flags\": [\"--kernel-normalization\", \"mean\"]}, \"repetition\": 2} --kernel-normalization mean",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_exact_original.json",
+        "flags": [
+          "--kernel-normalization",
+          "mean"
+        ],
+        "name": "adam_exact_mean"
+      },
+      "config_path": "runs/adam_exact_mean_s2_a1/run_20261123-105324/config_snapshot.json",
+      "metrics_path": "runs/adam_exact_mean_s2_a1/run_20261123-105324/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 2,
+      "require_training": true,
+      "run_dir": "runs/adam_exact_mean_s2_a1/run_20261123-105324",
+      "run_id": "adam_exact_mean_s2",
+      "run_log": "runs/adam_exact_mean_s2_a1/run_20261123-105324/run.log",
+      "run_status": "runs/adam_exact_mean_s2_a1/run_20261123-105324/run_status.json",
+      "seed": 2,
+      "status": "COMPLETED"
+    }
+  ],
+  "schema_version": 1,
+  "selected_candidates": [],
+  "started_at": "2026-11-23T09:53:04Z",
+  "status": "COMPLETED",
+  "summary_path": "summary.json",
+  "sweep_id": "s0_kernel_normalization_check"
+}

@@ -1,0 +1,25 @@
+{
+  "description": "E4 entangled-probe QS (L = 1, S = N = 32) with trainable probe/measurement unitaries. angle_factor 1 follows the authors' NQS_GenUnitary_Model; see fig3_logspirals_binary_qs_angle2 for the paper's exp(-i theta sz) convention.",
+  "task": {
+    "name": "logspirals",
+    "num_samples_per_class": 6000
+  },
+  "model": {
+    "sensor": "qs_general",
+    "num_qubits": 2,
+    "num_layers": 1,
+    "num_shots": 32,
+    "angle_factor": 1.0
+  },
+  "training": {
+    "num_models": 10,
+    "num_rounds": 5,
+    "epochs_per_round": 250,
+    "lr": 0.01,
+    "batch_size": 50,
+    "reinit_post_processor_each_round": true
+  },
+  "selection": {
+    "top_k": 5
+  }
+}

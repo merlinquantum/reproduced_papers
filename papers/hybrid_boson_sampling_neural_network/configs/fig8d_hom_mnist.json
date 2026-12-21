@@ -1,0 +1,33 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "description": "Fig. 8d: MNIST, m=l=12, n=3, partial distinguishability (Eqs. 22-23), V_HOM in [0.93, 1], 5 repetitions.",
+  "experiment": {
+    "name": "fig8d_hom_mnist",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "model": {
+    "kernel": "boson_partial",
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "n_photons": 3
+  },
+  "imperfections": {
+    "v_hom": [
+      0.93,
+      0.95,
+      0.97,
+      0.99,
+      1.0
+    ]
+  },
+  "evaluation": {
+    "every_n_epochs": 0
+  }
+}

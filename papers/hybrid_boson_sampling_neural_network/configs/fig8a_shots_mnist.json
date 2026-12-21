@@ -1,0 +1,35 @@
+{
+  "dataset": {
+    "name": "mnist",
+    "test_portion": 0.14285714285714285,
+    "seed_base": 135,
+    "n_samples": 5000
+  },
+  "seed": 135,
+  "model": {
+    "kernel": "boson_indistinguishable",
+    "n_modes": 12,
+    "depth": "equal_modes",
+    "n_photons": 3
+  },
+  "description": "Fig. 8a: MNIST, m=l=12, n=3, shots per kernel entry M in 10..1e4 (training and evaluation kernels shot-noisy), 5 repetitions.",
+  "experiment": {
+    "name": "fig8a_shots_mnist",
+    "kind": "kernel_model",
+    "n_runs": 5
+  },
+  "imperfections": {
+    "shots": [
+      10,
+      30,
+      100,
+      300,
+      1000,
+      3000,
+      10000
+    ]
+  },
+  "evaluation": {
+    "every_n_epochs": 0
+  }
+}

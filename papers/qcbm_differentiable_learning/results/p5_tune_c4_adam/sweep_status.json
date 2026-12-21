@@ -1,0 +1,119 @@
+{
+  "code": {
+    "commit": "5e087d37b1da0e1b46aa282fd04a933cb6b8fb92",
+    "dirty": true,
+    "source_digest": "3e8edb40facc68c52d898baaa066b85c5d4278e3c9d7bc1c3e3370598b1cca0b"
+  },
+  "completed_at": "2026-11-23T14:22:48Z",
+  "error": null,
+  "expected_runs": 3,
+  "runs": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_c4_adam/runs/lr_0.01_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_c4_adam\", \"run_id\": \"lr_0.01_s5\", \"candidate\": {\"name\": \"lr_0.01\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.01\"]}, \"repetition\": 0} --lr 0.01",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.01"
+        ],
+        "name": "lr_0.01"
+      },
+      "config_path": "runs/lr_0.01_s5_a1/run_20261123-151648/config_snapshot.json",
+      "metrics_path": "runs/lr_0.01_s5_a1/run_20261123-151648/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr_0.01_s5_a1/run_20261123-151648",
+      "run_id": "lr_0.01_s5",
+      "run_log": "runs/lr_0.01_s5_a1/run_20261123-151648/run.log",
+      "run_status": "runs/lr_0.01_s5_a1/run_20261123-151648/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_c4_adam/runs/lr_0.03_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_c4_adam\", \"run_id\": \"lr_0.03_s5\", \"candidate\": {\"name\": \"lr_0.03\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.03\"]}, \"repetition\": 0} --lr 0.03",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.03"
+        ],
+        "name": "lr_0.03"
+      },
+      "config_path": "runs/lr_0.03_s5_a1/run_20261123-151648/config_snapshot.json",
+      "metrics_path": "runs/lr_0.03_s5_a1/run_20261123-151648/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr_0.03_s5_a1/run_20261123-151648",
+      "run_id": "lr_0.03_s5",
+      "run_log": "runs/lr_0.03_s5_a1/run_20261123-151648/run.log",
+      "run_status": "runs/lr_0.03_s5_a1/run_20261123-151648/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "cause": null,
+          "command": "<repo>/papers/qcbm_differentiable_learning/../../.smoke_envs/qcbm_differentiable_learning/bin/python <repo>/implementation.py --paper qcbm_differentiable_learning --config configs/e2_bas_adam_n2000_original.json --seed 5 --outdir <repo>/papers/qcbm_differentiable_learning/outdir/sweeps/p5_tune_c4_adam/runs/lr_0.1_s5_a1 --sweep-context {\"sweep_id\": \"p5_tune_c4_adam\", \"run_id\": \"lr_0.1_s5\", \"candidate\": {\"name\": \"lr_0.1\", \"config\": \"configs/e2_bas_adam_n2000_original.json\", \"flags\": [\"--lr\", \"0.1\"]}, \"repetition\": 0} --lr 0.1",
+          "status": "COMPLETED"
+        }
+      ],
+      "candidate": {
+        "config": "configs/e2_bas_adam_n2000_original.json",
+        "flags": [
+          "--lr",
+          "0.1"
+        ],
+        "name": "lr_0.1"
+      },
+      "config_path": "runs/lr_0.1_s5_a1/run_20261123-151648/config_snapshot.json",
+      "metrics_path": "runs/lr_0.1_s5_a1/run_20261123-151648/metrics.json",
+      "progress": {
+        "current": 1,
+        "total": 1,
+        "unit": "run"
+      },
+      "repetition": 0,
+      "require_training": true,
+      "run_dir": "runs/lr_0.1_s5_a1/run_20261123-151648",
+      "run_id": "lr_0.1_s5",
+      "run_log": "runs/lr_0.1_s5_a1/run_20261123-151648/run.log",
+      "run_status": "runs/lr_0.1_s5_a1/run_20261123-151648/run_status.json",
+      "seed": 5,
+      "status": "COMPLETED"
+    }
+  ],
+  "schema_version": 1,
+  "selected_candidates": [
+    "lr_0.1"
+  ],
+  "started_at": "2026-11-23T14:16:45Z",
+  "status": "COMPLETED",
+  "summary_path": "summary.json",
+  "sweep_id": "p5_tune_c4_adam"
+}

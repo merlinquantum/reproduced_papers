@@ -1,0 +1,83 @@
+{
+  "description": "MerLin adaptation, reduced grid (quick check, 5 of 64 datasets): photonic FQK and PQK (threshold clicks C1 and C12, Gaussian outer kernel) with KRR / SVR / SVC on one dataset per family (Friedman d=5, QFMNIST d=5, NH3, two curves diff D=13, hidden manifold diff m=13); architectures PhotonicMesh and PhotonicBeamSplitter, 2 or 3 photons, 1, 2 or 4 re-uploading layers, n_modes = n_features + 1 (one reference mode without phase), 100 Optuna trials, seeds as performance_grid_original.json. 288 studies. The RBF baseline is not rerun: performance_grid_original.json has it with the same splits and seeds.",
+  "experiment": {
+    "name": "photonic_grid_reduced_merlin",
+    "sweep_id": "photonic_grid_reduced_merlin",
+    "tune_architecture": false
+  },
+  "datasets": [
+    {
+      "family": "friedman",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "qfmnist",
+      "variables": [
+        5
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "nh3_pes",
+      "variables": [
+        6
+      ],
+      "generation_seed": 0,
+      "nh3_variant": "g32n-1M"
+    },
+    {
+      "family": "two_curves_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    },
+    {
+      "family": "hidden_manifold_diff",
+      "variables": [
+        13
+      ],
+      "generation_seed": 0
+    }
+  ],
+  "circuits": [
+    "PhotonicMesh",
+    "PhotonicBeamSplitter"
+  ],
+  "num_photons": [
+    2,
+    3
+  ],
+  "num_layers": [
+    1,
+    2,
+    4
+  ],
+  "kernels": [
+    {
+      "family": "FQK"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C1"
+    },
+    {
+      "family": "PQK",
+      "outer_kernel": "gaussian",
+      "measurement": "C12"
+    }
+  ],
+  "classical_baseline": {
+    "enabled": false,
+    "outer_kernels": [
+      "gaussian"
+    ]
+  },
+  "hpo": {
+    "n_trials": 100
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "description": "Timing probe (Phase 2, not evidence): 10 Haar draws at the largest E4 sizes (ternary n=10, Golomb n=6).",
+  "experiment": {
+    "name": "e4_random_quantum_norms"
+  },
+  "params": {
+    "e4_random_quantum_norms": {
+      "cases": [
+        {
+          "encoding": "ternary",
+          "n_list": [
+            10
+          ],
+          "observables": [
+            "Z0"
+          ],
+          "n_samples": 10
+        },
+        {
+          "encoding": "golomb",
+          "n_list": [
+            6
+          ],
+          "observables": [
+            "Z0"
+          ],
+          "n_samples": 10
+        }
+      ]
+    }
+  }
+}

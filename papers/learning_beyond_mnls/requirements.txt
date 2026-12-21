@@ -1,0 +1,14 @@
+# learning_beyond_mnls dependencies (pinned; install on Python 3.11).
+# merlinquantum (with perceval-quandela) is imported by the shared runtime_lib
+# and by the Phase 4 photonic models.
+merlinquantum==0.4.2
+perceval-quandela==1.3.1
+numpy==2.4.6
+scipy==1.17.1
+torch==2.12.1
+matplotlib==3.11.2
+pytest==9.2.0
+# Notebook execution (utils/execute_notebook.py)
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0

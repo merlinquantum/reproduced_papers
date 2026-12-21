@@ -1,0 +1,43 @@
+{
+  "description": "E3 (Fig. S8): lambda sweep at N=200 on mitigated labels; 5 seeds. Substitute-data V4.",
+  "experiment": "regression",
+  "variant": "e3_original",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "analyses": [
+    "lambda_sweep"
+  ],
+  "label_sources": [
+    "mitigated"
+  ],
+  "model": {
+    "kernels": [
+      "gaussian",
+      "dirichlet",
+      "ntk"
+    ],
+    "ntk_depths": [
+      1,
+      2,
+      3
+    ],
+    "n_train_grid": [
+      200
+    ]
+  },
+  "data": {
+    "cache": true,
+    "regression": {
+      "n_train": 200,
+      "n_validation": 1000,
+      "n_test": 10000,
+      "shots": 20000,
+      "n_trajectories": 32
+    }
+  }
+}

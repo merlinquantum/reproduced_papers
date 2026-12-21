@@ -1,0 +1,8 @@
+{
+  "sweep_id": "smoke_launcher",
+  "purpose": "Launcher check: metric_learning_reduced (5 epochs) for n = 1, 2 and unitary-free; 2 seeds each.",
+  "base_config": "configs/metric_learning_reduced.json",
+  "candidates": {"grid": {"model.n_photons": [1, 2]}},
+  "repetitions": {"seed": [0, 1]},
+  "selection": {"metric": "test_loss_at_horizon", "direction": "minimize", "split": "test", "checkpoint": "final", "aggregation": "mean over seeds", "tie_tolerance": "overlapping 95% CI", "rule": "comparative sweep: no candidate is selected; candidates are compared across n"}
+}

@@ -1,0 +1,83 @@
+{
+  "description": "Smoke run: synthetic table, 2 folds, 2 epochs. Wiring check only; no scientific value.",
+  "experiment": "imputation",
+  "dataset": {
+    "name": "synthetic",
+    "synthetic": {
+      "n_rows": 400,
+      "n_features": 6,
+      "seed": 0
+    },
+    "n_folds": 2
+  },
+  "one_feature": {
+    "target": {
+      "n_estimators": 10
+    }
+  },
+  "methods": [
+    {
+      "name": "actual",
+      "type": "reference"
+    },
+    {
+      "name": "mean",
+      "type": "classical",
+      "imputer": "mean",
+      "options": {}
+    },
+    {
+      "name": "missforest",
+      "type": "classical",
+      "imputer": "missforest",
+      "options": {
+        "n_estimators": 5,
+        "max_iter": 2,
+        "n_jobs": 1
+      }
+    },
+    {
+      "name": "hybrid_8q_layerwise",
+      "type": "network",
+      "model": {
+        "outer_width": 16,
+        "central_width": 8,
+        "central": "butterfly_qnn",
+        "qnn": {
+          "angle_init_scale": 3.141592653589793,
+          "shots": null,
+          "depolarizing_probability": 0.0
+        }
+      },
+      "training": {
+        "strategy": "layerwise",
+        "epochs": 2,
+        "batch_size": 64,
+        "learning_rates": [
+          0.01
+        ],
+        "validation_fraction": 0.15,
+        "stage1_epochs": 1,
+        "stage2_gradient": "parallel_shift_last_layer"
+      }
+    },
+    {
+      "name": "dense_8",
+      "type": "network",
+      "model": {
+        "outer_width": 16,
+        "central_width": 8,
+        "central": "dense"
+      },
+      "training": {
+        "strategy": "joint",
+        "epochs": 2,
+        "batch_size": 64,
+        "learning_rates": [
+          0.01
+        ],
+        "validation_fraction": 0.15
+      }
+    }
+  ]
+}

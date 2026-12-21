@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each COMPLETED run dir of p5_e9_bas_analytic> --sweep-dir outdir/sweeps/p5_e9_bas_analytic --require-evaluation
+Logging validation passed: 10 run(s), 1 sweep(s).

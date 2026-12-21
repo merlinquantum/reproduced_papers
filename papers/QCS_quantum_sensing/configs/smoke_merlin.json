@@ -1,0 +1,36 @@
+{
+  "description": "Phase 4 MerLin smoke run (V5 infrastructure check, not evidence): 2 photons, 4 modes, L = 2, tiny data.",
+  "task": {
+    "name": "logspirals",
+    "num_samples_per_class": 100
+  },
+  "model": {
+    "sensor": "merlin",
+    "num_qubits": null,
+    "num_modes": 4,
+    "input_state": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "sensing_modes": [
+      0,
+      2
+    ],
+    "computation_space": "fock",
+    "entangling_gates": false,
+    "entangling_preparation": false,
+    "entangler_trainable": false,
+    "num_layers": 2,
+    "num_shots": 1
+  },
+  "training": {
+    "num_models": 1,
+    "num_rounds": 1,
+    "epochs_per_round": 1
+  },
+  "selection": {
+    "top_k": 1
+  }
+}

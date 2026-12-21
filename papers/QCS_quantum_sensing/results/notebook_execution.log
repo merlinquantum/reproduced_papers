@@ -1,0 +1,5 @@
+$ cd papers/QCS_quantum_sensing && ../../.venv/bin/python utils/execute_notebook.py
+started 2026-12-08T21:35:19Z
+{"status": "COMPLETED", "exit_status": 0, "elapsed_seconds": 198.9, "execution_counts_sequential": true, "error_outputs": []}
+exit_status=0
+finished 2026-12-08T21:38:38Z

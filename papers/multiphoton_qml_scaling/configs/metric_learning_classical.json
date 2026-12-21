@@ -1,0 +1,7 @@
+{
+  "description": "Fair-baseline (C5): classical metric learner 12 -> tanh(h) -> d -> sqrt(softmax), d = C(6, n) matched to the photonic embedding (--n-photons), same loss, threshold, minibatches and Adam schedule as metric_learning_original. hidden_width sets the parameter count (Phase 05 tunes the match).",
+  "experiment": "metric_learning",
+  "dataset": {"name": "vowel_formants", "split": "authors", "scaling": "global_minmax"},
+  "model": {"kind": "classical", "n_photons": 2, "embedding_dimension": "match_quantum", "hidden_width": 2},
+  "training": {"optimizer": "adam", "epochs": 300, "threshold": 0.9, "lr": 0.1, "plateau_factor": 0.1, "plateau_patience": 20, "min_lr": 0.0005}
+}

@@ -1,0 +1,468 @@
+{
+  "aggregation": "mean and sample std over seeds 0-4; paired differences per seed",
+  "checkpoint": "mean of rounds 191-200 (global model after each round)",
+  "comparable": true,
+  "coverage_complete": true,
+  "direction": "maximize",
+  "expected_runs": 60,
+  "metric": "last10_mean_test_accuracy",
+  "missing_runs": [],
+  "problems": [],
+  "rows": [
+    {
+      "candidate": {
+        "config": "configs/e2_slimqfl_original.json",
+        "federated.num_devices": 2
+      },
+      "expected_runs": 5,
+      "label": "e2_slimqfl_original federated.num_devices=2",
+      "last10_test_mean": 0.47136396439740197,
+      "last10_test_std": 0.06433867254729322,
+      "metric_mean": 0.47136396439740197,
+      "metric_std": 0.06433867254729322,
+      "metric_values": [
+        0.57368294443108,
+        0.42410392109694495,
+        0.4960307914361318,
+        0.4373586721193168,
+        0.4256434929035362
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.47264854462352657,
+      "test_std": 0.06462856356298556,
+      "test_values": [
+        0.575896078903055,
+        0.42386336300216504,
+        0.4960307914361318,
+        0.4404618715419774,
+        0.42699061823430356
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e2_slimqfl_original.json",
+        "federated.num_devices": 5
+      },
+      "expected_runs": 5,
+      "label": "e2_slimqfl_original federated.num_devices=5",
+      "last10_test_mean": 0.5581044022131344,
+      "last10_test_std": 0.04589175958569514,
+      "metric_mean": 0.5581044022131344,
+      "metric_std": 0.04589175958569514,
+      "metric_values": [
+        0.6302140967043541,
+        0.5094298773153716,
+        0.5713495309117153,
+        0.5378878999278325,
+        0.5416406062063989
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.561077700264614,
+      "test_std": 0.04343942365024481,
+      "test_values": [
+        0.6297810921337503,
+        0.5181621361558817,
+        0.5746932884291557,
+        0.5378878999278326,
+        0.5448640846764493
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e2_slimqfl_original.json",
+        "federated.num_devices": 10
+      },
+      "expected_runs": 5,
+      "label": "e2_slimqfl_original federated.num_devices=10",
+      "last10_test_mean": 0.5817175847967284,
+      "last10_test_std": 0.03311947727550457,
+      "metric_mean": 0.5817175847967284,
+      "metric_std": 0.03311947727550457,
+      "metric_values": [
+        0.6177531873947558,
+        0.5456338705797451,
+        0.6145778205436614,
+        0.5561222035121481,
+        0.5745008419533317
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.5807553524176089,
+      "test_std": 0.032670499422939536,
+      "test_values": [
+        0.6163098388260765,
+        0.5487130141929276,
+        0.6117392350252586,
+        0.5489535722877075,
+        0.5780611017560741
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e2_slimqfl_original.json",
+        "federated.num_devices": 20
+      },
+      "expected_runs": 5,
+      "label": "e2_slimqfl_original federated.num_devices=20",
+      "last10_test_mean": 0.5957036324272311,
+      "last10_test_std": 0.026521012280866178,
+      "metric_mean": 0.5957036324272311,
+      "metric_std": 0.026521012280866178,
+      "metric_values": [
+        0.6316333894635555,
+        0.5844358912677412,
+        0.6134953091171518,
+        0.5839066634592254,
+        0.5650469088284821
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.5987490979071446,
+      "test_std": 0.03095170432692157,
+      "test_values": [
+        0.6321866730815492,
+        0.5766177531873947,
+        0.6317055568919894,
+        0.5855184026942507,
+        0.5677171036805388
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e3_slimqfl_original.json",
+        "training.local_iterations": 2
+      },
+      "expected_runs": 5,
+      "label": "e3_slimqfl_original training.local_iterations=2",
+      "last10_test_mean": 0.4664758239114747,
+      "last10_test_std": 0.05950773651277126,
+      "metric_mean": 0.4664758239114747,
+      "metric_std": 0.05950773651277126,
+      "metric_values": [
+        0.5657685831128217,
+        0.43346163098388263,
+        0.47493384652393555,
+        0.4158527784459947,
+        0.4423622804907385
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.46947317777243197,
+      "test_std": 0.05889710145055451,
+      "test_values": [
+        0.567235987490979,
+        0.43685350012027907,
+        0.47750781813808035,
+        0.4168871782535482,
+        0.4488814048592735
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e3_slimqfl_original.json",
+        "training.local_iterations": 5
+      },
+      "expected_runs": 5,
+      "label": "e3_slimqfl_original training.local_iterations=5",
+      "last10_test_mean": 0.5528794803945152,
+      "last10_test_std": 0.055194956362818175,
+      "metric_mean": 0.5528794803945152,
+      "metric_std": 0.055194956362818175,
+      "metric_values": [
+        0.6288669713735866,
+        0.5046908828482077,
+        0.5912917969689679,
+        0.5052441664662017,
+        0.5343035843156121
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.5528987250420977,
+      "test_std": 0.05394367103563104,
+      "test_values": [
+        0.6268943949963917,
+        0.5061342314168872,
+        0.5905701226846284,
+        0.5054125571325475,
+        0.5354823189800337
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e3_slimqfl_original.json",
+        "training.local_iterations": 10
+      },
+      "expected_runs": 5,
+      "label": "e3_slimqfl_original training.local_iterations=10",
+      "last10_test_mean": 0.5817175847967284,
+      "last10_test_std": 0.03311947727550457,
+      "metric_mean": 0.5817175847967284,
+      "metric_std": 0.03311947727550457,
+      "metric_values": [
+        0.6177531873947558,
+        0.5456338705797451,
+        0.6145778205436614,
+        0.5561222035121481,
+        0.5745008419533317
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.5807553524176089,
+      "test_std": 0.032670499422939536,
+      "test_values": [
+        0.6163098388260765,
+        0.5487130141929276,
+        0.6117392350252586,
+        0.5489535722877075,
+        0.5780611017560741
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e3_slimqfl_original.json",
+        "training.local_iterations": 20
+      },
+      "expected_runs": 5,
+      "label": "e3_slimqfl_original training.local_iterations=20",
+      "last10_test_mean": 0.6014433485686792,
+      "last10_test_std": 0.013867010965774463,
+      "metric_mean": 0.6014433485686792,
+      "metric_std": 0.013867010965774463,
+      "metric_values": [
+        0.6044262689439499,
+        0.5907625691604523,
+        0.6212412797690641,
+        0.5858792398364204,
+        0.6049073851335096
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.5995188838104403,
+      "test_std": 0.014336334090607035,
+      "test_values": [
+        0.6013952369497234,
+        0.5949001683906664,
+        0.6163098388260765,
+        0.5780611017560741,
+        0.6069280731296608
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e4_slimqfl_original.json",
+        "training.batch_size": 4
+      },
+      "expected_runs": 5,
+      "label": "e4_slimqfl_original training.batch_size=4",
+      "last10_test_mean": 0.6062737551118595,
+      "last10_test_std": 0.01563431826531176,
+      "metric_mean": 0.6062737551118595,
+      "metric_std": 0.01563431826531176,
+      "metric_values": [
+        0.5939138802020689,
+        0.5861679095501564,
+        0.6185710849170075,
+        0.6106086119797931,
+        0.6221072889102718
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.6050517199903777,
+      "test_std": 0.013784839439439022,
+      "test_values": [
+        0.5949001683906664,
+        0.6050036083714218,
+        0.615347606446957,
+        0.5884050998316094,
+        0.621602116911234
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e4_slimqfl_original.json",
+        "training.batch_size": 8
+      },
+      "expected_runs": 5,
+      "label": "e4_slimqfl_original training.batch_size=8",
+      "last10_test_mean": 0.6040173201828243,
+      "last10_test_std": 0.01376812142317462,
+      "metric_mean": 0.6040173201828243,
+      "metric_std": 0.01376812142317462,
+      "metric_values": [
+        0.5942987731537167,
+        0.5943468847726727,
+        0.6252826557613664,
+        0.5954534520086601,
+        0.6107048352177051
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.5991339908587924,
+      "test_std": 0.02330100393495008,
+      "test_values": [
+        0.5939379360115468,
+        0.6064469569401011,
+        0.6225643492903536,
+        0.5617031513110416,
+        0.611017560740919
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e4_slimqfl_original.json",
+        "training.batch_size": 16
+      },
+      "expected_runs": 5,
+      "label": "e4_slimqfl_original training.batch_size=16",
+      "last10_test_mean": 0.6014433485686792,
+      "last10_test_std": 0.013863578179564798,
+      "metric_mean": 0.6014433485686792,
+      "metric_std": 0.013863578179564798,
+      "metric_values": [
+        0.6044743805629059,
+        0.5907144575414963,
+        0.6212172239595862,
+        0.5859032956458984,
+        0.6049073851335096
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.5994707721914843,
+      "test_std": 0.014356099173791955,
+      "test_values": [
+        0.6013952369497234,
+        0.5946596102958864,
+        0.6163098388260765,
+        0.5780611017560741,
+        0.6069280731296608
+      ]
+    },
+    {
+      "candidate": {
+        "config": "configs/e4_slimqfl_original.json",
+        "training.batch_size": 32
+      },
+      "expected_runs": 5,
+      "label": "e4_slimqfl_original training.batch_size=32",
+      "last10_test_mean": 0.5817175847967284,
+      "last10_test_std": 0.03311947727550457,
+      "metric_mean": 0.5817175847967284,
+      "metric_std": 0.03311947727550457,
+      "metric_values": [
+        0.6177531873947558,
+        0.5456338705797451,
+        0.6145778205436614,
+        0.5561222035121481,
+        0.5745008419533317
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "COMPLETE",
+      "successful_runs": 5,
+      "test_mean": 0.5807553524176089,
+      "test_std": 0.032670499422939536,
+      "test_values": [
+        0.6163098388260765,
+        0.5487130141929276,
+        0.6117392350252586,
+        0.5489535722877075,
+        0.5780611017560741
+      ]
+    }
+  ],
+  "selection": {
+    "kind": "none",
+    "note": "report-only sweep; no selection rule",
+    "selected_candidate": null,
+    "selected_label": null
+  },
+  "split": "test (full test set of the selected classes)",
+  "successful_runs": 60,
+  "sweep_id": "fig7_scaling",
+  "tie_tolerance": 0.0,
+  "verdict": "COMPLETE SWEEP"
+}

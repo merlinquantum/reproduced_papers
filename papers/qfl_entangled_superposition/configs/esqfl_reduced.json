@@ -1,0 +1,6 @@
+{
+  "description": "Reduced smoke run (3 rounds, 2 local iterations, 4 devices). Not a paper-accurate result.",
+  "dataset": {"num_devices": 4, "validation_size": 200},
+  "training": {"rounds": 3, "local_iterations": 2},
+  "federated": {"power_allocation": [0.8909, 0.0989, 0.0102]}
+}

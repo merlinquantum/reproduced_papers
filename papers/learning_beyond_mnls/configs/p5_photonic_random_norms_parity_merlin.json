@@ -1,0 +1,46 @@
+{
+  "description": "Phase 4 PHOTONIC ADAPTATION (MerLin), analogue of E5/E7, PARITY readout (Amendment 2026-12-08T19:36Z): Haar interferometers on U(m) with phase-shifter encoding and PNR readout of O = (-1)^{n_0} from the Fock outcome probabilities (arm photonic), against Haar unitaries on U(N) on the same Fock space with the same O (arm unitary_2design).",
+  "experiment": {
+    "name": "p5_photonic_random_norms"
+  },
+  "params": {
+    "p5_photonic_random_norms": {
+      "readout": "parity_n0",
+      "encodings": [
+        "photon_number",
+        "exponential"
+      ],
+      "configs": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "arms": [
+        "photonic",
+        "unitary_2design"
+      ],
+      "n_samples": 200
+    }
+  }
+}

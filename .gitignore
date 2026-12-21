@@ -19,10 +19,46 @@ data/*
 !data/Bandwidth_tunning/**
 !data/generative_quantum_embeddings/
 !data/generative_quantum_embeddings/**
+!data/QNN_STOCK/
+!data/QNN_STOCK/**
+# Only the small Ionosphere table (CC BY 4.0) that the default run and tests use.
+!data/hybrid_boson_sampling_neural_network/
+data/hybrid_boson_sampling_neural_network/*
+!data/hybrid_boson_sampling_neural_network/ionosphere/
+data/hybrid_boson_sampling_neural_network/ionosphere/*
+!data/hybrid_boson_sampling_neural_network/ionosphere/data.csv
 !data/bve_qnn/
 data/bve_qnn/*
 !data/bve_qnn/.gitkeep
 !data/bve_qnn/sem_supervised_subset.npz
+# power_of_data_qml: keep only the journal Source Data CSVs (paper reference values, CC BY 4.0)
+!data/power_of_data_qml/
+data/power_of_data_qml/*
+!data/power_of_data_qml/sources/
+data/power_of_data_qml/sources/*
+!data/power_of_data_qml/sources/natcommun_esm/
+data/power_of_data_qml/sources/natcommun_esm/*
+!data/power_of_data_qml/sources/natcommun_esm/source_data_csv/
+!data/power_of_data_qml/sources/natcommun_esm/source_data_csv/**
+# distributed_secure_kernels: Parkinson's only (CC BY 4.0); Framingham is not redistributed
+!data/distributed_secure_kernels/
+data/distributed_secure_kernels/*
+!data/distributed_secure_kernels/README.md
+!data/distributed_secure_kernels/parkinsons/
+!data/distributed_secure_kernels/parkinsons/**
+# adaptive_boson_sampling: the kernels digitised from the paper's Figs. 3e and 4 only
+!data/adaptive_boson_sampling/
+data/adaptive_boson_sampling/*
+!data/adaptive_boson_sampling/digitized/
+data/adaptive_boson_sampling/digitized/*
+!data/adaptive_boson_sampling/digitized/figure_kernels.npz
+# cayley_unitary_adapters_llm: keep only the download manifests and script (no data, no model weights)
+!data/cayley_unitary_adapters_llm/
+data/cayley_unitary_adapters_llm/*
+!data/cayley_unitary_adapters_llm/sources/
+data/cayley_unitary_adapters_llm/sources/*
+!data/cayley_unitary_adapters_llm/sources/*.tsv
+!data/cayley_unitary_adapters_llm/sources/download_manifest.sh
 models/
 !models/.gitkeep
 !papers/**/models/
@@ -59,3 +95,6 @@ LOG.md
 FEEDBACK.md
 CONFLUENCE.md
 VISITED_URLS.md
+ACTION_REQUIRED_SEND_TO_MERLIN_TEAM.md
+# Local Python virtual environments
+.venv/

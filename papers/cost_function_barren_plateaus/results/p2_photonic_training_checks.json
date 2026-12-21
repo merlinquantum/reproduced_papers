@@ -1,0 +1,71 @@
+{
+  "trained_threshold": 0.01,
+  "pooled_min_photons": 6,
+  "pooled_trained": {
+    "global": {
+      "trained": 6,
+      "runs": 15
+    },
+    "local": {
+      "trained": 4,
+      "runs": 15
+    }
+  },
+  "fisher_table_rows_global_local_cols_trained_not": [
+    [
+      6,
+      9
+    ],
+    [
+      4,
+      11
+    ]
+  ],
+  "fisher_p_two_sided": 0.6998500749625187,
+  "fisher_p_global_lower": 0.8774612693653173,
+  "global_trained_fraction_lower": false,
+  "median_shots_to_cost_0.1_fits": {
+    "global": {
+      "n_photons_used": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "runs_used": [
+        5,
+        5,
+        5,
+        4,
+        2
+      ],
+      "log10_slope_per_photon": 0.8719291373039227,
+      "r_squared": 0.957868939932118
+    },
+    "local": {
+      "n_photons_used": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "runs_used": [
+        3,
+        2,
+        2,
+        3,
+        1
+      ],
+      "log10_slope_per_photon": 0.26186777930510746,
+      "r_squared": 0.8998223860112062
+    }
+  },
+  "global_shots_grow_faster": true,
+  "contrast_preserved_by_plan_rule": true,
+  "sweep_dir": "papers/cost_function_barren_plateaus/outdir/sweeps/p2_photonic_training_merlin_20261209-131614",
+  "runs_completed": 60,
+  "runs_expected": 60,
+  "not_completed": []
+}

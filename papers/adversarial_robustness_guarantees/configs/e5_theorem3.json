@@ -1,0 +1,30 @@
+{
+  "description": "E5 / Thm. 3: minimal Hilbert-Schmidt distance from product unitaries to W_univ vs the LOE bounds, n=4, random HEA circuits.",
+  "n_qubits": 4,
+  "data": {
+    "kind": "generated",
+    "description": "random hardware-efficient circuits"
+  },
+  "experiment": {
+    "name": "E5_theorem3_check",
+    "circuit_family": "hea",
+    "depths": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_circuits": 5,
+    "restarts": 8,
+    "steps": 400,
+    "learning_rate": 0.05,
+    "log_every": 100
+  },
+  "selection": {
+    "name": "product_unitary_fidelity_with_W_univ",
+    "direction": "maximize",
+    "split": "none",
+    "checkpoint": "best restart after the configured steps"
+  }
+}

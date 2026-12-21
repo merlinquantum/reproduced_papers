@@ -1,0 +1,86 @@
+{
+  "sweep_id": "merlin_e3",
+  "purpose": "Phase 4 MerLin ADAPTATION, E3 (Fig. 7): Proposed and Quantum FL dual-rail sQNN at 20 dB, literal threshold, plus Standalone, alpha {0.1, 0.5, 1, 10}. Unbunched. Settings frozen by merlin_tune_cpu. Local CPU.",
+  "metric": "final_test_accuracy",
+  "direction": "maximize",
+  "split": "test (MNIST test split, classes 0-3, 4157 images)",
+  "checkpoint": "final round (100)",
+  "aggregation": "mean and sample std over seeds 0-4 (paired across methods and with the gate sQNN)",
+  "tie_tolerance": 0.0,
+  "selection": {
+    "kind": "none"
+  },
+  "groups": [
+    {
+      "config": "configs/e3_proposed_merlin.json",
+      "overrides": {
+        "training.lr": 0.01,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "literal"
+      },
+      "grid": {
+        "dataset.dirichlet_alpha": [
+          0.1,
+          0.5,
+          1.0,
+          10.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e3_quantum_fl_merlin.json",
+      "overrides": {
+        "training.lr": 0.01,
+        "training.local_epochs": 5,
+        "model.beta": 5.0,
+        "channel.threshold_mode": "literal"
+      },
+      "grid": {
+        "dataset.dirichlet_alpha": [
+          0.1,
+          0.5,
+          1.0,
+          10.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "config": "configs/e3_standalone_merlin.json",
+      "overrides": {
+        "training.lr": 0.01,
+        "training.local_epochs": 5,
+        "model.beta": 5.0
+      },
+      "grid": {
+        "dataset.dirichlet_alpha": [
+          0.1,
+          0.5,
+          1.0,
+          10.0
+        ]
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

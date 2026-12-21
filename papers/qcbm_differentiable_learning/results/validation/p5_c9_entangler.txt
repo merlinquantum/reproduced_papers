@@ -1,0 +1,2 @@
+cmd: validate_logging.py <each COMPLETED run dir of p5_c9_entangler> --sweep-dir outdir/sweeps/p5_c9_entangler --require-evaluation --require-training
+Logging validation passed: 30 run(s), 1 sweep(s).

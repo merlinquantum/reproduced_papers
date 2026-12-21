@@ -1,0 +1,101 @@
+{
+  "name": "e4_pkqrc_scaling_merlin",
+  "experiment": "pkqrc_scaling",
+  "scope_label": "substitute-data (GoiEner), simulator; paper values are on the E.ON data",
+  "decision_rule": "paired over customer x realization units, stochastic models seed-averaged per unit; difference counts if |mean diff| > 2 SE; improvement 1 - a/b with paired bootstrap 95% CI (10000 resamples, seed 0)",
+  "sources": [
+    {
+      "run_dir": "outdir/run_20261209-145739",
+      "suffix": "",
+      "run_id": "run_20261209-145739",
+      "code": {
+        "commit": "2db9efccbd422cc1732348d30191560ef9b11abd",
+        "dirty": true
+      },
+      "dataset_fingerprint": "337ef9dac98989e1f418a616c277d39e9ddc884b414b58a874a00f76107ff195",
+      "seed": 42,
+      "device": "cuda:0",
+      "wall_clock_seconds": 30.98959178593941
+    }
+  ],
+  "paper_values": {
+    "MerLin adaptation (no paper value); compare with the qubit reservoir E4 trend": null
+  },
+  "by_n_qubits": {
+    "4m2p": {
+      "chain": {
+        "mean_relative_error": 0.16126862247112883,
+        "se": 0.017073869535033506,
+        "n_windows": 5
+      },
+      "none": {
+        "mean_relative_error": 0.16215379502093552,
+        "se": 0.015711950328846768,
+        "n_windows": 5
+      },
+      "chain vs none": {
+        "n_units": 5,
+        "mean_a": 0.16126862247112883,
+        "mean_b": 0.16215379502093552,
+        "mean_diff": -0.0008851725498066787,
+        "se_diff": 0.002811899037937841,
+        "verdict_2se": "tie",
+        "improvement": 0.0054588457192285,
+        "improvement_ci95": [
+          -0.023124484638996412,
+          0.03968355403630275
+        ]
+      }
+    },
+    "6m3p": {
+      "chain": {
+        "mean_relative_error": 0.18577409652583846,
+        "se": 0.018449239671053733,
+        "n_windows": 5
+      },
+      "none": {
+        "mean_relative_error": 0.16641146148210967,
+        "se": 0.01935163119248844,
+        "n_windows": 5
+      },
+      "chain vs none": {
+        "n_units": 5,
+        "mean_a": 0.18577409652583846,
+        "mean_b": 0.16641146148210967,
+        "mean_diff": 0.019362635043728798,
+        "se_diff": 0.004149795290630038,
+        "verdict_2se": "b better",
+        "improvement": -0.11635397508849121,
+        "improvement_ci95": [
+          -0.1722209426114958,
+          -0.060196497759385625
+        ]
+      }
+    },
+    "8m4p": {
+      "chain": {
+        "mean_relative_error": 0.15420581790212778,
+        "se": 0.022274947137882393,
+        "n_windows": 5
+      },
+      "none": {
+        "mean_relative_error": 0.15512199851301997,
+        "se": 0.022248011221496562,
+        "n_windows": 5
+      },
+      "chain vs none": {
+        "n_units": 5,
+        "mean_a": 0.15420581790212778,
+        "mean_b": 0.15512199851301997,
+        "mean_diff": -0.0009161806108921977,
+        "se_diff": 0.0010595346143574224,
+        "verdict_2se": "tie",
+        "improvement": 0.00590619396136316,
+        "improvement_ci95": [
+          -0.0060699023962142995,
+          0.017755241625780793
+        ]
+      }
+    }
+  }
+}

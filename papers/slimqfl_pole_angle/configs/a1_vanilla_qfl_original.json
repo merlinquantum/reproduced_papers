@@ -1,0 +1,12 @@
+{
+  "description": "A1 ideal channel (every message received), mini-MNIST. Vanilla QFL (paper): same circuit, pole fixed at 0 (Z readout), L angle passes, whole model at u_whole.",
+  "federated": {
+    "method": "vanilla_qfl"
+  },
+  "model": {
+    "kind": "qsnn"
+  },
+  "channel": {
+    "kind": "ideal"
+  }
+}

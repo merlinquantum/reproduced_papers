@@ -1,0 +1,6 @@
+{
+  "description": "Unified benchmark (Table 3): classical MolGAN under the extended nine-metric reward (eq. 4), QM9 SMILES 5k, 200 epochs.",
+  "framework": "molgan",
+  "epochs": 200,
+  "reward_metric": "logp,sas,qed,np,dc,novelty,unique,diversity,validity"
+}

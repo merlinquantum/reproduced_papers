@@ -1,0 +1,32 @@
+{
+  "description": "E1 analytic QS curve: exact Bayes error of x_QS = cos^2(theta - 3 pi/8) for N = 2^0..2^12.",
+  "experiment": {
+    "type": "ramsey_bayes_curve"
+  },
+  "task": {
+    "name": "interval_1d",
+    "num_regions": 6,
+    "num_samples_per_class": 6000,
+    "start_spacing": 0.05,
+    "permutation_index": 0,
+    "equal_spacing": false
+  },
+  "bayes": {
+    "grid_points": 4001,
+    "sensing_periods": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096
+    ]
+  }
+}

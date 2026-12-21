@@ -1,0 +1,24 @@
+{
+  "sweep_name": "e1_fair_gmm",
+  "description": "Phase 5 (Phase 5 Comparison Plan 2026-11-12): arm A3, 80-component Gaussian-mixture prior (240 params), V-code loss, lambda 1e3, settings identical to S1. Seeds 0-2, paired by seed with S1 and A1P. Comparison sweep: no candidate is selected.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "candidates": [
+    {
+      "label": "A3_gmm",
+      "config": "configs/e1_ks_gmm_classical.json",
+      "args": [
+        "--device",
+        "mps"
+      ]
+    }
+  ],
+  "selection": {
+    "metric": null,
+    "direction": "minimize",
+    "tie_tolerance_relative": 0.0
+  }
+}
