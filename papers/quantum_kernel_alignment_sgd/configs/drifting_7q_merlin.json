@@ -1,0 +1,66 @@
+{
+  "description": "MerLin adaptation of Experiment 2 (Fig. 4), simulated, not the paper's method: photonic covariant kernel (14 photons in 14 modes, as 7 two-photon mode pairs), drift, window 100, C = 1000, seeds 0-9. Variants: 1024 joint shots per kernel entry, and exact probabilities. Same settings as drifting_7q_simulated.json; its depolarizing variants have no photonic counterpart.",
+  "experiment": {
+    "name": "drifting_7q_merlin",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": []
+  },
+  "dataset": {
+    "file": "dataset_graph7.csv",
+    "num_qubits": 7,
+    "drop_first_row": true,
+    "test_size": 0,
+    "train_size": null,
+    "drift": {
+      "initial_structure": 0.0,
+      "period": 1000
+    }
+  },
+  "feature_map": {
+    "_comment_kind": "MerLin adaptation: two photons in each mode pair, no entangler.",
+    "kind": "covariant_photonic_merlin",
+    "entangler_gate": null,
+    "entangler_map": []
+  },
+  "kernel": {
+    "shots": 1024,
+    "fidelity_decay": 1.0
+  },
+  "pegasos": {
+    "regularization_c": 1000.0,
+    "num_steps": 1700,
+    "window": 100,
+    "evaluate_every": null
+  },
+  "metrics": {
+    "rolling_window": 150
+  },
+  "logging": {
+    "log_every_steps": 100
+  },
+  "variants": [
+    {
+      "name": "shots_1024",
+      "overrides": {}
+    },
+    {
+      "name": "exact",
+      "overrides": {
+        "kernel": {
+          "shots": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "description": "EXTENSION, not in the paper: error of estimators of dK/dtheta of single photonic kernel entries at equal total shots. Estimators: photonic parameter-shift rule (general, 4 shifts per pair; reduced, 2 shifts per pair) and central finite differences of half-width 0.1 (the paper's SPSA step) and 0.01. Per seed: 200 entries between distinct training rows, theta - structure of both samples uniform in [-0.6, 0.6], 200 shot samples each. No training. Variants: 7 and 10 mode pairs, all rows of each dataset.",
+  "experiment": {
+    "name": "shift_rule_gradient_error_merlin",
+    "method": "shift_rule_gradient_error",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": []
+  },
+  "dataset": {
+    "drop_first_row": true,
+    "test_size": 0,
+    "train_size": null
+  },
+  "feature_map": {
+    "_comment_kind": "MerLin adaptation: two photons in each mode pair, no entangler.",
+    "kind": "covariant_photonic_merlin",
+    "entangler_gate": null,
+    "entangler_map": []
+  },
+  "gradient_error": {
+    "num_entries": 200,
+    "repetitions": 200,
+    "total_shots": [
+      128,
+      512,
+      2048,
+      8192,
+      32768
+    ],
+    "finite_difference_half_widths": [
+      0.1,
+      0.01
+    ],
+    "max_misalignment": 0.6
+  },
+  "variants": [
+    {
+      "name": "pairs_7",
+      "overrides": {
+        "dataset": {
+          "file": "dataset_graph7.csv",
+          "num_qubits": 7
+        }
+      }
+    },
+    {
+      "name": "pairs_10",
+      "overrides": {
+        "dataset": {
+          "file": "dataset_graph10.csv",
+          "num_qubits": 10
+        }
+      }
+    }
+  ]
+}

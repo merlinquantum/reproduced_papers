@@ -1,0 +1,138 @@
+{
+  "description": "Experiment 1 (Fig. 3): Pegasos QKA on the stationary 10-qubit covariant dataset, statevector simulation, one seed. Hyperparameters not in the paper come from the authors' code (Zenodo 10.5281/zenodo.7804477). Named configs overlay this file.",
+  "seed": 42,
+  "dtype": "float64",
+  "outdir": "outdir",
+  "device": "cpu",
+  "experiment": {
+    "name": "stationary_10q",
+    "method": "pegasos_qka",
+    "_comment_seeds": "List of seeds, or null to use the top-level seed (--seed).",
+    "seeds": null,
+    "evaluation_splits": [
+      "test"
+    ]
+  },
+  "dataset": {
+    "file": "dataset_graph10.csv",
+    "num_qubits": 10,
+    "_comment_drop_first_row": "The authors' pandas loader consumes the first CSV row as a header.",
+    "drop_first_row": true,
+    "test_size": 25,
+    "_comment_train_size": "The authors train on the first 25 rows; null uses every non-test row.",
+    "train_size": 25,
+    "_comment_drift": "structure = initial_structure + sin(2 pi t / period); null period is stationary. The kernel is aligned when theta = structure.",
+    "drift": {
+      "initial_structure": 1.5707963267948966,
+      "period": null
+    },
+    "_comment_evaluation_structure": "Structure value given to test rows: pi/2 (consistent with training). The authors' code uses 1.0.",
+    "evaluation_structure": 1.5707963267948966
+  },
+  "feature_map": {
+    "_comment_kind": "covariant_qubit is the paper's feature map; covariant_photonic_merlin is the MerLin adaptation (lib/photonic_kernel_merlin.py).",
+    "kind": "covariant_qubit",
+    "entangler_gate": "cz",
+    "entangler_map": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ]
+    ]
+  },
+  "kernel": {
+    "shots": null,
+    "fidelity_decay": 1.0
+  },
+  "pegasos": {
+    "regularization_c": 500.0,
+    "num_steps": 120,
+    "window": null,
+    "initial_theta": 0.0,
+    "train_theta": true,
+    "spsa_learning_rate": 0.1,
+    "spsa_perturbation": 0.1,
+    "warm_start_size": 10,
+    "kernel_offset": 1.0,
+    "evaluate_every": 1
+  },
+  "_comment_theta_gradient": "Estimator of the derivative with respect to theta in pegasos_qka. 'spsa' is the paper's method. 'photonic_shift_general' (4 shifts per mode pair) and 'photonic_shift_reduced' (2 shifts per mode pair) are an added extension for the photonic kernel (lib/photonic_shift_rule.py, arXiv:2410.02726); shots_per_circuit is the shot count of each shifted circuit (null for exact probabilities) and must be null with 'spsa', whose shots are kernel.shots.",
+  "theta_gradient": {
+    "estimator": "spsa",
+    "shots_per_circuit": null
+  },
+  "_comment_gradient_error": "Settings of experiment.method 'shift_rule_gradient_error' (extension); null for every other method.",
+  "gradient_error": null,
+  "dual_alignment": {
+    "regularization_c": 500.0,
+    "num_iterations": 100,
+    "initial_theta": 0.0,
+    "spsa_learning_rate": 0.1,
+    "spsa_perturbation": 0.1,
+    "evaluate_every": 1
+  },
+  "rbf_svm": {
+    "c_grid": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "gamma_grid": [
+      "scale",
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "cv_folds": 5
+  },
+  "metrics": {
+    "rolling_window": 50
+  },
+  "variants": [
+    {
+      "name": "reported",
+      "overrides": {}
+    }
+  ],
+  "selection": null,
+  "logging": {
+    "level": "info",
+    "log_every_steps": 10
+  }
+}

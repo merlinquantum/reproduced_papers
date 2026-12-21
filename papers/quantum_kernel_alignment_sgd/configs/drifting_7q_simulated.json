@@ -1,0 +1,105 @@
+{
+  "description": "Experiment 2 (Fig. 4) as a simulated substitute for the ibm_nairobi run: 7 qubits, theta_opt(t) = sin(2 pi t / 1000), window 100, C = 1000, seeds 0-9. Variants: 1024 shots (as on the device), exact statevector, and 1024 shots with a global depolarizing decay of the fidelity (0.7 and 0.5 are assumed values, not device calibrations).",
+  "experiment": {
+    "name": "drifting_7q_simulated",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": []
+  },
+  "dataset": {
+    "file": "dataset_graph7.csv",
+    "num_qubits": 7,
+    "drop_first_row": true,
+    "test_size": 0,
+    "train_size": null,
+    "drift": {
+      "initial_structure": 0.0,
+      "period": 1000
+    }
+  },
+  "feature_map": {
+    "entangler_gate": "cz",
+    "entangler_map": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        6
+      ]
+    ]
+  },
+  "kernel": {
+    "shots": 1024,
+    "fidelity_decay": 1.0
+  },
+  "pegasos": {
+    "regularization_c": 1000.0,
+    "num_steps": 1700,
+    "window": 100,
+    "evaluate_every": null
+  },
+  "metrics": {
+    "rolling_window": 150
+  },
+  "logging": {
+    "log_every_steps": 100
+  },
+  "variants": [
+    {
+      "name": "shots_1024",
+      "overrides": {}
+    },
+    {
+      "name": "exact",
+      "overrides": {
+        "kernel": {
+          "shots": null
+        }
+      }
+    },
+    {
+      "name": "shots_1024_decay_0.7",
+      "overrides": {
+        "kernel": {
+          "fidelity_decay": 0.7
+        }
+      }
+    },
+    {
+      "name": "shots_1024_decay_0.5",
+      "overrides": {
+        "kernel": {
+          "fidelity_decay": 0.5
+        }
+      }
+    }
+  ]
+}

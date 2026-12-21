@@ -1,0 +1,110 @@
+{
+  "description": "Experiment 4b (added in Phase 3): the Experiment 4 ablations with the last 27 rows of the 7-qubit file held out. Every 25 steps the held-out rows are classified under the drift value of that step, which separates generalization from memorizing the 100 training rows.",
+  "experiment": {
+    "name": "drifting_7q_heldout",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": [
+      "test"
+    ]
+  },
+  "dataset": {
+    "file": "dataset_graph7.csv",
+    "num_qubits": 7,
+    "drop_first_row": true,
+    "test_size": 27,
+    "train_size": null,
+    "drift": {
+      "initial_structure": 0.0,
+      "period": 1000
+    },
+    "_comment_evaluation_structure": "null: held-out rows get the drift value of the current step.",
+    "evaluation_structure": null
+  },
+  "feature_map": {
+    "entangler_gate": "cz",
+    "entangler_map": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        6
+      ]
+    ]
+  },
+  "kernel": {
+    "shots": 1024,
+    "fidelity_decay": 1.0
+  },
+  "pegasos": {
+    "regularization_c": 1000.0,
+    "num_steps": 1700,
+    "window": 100,
+    "evaluate_every": 25
+  },
+  "metrics": {
+    "rolling_window": 150
+  },
+  "logging": {
+    "log_every_steps": 100
+  },
+  "variants": [
+    {
+      "name": "window_100",
+      "overrides": {}
+    },
+    {
+      "name": "no_window",
+      "overrides": {
+        "pegasos": {
+          "window": null
+        }
+      }
+    },
+    {
+      "name": "frozen_theta_window_100",
+      "overrides": {
+        "pegasos": {
+          "train_theta": false
+        }
+      }
+    },
+    {
+      "name": "frozen_theta_no_window",
+      "overrides": {
+        "pegasos": {
+          "train_theta": false,
+          "window": null
+        }
+      }
+    }
+  ]
+}

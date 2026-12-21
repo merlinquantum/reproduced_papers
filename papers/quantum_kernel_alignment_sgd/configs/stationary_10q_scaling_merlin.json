@@ -1,0 +1,105 @@
+{
+  "description": "MerLin adaptation, not the paper's method. Phase 5 comparison: Pegasos QKA with the photonic covariant kernel at four training-set sizes, with the authors' settings (reported) and with the settings selected on validation rows at 25 rows (c500_lr0.2). Training rows: the first 25, 50 or 100 rows after the header row, or all 175 non-test rows. Nothing is tuned here.",
+  "experiment": {
+    "name": "stationary_10q_scaling_merlin",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "feature_map": {
+    "_comment_kind": "MerLin adaptation: two photons in each mode pair, no entangler.",
+    "kind": "covariant_photonic_merlin",
+    "entangler_gate": null,
+    "entangler_map": []
+  },
+  "variants": [
+    {
+      "name": "reported_rows_25",
+      "overrides": {}
+    },
+    {
+      "name": "reported_rows_50",
+      "overrides": {
+        "dataset": {
+          "train_size": 50
+        }
+      }
+    },
+    {
+      "name": "reported_rows_100",
+      "overrides": {
+        "dataset": {
+          "train_size": 100
+        }
+      }
+    },
+    {
+      "name": "reported_rows_175",
+      "overrides": {
+        "dataset": {
+          "drop_first_row": false,
+          "train_size": null
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.2_rows_25",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.2_rows_50",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        },
+        "dataset": {
+          "train_size": 50
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.2_rows_100",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        },
+        "dataset": {
+          "train_size": 100
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.2_rows_175",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        },
+        "dataset": {
+          "drop_first_row": false,
+          "train_size": null
+        }
+      }
+    }
+  ]
+}

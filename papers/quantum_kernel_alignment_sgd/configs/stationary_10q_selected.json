@@ -1,0 +1,52 @@
+{
+  "description": "Experiment 5c (added): confirmation on seeds 10-29, which took no part in the selection, of the variant selected by stationary_10q_selection.json (cold_start), next to the authors' settings (reported) and to the variant selected for the photonic kernel (c500_lr0.2).",
+  "experiment": {
+    "name": "stationary_10q_selected",
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ]
+  },
+  "variants": [
+    {
+      "name": "reported",
+      "overrides": {}
+    },
+    {
+      "name": "cold_start",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.2",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    }
+  ]
+}

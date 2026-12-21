@@ -1,0 +1,51 @@
+{
+  "description": "Phase 5 comparison (added): classical RBF SVM at four training-set sizes, 5-fold cross-validated grid search (30 candidates) on the training rows, seeds 0-9 (fold shuffling). Training rows: the first 25, 50 or 100 rows after the header row, or all 175 non-test rows.",
+  "experiment": {
+    "name": "stationary_10q_scaling_classical",
+    "method": "rbf_svm",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": []
+  },
+  "variants": [
+    {
+      "name": "rbf_svm_rows_25",
+      "overrides": {}
+    },
+    {
+      "name": "rbf_svm_rows_50",
+      "overrides": {
+        "dataset": {
+          "train_size": 50
+        }
+      }
+    },
+    {
+      "name": "rbf_svm_rows_100",
+      "overrides": {
+        "dataset": {
+          "train_size": 100
+        }
+      }
+    },
+    {
+      "name": "rbf_svm_rows_175",
+      "overrides": {
+        "dataset": {
+          "drop_first_row": false,
+          "train_size": null
+        }
+      }
+    }
+  ]
+}

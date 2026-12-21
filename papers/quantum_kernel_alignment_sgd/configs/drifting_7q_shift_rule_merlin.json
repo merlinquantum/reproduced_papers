@@ -1,0 +1,162 @@
+{
+  "description": "EXTENSION, not in the paper: photonic parameter-shift rule (arXiv:2410.02726) in place of SPSA for the theta step, on the MerLin adaptation of Experiment 2 (Fig. 4). Same data, drift, window, C and seeds 0-9 as drifting_7q_merlin.json. kernel.shots (1024, 64 or 16) is the shot count of every kernel value, including the two of an SPSA step. 'equal_budget' variants give one derivative estimate at most the 2 * kernel.shots of an SPSA step, spread over the 28 (general rule, 4 shifts x 7 pairs) or 14 (reduced rule) shifted circuits per kernel entry and rounded down: 73/146, 4/9 and 1/2 shots per circuit. 'full_shots' gives every shifted circuit 1024 shots (14 times the SPSA budget).",
+  "experiment": {
+    "name": "drifting_7q_shift_rule_merlin",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": []
+  },
+  "dataset": {
+    "file": "dataset_graph7.csv",
+    "num_qubits": 7,
+    "drop_first_row": true,
+    "test_size": 0,
+    "train_size": null,
+    "drift": {
+      "initial_structure": 0.0,
+      "period": 1000
+    }
+  },
+  "feature_map": {
+    "_comment_kind": "MerLin adaptation: two photons in each mode pair, no entangler.",
+    "kind": "covariant_photonic_merlin",
+    "entangler_gate": null,
+    "entangler_map": []
+  },
+  "kernel": {
+    "shots": 1024,
+    "fidelity_decay": 1.0
+  },
+  "pegasos": {
+    "regularization_c": 1000.0,
+    "num_steps": 1700,
+    "window": 100,
+    "evaluate_every": null
+  },
+  "metrics": {
+    "rolling_window": 150
+  },
+  "logging": {
+    "log_every_steps": 100
+  },
+  "variants": [
+    {
+      "name": "spsa_value_shots_1024",
+      "overrides": {
+        "kernel": {
+          "shots": 1024
+        }
+      }
+    },
+    {
+      "name": "shift_general_value_shots_1024_equal_budget",
+      "overrides": {
+        "kernel": {
+          "shots": 1024
+        },
+        "theta_gradient": {
+          "estimator": "photonic_shift_general",
+          "shots_per_circuit": 73
+        }
+      }
+    },
+    {
+      "name": "shift_reduced_value_shots_1024_equal_budget",
+      "overrides": {
+        "kernel": {
+          "shots": 1024
+        },
+        "theta_gradient": {
+          "estimator": "photonic_shift_reduced",
+          "shots_per_circuit": 146
+        }
+      }
+    },
+    {
+      "name": "spsa_value_shots_64",
+      "overrides": {
+        "kernel": {
+          "shots": 64
+        }
+      }
+    },
+    {
+      "name": "shift_general_value_shots_64_equal_budget",
+      "overrides": {
+        "kernel": {
+          "shots": 64
+        },
+        "theta_gradient": {
+          "estimator": "photonic_shift_general",
+          "shots_per_circuit": 4
+        }
+      }
+    },
+    {
+      "name": "shift_reduced_value_shots_64_equal_budget",
+      "overrides": {
+        "kernel": {
+          "shots": 64
+        },
+        "theta_gradient": {
+          "estimator": "photonic_shift_reduced",
+          "shots_per_circuit": 9
+        }
+      }
+    },
+    {
+      "name": "spsa_value_shots_16",
+      "overrides": {
+        "kernel": {
+          "shots": 16
+        }
+      }
+    },
+    {
+      "name": "shift_general_value_shots_16_equal_budget",
+      "overrides": {
+        "kernel": {
+          "shots": 16
+        },
+        "theta_gradient": {
+          "estimator": "photonic_shift_general",
+          "shots_per_circuit": 1
+        }
+      }
+    },
+    {
+      "name": "shift_reduced_value_shots_16_equal_budget",
+      "overrides": {
+        "kernel": {
+          "shots": 16
+        },
+        "theta_gradient": {
+          "estimator": "photonic_shift_reduced",
+          "shots_per_circuit": 2
+        }
+      }
+    },
+    {
+      "name": "shift_general_value_shots_1024_full_shots",
+      "overrides": {
+        "kernel": {
+          "shots": 1024
+        },
+        "theta_gradient": {
+          "estimator": "photonic_shift_general",
+          "shots_per_circuit": 1024
+        }
+      }
+    }
+  ]
+}

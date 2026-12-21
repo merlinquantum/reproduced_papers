@@ -1,0 +1,40 @@
+{
+  "description": "Experiment 1 (Fig. 3), seeds 0-9. 'reported' is the authors' configuration with the test structure value corrected to pi/2; 'authors_test_structure' reproduces their test-set value 1.0; 'frozen_theta' is the unaligned-kernel baseline (theta fixed at 0).",
+  "experiment": {
+    "name": "stationary_10q_original",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "variants": [
+    {
+      "name": "reported",
+      "overrides": {}
+    },
+    {
+      "name": "authors_test_structure",
+      "overrides": {
+        "dataset": {
+          "evaluation_structure": 1.0
+        }
+      }
+    },
+    {
+      "name": "frozen_theta",
+      "overrides": {
+        "pegasos": {
+          "train_theta": false
+        }
+      }
+    }
+  ]
+}

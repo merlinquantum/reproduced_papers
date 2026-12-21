@@ -1,0 +1,48 @@
+{
+  "description": "EXTENSION, not in the paper: photonic parameter-shift rule (arXiv:2410.02726) in place of SPSA for the theta step, on the MerLin adaptation of Experiment 1 (Fig. 3). Same data, seeds 0-9 and settings as stationary_10q_merlin.json ('reported' variant), exact probabilities. Variants differ only in the derivative estimator.",
+  "experiment": {
+    "name": "stationary_10q_shift_rule_merlin",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "feature_map": {
+    "_comment_kind": "MerLin adaptation: two photons in each mode pair, no entangler.",
+    "kind": "covariant_photonic_merlin",
+    "entangler_gate": null,
+    "entangler_map": []
+  },
+  "variants": [
+    {
+      "name": "spsa",
+      "overrides": {}
+    },
+    {
+      "name": "shift_general",
+      "overrides": {
+        "theta_gradient": {
+          "estimator": "photonic_shift_general",
+          "shots_per_circuit": null
+        }
+      }
+    },
+    {
+      "name": "shift_reduced",
+      "overrides": {
+        "theta_gradient": {
+          "estimator": "photonic_shift_reduced",
+          "shots_per_circuit": null
+        }
+      }
+    }
+  ]
+}

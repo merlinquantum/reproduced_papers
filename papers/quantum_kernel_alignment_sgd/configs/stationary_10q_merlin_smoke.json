@@ -1,0 +1,21 @@
+{
+  "description": "Smoke run of the MerLin adaptation: stationary_10q_merlin.json with one seed (--seed) and 20 steps. Not a result.",
+  "experiment": {
+    "name": "stationary_10q_merlin_smoke"
+  },
+  "feature_map": {
+    "_comment_kind": "MerLin adaptation: two photons in each mode pair, no entangler.",
+    "kind": "covariant_photonic_merlin",
+    "entangler_gate": null,
+    "entangler_map": []
+  },
+  "pegasos": {
+    "num_steps": 20
+  },
+  "variants": [
+    {
+      "name": "reported",
+      "overrides": {}
+    }
+  ]
+}

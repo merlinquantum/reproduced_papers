@@ -1,0 +1,180 @@
+{
+  "description": "Experiment 3 (added): nested dual kernel alignment (Glick et al.) on the Experiment 1 split, seeds 0-9. 15 candidates (C x SPSA learning rate, perturbation equal to the learning rate), 100 outer iterations each; the candidate is selected on the validation rows (the 149 rows the authors' split leaves unused), never on the test rows.",
+  "experiment": {
+    "name": "stationary_10q_dual_baseline",
+    "method": "dual_qka",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": [
+      "test",
+      "validation"
+    ]
+  },
+  "variants": [
+    {
+      "name": "c1_lr0.05",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c1_lr0.1",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c1_lr0.2",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c10_lr0.05",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 10.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c10_lr0.1",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 10.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c10_lr0.2",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 10.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.05",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.1",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.2",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.05",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.1",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.2",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.05",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.1",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.2",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    }
+  ],
+  "selection": {
+    "metric": "final_validation_accuracy",
+    "direction": "maximize",
+    "split": "validation"
+  }
+}

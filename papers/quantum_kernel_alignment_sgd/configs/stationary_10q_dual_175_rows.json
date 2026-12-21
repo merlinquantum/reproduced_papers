@@ -1,0 +1,38 @@
+{
+  "description": "Experiment 3 control (added): nested dual kernel alignment on all 175 non-test rows of the 10-qubit file, with the candidate selected by stationary_10q_dual_baseline.json (C = 1, SPSA learning rate 0.05). No validation rows remain, so nothing is tuned here. Compare with the train_175_rows variant of stationary_10q_sensitivity.json.",
+  "experiment": {
+    "name": "stationary_10q_dual_175_rows",
+    "method": "dual_qka",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": [
+      "test"
+    ]
+  },
+  "variants": [
+    {
+      "name": "c1_lr0.05_train_175_rows",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    }
+  ],
+  "dataset": {
+    "drop_first_row": false,
+    "train_size": null
+  }
+}

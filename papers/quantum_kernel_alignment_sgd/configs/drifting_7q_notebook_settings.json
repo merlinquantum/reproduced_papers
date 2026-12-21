@@ -1,0 +1,88 @@
+{
+  "description": "Experiment 2 control (added in Phase 3): the window and shot count left in the authors' launch notebook (window 150, 8192 shots) instead of the figure caption and pickle name (window 100, 1024 shots).",
+  "experiment": {
+    "name": "drifting_7q_notebook_settings",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": []
+  },
+  "dataset": {
+    "file": "dataset_graph7.csv",
+    "num_qubits": 7,
+    "drop_first_row": true,
+    "test_size": 0,
+    "train_size": null,
+    "drift": {
+      "initial_structure": 0.0,
+      "period": 1000
+    }
+  },
+  "feature_map": {
+    "entangler_gate": "cz",
+    "entangler_map": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        6
+      ]
+    ]
+  },
+  "kernel": {
+    "shots": 1024,
+    "fidelity_decay": 1.0
+  },
+  "pegasos": {
+    "regularization_c": 1000.0,
+    "num_steps": 1700,
+    "window": 100,
+    "evaluate_every": null
+  },
+  "metrics": {
+    "rolling_window": 150
+  },
+  "logging": {
+    "log_every_steps": 100
+  },
+  "variants": [
+    {
+      "name": "window_150_shots_8192",
+      "overrides": {
+        "pegasos": {
+          "window": 150
+        },
+        "kernel": {
+          "shots": 8192
+        }
+      }
+    }
+  ]
+}

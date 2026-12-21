@@ -1,0 +1,71 @@
+{
+  "description": "Phase 5 comparison (added): nested dual kernel alignment with the qubit kernel at four training-set sizes, with the candidate selected by stationary_10q_dual_baseline.json (C = 1, SPSA learning rate 0.05). Training rows: the first 25, 50 or 100 rows after the header row, or all 175 non-test rows. Nothing is tuned here.",
+  "experiment": {
+    "name": "stationary_10q_scaling_dual",
+    "method": "dual_qka",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "variants": [
+    {
+      "name": "c1_lr0.05_rows_25",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c1_lr0.05_rows_50",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        },
+        "dataset": {
+          "train_size": 50
+        }
+      }
+    },
+    {
+      "name": "c1_lr0.05_rows_100",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        },
+        "dataset": {
+          "train_size": 100
+        }
+      }
+    },
+    {
+      "name": "c1_lr0.05_rows_175",
+      "overrides": {
+        "dual_alignment": {
+          "regularization_c": 1.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        },
+        "dataset": {
+          "drop_first_row": false,
+          "train_size": null
+        }
+      }
+    }
+  ]
+}

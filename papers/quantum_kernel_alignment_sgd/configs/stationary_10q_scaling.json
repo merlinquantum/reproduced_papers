@@ -1,0 +1,91 @@
+{
+  "description": "Phase 5 comparison (added): Pegasos QKA with the qubit kernel at four training-set sizes, with the authors' settings (reported) and with the settings selected on validation rows at 25 rows (cold_start). Training rows: the first 25, 50 or 100 rows after the header row, or all 175 non-test rows. Nothing is tuned here.",
+  "experiment": {
+    "name": "stationary_10q_scaling",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "variants": [
+    {
+      "name": "reported_rows_25",
+      "overrides": {}
+    },
+    {
+      "name": "reported_rows_50",
+      "overrides": {
+        "dataset": {
+          "train_size": 50
+        }
+      }
+    },
+    {
+      "name": "reported_rows_100",
+      "overrides": {
+        "dataset": {
+          "train_size": 100
+        }
+      }
+    },
+    {
+      "name": "reported_rows_175",
+      "overrides": {
+        "dataset": {
+          "drop_first_row": false,
+          "train_size": null
+        }
+      }
+    },
+    {
+      "name": "cold_start_rows_25",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null
+        }
+      }
+    },
+    {
+      "name": "cold_start_rows_50",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null
+        },
+        "dataset": {
+          "train_size": 50
+        }
+      }
+    },
+    {
+      "name": "cold_start_rows_100",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null
+        },
+        "dataset": {
+          "train_size": 100
+        }
+      }
+    },
+    {
+      "name": "cold_start_rows_175",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null
+        },
+        "dataset": {
+          "drop_first_row": false,
+          "train_size": null
+        }
+      }
+    }
+  ]
+}

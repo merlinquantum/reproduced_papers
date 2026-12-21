@@ -1,0 +1,162 @@
+{
+  "description": "Experiment 5 (added): sensitivity of Experiment 1 to choices found only in the authors' code, and to C and the SPSA learning rate (perturbation kept equal to the learning rate, as in the code). c500_lr0.1 equals 'reported'.",
+  "experiment": {
+    "name": "stationary_10q_sensitivity",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "variants": [
+    {
+      "name": "reported",
+      "overrides": {}
+    },
+    {
+      "name": "cold_start",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null
+        }
+      }
+    },
+    {
+      "name": "no_kernel_offset",
+      "overrides": {
+        "pegasos": {
+          "kernel_offset": 0.0
+        }
+      }
+    },
+    {
+      "name": "paper_algorithm_1",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null,
+          "kernel_offset": 0.0
+        }
+      }
+    },
+    {
+      "name": "train_175_rows",
+      "overrides": {
+        "dataset": {
+          "drop_first_row": false,
+          "train_size": null
+        }
+      }
+    },
+    {
+      "name": "cnot_entangler",
+      "overrides": {
+        "feature_map": {
+          "entangler_gate": "cnot"
+        }
+      }
+    },
+    {
+      "name": "authors_test_structure",
+      "overrides": {
+        "dataset": {
+          "evaluation_structure": 1.0
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.05",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.1",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.2",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.05",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.2",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.05",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.1",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.2",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "steps_400",
+      "overrides": {
+        "pegasos": {
+          "num_steps": 400
+        }
+      }
+    }
+  ]
+}

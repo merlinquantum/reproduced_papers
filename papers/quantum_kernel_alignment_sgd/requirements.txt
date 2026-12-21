@@ -1,0 +1,15 @@
+torch
+numpy
+# The shared runtime (runtime_lib/runtime.py) imports merlin; Phase 04 also uses it.
+merlinquantum
+# Dual SVC warm start, nested dual alignment baseline, classical RBF baseline.
+scikit-learn
+# Figures written by utils/plot_trajectories.py.
+matplotlib
+# notebook.ipynb: tables, and execution from the command line.
+pandas
+ipykernel
+nbconvert
+# Development tools.
+pytest
+ruff

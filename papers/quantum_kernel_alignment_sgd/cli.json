@@ -1,0 +1,40 @@
+{
+  "description": "Pegasos quantum kernel alignment reproduction (arXiv:2304.09899). A variant's overrides take precedence over these flags for the keys it sets.",
+  "arguments": [
+    {
+      "flags": ["--num-steps"],
+      "help": "Number of Pegasos iterations (pegasos.num_steps)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "pegasos.num_steps"}
+    },
+    {
+      "flags": ["--window"],
+      "help": "Keep only support vectors of the last WINDOW stored samples (pegasos.window)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "pegasos.window"}
+    },
+    {
+      "flags": ["--regularization-c"],
+      "help": "C = 1 / lambda of the primal SVM (pegasos.regularization_c)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "pegasos.regularization_c"}
+    },
+    {
+      "flags": ["--spsa-lr"],
+      "help": "SPSA learning rate for theta (pegasos.spsa_learning_rate)",
+      "type": "float",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "pegasos.spsa_learning_rate"}
+    },
+    {
+      "flags": ["--shots"],
+      "help": "Measurement shots per kernel entry; omit for exact fidelities (kernel.shots)",
+      "type": "int",
+      "default": null,
+      "apply": {"kind": "config_path", "path": "kernel.shots"}
+    }
+  ]
+}

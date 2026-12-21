@@ -1,0 +1,47 @@
+{
+  "description": "MerLin adaptation of Experiment 1 (Fig. 3), not the paper's method: Pegasos QKA with the photonic covariant kernel (20 photons in 20 modes, as 10 two-photon mode pairs), exact probabilities, seeds 0-9. Same data, split and hyperparameters as stationary_10q_original.json. 'train_175_rows' mirrors the variant of stationary_10q_sensitivity.json.",
+  "experiment": {
+    "name": "stationary_10q_merlin",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "feature_map": {
+    "_comment_kind": "MerLin adaptation: two photons in each mode pair, no entangler.",
+    "kind": "covariant_photonic_merlin",
+    "entangler_gate": null,
+    "entangler_map": []
+  },
+  "variants": [
+    {
+      "name": "reported",
+      "overrides": {}
+    },
+    {
+      "name": "frozen_theta",
+      "overrides": {
+        "pegasos": {
+          "train_theta": false
+        }
+      }
+    },
+    {
+      "name": "train_175_rows",
+      "overrides": {
+        "dataset": {
+          "drop_first_row": false,
+          "train_size": null
+        }
+      }
+    }
+  ]
+}

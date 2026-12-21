@@ -1,0 +1,154 @@
+{
+  "description": "Experiment 5b (added): the settings grid of stationary_10q_sensitivity.json (without cnot_entangler and train_175_rows) with the 150 validation rows scored, and one variant selected on mean final validation accuracy. Counterpart of stationary_10q_selection_merlin.json, so that both kernels get the same tuning.",
+  "experiment": {
+    "name": "stationary_10q_selection",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "evaluation_splits": [
+      "test",
+      "validation"
+    ]
+  },
+  "variants": [
+    {
+      "name": "reported",
+      "overrides": {}
+    },
+    {
+      "name": "cold_start",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null
+        }
+      }
+    },
+    {
+      "name": "no_kernel_offset",
+      "overrides": {
+        "pegasos": {
+          "kernel_offset": 0.0
+        }
+      }
+    },
+    {
+      "name": "paper_algorithm_1",
+      "overrides": {
+        "pegasos": {
+          "warm_start_size": null,
+          "kernel_offset": 0.0
+        }
+      }
+    },
+    {
+      "name": "authors_test_structure",
+      "overrides": {
+        "dataset": {
+          "evaluation_structure": 1.0
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.05",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.1",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c100_lr0.2",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 100.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.05",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c500_lr0.2",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 500.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.05",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.05,
+          "spsa_perturbation": 0.05
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.1",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.1,
+          "spsa_perturbation": 0.1
+        }
+      }
+    },
+    {
+      "name": "c1000_lr0.2",
+      "overrides": {
+        "pegasos": {
+          "regularization_c": 1000.0,
+          "spsa_learning_rate": 0.2,
+          "spsa_perturbation": 0.2
+        }
+      }
+    },
+    {
+      "name": "steps_400",
+      "overrides": {
+        "pegasos": {
+          "num_steps": 400
+        }
+      }
+    }
+  ],
+  "selection": {
+    "metric": "final_validation_accuracy",
+    "direction": "maximize",
+    "split": "validation"
+  }
+}
