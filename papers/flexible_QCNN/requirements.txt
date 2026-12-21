@@ -1,0 +1,12 @@
+# Dependencies for the flexible-stride QCNN reproduction (arXiv 2412.00645).
+# MNIST is read from the raw IDX files with numpy, so torchvision is not needed.
+numpy
+torch
+scipy
+qiskit>=2.0
+qiskit-aer>=0.17
+matplotlib
+pytest
+# Phase 04 photonic adaptation (MerLin); not imported by the Phase 02 code.
+merlinquantum
+perceval-quandela

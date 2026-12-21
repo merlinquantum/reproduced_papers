@@ -1,0 +1,12 @@
+{
+  "description": "Table III (paper-accurate data and strides): linear CPNN trained classically, then evaluated as QCNNFS. QAE precision and readout shots are swept because the paper does not report them; 'null' is the exact (eps -> 0, infinite-shot) limit, i.e. the classical counterpart B0. t = 2 is the paper's analysis setting log(1/eps) = ceil(log M).",
+  "experiment": "table3_stride_accuracy",
+  "variant": "original",
+  "seeds": [0, 1, 2, 3, 4],
+  "training": {"epochs": 150, "batch_size": 64, "lr_grid": [0.001, 0.01, 0.1]},
+  "quantum": {
+    "qae_bits_grid": [null, 2, 3, 4, 5, 6, 8],
+    "shots_grid": [null, 2, 100, 1000]
+  },
+  "evaluation": {"splits": ["test_subset", "test"]}
+}

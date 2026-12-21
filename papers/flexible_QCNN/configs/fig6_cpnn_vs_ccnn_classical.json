@@ -1,0 +1,27 @@
+{
+  "description": "Fig. 6 re-creation: CPNN (conv, avg-pool, FC) vs CCNN (conv, conv, FC; Li et al.) with matched data, optimiser, lr grid and epochs. Architecture details are unspecified in the paper; both linear (as implementable by QCNNFS) and LeakyReLU (slope 0.01) variants are trained; plain ReLU dies at initialisation on these inputs (LOG.md).",
+  "experiment": "fig6_cpnn_vs_ccnn",
+  "variant": "classical",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "training": {
+    "epochs": 150,
+    "batch_size": 64,
+    "lr_grid": [
+      0.001,
+      0.01,
+      0.1
+    ]
+  },
+  "fig6": {
+    "activations": [
+      "none",
+      "leaky_relu"
+    ]
+  }
+}

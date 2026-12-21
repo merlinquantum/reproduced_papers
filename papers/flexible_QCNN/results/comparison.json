@@ -1,0 +1,1833 @@
+{
+  "tie_tolerance_pp": 1.0,
+  "systems": [
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 93.04524656837825,
+      "ci95_half_pct": 0.6175266403718289,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 13.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 93.4375,
+      "ci95_half_pct": 5.160447179625186,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 13.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 80.0101677681749,
+      "ci95_half_pct": 0.12142289720894608,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 13.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 81.25,
+      "ci95_half_pct": 4.338195476871552,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 13.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.8749364514489,
+      "ci95_half_pct": 0.11292100071979208,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 12.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.5,
+      "ci95_half_pct": 1.5939547984177866,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 12.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 98.23170731707316,
+      "ci95_half_pct": 0.1860966782569678,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 14.6,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.8125,
+      "ci95_half_pct": 1.2647904568036743,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 14.6,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.13414634146342,
+      "ci95_half_pct": 0.0345572856025512,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 15.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 96.09375,
+      "ci95_half_pct": 2.37612752154943,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 15.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 96.77845528455285,
+      "ci95_half_pct": 0.15836137708591086,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS exact",
+      "role": "paper method, noise-free limit",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.34375,
+      "ci95_half_pct": 1.6232041151305745,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 50.1067615658363,
+      "ci95_half_pct": 2.1362858282392994,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 13.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 48.59375,
+      "ci95_half_pct": 4.250546129114098,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 13.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 49.95424504321302,
+      "ci95_half_pct": 1.021373416540751,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 13.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 51.09375,
+      "ci95_half_pct": 7.213676877133631,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 13.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 50.28978139298424,
+      "ci95_half_pct": 1.3854410526067737,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 12.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 49.53125,
+      "ci95_half_pct": 7.470014865233011,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 12.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 49.66463414634146,
+      "ci95_half_pct": 1.1069125276687812,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 14.6,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 47.5,
+      "ci95_half_pct": 5.2418615389479,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 14.6,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 49.94918699186992,
+      "ci95_half_pct": 1.0604451764410892,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 15.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 49.21875,
+      "ci95_half_pct": 5.268720100122463,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 15.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 49.52235772357724,
+      "ci95_half_pct": 2.378602510615604,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "QCNNFS t=2 (paper precision)",
+      "role": "paper method, stated precision",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 48.28125,
+      "ci95_half_pct": 5.876613811697348,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 93.04524656837825,
+      "ci95_half_pct": 0.6175266403718289,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 13.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 93.4375,
+      "ci95_half_pct": 5.160447179625186,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 13.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 80.0101677681749,
+      "ci95_half_pct": 0.12142289720894608,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 13.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 81.25,
+      "ci95_half_pct": 4.338195476871552,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 13.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.8749364514489,
+      "ci95_half_pct": 0.11292100071979208,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 12.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.5,
+      "ci95_half_pct": 1.5939547984177866,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 12.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 98.23170731707316,
+      "ci95_half_pct": 0.1860966782569678,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 14.6,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.8125,
+      "ci95_half_pct": 1.2647904568036743,
+      "parameters": [
+        12
+      ],
+      "wall_clock_s_per_run": 14.6,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.13414634146342,
+      "ci95_half_pct": 0.0345572856025512,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 15.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 96.09375,
+      "ci95_half_pct": 2.37612752154943,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 15.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 96.77845528455285,
+      "ci95_half_pct": 0.15836137708591086,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Linear CPNN",
+      "role": "B1 (= exact QCNNFS decision)",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.34375,
+      "ci95_half_pct": 1.6232041151305745,
+      "parameters": [
+        6
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 96.18708693441789,
+      "ci95_half_pct": 2.4362395141577933,
+      "parameters": [
+        15
+      ],
+      "wall_clock_s_per_run": 14.4,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 96.40625,
+      "ci95_half_pct": 2.4348061726958616,
+      "parameters": [
+        15
+      ],
+      "wall_clock_s_per_run": 14.4,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 91.15404168784951,
+      "ci95_half_pct": 6.071965230001841,
+      "parameters": [
+        9
+      ],
+      "wall_clock_s_per_run": 14.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 92.03125,
+      "ci95_half_pct": 7.922404930647967,
+      "parameters": [
+        9
+      ],
+      "wall_clock_s_per_run": 14.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.90543975597356,
+      "ci95_half_pct": 0.36372133039858456,
+      "parameters": [
+        9
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.1875,
+      "ci95_half_pct": 1.4711536627722175,
+      "parameters": [
+        9
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 98.55691056910568,
+      "ci95_half_pct": 0.44299870285389836,
+      "parameters": [
+        15
+      ],
+      "wall_clock_s_per_run": 14.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.8125,
+      "ci95_half_pct": 1.0626365322785245,
+      "parameters": [
+        15
+      ],
+      "wall_clock_s_per_run": 14.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.40853658536585,
+      "ci95_half_pct": 0.8546671844207762,
+      "parameters": [
+        9
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 96.40625,
+      "ci95_half_pct": 1.8909755681008336,
+      "parameters": [
+        9
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.3170731707317,
+      "ci95_half_pct": 0.8291348385817252,
+      "parameters": [
+        9
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "LeakyReLU CPNN",
+      "role": "B3 nonlinear, matched size",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.03125,
+      "ci95_half_pct": 1.8659284282031097,
+      "parameters": [
+        9
+      ],
+      "wall_clock_s_per_run": 14.0,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Logistic regression",
+      "role": "B2 linear on 16 pixels",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "n/a",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 98.91204880528724,
+      "ci95_half_pct": 0.03457485412599554,
+      "parameters": [
+        34
+      ],
+      "wall_clock_s_per_run": 7.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Logistic regression",
+      "role": "B2 linear on 16 pixels",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "n/a",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 98.75,
+      "ci95_half_pct": 1.3014586430614656,
+      "parameters": [
+        34
+      ],
+      "wall_clock_s_per_run": 7.8,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Logistic regression",
+      "role": "B2 linear on 16 pixels",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "n/a",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 99.14634146341464,
+      "ci95_half_pct": 0.028215905540625995,
+      "parameters": [
+        34
+      ],
+      "wall_clock_s_per_run": 7.4,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Logistic regression",
+      "role": "B2 linear on 16 pixels",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "n/a",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 98.75,
+      "ci95_half_pct": 0.8676390953743105,
+      "parameters": [
+        34
+      ],
+      "wall_clock_s_per_run": 7.4,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Majority class",
+      "role": "B4 floor",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "n/a",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 51.29639044229791,
+      "ci95_half_pct": 0.0,
+      "parameters": [
+        0
+      ],
+      "wall_clock_s_per_run": null,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Majority class",
+      "role": "B4 floor",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "6-9",
+      "stride": "n/a",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 49.6875,
+      "ci95_half_pct": 3.1132409315225873,
+      "parameters": [
+        0
+      ],
+      "wall_clock_s_per_run": null,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Majority class",
+      "role": "B4 floor",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "n/a",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 51.32113821138212,
+      "ci95_half_pct": 0.0,
+      "parameters": [
+        0
+      ],
+      "wall_clock_s_per_run": null,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Majority class",
+      "role": "B4 floor",
+      "provenance": "local Phase 3",
+      "scope": "paper-accurate protocol, 5 seeds",
+      "pair": "3-6",
+      "stride": "n/a",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 48.75,
+      "ci95_half_pct": 3.7318568564062193,
+      "parameters": [
+        0
+      ],
+      "wall_clock_s_per_run": null,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Photonic QCNN s=1, pool 2",
+      "role": "MerLin adaptation",
+      "provenance": "local Phase 4 (simulated)",
+      "scope": "paper-accurate protocol, 5 seeds; simulated photonic adaptation",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 92.08947635993898,
+      "ci95_half_pct": 3.9402694669108915,
+      "parameters": [
+        16
+      ],
+      "wall_clock_s_per_run": 520.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Photonic QCNN s=1, pool 2",
+      "role": "MerLin adaptation",
+      "provenance": "local Phase 4 (simulated)",
+      "scope": "paper-accurate protocol, 5 seeds; simulated photonic adaptation",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 90.78125,
+      "ci95_half_pct": 3.964170770322999,
+      "parameters": [
+        16
+      ],
+      "wall_clock_s_per_run": 520.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Photonic QCNN s=1, pool 2",
+      "role": "MerLin adaptation",
+      "provenance": "local Phase 4 (simulated)",
+      "scope": "paper-accurate protocol, 5 seeds; simulated photonic adaptation",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 93.09959349593495,
+      "ci95_half_pct": 3.8505666441489894,
+      "parameters": [
+        16
+      ],
+      "wall_clock_s_per_run": 425.4,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Photonic QCNN s=1, pool 2",
+      "role": "MerLin adaptation",
+      "provenance": "local Phase 4 (simulated)",
+      "scope": "paper-accurate protocol, 5 seeds; simulated photonic adaptation",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 92.65625,
+      "ci95_half_pct": 6.081215511002169,
+      "parameters": [
+        16
+      ],
+      "wall_clock_s_per_run": 425.4,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Photonic QCNN s=2, pool 2",
+      "role": "MerLin adaptation",
+      "provenance": "local Phase 4 (simulated)",
+      "scope": "paper-accurate protocol, 5 seeds; simulated photonic adaptation",
+      "pair": "6-9",
+      "stride": "2-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 95.89222165734621,
+      "ci95_half_pct": 1.5669696183111566,
+      "parameters": [
+        16
+      ],
+      "wall_clock_s_per_run": 423.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Photonic QCNN s=2, pool 2",
+      "role": "MerLin adaptation",
+      "provenance": "local Phase 4 (simulated)",
+      "scope": "paper-accurate protocol, 5 seeds; simulated photonic adaptation",
+      "pair": "6-9",
+      "stride": "2-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 95.625,
+      "ci95_half_pct": 5.06845322499124,
+      "parameters": [
+        16
+      ],
+      "wall_clock_s_per_run": 423.2,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Photonic QCNN s=2, pool 2",
+      "role": "MerLin adaptation",
+      "provenance": "local Phase 4 (simulated)",
+      "scope": "paper-accurate protocol, 5 seeds; simulated photonic adaptation",
+      "pair": "3-6",
+      "stride": "2-2",
+      "split": "test",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 97.01219512195122,
+      "ci95_half_pct": 0.6025268628184207,
+      "parameters": [
+        16
+      ],
+      "wall_clock_s_per_run": 372.4,
+      "status": "COMPLETE"
+    },
+    {
+      "system": "Photonic QCNN s=2, pool 2",
+      "role": "MerLin adaptation",
+      "provenance": "local Phase 4 (simulated)",
+      "scope": "paper-accurate protocol, 5 seeds; simulated photonic adaptation",
+      "pair": "3-6",
+      "stride": "2-2",
+      "split": "test_subset",
+      "successful_runs": 5,
+      "expected_runs": 5,
+      "mean_pct": 96.875,
+      "ci95_half_pct": 2.743715728390884,
+      "parameters": [
+        16
+      ],
+      "wall_clock_s_per_run": 372.4,
+      "status": "COMPLETE"
+    }
+  ],
+  "paper_reported": [
+    {
+      "system": "QCNNFS (paper-reported)",
+      "provenance": "paper Table III, single run, 128 images",
+      "pair": "6-9",
+      "stride": "1-1",
+      "split": "test_subset",
+      "value_pct": 89.06
+    },
+    {
+      "system": "QCNNFS (paper-reported)",
+      "provenance": "paper Table III, single run, 128 images",
+      "pair": "6-9",
+      "stride": "1-2",
+      "split": "test_subset",
+      "value_pct": 88.28
+    },
+    {
+      "system": "QCNNFS (paper-reported)",
+      "provenance": "paper Table III, single run, 128 images",
+      "pair": "6-9",
+      "stride": "2-1",
+      "split": "test_subset",
+      "value_pct": 96.88
+    },
+    {
+      "system": "QCNNFS (paper-reported)",
+      "provenance": "paper Table III, single run, 128 images",
+      "pair": "3-6",
+      "stride": "1-1",
+      "split": "test_subset",
+      "value_pct": 92.97
+    },
+    {
+      "system": "QCNNFS (paper-reported)",
+      "provenance": "paper Table III, single run, 128 images",
+      "pair": "3-6",
+      "stride": "1-2",
+      "split": "test_subset",
+      "value_pct": 89.84
+    },
+    {
+      "system": "QCNNFS (paper-reported)",
+      "provenance": "paper Table III, single run, 128 images",
+      "pair": "3-6",
+      "stride": "2-1",
+      "split": "test_subset",
+      "value_pct": 89.84
+    }
+  ],
+  "comparisons": [
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-1",
+      "stride_b": "1-1",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -3.1418403660396534,
+      "ci95_half_pp": 2.6964692070588465,
+      "seed_wins_a": 1,
+      "outcome": "LeakyReLU CPNN better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-1",
+      "stride_b": "1-1",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -2.96875,
+      "ci95_half_pp": 4.359832496266833,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-1",
+      "stride_b": "1-1",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -0.3252032520325173,
+      "ci95_half_pp": 0.5547135083059643,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-1",
+      "stride_b": "1-1",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": 0.0,
+      "ci95_half_pp": 1.6801758834515863,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -11.143873919674629,
+      "ci95_half_pp": 5.984280368214194,
+      "seed_wins_a": 0,
+      "outcome": "LeakyReLU CPNN better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -10.78125,
+      "ci95_half_pp": 4.466445610917222,
+      "seed_wins_a": 0,
+      "outcome": "LeakyReLU CPNN better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -0.2743902439024367,
+      "ci95_half_pp": 0.8715015826179943,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -0.3125,
+      "ci95_half_pp": 1.1060271695174,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "2-1",
+      "stride_b": "2-1",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -0.030503304524657437,
+      "ci95_half_pp": 0.2587345166742895,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "2-1",
+      "stride_b": "2-1",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": 0.3125,
+      "ci95_half_pp": 0.5313182661392623,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "2-1",
+      "stride_b": "2-1",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -0.5386178861788607,
+      "ci95_half_pp": 0.7446540453090802,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "2-1",
+      "stride_b": "2-1",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": 0.3125,
+      "ci95_half_pp": 1.6232041151305745,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "1-1",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -5.866802236909007,
+      "ci95_half_pp": 0.6290343377137076,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "1-1",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -5.3125,
+      "ci95_half_pp": 4.722460046916789,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "1-1",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -0.9146341463414671,
+      "ci95_half_pp": 0.18394519926543332,
+      "seed_wins_a": 0,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "1-1",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -0.9375,
+      "ci95_half_pp": 0.8116020575652872,
+      "seed_wins_a": 0,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -18.901881037112357,
+      "ci95_half_pp": 0.13685121516715468,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -17.5,
+      "ci95_half_pp": 4.4769672877138005,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -2.01219512195122,
+      "ci95_half_pp": 0.0345572856025512,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -2.65625,
+      "ci95_half_pp": 2.0115384905695914,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "2-1",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -1.0371123538383415,
+      "ci95_half_pp": 0.13089828510062065,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "2-1",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -1.25,
+      "ci95_half_pp": 0.8676390953743105,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "2-1",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -2.3678861788617924,
+      "ci95_half_pp": 0.13822914241021692,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "QCNNFS exact",
+      "b": "Logistic regression",
+      "stride_a": "2-1",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -1.40625,
+      "ci95_half_pp": 1.8659284282031097,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "1-1",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -1.1896288764616116,
+      "ci95_half_pp": 2.1362858282392994,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "1-1",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -1.09375,
+      "ci95_half_pp": 5.2058345722458625,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "1-1",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -1.6565040650406488,
+      "ci95_half_pp": 1.1069125276687812,
+      "seed_wins_a": 0,
+      "outcome": "Majority class better"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "1-1",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -1.25,
+      "ci95_half_pp": 6.981664886577655,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -1.3421453990848975,
+      "ci95_half_pp": 1.021373416540751,
+      "seed_wins_a": 1,
+      "outcome": "Majority class better"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": 1.40625,
+      "ci95_half_pp": 5.836445098854551,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -1.371951219512195,
+      "ci95_half_pp": 1.0604451764410892,
+      "seed_wins_a": 0,
+      "outcome": "Majority class better"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": 0.46875,
+      "ci95_half_pp": 3.470556381497242,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "2-1",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -1.0066090493136712,
+      "ci95_half_pp": 1.3854410526067737,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "2-1",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -0.15625,
+      "ci95_half_pp": 6.804193735414214,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "2-1",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -1.7987804878048763,
+      "ci95_half_pp": 2.378602510615604,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "QCNNFS t=2 (paper precision)",
+      "b": "Majority class",
+      "stride_a": "2-1",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -0.46875,
+      "ci95_half_pp": 6.5648810034765095,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "QCNNFS exact",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": 12.079308591764104,
+      "ci95_half_pp": 4.00546364835144,
+      "seed_wins_a": 5,
+      "outcome": "Photonic QCNN s=1, pool 2 better"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "QCNNFS exact",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": 9.53125,
+      "ci95_half_pp": 5.714244997572046,
+      "seed_wins_a": 5,
+      "outcome": "Photonic QCNN s=1, pool 2 better"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "QCNNFS exact",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -4.034552845528458,
+      "ci95_half_pp": 3.8464809965313034,
+      "seed_wins_a": 0,
+      "outcome": "QCNNFS exact better"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "QCNNFS exact",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -3.4375,
+      "ci95_half_pp": 6.600618235415184,
+      "seed_wins_a": 1,
+      "outcome": "tie"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": 0.935434672089474,
+      "ci95_half_pp": 8.54898955248854,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -1.25,
+      "ci95_half_pp": 9.859259103858136,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -4.308943089430895,
+      "ci95_half_pp": 4.167557065310579,
+      "seed_wins_a": 0,
+      "outcome": "LeakyReLU CPNN better"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "LeakyReLU CPNN",
+      "stride_a": "1-2",
+      "stride_b": "1-2",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -3.75,
+      "ci95_half_pp": 7.141571072805845,
+      "seed_wins_a": 2,
+      "outcome": "tie"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "Logistic regression",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -6.822572445348254,
+      "ci95_half_pp": 3.939966069751689,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "Logistic regression",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -7.96875,
+      "ci95_half_pp": 4.5705725456510535,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "Logistic regression",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -6.046747967479678,
+      "ci95_half_pp": 3.8370000640337825,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "Photonic QCNN s=1, pool 2",
+      "b": "Logistic regression",
+      "stride_a": "1-2",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -6.09375,
+      "ci95_half_pp": 5.589373881984546,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "Photonic QCNN s=2, pool 2",
+      "b": "Logistic regression",
+      "stride_a": "2-2",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test",
+      "mean_diff_pp": -3.019827147941027,
+      "ci95_half_pp": 1.5803898180661011,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "Photonic QCNN s=2, pool 2",
+      "b": "Logistic regression",
+      "stride_a": "2-2",
+      "stride_b": "n/a",
+      "pair": "6-9",
+      "split": "test_subset",
+      "mean_diff_pp": -3.125,
+      "ci95_half_pp": 5.040527650354759,
+      "seed_wins_a": 0,
+      "outcome": "tie"
+    },
+    {
+      "a": "Photonic QCNN s=2, pool 2",
+      "b": "Logistic regression",
+      "stride_a": "2-2",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test",
+      "mean_diff_pp": -2.134146341463418,
+      "ci95_half_pp": 0.5867958701874822,
+      "seed_wins_a": 0,
+      "outcome": "Logistic regression better"
+    },
+    {
+      "a": "Photonic QCNN s=2, pool 2",
+      "b": "Logistic regression",
+      "stride_a": "2-2",
+      "stride_b": "n/a",
+      "pair": "3-6",
+      "split": "test_subset",
+      "mean_diff_pp": -1.875,
+      "ci95_half_pp": 2.0115384905695914,
+      "seed_wins_a": 0,
+      "outcome": "tie"
+    }
+  ]
+}

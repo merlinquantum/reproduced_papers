@@ -1,0 +1,19 @@
+{
+  "description": "Phase 4 MerLin adaptation (not the paper's method): the photonic QCNN of lib/photonic_qcnn.py on the Table III task. 4x4 pairs 6/9 and 3/6, MZI conv k=2 at conv stride 1 or 2, pooling window 2 (photonic pooling stride equals its window), dense interferometer on 4 modes, 2 photons, threshold detection with two-click postselection. Same data, splits, seeds, optimiser, lr grid, epochs and selection rule as table3_stride_accuracy. stride_settings entries are [conv_stride, pool_size].",
+  "experiment": "photonic_stride_accuracy",
+  "variant": "merlin",
+  "dtype": "float32",
+  "seeds": [0, 1, 2, 3, 4],
+  "model": {
+    "kernel_size": 2,
+    "stride_settings": [[1, 2], [2, 2]]
+  },
+  "training": {
+    "epochs": 150,
+    "batch_size": 64,
+    "lr_grid": [0.001, 0.01, 0.1]
+  },
+  "evaluation": {
+    "splits": ["test_subset", "test"]
+  }
+}
